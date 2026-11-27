@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Explore Grover search</title>
   <style>
-    :root { color-scheme: light dark; --bg:#fafcfb; --ink:#182f38; --muted:#536974; --line:#dce6e4; --accent:#13776c; --bar:#bbcecf; }
-    @media(prefers-color-scheme:dark){ :root{--bg:#132126;--ink:#e8f1f0;--muted:#a3b7bb;--line:#345056;--accent:#64d2bd;--bar:#526e78} }
+    :root { color-scheme: light dark; --bg:#fafcfb; --ink:#172b3a; --muted:#5b6e7c; --line:#dfe8eb; --accent:#087e8b; --bar:#bbcecf; }
+    @media(prefers-color-scheme:dark){ :root:not(.light){--bg:#132126;--ink:#e4eef1;--muted:#adbec7;--line:#354751;--accent:#70c9cd;--bar:#526e78} }
+    :root.dark{ --bg:#132126;--ink:#e4eef1;--muted:#adbec7;--line:#354751;--accent:#70c9cd;--bar:#526e78 }
+    :root.light{ --bg:#fafcfb;--ink:#172b3a;--muted:#5b6e7c;--line:#dfe8eb;--accent:#087e8b;--bar:#bbcecf }
     *{box-sizing:border-box} body{margin:0;padding:24px;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
     h1{font-size:23px;margin:0 0 5px;font-weight:650;letter-spacing:-.5px} p{margin:0 0 18px;color:var(--muted)}
     .controls{display:grid;grid-template-columns:1fr 1fr 2fr;gap:18px;padding:18px 0;border-block:1px solid var(--line)}
@@ -35,13 +37,35 @@
   <p class="foot">This browser explorer evaluates the exact ideal one-marked-state formula. Run the notebook to generate Qiskit circuits and compare a statevector simulation. Hardware noise, sampling and fault-tolerant overhead are handled separately.</p>
   <p class="foot formula">P(marked) = sin²((2r + 1) arcsin(1/√N))</p>
   <script>
+    (function syncTheme(){
+      try{
+        const p=window.parent&&window.parent.document&&window.parent.document.documentElement;
+        if(!p) return;
+        const apply=()=>{
+          const dark=p.classList.contains('dark');
+          document.documentElement.classList.toggle('dark',dark);
+          document.documentElement.classList.toggle('light',!dark);
+        };
+        apply();
+        new MutationObserver(apply).observe(p,{attributes:true,attributeFilter:['class']});
+      }catch{}
+    })();
     const qubits=document.getElementById('qubits'),marked=document.getElementById('marked'),iterations=document.getElementById('iterations');
     const NS='http://www.w3.org/2000/svg';
     function element(name,attrs,text){const e=document.createElementNS(NS,name);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;return e}
     function firstPeak(n){const t=Math.asin(1/Math.sqrt(2**n));const x=Math.PI/(4*t)-.5;const choices=[Math.max(0,Math.floor(x)),Math.ceil(x)];return choices.reduce((a,b)=>Math.sin((2*b+1)*t)**2>Math.sin((2*a+1)*t)**2?b:a)}
-    function update(){
+    let lastValidMarked=5;
+    function update(commitInput=false){
       const n=Number(qubits.value),N=2**n,r=Number(iterations.value);marked.max=N-1;
-      const m=Math.max(0,Math.min(N-1,Math.trunc(Number(marked.value)||0)));marked.value=m;
+      const raw=marked.value.trim();
+      let m=lastValidMarked;
+      if(raw!==''&&Number.isFinite(Number(raw))){
+        m=Math.max(0,Math.min(N-1,Math.trunc(Number(raw))));
+        lastValidMarked=m;
+      } else {
+        m=Math.min(lastValidMarked,N-1);
+      }
+      if(commitInput) marked.value=m;
       const theta=Math.asin(1/Math.sqrt(N)),p=Math.sin((2*r+1)*theta)**2,other=(1-p)/(N-1);
       document.getElementById('iteration-label').value=r;
       document.getElementById('success').textContent=(100*p).toFixed(3)+'%';
@@ -54,8 +78,13 @@
         if(N<=16||i===m)chart.append(element('text',{x:left+(i+.5)*barWidth,y:bottom+18,'text-anchor':'middle',fill:'var(--muted)','font-size':N<=16?11:12},i.toString(2).padStart(n,'0')))}
       chart.setAttribute('aria-label',`Probability of target ${m}: ${(100*p).toFixed(3)} percent after ${r} iterations, ${N} states`);
     }
-    qubits.addEventListener('change',()=>{iterations.value=firstPeak(Number(qubits.value));update()});marked.addEventListener('input',update);iterations.addEventListener('input',update);
-    document.getElementById('first-peak').addEventListener('click',()=>{iterations.value=firstPeak(Number(qubits.value));update()});update();
+    qubits.addEventListener('change',()=>{iterations.value=firstPeak(Number(qubits.value));update(true)});
+    marked.addEventListener('input',()=>update(false));
+    marked.addEventListener('change',()=>update(true));
+    marked.addEventListener('blur',()=>update(true));
+    iterations.addEventListener('input',()=>update(false));
+    document.getElementById('first-peak').addEventListener('click',()=>{iterations.value=firstPeak(Number(qubits.value));update(true)});
+    update(true);
   </script>
 </body>
 </html>

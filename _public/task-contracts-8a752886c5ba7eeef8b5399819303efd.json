@@ -1,0 +1,72 @@
+{
+  "classical_decoder": {
+    "ands": 2,
+    "controller_latency": "declared ten-microsecond decision slots; no measured CPU timing",
+    "data_bit_equalities": 3,
+    "operations_per_readout": 5,
+    "work_postselection": false
+  },
+  "comparison_scope": "separate serialized surface-code instrument scenario; frozen Grover/PSSPC baseline unchanged",
+  "compiled_operator_allowance_per_trial": 0.0025,
+  "digital-search": {
+    "assumptions": [
+      "independent identical complete trials",
+      "the numerical probability margin bounds the ideal-source calculation",
+      "compiled-source probability deviation is at most the declared synthesis margin",
+      "the physical model bounds all faults across every trial"
+    ],
+    "certified_success_lower": null,
+    "complete_trials": 4,
+    "conditional_marked_probability_lower": 0.7961739196728531,
+    "conditional_success_lower": 0.9932740070738161,
+    "ideal_digital_probability": 0.8011739196928532,
+    "numerical_probability_margin": 2e-11,
+    "random_search_failure_allowance": 0.005,
+    "scope": "conditional fixed digital-source output contract; no continuous-time query or hardware theorem",
+    "synthesis_probability_margin": 0.005,
+    "tail_arithmetic_scope": "exact rational iid tail for <=4096 proposed trials, rounded downward",
+    "task": "at least one measured supplied mark from independent digital trials",
+    "whole_run_physical_failure_allowance": 0.005
+  },
+  "hardware_or_formal_certificate": false,
+  "mean": {
+    "complete_trials": 3329,
+    "observable_contract": {
+      "absolute_error_target": 0.04035272180175496,
+      "algorithm_bias_bound": 0.005352721801754966,
+      "assumptions": [
+        "Independent identically distributed bounded shots at one fixed circuit/parameter setting",
+        "The caller independently establishes the algorithm_bias_bound",
+        "The synthesis model scalar upper-bounds output-distribution total variation; this module does not certify it",
+        "The declared physical-fault model upper-bounds faults and the classical measurement interpretation is correct"
+      ],
+      "certified_confidence_lower_bound": null,
+      "conditional_confidence_lower_bound": 0.99,
+      "confidence_status": "conditional_only; independent approximation evidence is required",
+      "does_not_cover": [
+        "optimizer convergence",
+        "noncommuting observable grouping",
+        "multiple parameter settings",
+        "adaptive stopping"
+      ],
+      "kind": "one_bounded_scalar_mean",
+      "outcome_max": 1.0,
+      "outcome_min": 0.0,
+      "physical_failure_probability": 0.005,
+      "sampling_error_allowance": 0.03,
+      "sampling_failure_probability": 0.005,
+      "shots_required": 3329,
+      "synthesis_bias_allowance": 0.005
+    },
+    "task": "estimate fixed marked-event mean, all measured work outcomes retained"
+  },
+  "offline_classical_scope": "known mark/T/gamma supplied; parameter selection, coefficient loading, classical circuit/synthesis preprocessing and report-writing wall time excluded",
+  "physical_model_failure_split": {
+    "factory_availability": 0.0025,
+    "physical_faults": 0.0025
+  },
+  "probability_inequality": "fixed measurement probability changes by at most twice the source/compiled operator norm",
+  "retained_words_seed": null,
+  "retained_words_seed_scope": "native API exposes no seed; exact generated words must be retained",
+  "synthesis_probability_allowance": 0.005
+}

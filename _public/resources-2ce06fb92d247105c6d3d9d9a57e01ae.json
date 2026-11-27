@@ -1,0 +1,136 @@
+{
+  "CPU_categorical_draws": 42,
+  "arithmetic_scaling": "O(n^2) X/CX/CCX per modular multiply-add, clean work5n+6",
+  "conditional_seven_T_CCX_contribution": 1619044,
+  "conditional_surface_code_scaling": "Physical space=(4Q-1)*2*distance^2+factory space in the supplied serialized instrument model; physical time comes from every compiled/routed macro, factory retry and controller event",
+  "construction_bounds": {
+    "complete_expanded_operation_upper": 769146,
+    "stored_operation_upper": 40911
+  },
+  "continuous_rotation_occurrences_after_CP_lowering": 44,
+  "exclusions": [
+    "paper fast multiplication",
+    "paper optimal coherent Gaussian angle routine",
+    "general RV corruption theorem",
+    "certified angle-evaluation error",
+    "native synthesis/routing/factory pricing in this producer",
+    "full compiler/input-I/O/classical latency"
+  ],
+  "full_ideal_sparse_replays": 1,
+  "gaussian": {
+    "angle_evaluation": "binary64 midpoint log weights, log-sum-exp tree and atan2(sqrt(W1),sqrt(W0))",
+    "arbitrary_ry_occurrences": 13,
+    "block_size": 1,
+    "borrowable_zero_low_bits": 0,
+    "classical_log_weight_leaves": 8,
+    "classical_tree_nodes": 15,
+    "coarsening_certificate": "2*pi_upper*d*D*(B-1)/R**2; pi_upper=355/113",
+    "conditional_seven_T_ccx_count": 56,
+    "coordinate_bits": 3,
+    "dimension": 2,
+    "enumerates_entire_fine_grid": true,
+    "exclusions": [
+      "certified binary64 angle-evaluation error",
+      "rotation synthesis and physical errors",
+      "full factoring arithmetic, Fourier readout and recovery"
+    ],
+    "external_clean_qubits": 1,
+    "fine_grid_points": 8,
+    "floating_or_native_error_certified": false,
+    "gate_counts": {
+      "ccx": 8,
+      "cx": 12,
+      "h": 0,
+      "ry": 13,
+      "x": 10
+    },
+    "heralding_or_retry_count": 0,
+    "ideal_coordinate_state_error_upper": 0.0,
+    "ideal_product_state_error_upper": 0.0,
+    "ideal_product_state_error_upper_rational": [
+      0,
+      1
+    ],
+    "initial_state_contract": "data, borrowed low bits and external scratch initially zero",
+    "logical_qubits": 4,
+    "metric": "normalized-state Euclidean bound; also bounds pure-state trace distance and readout TV",
+    "native_synthesis_executed": false,
+    "prefix_bits": 3,
+    "prefix_points": 8,
+    "radius": [
+      5,
+      2
+    ],
+    "requested_ideal_product_state_error": [
+      1,
+      20
+    ],
+    "scaling": {
+      "RV_radius_assumption": "D**2/R**2<16*d gives 2**k=O(d**2/state_error)",
+      "classical_angle_preprocessing": "O(2**k) arithmetic evaluations and memory",
+      "coherent_gates": "O(w+k*2**k)",
+      "not_claimed": "RV optimal O(w+poly(log d)) coherent-angle preparation"
+    },
+    "scratch_restored": "ideal literal AND compute/uncompute; verified in bounded tests",
+    "source_operations": 43,
+    "uniform_tail_bits": 0
+  },
+  "gaussian_prefix_scaling": "2^k=O(d^2/epsilon) under the RV radius promise; O(2^k) classical preprocessing",
+  "hardware_shots": 0,
+  "lean_formalization_of_this_source": false,
+  "logical_space_time_scaling": "Q times complete source/scheduled steps; routing and rotation synthesis change these steps",
+  "logical_width": "d(ell+K)+12n+7",
+  "native_or_physical_jobs_in_this_producer": 0,
+  "parameters": {
+    "N": 35,
+    "R": [
+      5,
+      2
+    ],
+    "T": [
+      2,
+      1
+    ],
+    "d": 2,
+    "ell": 3,
+    "roots": [
+      2,
+      3
+    ]
+  },
+  "per_controller_complete_queries": 14,
+  "physical_baseline_companion": "../factoring-variant-resources/ (separate source-bound compilation if generated)",
+  "provisioned_initial_resets_per_controller": 1358,
+  "provisioned_source_events_per_controller": 9472568,
+  "retained_readout_bits_all_three_controllers": 4074,
+  "schema": "openquantum.rv.quadratic_coarse_workload.v1",
+  "source_authentication": {
+    "controller_API_alone_authenticates_source": false,
+    "export_stream_matches_sparse_replay": true,
+    "producer_pins_source_and_checks_complex_joint_law": true
+  },
+  "source_dependency_depth": 496450,
+  "source_resources": {
+    "counts": {
+      "ccx": 231292,
+      "cp": 6,
+      "cx": 408778,
+      "h": 6,
+      "measure": 97,
+      "reset": 97,
+      "ry": 26,
+      "swap": 434,
+      "x": 35876
+    },
+    "definition_storage_scope": "Reachable current source graph; process/library/cache memory measured separately",
+    "maximum_definition_depth": 4,
+    "qubits": 97,
+    "readouts": 97,
+    "seven_T_CCX_template": 1619044,
+    "source_primitives": 676612,
+    "stored_instruction_entries": 16933,
+    "unique_definition_circuits": 52,
+    "unsynthesized_rotations": 32
+  },
+  "whole_source_scaling": "O(K(1+d)n^2+d*K*ell^2+d*k*2^k+d*ell^2)"
+}

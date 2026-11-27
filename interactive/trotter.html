@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Explore Trotter–Suzuki vs qDRIFT Error</title>
+  <style>
+    :root { color-scheme: light dark; --bg:#fafcfb; --ink:#172b3a; --muted:#5b6e7c; --line:#dfe8eb; --accent:#087e8b; --s1:#c05621; --s2:#087e8b; --s4:#2f855a; }
+    @media(prefers-color-scheme:dark){ :root:not(.light){--bg:#132126;--ink:#e4eef1;--muted:#adbec7;--line:#354751;--accent:#70c9cd;--s1:#f6ad55;--s2:#70c9cd;--s4:#68d391} }
+    :root.dark{ --bg:#132126;--ink:#e4eef1;--muted:#adbec7;--line:#354751;--accent:#70c9cd;--s1:#f6ad55;--s2:#70c9cd;--s4:#68d391 }
+    :root.light{ --bg:#fafcfb;--ink:#172b3a;--muted:#5b6e7c;--line:#dfe8eb;--accent:#087e8b;--s1:#c05621;--s2:#087e8b;--s4:#2f855a }
+    *{box-sizing:border-box} body{margin:0;padding:24px;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+    h1{font-size:22px;margin:0 0 5px;font-weight:650} p{margin:0 0 16px;color:var(--muted)}
+    .controls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;padding:16px 0;border-block:1px solid var(--line)}
+    label{display:block;font-size:13px;font-weight:600;margin-bottom:6px} input[type=range]{width:100%;accent-color:var(--accent)}
+    .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:16px 0}
+    .value{display:block;font-size:21px;font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700}
+    .caption{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+    svg{width:100%;height:250px;display:block} .foot{font-size:12px;margin-top:12px}
+    @media(max-width:600px){.controls,.metrics{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <h1>Explore Trotter–Suzuki product-formula scaling</h1>
+  <p>Compare exact spectral-norm error ‖U<sub>approx</sub> − e<sup>−iHt</sup>‖ for the noncommuting 1-qubit Hamiltonian H = Z + h X (exact 2×2 SU(2) arithmetic in-browser).</p>
+  <div class="controls">
+    <div><label for="time">Evolution time t: <output id="t-val">2.0</output></label><input id="time" type="range" min="0.5" max="6" step="0.25" value="2"></div>
+    <div><label for="field">Transverse field h: <output id="h-val">0.8</output></label><input id="field" type="range" min="0.1" max="2" step="0.1" value="0.8"></div>
+    <div><label for="steps">Trotter steps r: <output id="r-val">8</output></label><input id="steps" type="range" min="1" max="24" step="1" value="8"></div>
+  </div>
+  <div class="metrics" aria-live="polite">
+    <div><strong class="value" id="e1" style="color:var(--s1)">—</strong><span class="caption">1st-order S₁ error (2r gates)</span></div>
+    <div><strong class="value" id="e2" style="color:var(--s2)">—</strong><span class="caption">2nd-order S₂ error (2r+1 gates)</span></div>
+    <div><strong class="value" id="e4" style="color:var(--s4)">—</strong><span class="caption">4th-order S₄ error (10r+1 gates)</span></div>
+    <div><strong class="value" id="qdrift">—</strong><span class="caption">qDRIFT samples for S₂ error</span></div>
+  </div>
+  <svg id="chart" viewBox="0 0 720 250" role="img" aria-label="Log error versus Trotter steps for S1, S2, and S4"></svg>
+  <p class="foot">Exact SU(2) quaternionic multiplication computes ‖U − e<sup>−i(Z+hX)t</sup>‖ with zero approximation. qDRIFT sample estimate uses Campbell's 2(λt)²/ε bound with λ = 1 + h.</p>
+  <script>
+    (function syncTheme(){try{const p=window.parent&&window.parent.document&&window.parent.document.documentElement;if(!p)return;const a=()=>{const d=p.classList.contains('dark');document.documentElement.classList.toggle('dark',d);document.documentElement.classList.toggle('light',!d)};a();new MutationObserver(a).observe(p,{attributes:true,attributeFilter:['class']});}catch{}})();
+    const NS='http://www.w3.org/2000/svg';
+    const el=(n,a,t)=>{const e=document.createElementNS(NS,n);for(const[k,v]of Object.entries(a))e.setAttribute(k,v);if(t!==undefined)e.textContent=t;return e};
+    // Represent SU(2) U = w I - i(x X + y Y + z Z) as [w,x,y,z]
+    const mul=(a,b)=>[a[0]*b[0]-a[1]*b[1]-a[2]*b[2]-a[3]*b[3], a[0]*b[1]+a[1]*b[0]+a[2]*b[3]-a[3]*b[2], a[0]*b[2]-a[1]*b[3]+a[2]*b[0]+a[3]*b[1], a[0]*b[3]+a[1]*b[2]-a[2]*b[1]+a[3]*b[0]];
+    const pow=(u,n)=>{let r=[1,0,0,0],b=u;while(n>0){if(n&1)r=mul(r,b);b=mul(b,b);n>>=1;}return r;};
+    const expZ=a=>[Math.cos(a),0,0,Math.sin(a)];
+    const expX=a=>[Math.cos(a),Math.sin(a),0,0];
+    const expH=(t,h)=>{const om=Math.hypot(1,h);const s=Math.sin(om*t)/om;return [Math.cos(om*t),h*s,0,s];};
+    const specErr=(u,v)=>Math.hypot(u[0]-v[0],u[1]-v[1],u[2]-v[2],u[3]-v[3]);
+    const s1Step=(dt,h)=>mul(expX(h*dt),expZ(dt));
+    const s2Step=(dt,h)=>mul(expZ(dt/2),mul(expX(h*dt),expZ(dt/2)));
+    const p4=1/(4-Math.cbrt(4));
+    const s4Step=(dt,h)=>{const a=s2Step(p4*dt,h),b=s2Step((1-4*p4)*dt,h);return mul(a,mul(a,mul(b,mul(a,a))));};
+    function errs(t,h,r){
+      const exact=expH(t,h);
+      const dt=t/r;
+      return [specErr(pow(s1Step(dt,h),r),exact), specErr(pow(s2Step(dt,h),r),exact), specErr(pow(s4Step(dt,h),r),exact)];
+    }
+    const fmt=v=>v<1e-3?v.toExponential(2):v.toFixed(4);
+    function update(){
+      const t=Number(document.getElementById('time').value), h=Number(document.getElementById('field').value), r=Number(document.getElementById('steps').value);
+      document.getElementById('t-val').value=t.toFixed(2); document.getElementById('h-val').value=h.toFixed(1); document.getElementById('r-val').value=r;
+      const [e1,e2,e4]=errs(t,h,r);
+      document.getElementById('e1').textContent=fmt(e1); document.getElementById('e2').textContent=fmt(e2); document.getElementById('e4').textContent=fmt(e4);
+      const lam=1+h; const nQ=Math.ceil(2*(lam*t)**2/Math.max(e2,1e-12));
+      document.getElementById('qdrift').textContent=nQ>1e6?nQ.toExponential(1):nQ.toLocaleString();
+      const svg=document.getElementById('chart'); svg.replaceChildren();
+      const L=56,W=640,T=16,H=195,B=T+H;
+      const rs=[1,2,3,4,6,8,12,16,20,24];
+      const mapX=rv=>L+(rv-1)/23*W, mapY=ev=>T+Math.min(1,Math.max(0,(-Math.log10(Math.max(ev,1e-10)))/10))*H;
+      for(const p of [0,-2,-4,-6,-8,-10]){
+        const y=T+(-p/10)*H;
+        svg.append(el('line',{x1:L,y1:y,x2:L+W,y2:y,stroke:'var(--line)','stroke-dasharray':'3,3'}));
+        svg.append(el('text',{x:L-8,y:y+4,'text-anchor':'end',fill:'var(--muted)','font-size':11},`10^${p}`));
+      }
+      for(const rv of [1,4,8,12,16,20,24]){
+        const x=mapX(rv);
+        svg.append(el('text',{x:x,y:B+18,'text-anchor':'middle',fill:'var(--muted)','font-size':11},`r=${rv}`));
+      }
+      const colors=['var(--s1)','var(--s2)','var(--s4)'];
+      const labels=['S1','S2','S4'];
+      const series=[[],[],[]];
+      for(const rv of rs){const es=errs(t,h,rv); for(let i=0;i<3;i++) series[i].push([rv,es[i]]);}
+      for(let i=0;i<3;i++){
+        const d=series[i].map(([rv,ev],idx)=>`${idx?'L':'M'}${mapX(rv).toFixed(1)},${mapY(ev).toFixed(1)}`).join(' ');
+        svg.append(el('path',{d,fill:'none',stroke:colors[i],'stroke-width':2.4}));
+        const last=series[i][series[i].length-1];
+        svg.append(el('text',{x:mapX(last[0])-4,y:mapY(last[1])-6,'text-anchor':'end',fill:colors[i],'font-size':11,'font-weight':700},labels[i]));
+      }
+      svg.append(el('line',{x1:mapX(r),y1:T,x2:mapX(r),y2:B,stroke:'var(--ink)','stroke-dasharray':'4,4',opacity:0.45}));
+    }
+    for(const id of ['time','field','steps']) document.getElementById(id).addEventListener('input',update);
+    update();
+  </script>
+</body>
+</html>

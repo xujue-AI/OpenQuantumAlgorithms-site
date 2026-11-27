@@ -1,0 +1,106 @@
+{
+  "actual_complete_trial_depth": 8387,
+  "actual_controlled_kernel_primitives": 1578,
+  "contract": {
+    "bits": 1,
+    "coherent_failure_allowance_method": 0.005,
+    "coherent_operator_allowance_per_trial": 0.005,
+    "controlled_walk_calls_per_trial": 7,
+    "formal_theorem_reproduced": false,
+    "gap_lower": "1/2",
+    "hardware_executed": false,
+    "ideal_failure_target": 0.04,
+    "ideal_false_negative_method_upper": 0.03125000000000001,
+    "ideal_false_negative_per_trial": "1/32",
+    "ideal_false_positive": 0,
+    "initial_mark_wire": 3,
+    "lazy_self_loop_lower": "3/4",
+    "logical_qubits": 7,
+    "marked_mass_actual": "1/2",
+    "marked_mass_lower": "1/2",
+    "marked_values": [
+      0
+    ],
+    "not_a_witness_guarantee": true,
+    "output": "initial-mark flag OR nonzero phase word; classical OR across independent complete trials",
+    "phase_bits": 3,
+    "phase_start": 4,
+    "physical_failure_allowance_method": 0.005,
+    "premises": [
+      "uniform stationary reversible product chain",
+      "lazy/PSD input",
+      "supplied valid lower gap and nonempty marked-mass promise",
+      "full absorbed access and controlled phases",
+      "fresh initialization per trial",
+      "proposed synthesis/physical allowances actually met"
+    ],
+    "probabilities": [
+      "1/4"
+    ],
+    "repetitions": 1,
+    "row_workspace": 1,
+    "vertices": 2,
+    "whole_decision_failure_upper_conditional": 0.04125000000000001
+  },
+  "excluded_from_physical_time": [
+    "offline circuit/angle compilation",
+    "rotation synthesis",
+    "surface-code routing/factories/idle/controller/reset faults/timing",
+    "final classical reporting"
+  ],
+  "full_trial_materializable": true,
+  "full_trial_materialized": true,
+  "included": [
+    "stationary and ORIGINAL transition preparation",
+    "initial and per-access equality marker",
+    "absorbed row controls and full uncomputation",
+    "both reflections/swaps and all controlled walk powers",
+    "inverse QFT",
+    "all reset/readout",
+    "fresh independent repetitions and classical OR"
+  ],
+  "kernel_counts": {
+    "cx": 584,
+    "h": 108,
+    "rx": 96,
+    "rz": 606,
+    "t": 104,
+    "tdg": 78,
+    "x": 2
+  },
+  "logical_qubits": 7,
+  "not_a_classical_hardness_or_hardware_advantage_claim": true,
+  "operator_allowance_per_rotation": 1.015434606011373e-06,
+  "physical_estimate": null,
+  "physical_status": "unavailable until separately validated full-instrument model/synthesis",
+  "primitive_counts_per_trial": {
+    "cx": 4099,
+    "h": 763,
+    "measure": 7,
+    "reset": 7,
+    "rx": 672,
+    "ry": 1,
+    "rz": 4251,
+    "t": 728,
+    "tdg": 546,
+    "x": 16
+  },
+  "primitive_counts_whole_method": {
+    "cx": 4099,
+    "h": 763,
+    "measure": 7,
+    "reset": 7,
+    "rx": 672,
+    "ry": 1,
+    "rz": 4251,
+    "t": 728,
+    "tdg": 546,
+    "x": 16
+  },
+  "primitive_operations_per_trial": 11090,
+  "rotation_occurrences": 4924,
+  "simulation_performed": true,
+  "source_count_kind": "exact literal prefix + repeated actual controlled kernel + literal IQFT + reset/readout",
+  "synthesis_sequences_generated": false,
+  "whole_controlled_walk_calls": 7
+}

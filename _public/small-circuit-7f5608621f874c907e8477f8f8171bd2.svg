@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="260" viewBox="0 0 710 260">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;font-size:13px;fill:#173449}.wire{stroke:#486777;stroke-width:1.5}.box{fill:#edf5f5;stroke:#367d82}</style>
+<text x="20" y="24" font-size="18">Actual recycled DPSS/MPS QPE source</text>
+<text x="20" y="45">Compressed stages; every block expands to the linked RY/RZ/CX source.</text>
+<text x="15" y="78">retained data</text>
+<line class="wire" x1="140" y1="85" x2="695" y2="85"/>
+<text x="15" y="128">bond memory</text>
+<line class="wire" x1="140" y1="135" x2="695" y2="135"/>
+<text x="15" y="188">measured clock</text>
+<line class="wire" x1="140" y1="195" x2="695" y2="195"/>
+<rect class="box" x="145" y="70" width="64" height="28" rx="4"/>
+<text x="151" y="89">reset; X</text>
+<rect class="box" x="145" y="120" width="64" height="28" rx="4"/>
+<text x="151" y="139">reset</text>
+<rect class="box" x="145" y="180" width="64" height="28" rx="4"/>
+<text x="151" y="199">reset</text>
+<rect class="box" x="230" y="115" width="75" height="96" rx="6"/>
+<text x="237" y="143">MPS 0</text>
+<text x="237" y="163">30 ops</text>
+<circle cx="332" cy="195" r="4" fill="#173449"/>
+<line class="wire" x1="332" y1="195" x2="332" y2="85"/>
+<rect class="box" x="308" y="68" width="55" height="32"/><text x="316" y="89">U × 2</text>
+<text x="313" y="178">P(shift)</text>
+<rect class="box" x="366" y="179" width="28" height="30"/><text x="375" y="199">H</text>
+<text x="357" y="229">read bit 0; reset</text>
+<rect class="box" x="420" y="115" width="75" height="96" rx="6"/>
+<text x="427" y="143">MPS 1</text>
+<text x="427" y="163">30 ops</text>
+<circle cx="522" cy="195" r="4" fill="#173449"/>
+<line class="wire" x1="522" y1="195" x2="522" y2="85"/>
+<rect class="box" x="498" y="68" width="55" height="32"/><text x="506" y="89">U × 1</text>
+<text x="503" y="178">P(shift)</text>
+<rect class="box" x="556" y="179" width="28" height="30"/><text x="565" y="199">H</text>
+<text x="547" y="229">read bit 1; stop</text>
+<text x="15" y="253">MSB signal first; estimate bits read LSB first. Memory and data are retained between rounds.</text>
+</svg>

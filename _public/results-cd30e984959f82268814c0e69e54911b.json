@@ -1,0 +1,862 @@
+{
+  "status": "checked one-qubit Lindblad Lie/Strang circuits",
+  "instance": {
+    "time": 1.0,
+    "rate": 0.8,
+    "hx": 0.7,
+    "hz": 0.3,
+    "steps": 32,
+    "order": 2,
+    "initial_state": "plus_i",
+    "units": "hbar=1; Hamiltonian coefficients in inverse time, rate in inverse time",
+    "generator": "-i[H,rho]+LrhoLdagger-0.5{LdaggerL,rho}, H=hxX+hzZ, L=sqrt(rate)|0><1|"
+  },
+  "validation": {
+    "performed": true,
+    "selected": {
+      "order": 2,
+      "steps": 32,
+      "time": 1.0,
+      "rate": 0.8,
+      "hx": 0.7,
+      "hz": 0.3,
+      "input": "plus_i",
+      "trace_distance": 1.3572578377796804e-05,
+      "superoperator_spectral_error": 4.23198125874135e-05,
+      "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+      "trace_real": 0.999999999999998,
+      "trace_imag": -2.1476350971043334e-16,
+      "minimum_eigenvalue": 0.019731942896668277,
+      "circuit_observables": {
+        "X": -0.20632505866029255,
+        "Y": -0.22264158444349405,
+        "Z": 0.9113124171987068
+      },
+      "exact_observables": {
+        "X": -0.20630950942119064,
+        "Y": -0.22262616877448071,
+        "Z": 0.9112963723288878
+      },
+      "observable_errors": {
+        "X": 1.554923910190853e-05,
+        "Y": 1.5415669013335576e-05,
+        "Z": 1.604486981898745e-05
+      },
+      "actual_density_real": [
+        [
+          0.9556562085993524,
+          -0.10316252933014641
+        ],
+        [
+          -0.10316252933014612,
+          0.044343791400645566
+        ]
+      ],
+      "actual_density_imag": [
+        [
+          -2.2864045048530054e-16,
+          0.11132079222174698
+        ],
+        [
+          -0.11132079222174707,
+          1.3876940774867202e-17
+        ]
+      ],
+      "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+    },
+    "convergence_records": [
+      {
+        "order": 1,
+        "steps": 1,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 0.13303110732999893,
+        "superoperator_spectral_error": 0.3776425515280864,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 0.9999999999999997,
+        "trace_imag": 6.938893903907228e-17,
+        "minimum_eigenvalue": 0.00041507088284790743,
+        "circuit_observables": {
+          "X": -0.26375239537847545,
+          "Y": 0.03192311095558811,
+          "Z": 0.963200910777701
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 0.057442885957284806,
+          "Y": 0.2545492797300688,
+          "Z": 0.05190453844881315
+        },
+        "actual_density_real": [
+          [
+            0.9816004553888503,
+            -0.13187619768923772
+          ],
+          [
+            -0.13187619768923772,
+            0.018399544611149395
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            5.379970898926258e-17,
+            -0.015961555477794053
+          ],
+          [
+            0.01596155547779406,
+            1.5589230049809695e-17
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      },
+      {
+        "order": 1,
+        "steps": 2,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 0.07213656276786573,
+        "superoperator_spectral_error": 0.18598931345203534,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 1.0000000000000002,
+        "trace_imag": 3.1225022567582534e-17,
+        "minimum_eigenvalue": 0.00523457117691278,
+        "circuit_observables": {
+          "X": -0.24446311949970906,
+          "Y": -0.09039570378786668,
+          "Z": 0.9545877215715385
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 0.03815361007851842,
+          "Y": 0.13223046498661403,
+          "Z": 0.043291349242650656
+        },
+        "actual_density_real": [
+          [
+            0.9772938607857693,
+            -0.12223155974985446
+          ],
+          [
+            -0.1222315597498546,
+            0.02270613921423085
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            6.843526001641061e-17,
+            0.045197851893933334
+          ],
+          [
+            -0.04519785189393335,
+            -3.721023744882808e-17
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      },
+      {
+        "order": 1,
+        "steps": 4,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 0.0372087242038768,
+        "superoperator_spectral_error": 0.09311899805352324,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 1.0,
+        "trace_imag": -1.0863705768304754e-16,
+        "minimum_eigenvalue": 0.011464838872884322,
+        "circuit_observables": {
+          "X": -0.2277201775548483,
+          "Y": -0.15624075508078056,
+          "Z": 0.9372293005535858
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 0.021410668133657662,
+          "Y": 0.06638541369370016,
+          "Z": 0.02593292822469795
+        },
+        "actual_density_real": [
+          [
+            0.9686146502767929,
+            -0.11386008877742414
+          ],
+          [
+            -0.11386008877742415,
+            0.031385349723207154
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            -9.736365298621596e-17,
+            0.07812037754039033
+          ],
+          [
+            -0.07812037754039024,
+            -1.1273404696831583e-17
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      },
+      {
+        "order": 1,
+        "steps": 8,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 0.018879211241177828,
+        "superoperator_spectral_error": 0.046664854742030165,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 1.0000000000000002,
+        "trace_imag": 5.811323644522304e-17,
+        "minimum_eigenvalue": 0.015359251648356132,
+        "circuit_observables": {
+          "X": -0.21760343864731124,
+          "Y": -0.18944843268530653,
+          "Z": 0.9253456946964809
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 0.011293929226120603,
+          "Y": 0.03317773608917418,
+          "Z": 0.014049322367593042
+        },
+        "actual_density_real": [
+          [
+            0.9626728473482405,
+            -0.10880171932365569
+          ],
+          [
+            -0.10880171932365555,
+            0.03732715265175967
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            2.0417285713642263e-17,
+            0.09472421634265325
+          ],
+          [
+            -0.0947242163426533,
+            3.7695950731580775e-17
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      },
+      {
+        "order": 1,
+        "steps": 16,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 0.009507715046981977,
+        "superoperator_spectral_error": 0.023367029540949914,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 0.9999999999999974,
+        "trace_imag": 1.6551701415706832e-16,
+        "minimum_eigenvalue": 0.01749119787095553,
+        "circuit_observables": {
+          "X": -0.21210442399653417,
+          "Y": -0.2060503416752165,
+          "Z": 0.9185934609742449
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 0.005794914575343535,
+          "Y": 0.016575827099264223,
+          "Z": 0.007297088645357053
+        },
+        "actual_density_real": [
+          [
+            0.9592967304871212,
+            -0.106052211998267
+          ],
+          [
+            -0.10605221199826718,
+            0.04070326951287629
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            1.9192538015791266e-16,
+            0.10302517083760823
+          ],
+          [
+            -0.10302517083760826,
+            -2.640836600084434e-17
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      },
+      {
+        "order": 1,
+        "steps": 32,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 0.0047708388788672024,
+        "superoperator_spectral_error": 0.011693144451587976,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 0.9999999999999967,
+        "trace_imag": 1.7210015422312874e-16,
+        "minimum_eigenvalue": 0.01860227803829305,
+        "circuit_observables": {
+          "X": -0.20924405609127106,
+          "Y": -0.21434263367488704,
+          "Z": 0.9150132388219654
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 0.002934546670080418,
+          "Y": 0.008283535099593675,
+          "Z": 0.003716866493077564
+        },
+        "actual_density_real": [
+          [
+            0.957506619410981,
+            -0.10462202804563532
+          ],
+          [
+            -0.10462202804563572,
+            0.04249338058901559
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            2.330099544893305e-16,
+            0.10717131683744349
+          ],
+          [
+            -0.10717131683744355,
+            -6.090980026620178e-17
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      },
+      {
+        "order": 1,
+        "steps": 64,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 0.0023896605277405744,
+        "superoperator_spectral_error": 0.005849098859831372,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 0.999999999999997,
+        "trace_imag": -9.576512150009759e-17,
+        "minimum_eigenvalue": 0.01916895806056792,
+        "circuit_observables": {
+          "X": -0.20778606769223348,
+          "Y": -0.21848563322720865,
+          "Z": 0.9131719124658503
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 0.0014765582710428438,
+          "Y": 0.004140535547272062,
+          "Z": 0.0018755401369624503
+        },
+        "actual_density_real": [
+          [
+            0.9565859562329236,
+            -0.10389303384611717
+          ],
+          [
+            -0.10389303384611631,
+            0.043414043767073404
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            -2.259672120211735e-16,
+            0.10924281661360434
+          ],
+          [
+            -0.10924281661360433,
+            1.3020209052107593e-16
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      },
+      {
+        "order": 2,
+        "steps": 1,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 0.01281241290416455,
+        "superoperator_spectral_error": 0.045880216228152026,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 0.9999999999999998,
+        "trace_imag": -2.7755575615628914e-17,
+        "minimum_eigenvalue": 0.008343716646110461,
+        "circuit_observables": {
+          "X": -0.2226929913035764,
+          "Y": -0.2284463125562012,
+          "Z": 0.9301202705828853
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 0.016383481882385753,
+          "Y": 0.005820143781720494,
+          "Z": 0.01882389825399744
+        },
+        "actual_density_real": [
+          [
+            0.9650601352914425,
+            -0.11134649565178818
+          ],
+          [
+            -0.1113464956517882,
+            0.03493986470855727
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            4.163336342344337e-17,
+            0.11422315627810056
+          ],
+          [
+            -0.11422315627810065,
+            -6.938893903907228e-17
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      },
+      {
+        "order": 2,
+        "steps": 2,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 0.0033886437209330305,
+        "superoperator_spectral_error": 0.010948802639446767,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 1.0,
+        "trace_imag": -3.0357660829594124e-18,
+        "minimum_eigenvalue": 0.01690997895829769,
+        "circuit_observables": {
+          "X": -0.21031696709133404,
+          "Y": -0.22611875977686863,
+          "Z": 0.9155003842439189
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 0.004007457670143405,
+          "Y": 0.0034925910023879125,
+          "Z": 0.004204011915031058
+        },
+        "actual_density_real": [
+          [
+            0.9577501921219594,
+            -0.10515848354566712
+          ],
+          [
+            -0.10515848354566693,
+            0.04224980787804056
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            -2.4069288229178198e-17,
+            0.11305937988843434
+          ],
+          [
+            -0.1130593798884343,
+            2.1033522146218786e-17
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      },
+      {
+        "order": 2,
+        "steps": 4,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 0.0008633971110996059,
+        "superoperator_spectral_error": 0.0027153244935308,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 1.0000000000000002,
+        "trace_imag": 8.59772322781005e-17,
+        "minimum_eigenvalue": 0.01903469361054795,
+        "circuit_observables": {
+          "X": -0.20730631466319466,
+          "Y": -0.22358667185408412,
+          "Z": 0.9123286665841301
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 0.0009968052420040174,
+          "Y": 0.0009605030796034086,
+          "Z": 0.0010322942552423164
+        },
+        "actual_density_real": [
+          [
+            0.9561643332920652,
+            -0.10365315733159722
+          ],
+          [
+            -0.10365315733159743,
+            0.04383566670793504
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            1.0668549377257364e-16,
+            0.11179333592704203
+          ],
+          [
+            -0.11179333592704209,
+            -2.0708261494473135e-17
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      },
+      {
+        "order": 2,
+        "steps": 8,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 0.00021685036929070724,
+        "superoperator_spectral_error": 0.0006775221603334646,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 0.999999999999998,
+        "trace_imag": -3.729655473350135e-17,
+        "minimum_eigenvalue": 0.019565926624284625,
+        "circuit_observables": {
+          "X": -0.20655839567567,
+          "Y": -0.2228712928429018,
+          "Z": 0.9115534057003749
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 0.00024888625447935797,
+          "Y": 0.0002451240684210876,
+          "Z": 0.00025703337148708094
+        },
+        "actual_density_real": [
+          [
+            0.9557767028501865,
+            -0.10327919783783496
+          ],
+          [
+            -0.10327919783783504,
+            0.044223297149811575
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            1.1275702593849246e-17,
+            0.1114356464214509
+          ],
+          [
+            -0.11143564642145089,
+            -4.85722573273506e-17
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      },
+      {
+        "order": 2,
+        "steps": 16,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 5.4274789461936784e-05,
+        "superoperator_spectral_error": 0.00016929947293140233,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 0.9999999999999964,
+        "trace_imag": -1.4842388928147654e-16,
+        "minimum_eigenvalue": 0.019698739427505923,
+        "circuit_observables": {
+          "X": -0.20637171129891996,
+          "Y": -0.22268775544996167,
+          "Z": 0.9113605674914369
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 6.220187772931762e-05,
+          "Y": 6.158667548095131e-05,
+          "Z": 6.419516254907442e-05
+        },
+        "actual_density_real": [
+          [
+            0.9556802837457167,
+            -0.10318585564946002
+          ],
+          [
+            -0.10318585564945994,
+            0.044319716254279766
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            -1.137294197619404e-16,
+            0.11134387772498085
+          ],
+          [
+            -0.1113438777249808,
+            -3.469446951953614e-17
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      },
+      {
+        "order": 2,
+        "steps": 32,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 1.3572578377796804e-05,
+        "superoperator_spectral_error": 4.23198125874135e-05,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 0.999999999999998,
+        "trace_imag": -2.1476350971043334e-16,
+        "minimum_eigenvalue": 0.019731942896668277,
+        "circuit_observables": {
+          "X": -0.20632505866029255,
+          "Y": -0.22264158444349405,
+          "Z": 0.9113124171987068
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 1.554923910190853e-05,
+          "Y": 1.5415669013335576e-05,
+          "Z": 1.604486981898745e-05
+        },
+        "actual_density_real": [
+          [
+            0.9556562085993524,
+            -0.10316252933014641
+          ],
+          [
+            -0.10316252933014612,
+            0.044343791400645566
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            -2.2864045048530054e-16,
+            0.11132079222174698
+          ],
+          [
+            -0.11132079222174707,
+            1.3876940774867202e-17
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      },
+      {
+        "order": 2,
+        "steps": 64,
+        "time": 1.0,
+        "rate": 0.8,
+        "hx": 0.7,
+        "hz": 0.3,
+        "input": "plus_i",
+        "trace_distance": 3.3933870530298625e-06,
+        "superoperator_spectral_error": 1.0579637338857632e-05,
+        "superoperator_metric": "column-vectorized2->2 induced Hilbert-Schmidt norm; not diamond norm",
+        "trace_real": 0.9999999999999886,
+        "trace_imag": 4.280129480276496e-16,
+        "minimum_eigenvalue": 0.019740243780365815,
+        "circuit_observables": {
+          "X": -0.2063133966540677,
+          "Y": -0.2226300238776303,
+          "Z": 0.9113003833017165
+        },
+        "exact_observables": {
+          "X": -0.20630950942119064,
+          "Y": -0.22262616877448071,
+          "Z": 0.9112963723288878
+        },
+        "observable_errors": {
+          "X": 3.887232877058944e-06,
+          "Y": 3.855103149597028e-06,
+          "Z": 4.010972828649706e-06
+        },
+        "actual_density_real": [
+          [
+            0.9556501916508525,
+            -0.10315669832703422
+          ],
+          [
+            -0.10315669832703347,
+            0.04434980834913606
+          ]
+        ],
+        "actual_density_imag": [
+          [
+            5.3312888974896104e-17,
+            0.11131501193881511
+          ],
+          [
+            -0.11131501193881521,
+            3.747000590527535e-16
+          ]
+        ],
+        "inner_hamiltonian_approximation": "zero for the analytic exact-angle substep; no inner Trotter product"
+      }
+    ],
+    "input_checks_at_selected_steps": [
+      {
+        "input": "zero",
+        "trace_distance": 1.908286151670897e-05,
+        "trace_real": 0.9999999999999982,
+        "trace_imag": -1.14437539305845e-16,
+        "minimum_eigenvalue": 0.01374656856954842,
+        "observable_errors": {
+          "X": 4.994813669945142e-06,
+          "Y": 3.540923107386851e-05,
+          "Z": 1.3336439023348134e-05
+        }
+      },
+      {
+        "input": "one",
+        "trace_distance": 2.7726550303329508e-05,
+        "trace_real": 0.9999999999999978,
+        "trace_imag": 2.0420947918764476e-16,
+        "minimum_eigenvalue": 0.28198477087893925,
+        "observable_errors": {
+          "X": 1.927117155138547e-05,
+          "Y": 3.141609685802793e-05,
+          "Z": 4.143304444687024e-05
+        }
+      },
+      {
+        "input": "plus",
+        "trace_distance": 1.9306590200608683e-05,
+        "trace_real": 0.9999999999999964,
+        "trace_imag": 4.387630666777276e-17,
+        "minimum_eigenvalue": 0.05775426321232378,
+        "observable_errors": {
+          "X": 1.19300307904191e-05,
+          "Y": 2.9996417474465603e-05,
+          "Z": 2.1186481650670164e-05
+        }
+      },
+      {
+        "input": "plus_i",
+        "trace_distance": 1.3572578377796804e-05,
+        "trace_real": 0.999999999999998,
+        "trace_imag": -2.1476350971043334e-16,
+        "minimum_eigenvalue": 0.019731942896668277,
+        "observable_errors": {
+          "X": 1.5549239101894652e-05,
+          "Y": 1.5415669013335576e-05,
+          "Z": 1.6044869819015206e-05
+        }
+      }
+    ],
+    "reference": "independent4x4 column-vectorized Liouvillian exponential; never a quantum circuit gate",
+    "metric_scope": "selected-input trace distance and2->2 Hilbert-Schmidt superoperator norm; no diamond certificate"
+  },
+  "illustrative_sampling": {
+    "performed": true,
+    "kind": "seeded classical draw from actual split-circuit probabilities",
+    "seed": 43,
+    "shots": 13315,
+    "zero_count": 12683,
+    "estimated_Z": 0.9050694705219677,
+    "scope": "one illustrative iid draw; it does not establish the confidence bound"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "backend": "CPU Qiskit DensityMatrix gate/reset evolution; SciPy expm reference",
+    "packages": {
+      "qiskit": "2.6.2",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "source_revision_at_generation": "f842df78eb01cedd1fb438d5fd45c16fe48c435d",
+  "source_sha256": {
+    "lindblad.py": "069ee82b310defbaba395b74111072553fc830487a09a81a1a44d782d593698f",
+    "open_systems.py": "30145a6206ba2616f9604dc15972a588821c44819408d6770193a63ccff41692",
+    "generate_simulation_lindblad.py": "b12d72c697bac13f63c6b3240e9ea1215715c266211df537682e9d5f8a10f88a"
+  },
+  "source_note": "working-tree source hashes identify code created before commit; revision is generation parent"
+}

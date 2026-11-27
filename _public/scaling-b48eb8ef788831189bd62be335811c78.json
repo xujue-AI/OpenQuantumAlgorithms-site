@@ -1,0 +1,847 @@
+[
+  {
+    "accuracy_contract": {
+      "confidence_scope": "Exact ideal target operations and independent executions, including the separate decoder allowance; no angle, compiler, device, or mechanized algorithm proof certificate",
+      "count_error_radius": 0.9401510204081633,
+      "count_error_radius_rational": {
+        "denominator": 245000,
+        "numerator": 230337
+      },
+      "decoder_error_allowance_rational": {
+        "denominator": 10000,
+        "numerator": 1
+      },
+      "estimator": "Median of independent decoded count estimates",
+      "exact_integer_count_guaranteed": false,
+      "fraction_error_radius": 0.23501275510204084,
+      "fraction_error_radius_rational": {
+        "denominator": 3136,
+        "numerator": 737
+      },
+      "fraction_resolution": 0.0625,
+      "ideal_failure_target": 0.01,
+      "ideal_failure_target_rational": {
+        "denominator": 576460752303423488,
+        "numerator": 5764607523034235
+      },
+      "integer_output_rule": "Nearest integer only has the stated ideal guarantee when quantum radius plus certified decoder allowance < 1/2",
+      "median_failure_bound": 0.009029299413252222,
+      "median_failure_bound_rational": {
+        "denominator": 81402749386839761113321,
+        "numerator": 735009797275709869673
+      },
+      "one_run_good_probability_lower_bound": 0.8099173553719008,
+      "one_run_good_probability_lower_bound_rational": {
+        "denominator": 121,
+        "numerator": 98
+      },
+      "physical_confidence_certified": false,
+      "pi_upper_bound_rational": {
+        "denominator": 7,
+        "numerator": 22
+      },
+      "planning_arithmetic": "Exact integer/rational statistical bounds and interval-certified count decoding; displayed radii/tails round upward and success lower rounds downward",
+      "quantum_count_error_radius_rational": {
+        "denominator": 784,
+        "numerator": 737
+      },
+      "repetitions": 11
+    },
+    "cnf": {
+      "canonical_clauses": [
+        [
+          -1,
+          2
+        ]
+      ],
+      "clause_qubits": 1,
+      "clauses": [
+        [
+          -1,
+          2
+        ]
+      ],
+      "clean_work_qubits": 0,
+      "literal_convention": "Signed one-based variable identifiers; variable 1 is x[0]/least-significant bit",
+      "multi_control_construction": "Clause compute uses clean CCX chains; conjunction marking and data reflections are ancilla-free phases",
+      "n_variables": 2,
+      "oracle_normalization": "Duplicate literals removed; tautological and empty clauses handled explicitly",
+      "total_circuit_qubits": 3
+    },
+    "data_qubits": 2,
+    "excluded": [
+      "Physical reset calibration/reliability beyond the explicit source; complete physical model not yet executed",
+      "Routing/decoder/controller latency beyond a separately specified physical model",
+      "Concrete Clifford+T rotation synthesis and its accuracy/runtime tails",
+      "Classical parsing, compilation and median/rounding CPU time in the quantum clock",
+      "Hardware faults and physical resource estimation unless a separate report is executed"
+    ],
+    "family": "Nearest-neighbor implication-chain CNF",
+    "initialization_explicit": true,
+    "logical_qubits": 7,
+    "oracle_workspace_qubits": 1,
+    "per_execution": {
+      "CNF_clause_computations": 15,
+      "CNF_clause_uncomputations": 15,
+      "controlled_Q_calls": 15,
+      "controlled_global_minus_signs": 15,
+      "data_hadamards_in_preparation": 2,
+      "dependency_depth": 511,
+      "fresh_logical_zero_registers": 1,
+      "good_phase_reflections": 15,
+      "initial_resets": 7,
+      "inverse_QFTs": 1,
+      "phase_hadamards_in_preparation": 4,
+      "primitive_gate_counts": {
+        "cx": 303,
+        "h": 10,
+        "measure": 4,
+        "reset": 7,
+        "ry": 90,
+        "rz": 78,
+        "t": 135,
+        "tdg": 135,
+        "x": 15,
+        "z": 15
+      },
+      "primitive_operations": 792,
+      "terminal_phase_measurements": 4,
+      "uniform_preparations": 1,
+      "uniform_reflections": 15
+    },
+    "phase_bits": 4,
+    "phase_qubits": 4,
+    "preflight": {
+      "controlled_iterate_calls": 15,
+      "count_semantics": "Exact singleton primitive counts multiplied by literal cQ calls, plus preparation, IQFT, every reset and readout; no subsequent optimization",
+      "full_measured_trial_primitive_operations": 792,
+      "is_compiler_cpu_memory_certificate": false,
+      "logical_qubits": 7,
+      "maximum_phase_MCX_controls": 2,
+      "mcx_synthesis_method": "noaux_v24",
+      "primitive_components": {
+        "all_controlled_iterates": 735,
+        "controlled_iterate_primitives": 49,
+        "initial_resets": 7,
+        "inverse_QFT_primitives": 40,
+        "preparation_hadamards": 6,
+        "terminal_measurements": 4
+      },
+      "primitive_operation_cap": 200000,
+      "qubits_initially_zero": false,
+      "singleton_control_width_bound": 31
+    },
+    "qasm_phase_scope": "Complete measured circuit; coherent controlled-Q sign verified separately",
+    "qasm_sha256": "40b63bc9e2e72b8a3640227d29a77be3d28eee6b3d4fa1ceeff60559becbee8e",
+    "resource_scope": "Full initial resets when selected, actual CNF compute/uncompute, data/phase preparation, controlled sign/reflections, IQFT and complete phase readout",
+    "rotation_synthesis_performed": false,
+    "simulation": {
+      "performed": false,
+      "reason": "scaling row is generation/lowering only"
+    },
+    "transpiler_qubits_initially_zero": false,
+    "whole_ideal_median_workload": {
+      "CNF_clause_compute_or_inverse_calls": 330,
+      "complete_circuit_executions": 11,
+      "controlled_Q_calls": 165,
+      "initial_resets": 77,
+      "phase_measurements": 44,
+      "primitive_operations": 8712,
+      "serial_dependency_depth_sum": 5621,
+      "uniform_preparations": 11,
+      "workload_executed": false
+    }
+  },
+  {
+    "accuracy_contract": {
+      "confidence_scope": "Exact ideal target operations and independent executions, including the separate decoder allowance; no angle, compiler, device, or mechanized algorithm proof certificate",
+      "count_error_radius": 1.8802020408163267,
+      "count_error_radius_rational": {
+        "denominator": 490000,
+        "numerator": 921299
+      },
+      "decoder_error_allowance_rational": {
+        "denominator": 10000,
+        "numerator": 1
+      },
+      "estimator": "Median of independent decoded count estimates",
+      "exact_integer_count_guaranteed": false,
+      "fraction_error_radius": 0.23501275510204084,
+      "fraction_error_radius_rational": {
+        "denominator": 3136,
+        "numerator": 737
+      },
+      "fraction_resolution": 0.0625,
+      "ideal_failure_target": 0.01,
+      "ideal_failure_target_rational": {
+        "denominator": 576460752303423488,
+        "numerator": 5764607523034235
+      },
+      "integer_output_rule": "Nearest integer only has the stated ideal guarantee when quantum radius plus certified decoder allowance < 1/2",
+      "median_failure_bound": 0.009029299413252222,
+      "median_failure_bound_rational": {
+        "denominator": 81402749386839761113321,
+        "numerator": 735009797275709869673
+      },
+      "one_run_good_probability_lower_bound": 0.8099173553719008,
+      "one_run_good_probability_lower_bound_rational": {
+        "denominator": 121,
+        "numerator": 98
+      },
+      "physical_confidence_certified": false,
+      "pi_upper_bound_rational": {
+        "denominator": 7,
+        "numerator": 22
+      },
+      "planning_arithmetic": "Exact integer/rational statistical bounds and interval-certified count decoding; displayed radii/tails round upward and success lower rounds downward",
+      "quantum_count_error_radius_rational": {
+        "denominator": 392,
+        "numerator": 737
+      },
+      "repetitions": 11
+    },
+    "cnf": {
+      "canonical_clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          -2,
+          3
+        ]
+      ],
+      "clause_qubits": 2,
+      "clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          -2,
+          3
+        ]
+      ],
+      "clean_work_qubits": 0,
+      "literal_convention": "Signed one-based variable identifiers; variable 1 is x[0]/least-significant bit",
+      "multi_control_construction": "Clause compute uses clean CCX chains; conjunction marking and data reflections are ancilla-free phases",
+      "n_variables": 3,
+      "oracle_normalization": "Duplicate literals removed; tautological and empty clauses handled explicitly",
+      "total_circuit_qubits": 5
+    },
+    "data_qubits": 3,
+    "excluded": [
+      "Physical reset calibration/reliability beyond the explicit source; complete physical model not yet executed",
+      "Routing/decoder/controller latency beyond a separately specified physical model",
+      "Concrete Clifford+T rotation synthesis and its accuracy/runtime tails",
+      "Classical parsing, compilation and median/rounding CPU time in the quantum clock",
+      "Hardware faults and physical resource estimation unless a separate report is executed"
+    ],
+    "family": "Nearest-neighbor implication-chain CNF",
+    "initialization_explicit": true,
+    "logical_qubits": 9,
+    "oracle_workspace_qubits": 2,
+    "per_execution": {
+      "CNF_clause_computations": 15,
+      "CNF_clause_uncomputations": 15,
+      "controlled_Q_calls": 15,
+      "controlled_global_minus_signs": 15,
+      "data_hadamards_in_preparation": 3,
+      "dependency_depth": 1156,
+      "fresh_logical_zero_registers": 1,
+      "good_phase_reflections": 15,
+      "initial_resets": 9,
+      "inverse_QFTs": 1,
+      "phase_hadamards_in_preparation": 4,
+      "primitive_gate_counts": {
+        "cx": 678,
+        "h": 41,
+        "measure": 4,
+        "reset": 9,
+        "ry": 180,
+        "rz": 303,
+        "t": 240,
+        "tdg": 225,
+        "x": 60,
+        "z": 15
+      },
+      "primitive_operations": 1755,
+      "terminal_phase_measurements": 4,
+      "uniform_preparations": 1,
+      "uniform_reflections": 15
+    },
+    "phase_bits": 4,
+    "phase_qubits": 4,
+    "preflight": {
+      "controlled_iterate_calls": 15,
+      "count_semantics": "Exact singleton primitive counts multiplied by literal cQ calls, plus preparation, IQFT, every reset and readout; no subsequent optimization",
+      "full_measured_trial_primitive_operations": 1755,
+      "is_compiler_cpu_memory_certificate": false,
+      "logical_qubits": 9,
+      "maximum_phase_MCX_controls": 3,
+      "mcx_synthesis_method": "noaux_v24",
+      "primitive_components": {
+        "all_controlled_iterates": 1695,
+        "controlled_iterate_primitives": 113,
+        "initial_resets": 9,
+        "inverse_QFT_primitives": 40,
+        "preparation_hadamards": 7,
+        "terminal_measurements": 4
+      },
+      "primitive_operation_cap": 200000,
+      "qubits_initially_zero": false,
+      "singleton_control_width_bound": 31
+    },
+    "qasm_phase_scope": "Complete measured circuit; coherent controlled-Q sign verified separately",
+    "qasm_sha256": "516ebfb7d763019404fc65ea635431a7e74748c3ee789f289a39ba15aaba3809",
+    "resource_scope": "Full initial resets when selected, actual CNF compute/uncompute, data/phase preparation, controlled sign/reflections, IQFT and complete phase readout",
+    "rotation_synthesis_performed": false,
+    "simulation": {
+      "performed": false,
+      "reason": "scaling row is generation/lowering only"
+    },
+    "transpiler_qubits_initially_zero": false,
+    "whole_ideal_median_workload": {
+      "CNF_clause_compute_or_inverse_calls": 330,
+      "complete_circuit_executions": 11,
+      "controlled_Q_calls": 165,
+      "initial_resets": 99,
+      "phase_measurements": 44,
+      "primitive_operations": 19305,
+      "serial_dependency_depth_sum": 12716,
+      "uniform_preparations": 11,
+      "workload_executed": false
+    }
+  },
+  {
+    "accuracy_contract": {
+      "confidence_scope": "Exact ideal target operations and independent executions, including the separate decoder allowance; no angle, compiler, device, or mechanized algorithm proof certificate",
+      "count_error_radius": 3.760304081632653,
+      "count_error_radius_rational": {
+        "denominator": 490000,
+        "numerator": 1842549
+      },
+      "decoder_error_allowance_rational": {
+        "denominator": 10000,
+        "numerator": 1
+      },
+      "estimator": "Median of independent decoded count estimates",
+      "exact_integer_count_guaranteed": false,
+      "fraction_error_radius": 0.23501275510204084,
+      "fraction_error_radius_rational": {
+        "denominator": 3136,
+        "numerator": 737
+      },
+      "fraction_resolution": 0.0625,
+      "ideal_failure_target": 0.01,
+      "ideal_failure_target_rational": {
+        "denominator": 576460752303423488,
+        "numerator": 5764607523034235
+      },
+      "integer_output_rule": "Nearest integer only has the stated ideal guarantee when quantum radius plus certified decoder allowance < 1/2",
+      "median_failure_bound": 0.009029299413252222,
+      "median_failure_bound_rational": {
+        "denominator": 81402749386839761113321,
+        "numerator": 735009797275709869673
+      },
+      "one_run_good_probability_lower_bound": 0.8099173553719008,
+      "one_run_good_probability_lower_bound_rational": {
+        "denominator": 121,
+        "numerator": 98
+      },
+      "physical_confidence_certified": false,
+      "pi_upper_bound_rational": {
+        "denominator": 7,
+        "numerator": 22
+      },
+      "planning_arithmetic": "Exact integer/rational statistical bounds and interval-certified count decoding; displayed radii/tails round upward and success lower rounds downward",
+      "quantum_count_error_radius_rational": {
+        "denominator": 196,
+        "numerator": 737
+      },
+      "repetitions": 11
+    },
+    "cnf": {
+      "canonical_clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -3,
+          4
+        ]
+      ],
+      "clause_qubits": 3,
+      "clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -3,
+          4
+        ]
+      ],
+      "clean_work_qubits": 0,
+      "literal_convention": "Signed one-based variable identifiers; variable 1 is x[0]/least-significant bit",
+      "multi_control_construction": "Clause compute uses clean CCX chains; conjunction marking and data reflections are ancilla-free phases",
+      "n_variables": 4,
+      "oracle_normalization": "Duplicate literals removed; tautological and empty clauses handled explicitly",
+      "total_circuit_qubits": 7
+    },
+    "data_qubits": 4,
+    "excluded": [
+      "Physical reset calibration/reliability beyond the explicit source; complete physical model not yet executed",
+      "Routing/decoder/controller latency beyond a separately specified physical model",
+      "Concrete Clifford+T rotation synthesis and its accuracy/runtime tails",
+      "Classical parsing, compilation and median/rounding CPU time in the quantum clock",
+      "Hardware faults and physical resource estimation unless a separate report is executed"
+    ],
+    "family": "Nearest-neighbor implication-chain CNF",
+    "initialization_explicit": true,
+    "logical_qubits": 11,
+    "oracle_workspace_qubits": 3,
+    "per_execution": {
+      "CNF_clause_computations": 15,
+      "CNF_clause_uncomputations": 15,
+      "controlled_Q_calls": 15,
+      "controlled_global_minus_signs": 15,
+      "data_hadamards_in_preparation": 4,
+      "dependency_depth": 2245,
+      "fresh_logical_zero_registers": 1,
+      "good_phase_reflections": 15,
+      "initial_resets": 11,
+      "inverse_QFTs": 1,
+      "phase_hadamards_in_preparation": 4,
+      "primitive_gate_counts": {
+        "cx": 1308,
+        "h": 177,
+        "measure": 4,
+        "reset": 11,
+        "ry": 225,
+        "rz": 768,
+        "t": 420,
+        "tdg": 375,
+        "x": 105,
+        "z": 15
+      },
+      "primitive_operations": 3408,
+      "terminal_phase_measurements": 4,
+      "uniform_preparations": 1,
+      "uniform_reflections": 15
+    },
+    "phase_bits": 4,
+    "phase_qubits": 4,
+    "preflight": {
+      "controlled_iterate_calls": 15,
+      "count_semantics": "Exact singleton primitive counts multiplied by literal cQ calls, plus preparation, IQFT, every reset and readout; no subsequent optimization",
+      "full_measured_trial_primitive_operations": 3408,
+      "is_compiler_cpu_memory_certificate": false,
+      "logical_qubits": 11,
+      "maximum_phase_MCX_controls": 4,
+      "mcx_synthesis_method": "noaux_v24",
+      "primitive_components": {
+        "all_controlled_iterates": 3345,
+        "controlled_iterate_primitives": 223,
+        "initial_resets": 11,
+        "inverse_QFT_primitives": 40,
+        "preparation_hadamards": 8,
+        "terminal_measurements": 4
+      },
+      "primitive_operation_cap": 200000,
+      "qubits_initially_zero": false,
+      "singleton_control_width_bound": 31
+    },
+    "qasm_phase_scope": "Complete measured circuit; coherent controlled-Q sign verified separately",
+    "qasm_sha256": "b8d6d46ac8010e8627a7e7615885aed4148f1b13b50f26a06a9fefcb08c62c6c",
+    "resource_scope": "Full initial resets when selected, actual CNF compute/uncompute, data/phase preparation, controlled sign/reflections, IQFT and complete phase readout",
+    "rotation_synthesis_performed": false,
+    "simulation": {
+      "performed": false,
+      "reason": "scaling row is generation/lowering only"
+    },
+    "transpiler_qubits_initially_zero": false,
+    "whole_ideal_median_workload": {
+      "CNF_clause_compute_or_inverse_calls": 330,
+      "complete_circuit_executions": 11,
+      "controlled_Q_calls": 165,
+      "initial_resets": 121,
+      "phase_measurements": 44,
+      "primitive_operations": 37488,
+      "serial_dependency_depth_sum": 24695,
+      "uniform_preparations": 11,
+      "workload_executed": false
+    }
+  },
+  {
+    "accuracy_contract": {
+      "confidence_scope": "Exact ideal target operations and independent executions, including the separate decoder allowance; no angle, compiler, device, or mechanized algorithm proof certificate",
+      "count_error_radius": 7.520508163265307,
+      "count_error_radius_rational": {
+        "denominator": 490000,
+        "numerator": 3685049
+      },
+      "decoder_error_allowance_rational": {
+        "denominator": 10000,
+        "numerator": 1
+      },
+      "estimator": "Median of independent decoded count estimates",
+      "exact_integer_count_guaranteed": false,
+      "fraction_error_radius": 0.23501275510204084,
+      "fraction_error_radius_rational": {
+        "denominator": 3136,
+        "numerator": 737
+      },
+      "fraction_resolution": 0.0625,
+      "ideal_failure_target": 0.01,
+      "ideal_failure_target_rational": {
+        "denominator": 576460752303423488,
+        "numerator": 5764607523034235
+      },
+      "integer_output_rule": "Nearest integer only has the stated ideal guarantee when quantum radius plus certified decoder allowance < 1/2",
+      "median_failure_bound": 0.009029299413252222,
+      "median_failure_bound_rational": {
+        "denominator": 81402749386839761113321,
+        "numerator": 735009797275709869673
+      },
+      "one_run_good_probability_lower_bound": 0.8099173553719008,
+      "one_run_good_probability_lower_bound_rational": {
+        "denominator": 121,
+        "numerator": 98
+      },
+      "physical_confidence_certified": false,
+      "pi_upper_bound_rational": {
+        "denominator": 7,
+        "numerator": 22
+      },
+      "planning_arithmetic": "Exact integer/rational statistical bounds and interval-certified count decoding; displayed radii/tails round upward and success lower rounds downward",
+      "quantum_count_error_radius_rational": {
+        "denominator": 98,
+        "numerator": 737
+      },
+      "repetitions": 11
+    },
+    "cnf": {
+      "canonical_clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -3,
+          4
+        ],
+        [
+          -4,
+          5
+        ]
+      ],
+      "clause_qubits": 4,
+      "clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -3,
+          4
+        ],
+        [
+          -4,
+          5
+        ]
+      ],
+      "clean_work_qubits": 0,
+      "literal_convention": "Signed one-based variable identifiers; variable 1 is x[0]/least-significant bit",
+      "multi_control_construction": "Clause compute uses clean CCX chains; conjunction marking and data reflections are ancilla-free phases",
+      "n_variables": 5,
+      "oracle_normalization": "Duplicate literals removed; tautological and empty clauses handled explicitly",
+      "total_circuit_qubits": 9
+    },
+    "data_qubits": 5,
+    "excluded": [
+      "Physical reset calibration/reliability beyond the explicit source; complete physical model not yet executed",
+      "Routing/decoder/controller latency beyond a separately specified physical model",
+      "Concrete Clifford+T rotation synthesis and its accuracy/runtime tails",
+      "Classical parsing, compilation and median/rounding CPU time in the quantum clock",
+      "Hardware faults and physical resource estimation unless a separate report is executed"
+    ],
+    "family": "Nearest-neighbor implication-chain CNF",
+    "initialization_explicit": true,
+    "logical_qubits": 13,
+    "oracle_workspace_qubits": 4,
+    "per_execution": {
+      "CNF_clause_computations": 15,
+      "CNF_clause_uncomputations": 15,
+      "controlled_Q_calls": 15,
+      "controlled_global_minus_signs": 15,
+      "data_hadamards_in_preparation": 5,
+      "dependency_depth": 4382,
+      "fresh_logical_zero_registers": 1,
+      "good_phase_reflections": 15,
+      "initial_resets": 13,
+      "inverse_QFTs": 1,
+      "phase_hadamards_in_preparation": 4,
+      "primitive_gate_counts": {
+        "cx": 2538,
+        "h": 268,
+        "measure": 4,
+        "reset": 13,
+        "rx": 105,
+        "ry": 285,
+        "rz": 1248,
+        "t": 915,
+        "tdg": 825,
+        "x": 150
+      },
+      "primitive_operations": 6351,
+      "terminal_phase_measurements": 4,
+      "uniform_preparations": 1,
+      "uniform_reflections": 15
+    },
+    "phase_bits": 4,
+    "phase_qubits": 4,
+    "preflight": {
+      "controlled_iterate_calls": 15,
+      "count_semantics": "Exact singleton primitive counts multiplied by literal cQ calls, plus preparation, IQFT, every reset and readout; no subsequent optimization",
+      "full_measured_trial_primitive_operations": 6351,
+      "is_compiler_cpu_memory_certificate": false,
+      "logical_qubits": 13,
+      "maximum_phase_MCX_controls": 5,
+      "mcx_synthesis_method": "noaux_v24",
+      "primitive_components": {
+        "all_controlled_iterates": 6285,
+        "controlled_iterate_primitives": 419,
+        "initial_resets": 13,
+        "inverse_QFT_primitives": 40,
+        "preparation_hadamards": 9,
+        "terminal_measurements": 4
+      },
+      "primitive_operation_cap": 200000,
+      "qubits_initially_zero": false,
+      "singleton_control_width_bound": 31
+    },
+    "qasm_phase_scope": "Complete measured circuit; coherent controlled-Q sign verified separately",
+    "qasm_sha256": "5fc42ac14b086baabb6f70fcf70fb3199cf31589185e7839ee4974e586983e4c",
+    "resource_scope": "Full initial resets when selected, actual CNF compute/uncompute, data/phase preparation, controlled sign/reflections, IQFT and complete phase readout",
+    "rotation_synthesis_performed": false,
+    "simulation": {
+      "performed": false,
+      "reason": "scaling row is generation/lowering only"
+    },
+    "transpiler_qubits_initially_zero": false,
+    "whole_ideal_median_workload": {
+      "CNF_clause_compute_or_inverse_calls": 330,
+      "complete_circuit_executions": 11,
+      "controlled_Q_calls": 165,
+      "initial_resets": 143,
+      "phase_measurements": 44,
+      "primitive_operations": 69861,
+      "serial_dependency_depth_sum": 48202,
+      "uniform_preparations": 11,
+      "workload_executed": false
+    }
+  },
+  {
+    "accuracy_contract": {
+      "confidence_scope": "Exact ideal target operations and independent executions, including the separate decoder allowance; no angle, compiler, device, or mechanized algorithm proof certificate",
+      "count_error_radius": 15.040916326530613,
+      "count_error_radius_rational": {
+        "denominator": 490000,
+        "numerator": 7370049
+      },
+      "decoder_error_allowance_rational": {
+        "denominator": 10000,
+        "numerator": 1
+      },
+      "estimator": "Median of independent decoded count estimates",
+      "exact_integer_count_guaranteed": false,
+      "fraction_error_radius": 0.23501275510204084,
+      "fraction_error_radius_rational": {
+        "denominator": 3136,
+        "numerator": 737
+      },
+      "fraction_resolution": 0.0625,
+      "ideal_failure_target": 0.01,
+      "ideal_failure_target_rational": {
+        "denominator": 576460752303423488,
+        "numerator": 5764607523034235
+      },
+      "integer_output_rule": "Nearest integer only has the stated ideal guarantee when quantum radius plus certified decoder allowance < 1/2",
+      "median_failure_bound": 0.009029299413252222,
+      "median_failure_bound_rational": {
+        "denominator": 81402749386839761113321,
+        "numerator": 735009797275709869673
+      },
+      "one_run_good_probability_lower_bound": 0.8099173553719008,
+      "one_run_good_probability_lower_bound_rational": {
+        "denominator": 121,
+        "numerator": 98
+      },
+      "physical_confidence_certified": false,
+      "pi_upper_bound_rational": {
+        "denominator": 7,
+        "numerator": 22
+      },
+      "planning_arithmetic": "Exact integer/rational statistical bounds and interval-certified count decoding; displayed radii/tails round upward and success lower rounds downward",
+      "quantum_count_error_radius_rational": {
+        "denominator": 49,
+        "numerator": 737
+      },
+      "repetitions": 11
+    },
+    "cnf": {
+      "canonical_clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -3,
+          4
+        ],
+        [
+          -4,
+          5
+        ],
+        [
+          -5,
+          6
+        ]
+      ],
+      "clause_qubits": 5,
+      "clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -3,
+          4
+        ],
+        [
+          -4,
+          5
+        ],
+        [
+          -5,
+          6
+        ]
+      ],
+      "clean_work_qubits": 0,
+      "literal_convention": "Signed one-based variable identifiers; variable 1 is x[0]/least-significant bit",
+      "multi_control_construction": "Clause compute uses clean CCX chains; conjunction marking and data reflections are ancilla-free phases",
+      "n_variables": 6,
+      "oracle_normalization": "Duplicate literals removed; tautological and empty clauses handled explicitly",
+      "total_circuit_qubits": 11
+    },
+    "data_qubits": 6,
+    "excluded": [
+      "Physical reset calibration/reliability beyond the explicit source; complete physical model not yet executed",
+      "Routing/decoder/controller latency beyond a separately specified physical model",
+      "Concrete Clifford+T rotation synthesis and its accuracy/runtime tails",
+      "Classical parsing, compilation and median/rounding CPU time in the quantum clock",
+      "Hardware faults and physical resource estimation unless a separate report is executed"
+    ],
+    "family": "Nearest-neighbor implication-chain CNF",
+    "initialization_explicit": true,
+    "logical_qubits": 15,
+    "oracle_workspace_qubits": 5,
+    "per_execution": {
+      "CNF_clause_computations": 15,
+      "CNF_clause_uncomputations": 15,
+      "controlled_Q_calls": 15,
+      "controlled_global_minus_signs": 15,
+      "data_hadamards_in_preparation": 6,
+      "dependency_depth": 5972,
+      "fresh_logical_zero_registers": 1,
+      "good_phase_reflections": 15,
+      "initial_resets": 15,
+      "inverse_QFTs": 1,
+      "phase_hadamards_in_preparation": 4,
+      "primitive_gate_counts": {
+        "cx": 4278,
+        "h": 284,
+        "measure": 4,
+        "reset": 15,
+        "rx": 270,
+        "ry": 315,
+        "rz": 2403,
+        "t": 1290,
+        "tdg": 1170,
+        "x": 195
+      },
+      "primitive_operations": 10224,
+      "terminal_phase_measurements": 4,
+      "uniform_preparations": 1,
+      "uniform_reflections": 15
+    },
+    "phase_bits": 4,
+    "phase_qubits": 4,
+    "preflight": {
+      "controlled_iterate_calls": 15,
+      "count_semantics": "Exact singleton primitive counts multiplied by literal cQ calls, plus preparation, IQFT, every reset and readout; no subsequent optimization",
+      "full_measured_trial_primitive_operations": 10224,
+      "is_compiler_cpu_memory_certificate": false,
+      "logical_qubits": 15,
+      "maximum_phase_MCX_controls": 6,
+      "mcx_synthesis_method": "noaux_v24",
+      "primitive_components": {
+        "all_controlled_iterates": 10155,
+        "controlled_iterate_primitives": 677,
+        "initial_resets": 15,
+        "inverse_QFT_primitives": 40,
+        "preparation_hadamards": 10,
+        "terminal_measurements": 4
+      },
+      "primitive_operation_cap": 200000,
+      "qubits_initially_zero": false,
+      "singleton_control_width_bound": 31
+    },
+    "qasm_phase_scope": "Complete measured circuit; coherent controlled-Q sign verified separately",
+    "qasm_sha256": "3806ccdf7ea3f395c3e59394cb508d7f3c7eda1eeebf641270b4decadead52a4",
+    "resource_scope": "Full initial resets when selected, actual CNF compute/uncompute, data/phase preparation, controlled sign/reflections, IQFT and complete phase readout",
+    "rotation_synthesis_performed": false,
+    "simulation": {
+      "performed": false,
+      "reason": "scaling row is generation/lowering only"
+    },
+    "transpiler_qubits_initially_zero": false,
+    "whole_ideal_median_workload": {
+      "CNF_clause_compute_or_inverse_calls": 330,
+      "complete_circuit_executions": 11,
+      "controlled_Q_calls": 165,
+      "initial_resets": 165,
+      "phase_measurements": 44,
+      "primitive_operations": 112464,
+      "serial_dependency_depth_sum": 65692,
+      "uniform_preparations": 11,
+      "workload_executed": false
+    }
+  }
+]

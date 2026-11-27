@@ -1,0 +1,223 @@
+{
+  "date": "2026-11-25",
+  "gap_id": "ft-stochastic-qsvrg-lmc",
+  "id": "stochastic-primary-continuous-target-interface-infeasibility",
+  "limitations": [
+    "This is the emitted state coordinate, not a comparison of full execution traces with a real-valued target.",
+    "A mathematically ideal Gaussian noisecall before rounding is distinct from the finite returned state.",
+    "No lower bound is asserted for W2, weak convergence or a separately discretized target.",
+    "No universal physical impossibility or result for a changed continuous output interface is asserted.",
+    "No conditioning, renormalization, failure-flag erasure, tolerance change, trajectory/population computation or original science rerun."
+  ],
+  "metric_conclusions": {
+    "KL_P_to_Q": "infinity",
+    "KL_Q_to_P": "infinity",
+    "TV_definition": "sup over measurable B of abs(P(B)-Q(B))",
+    "TV_distance_exact": "1",
+    "reason": "Mutual singularity; neither measure is absolutely continuous with respect to the other.",
+    "unhalved_variation_norm_exact": "2"
+  },
+  "original_target_context": {
+    "article_line_evidence": [
+      {
+        "claim": "Original target pi is proportional to exp(-f).",
+        "end_line": 24,
+        "path": "algorithms/optimization/stochastic-oracle-sampling.md",
+        "start_line": 18
+      },
+      {
+        "claim": "Wasserstein and KL are distinct target tasks; no manuscript step-size certificate is transferred.",
+        "end_line": 58,
+        "path": "algorithms/optimization/stochastic-oracle-sampling.md",
+        "start_line": 51
+      },
+      {
+        "claim": "The specified two quadratic components give mean1/2 and variance1/2.",
+        "end_line": 141,
+        "path": "algorithms/optimization/stochastic-oracle-sampling.md",
+        "start_line": 129
+      },
+      {
+        "claim": "Eight grid states and conditional rounded-target diagnostics are distinguished from a continuous Gaussian.",
+        "end_line": 240,
+        "path": "algorithms/optimization/stochastic-oracle-sampling.md",
+        "start_line": 228
+      }
+    ],
+    "average_objective_exact": "x^2 - x + 1 = (x-1/2)^2 + 3/4",
+    "density_derivation": "exp(-f)/Z = exp(-(x-1/2)^2)/sqrt(pi)",
+    "source_mean_and_variance_do_not_alone_identify_a_distribution": true
+  },
+  "physical_resource_estimate": null,
+  "physical_scenarios": [],
+  "preserved_parent_records": [
+    {
+      "artifact": "assets/generated/resource-baseline-20261125/optimization/study.json",
+      "id": "stochastic-four-update-pilot",
+      "root_selector": "",
+      "selector": "/cases/19",
+      "status_unchanged": "unavailable_missing_input"
+    },
+    {
+      "artifact": "assets/generated/resource-baseline-20261125/optimization/study.json",
+      "id": "stochastic-four-update-quantum-diagnostic",
+      "root_selector": "",
+      "selector": "/cases/20",
+      "status_unchanged": "failed_target_trial_diagnostic"
+    }
+  ],
+  "proof_document": "proof.md",
+  "proof_is_mathematical_source_bound_not_Lean_formalization": true,
+  "requested_continuous_target_mathematically_infeasible": true,
+  "saved_source_settings": {
+    "arithmetic": {
+      "fractional_bits": 1,
+      "max_operations": 200000,
+      "value_bits": 6,
+      "x_bits": 3
+    },
+    "controller": {
+      "epoch": 2,
+      "eta": 0.125,
+      "initial_x": 0.0,
+      "steps": 4
+    },
+    "estimator": {
+      "batch_factor": 1,
+      "max_level": 2,
+      "max_median_repetitions": 1001,
+      "max_oracle_calls": 100000000,
+      "max_phase_bits": 14,
+      "post_bits": 7
+    },
+    "seed_count": 32,
+    "seed_start": 2026111800
+  },
+  "schema": "openquantum.stochastic_finite_interface_infeasibility.v1",
+  "scope": "Pinned actual final_x finite state/abort interface versus the stated original non-atomic Gaussian application target.",
+  "source_contract": {
+    "analytic_target_mean_exact": "1/2",
+    "analytic_target_variance_exact": "1/2",
+    "fractional_bits": 1,
+    "mean_key_bits": 8,
+    "measure_space_abort_tag": "bottom",
+    "normal_call_before_rounding": true,
+    "source_abort_value": null,
+    "source_already_disclaims_continuous_mixing": true,
+    "source_line_evidence": {
+      "analytic_target": {
+        "end_line": 399,
+        "start_line": 399
+      },
+      "domain_exit": {
+        "end_line": 387,
+        "start_line": 384
+      },
+      "initial_grid_admission": {
+        "end_line": 346,
+        "start_line": 346
+      },
+      "returned_state": {
+        "end_line": 396,
+        "start_line": 396
+      },
+      "rounded_integer": {
+        "end_line": 379,
+        "start_line": 379,
+        "statement": "integer = math.floor(raw * arithmetic.unit + 0.5)"
+      },
+      "signed_domain": {
+        "end_line": 380,
+        "start_line": 380,
+        "statement": "lower, upper = (-(1 << arithmetic.x_bits - 1), (1 << arithmetic.x_bits - 1) - 1)"
+      },
+      "updated_x": {
+        "end_line": 388,
+        "start_line": 388,
+        "statement": "x = integer / arithmetic.unit"
+      }
+    },
+    "state_grid_cardinality": 8,
+    "state_grid_exact": [
+      "-2",
+      "-3/2",
+      "-1",
+      "-1/2",
+      "0",
+      "1/2",
+      "1",
+      "3/2"
+    ],
+    "state_input_bits": 3
+  },
+  "source_pins": {
+    "algorithms/optimization/stochastic-oracle-sampling.md": {
+      "bytes": 14247,
+      "sha256": "4e5a8f2acb7ee76667ab50982d6f4a14525f8c6622a6e5336c936671e57d04d6"
+    },
+    "assets/generated/optimization/stochastic-oracle-sampling/code/src/openquantum/stochastic_oracle_arithmetic.py": {
+      "bytes": 14244,
+      "sha256": "d4de1edb7728bbf7a4e5d6e73e1ca5f72fb0ab5f7f9f9583865fea6763478b94"
+    },
+    "assets/generated/optimization/stochastic-oracle-sampling/code/src/openquantum/stochastic_oracle_sampling.py": {
+      "bytes": 18303,
+      "sha256": "cc4427675ac11015e26addcee80b7aa8ff8e403a685e7d86074e6a94b84f15bd"
+    },
+    "assets/generated/optimization/stochastic-oracle-sampling/experiment.json": {
+      "bytes": 741714,
+      "sha256": "51da7356d01cbf1e06453147e3e4bba78fb632e9b4d9aa280d72ff7fdebb26b0"
+    },
+    "assets/generated/resource-baseline-20261125/optimization/manifest.json": {
+      "bytes": 2066,
+      "sha256": "5fdfed48710a4d44615f1555fbffa7435c7506d114a651f44411d929e88bb8e2"
+    },
+    "assets/generated/resource-baseline-20261125/optimization/study.json": {
+      "bytes": 22519374,
+      "sha256": "5b223745804c51c006bd24f3a5223307fa2d32925555d3a6e304c37d0e445b90"
+    },
+    "references/stochastic-oracle-sampling.bib": {
+      "bytes": 1211,
+      "sha256": "8a311a3f58d93e8549b68f82a6bb2b77cfec3aa67301a4d279f63c695b46f3f4"
+    },
+    "src/openquantum/stochastic_oracle_arithmetic.py": {
+      "bytes": 14244,
+      "sha256": "d4de1edb7728bbf7a4e5d6e73e1ca5f72fb0ab5f7f9f9583865fea6763478b94"
+    },
+    "src/openquantum/stochastic_oracle_sampling.py": {
+      "bytes": 18303,
+      "sha256": "cc4427675ac11015e26addcee80b7aa8ff8e403a685e7d86074e6a94b84f15bd"
+    }
+  },
+  "status": "requested_continuous_target_interface_infeasible",
+  "support_witness": {
+    "A": "the eight declared half-grid values union abort tag",
+    "P_A_exact": "1",
+    "P_complement_A_exact": "0",
+    "Q_A_exact": "0",
+    "Q_complement_A_exact": "1",
+    "aborts_retained_without_conditioning": true,
+    "cardinality": 9,
+    "measurable_space": "Real line disjoint measurable abort/failure tag"
+  },
+  "target": {
+    "abort_mass_exact": "0",
+    "density": "pi^(-1/2) * exp(-(x-1/2)^2)",
+    "external_primary_body_retrieved_for_supplement": false,
+    "ideal_manuscript_or_unrounded_Langevin_process_output_claimed_infeasible": false,
+    "kind": "continuous_Gaussian",
+    "mean_exact": "1/2",
+    "non_atomic": true,
+    "numerical_manuscript_step_size_or_mixing_conditions_transferred": false,
+    "source_origin": "run_chain analytic_continuous_target plus original article objective/metric context",
+    "variance_exact": "1/2"
+  },
+  "target_cost": {
+    "Gaussian_and_arithmetic_feedback_service_costs": "unknown; no cost is guessed",
+    "continuous_TV_epsilon_below_one": "no finite target-attaining cost with this interface",
+    "continuous_finite_KL_bound_either_direction": "no finite target-attaining cost with this interface",
+    "finite_stopped_program_implementation": "unresolved; service costs remain unknown",
+    "hardware_pricing_performed": false,
+    "physical_resource_estimate": null,
+    "physical_scenarios": []
+  }
+}

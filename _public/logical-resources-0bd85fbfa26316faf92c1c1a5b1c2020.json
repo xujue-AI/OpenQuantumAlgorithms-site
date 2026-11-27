@@ -1,0 +1,351 @@
+{
+  "classical_sampled_mean": {
+    "counts": [
+      2689,
+      125,
+      110,
+      22,
+      102,
+      17,
+      31,
+      233
+    ],
+    "marked_count": 2689,
+    "marked_frequency": 0.8077500750976269,
+    "method": "NumPy categorical draws from verified ideal position marginal; not quantum shots",
+    "preparations_projected": 3329,
+    "seed": 731
+  },
+  "decoder_boolean_operations_all_readouts": 16645,
+  "decoder_boolean_operations_per_readout": 5,
+  "dependency_depth": 5638,
+  "executions": 3329,
+  "family": "openquantum.continuous-time-marked-search.v1",
+  "global_phase_radians": 2.2214414690791893,
+  "included": [
+    "all position/work readouts",
+    "all supplied repetitions",
+    "all requested initial resets",
+    "uniform H preparation",
+    "explicit matched equality predicate",
+    "clean-work compute/uncompute",
+    "driver rotations"
+  ],
+  "literal_Toffoli_T_states_per_trial": 3584,
+  "logical_qubits": 5,
+  "observable_contract": {
+    "absolute_error_target": 0.04035272180175496,
+    "algorithm_bias_bound": 0.005352721801754966,
+    "assumptions": [
+      "Independent identically distributed bounded shots at one fixed circuit/parameter setting",
+      "The caller independently establishes the algorithm_bias_bound",
+      "The synthesis model scalar upper-bounds output-distribution total variation; this module does not certify it",
+      "The declared physical-fault model upper-bounds faults and the classical measurement interpretation is correct"
+    ],
+    "certified_confidence_lower_bound": null,
+    "conditional_confidence_lower_bound": 0.99,
+    "confidence_status": "conditional_only; independent approximation evidence is required",
+    "does_not_cover": [
+      "optimizer convergence",
+      "noncommuting observable grouping",
+      "multiple parameter settings",
+      "adaptive stopping"
+    ],
+    "kind": "one_bounded_scalar_mean",
+    "outcome_max": 1.0,
+    "outcome_min": 0.0,
+    "physical_failure_probability": 0.005,
+    "sampling_error_allowance": 0.03,
+    "sampling_failure_probability": 0.005,
+    "shots_required": 3329,
+    "synthesis_bias_allowance": 0.005
+  },
+  "parameters": {
+    "algorithm": "digitized_continuous_time_hypercube_search",
+    "bit_order": "position occupies low n wires; q0 least significant; work occupies high n-1 wires",
+    "delta": 0.034710022954362235,
+    "gamma": 0.3333333333333333,
+    "hamiltonian": "H=-gamma*sum_j X_j-|mark><mark|",
+    "initialization": "explicit reset on every wire",
+    "known_input": "uniform position; every reserved work bit initially zero",
+    "mark": 0,
+    "measure": true,
+    "merged_driver_rotations": 387,
+    "oracle_masks": "per_slice",
+    "oracle_queries": 128,
+    "oracle_semantics": "supplied known equality predicate; not an unknown database or application benchmark",
+    "parameter_reals": "bounds interpret the stored time/gamma floats as exact dyadic reals",
+    "position_qubits": 3,
+    "prepare": true,
+    "readout": "all position and work bits; sum every work outcome, compare position to supplied mark",
+    "reset_inputs": true,
+    "slices": 128,
+    "synthesis": "unsynthesized continuous rotations; exact CCX lowering supplied separately",
+    "time": 4.442882938158366,
+    "vertices": 8,
+    "work_qubits": 2
+  },
+  "phase_scope": "internal lowering retains global phase; source P-gate QASM preserves phase; exporter of lowered RZ circuit may omit global phase",
+  "physical_status": "not computed unless --estimate; reset-aware complete instrument estimation remains separate",
+  "position_qubits": 3,
+  "primitive_gate_counts": {
+    "cx": 3072,
+    "h": 1801,
+    "measure": 5,
+    "reset": 5,
+    "rz": 515,
+    "t": 2048,
+    "tdg": 1536,
+    "x": 768
+  },
+  "primitive_operations": 9750,
+  "provenance": {
+    "device": "CPU",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.4",
+      "qiskit": "2.6.2",
+      "scipy": "1.18.1"
+    },
+    "python": "3.12.14",
+    "seed": 731,
+    "sha256": {
+      "requirements-lock.txt": "6a74e5959e5b64c95e820aad7032b4240747cb92541878ea72c9cc55b86a3088",
+      "scripts/generate_continuous_search.py": "4b69477c19d987bbf8f3d0a1afa3fbf6a00a80e358a0c41bcee35adf7a9a1f0d",
+      "src/openquantum/quantum_walks_ct_search.py": "b49068239c55edcc3e5fe709d429b160ca2c8106122acd51d3a0f15d8accaab6",
+      "src/openquantum/resource_estimation.py": "1e5342f83432e4db1b1593e31fd793b462ec7a577ee5835c79bdaa5f74c37c8b"
+    },
+    "source_commit_at_generation": "f271129d8bd268bee1dfcdc435f61075dcf2c008",
+    "source_commit_scope": "source hashes are authoritative if generation precedes a commit"
+  },
+  "qasm_scope": "source-trial and coherent-evolution keep explicit P phases; primitive export may omit its declared scalar phase",
+  "remaining": [
+    "continuous RZ synthesis or conditional scalar model",
+    "routed scheduling and factory allocation",
+    "physical fault/QEC model"
+  ],
+  "separate_conditional_search_task": {
+    "assumptions": [
+      "independent identical complete trials",
+      "the numerical probability margin bounds the ideal-source calculation",
+      "compiled-source probability deviation is at most the declared synthesis margin",
+      "the physical model bounds all faults across every trial"
+    ],
+    "certified_success_lower": null,
+    "complete_primitive_ledger": {
+      "decoder_boolean_operations_all_readouts": 20,
+      "decoder_boolean_operations_per_readout": 5,
+      "dependency_depth": 5638,
+      "executions": 4,
+      "global_phase_radians": 2.2214414690791893,
+      "included": [
+        "all position/work readouts",
+        "all supplied repetitions",
+        "all requested initial resets",
+        "uniform H preparation",
+        "explicit matched equality predicate",
+        "clean-work compute/uncompute",
+        "driver rotations"
+      ],
+      "literal_Toffoli_T_states_per_trial": 3584,
+      "logical_qubits": 5,
+      "phase_scope": "internal lowering retains global phase; source P-gate QASM preserves phase; exporter of lowered RZ circuit may omit global phase",
+      "position_qubits": 3,
+      "primitive_gate_counts": {
+        "cx": 3072,
+        "h": 1801,
+        "measure": 5,
+        "reset": 5,
+        "rz": 515,
+        "t": 2048,
+        "tdg": 1536,
+        "x": 768
+      },
+      "primitive_operations": 9750,
+      "remaining": [
+        "continuous RZ synthesis or conditional scalar model",
+        "routed scheduling and factory allocation",
+        "physical fault/QEC model"
+      ],
+      "shot_weighted_primitive_gate_counts": {
+        "cx": 12288,
+        "h": 7204,
+        "measure": 20,
+        "reset": 20,
+        "rz": 2060,
+        "t": 8192,
+        "tdg": 6144,
+        "x": 3072
+      },
+      "source_gate_counts": {
+        "ccx": 512,
+        "h": 3,
+        "measure": 5,
+        "p": 128,
+        "reset": 5,
+        "rx": 387,
+        "x": 768
+      },
+      "source_operations": 1808,
+      "unmeasured": [
+        "classical parameter selection/compilation",
+        "classical n-bit decoding and communication"
+      ],
+      "unsynthesized_rotations_per_trial": 515,
+      "work_qubits": 2
+    },
+    "complete_trials": 4,
+    "conditional_marked_probability_lower": 0.7961739196728531,
+    "conditional_success_lower": 0.9932740070738161,
+    "ideal_digital_probability": 0.8011739196928532,
+    "numerical_probability_margin": 2e-11,
+    "random_search_failure_allowance": 0.005,
+    "scope": "conditional fixed digital-source output contract; no continuous-time query or hardware theorem",
+    "synthesis_probability_margin": 0.005,
+    "tail_arithmetic_scope": "exact rational iid tail for <=4096 proposed trials, rounded downward",
+    "task": "at least one measured supplied mark from independent digital trials",
+    "whole_run_physical_failure_allowance": 0.005
+  },
+  "separate_ideal_at_least_one_task": {
+    "complete_primitive_ledger": {
+      "decoder_boolean_operations_all_readouts": 15,
+      "decoder_boolean_operations_per_readout": 5,
+      "dependency_depth": 5638,
+      "executions": 3,
+      "global_phase_radians": 2.2214414690791893,
+      "included": [
+        "all position/work readouts",
+        "all supplied repetitions",
+        "all requested initial resets",
+        "uniform H preparation",
+        "explicit matched equality predicate",
+        "clean-work compute/uncompute",
+        "driver rotations"
+      ],
+      "literal_Toffoli_T_states_per_trial": 3584,
+      "logical_qubits": 5,
+      "phase_scope": "internal lowering retains global phase; source P-gate QASM preserves phase; exporter of lowered RZ circuit may omit global phase",
+      "position_qubits": 3,
+      "primitive_gate_counts": {
+        "cx": 3072,
+        "h": 1801,
+        "measure": 5,
+        "reset": 5,
+        "rz": 515,
+        "t": 2048,
+        "tdg": 1536,
+        "x": 768
+      },
+      "primitive_operations": 9750,
+      "remaining": [
+        "continuous RZ synthesis or conditional scalar model",
+        "routed scheduling and factory allocation",
+        "physical fault/QEC model"
+      ],
+      "shot_weighted_primitive_gate_counts": {
+        "cx": 9216,
+        "h": 5403,
+        "measure": 15,
+        "reset": 15,
+        "rz": 1545,
+        "t": 6144,
+        "tdg": 4608,
+        "x": 2304
+      },
+      "source_gate_counts": {
+        "ccx": 512,
+        "h": 3,
+        "measure": 5,
+        "p": 128,
+        "reset": 5,
+        "rx": 387,
+        "x": 768
+      },
+      "source_operations": 1808,
+      "unmeasured": [
+        "classical parameter selection/compilation",
+        "classical n-bit decoding and communication"
+      ],
+      "unsynthesized_rotations_per_trial": 515,
+      "work_qubits": 2
+    },
+    "confidence_scope": "ideal iid floating reference probability; no synthesis/physical guarantee",
+    "failure_target": 0.01,
+    "marked_probability": 0.8011739196928532,
+    "repetitions": 3,
+    "success_probability": 0.9921400451284392
+  },
+  "shot_weighted_primitive_gate_counts": {
+    "cx": 10226688,
+    "h": 5995529,
+    "measure": 16645,
+    "reset": 16645,
+    "rz": 1714435,
+    "t": 6817792,
+    "tdg": 5113344,
+    "x": 2556672
+  },
+  "source_gate_counts": {
+    "ccx": 512,
+    "h": 3,
+    "measure": 5,
+    "p": 128,
+    "reset": 5,
+    "rx": 387,
+    "x": 768
+  },
+  "source_operations": 1808,
+  "unmeasured": [
+    "classical parameter selection/compilation",
+    "classical n-bit decoding and communication"
+  ],
+  "unsynthesized_rotations_per_trial": 515,
+  "validation": {
+    "Strang_operator_error_bound": 0.0026763609008772357,
+    "binary_angle_operator_error_bound": 2.4662954668288423e-16,
+    "continuous_marked_probability": 0.8011696204754303,
+    "continuous_observable_bias_bound": 0.005352721801754966,
+    "continuous_operator_error": 0.00011562575728055896,
+    "continuous_operator_error_bound": 0.002676360900877483,
+    "hardware_run": false,
+    "marked_probability": 0.8011739196928532,
+    "numerical_checks_passed": true,
+    "numerical_tolerance": 2e-11,
+    "operator_check_performed": true,
+    "parameters": {
+      "gamma": 0.3333333333333333,
+      "mark": 0,
+      "n": 3,
+      "oracle_masks": "per_slice",
+      "slices": 128,
+      "time": 4.442882938158366
+    },
+    "performed": true,
+    "probabilities": [
+      0.8011739196928532,
+      0.03309524822982645,
+      0.03309524822982647,
+      0.007992507876302431,
+      0.03309524822982649,
+      0.007992507876302408,
+      0.007992507876302407,
+      0.07556281198875987
+    ],
+    "reference_methods": [
+      "explicit bit-flip edge matrix and exponential",
+      "(n+1)-state Hamming-shell quotient"
+    ],
+    "residuals": {
+      "clean_work_operator_max_error": 1.161380978513148e-14,
+      "exact_lowering_full_operator_max_error": 2.70905451762662e-13,
+      "normalization_error": 2.220446049250313e-16,
+      "operator_work_leakage_max_error": 0.0,
+      "prepared_amplitude_max_error": 1.1581527367443292e-14,
+      "quotient_amplitude_max_error": 9.200795394504208e-15,
+      "work_leakage_probability": 0.0
+    },
+    "scope": "fixed bounded ideal circuit and numeric references; arbitrary rotations unsynthesized",
+    "shots_sampled": false
+  },
+  "work_qubits": 2
+}

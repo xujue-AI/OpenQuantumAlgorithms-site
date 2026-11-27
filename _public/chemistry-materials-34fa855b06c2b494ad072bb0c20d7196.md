@@ -1,0 +1,244 @@
+---
+title: "Chemistry and materials: fermion encodings and Fermi–Hubbard simulation"
+description: "Explicit Jordan–Wigner and Bravyi–Kitaev transformations, 2-site to 4x4 Fermi–Hubbard S2 dynamics, QDK surface-code comparison, and modern electronic-structure factorizations."
+downloads:
+  - file: ../../notebooks/chemistry_materials.ipynb
+    title: "Executable chemistry & materials notebook"
+  - file: ../../assets/generated/chemistry-materials/hubbard-dimer-jw.qasm
+    title: "4-qubit dimer circuit (Jordan–Wigner, OpenQASM 3)"
+  - file: ../../assets/generated/chemistry-materials/hubbard-dimer-bk.qasm
+    title: "4-qubit dimer circuit (Bravyi–Kitaev, OpenQASM 3)"
+---
+
+## Motivation and intuition
+
+Simulating interacting electrons in molecules and crystalline solids is one of the highest-leverage targets for fault-tolerant quantum computers {cite:p}`chem_reiher_femoco_2017,chem_kivlichan_hubbard_2020`. Unlike distinguishable spins, electrons obey fermionic anticommutation relations: exchanging two electrons flips the sign of the many-body wavefunction. Before a quantum computer can evolve a fermionic Hamiltonian or estimate its ground-state energy, the creation and annihilation operators $a_p^\dagger, a_p$ must be mapped to qubit Pauli operators, and the resulting operator sum must be decomposed into elementary quantum gates.
+
+Two complementary questions dominate fault-tolerant cost in chemistry and materials:
+
+1. **How should fermionic modes be encoded into qubits?** The Jordan–Wigner (JW) mapping {cite:p}`chem_jordan_wigner_1928` stores occupations locally but incurs $O(M)$ parity strings for distant orbitals, whereas the Bravyi–Kitaev (BK) mapping {cite:p}`chem_bravyi_kitaev_2002,chem_seeley_2012` balances occupation and parity information in a binary tree to cap worst-case Pauli weight at $O(\log M)$.
+2. **How should electronic interactions be represented as system size grows?** While the 2D Fermi–Hubbard model {cite:p}`chem_hubbard_1963` is already sparse and local, generic molecular Hamiltonians in second quantization contain $O(N^4)$ two-electron integrals. Modern fault-tolerant chemistry therefore relies on low-rank tensor factorizations—double factorization {cite:p}`chem_von_burg_df_2021`, tensor hypercontraction {cite:p}`chem_lee_thc_2021`, and first-quantized plane waves {cite:p}`chem_su_first_quantized_2021`—to shrink both 1-norms and Toffoli counts by orders of magnitude.
+
+:::{note} Implemented scope
+This chapter implements pure-Python Jordan–Wigner and Bravyi–Kitaev mappers for arbitrary one-body hopping and two-body number-number operators, verifies canonical anticommutation and full Fock-space isospectrality on a 4-spin-orbital (2-site spinful) interacting Fermi–Hubbard dimer, constructs explicit elementary Pauli-gadget second-order Trotter–Suzuki ($S_2$) circuits (zero `PauliEvolutionGate` or dense unitary gates), checks observables and $O(1/r^2)$ convergence against `scipy.linalg.expm` and closed-form analytic formulas, scales compiled logical counts up to a $4\times 4$ lattice ($M=32$ qubits) without dense simulation, and runs matched QDK `qdk.qre` surface-code physical estimates comparing JW and BK at equal problem and accuracy. Cited FeMoco and periodic-material Toffoli figures in the representation survey come from the published literature and are kept strictly separate from our executed 4-qubit benchmark.
+:::
+
+## Problem contract and fermionic encodings
+
+### Fermionic operators and the 1D/2D Fermi–Hubbard model
+
+Consider $M$ spin-orbitals indexed $p \in \{0, \dots, M-1\}$ with fermionic creation operators $a_p^\dagger$, annihilation operators $a_p$, and number operators $n_p = a_p^\dagger a_p$ satisfying the canonical anticommutation relations (CAR):
+
+$$
+\{a_p, a_q\} = 0, \qquad \{a_p^\dagger, a_q^\dagger\} = 0, \qquad \{a_p, a_q^\dagger\} = \delta_{pq} I.
+$$
+
+On an $L_x \times L_y$ open-boundary lattice of $N_{\rm sites} = L_x L_y$ spatial sites ($M = 2 N_{\rm sites}$ spin-orbitals in interleaved ordering $p_{i,\uparrow} = 2i$, $p_{i,\downarrow} = 2i+1$), the spinful Fermi–Hubbard Hamiltonian is
+
+$$
+H_{\rm FH} = -t_{\rm hop} \sum_{\langle i,j\rangle,\, \sigma \in \{\uparrow,\downarrow\}} \left(a_{i\sigma}^\dagger a_{j\sigma} + a_{j\sigma}^\dagger a_{i\sigma}\right) + U \sum_{i=0}^{N_{\rm sites}-1} n_{i\uparrow} n_{i\downarrow},
+$$
+
+where $t_{\rm hop} > 0$ is the nearest-neighbor hopping amplitude and $U$ is the on-site Coulomb repulsion {cite:p}`chem_hubbard_1963`. Because $H_{\rm FH}$ conserves both spin-up and spin-down particle numbers $N_\uparrow$ and $N_\downarrow$, evolution from a definite particle-number sector remains inside that sector.
+
+### Linear-algebraic Jordan–Wigner and Bravyi–Kitaev transformations
+
+Both JW and BK belong to the unified family of invertible unit lower-triangular binary basis transformations $x = B n \pmod 2$ over $\mathbb{F}_2^M$, where $n = (n_0, \dots, n_{M-1})^T$ is the fermionic occupation vector and $x = (x_0, \dots, x_{M-1})^T$ is the computational-basis qubit register {cite:p}`chem_bravyi_kitaev_2002,chem_tranter_2015`:
+
+- **Jordan–Wigner ($B = I_M$):** Qubit $j$ stores occupation $n_j$ directly.
+- **Bravyi–Kitaev ($B = \beta_M$):** $\beta_M$ is the leading $M \times M$ principal submatrix of the recursive Fenwick-tree matrix $\beta_{2m} = \begin{pmatrix}\beta_m & 0 \\ A_m & \beta_m\end{pmatrix}$, where $A_m$ has all ones in its bottom row and zeros elsewhere. Even-indexed qubits store local occupations while odd-indexed qubits store hierarchical partial parities.
+
+Let $\pi_M \in \mathbb{F}_2^{M \times M}$ denote the strict lower-triangular parity matrix ($(\pi_M)_{jk} = 1 \iff k < j$). From $B$ and $B^{-1}$ over $\mathbb{F}_2$, every mode $j$ acquires four index sets {cite:p}`chem_seeley_2012`:
+
+- **Update set** $U(j) = \{i > j : B_{ij} = 1\}$ (qubits whose stored parity flips when $n_j$ changes),
+- **Flip set** $F(j) = \{i < j : (B^{-1})_{ji} = 1\}$ (qubits needed to reconstruct $n_j = x_j \oplus \bigoplus_{i \in F(j)} x_i$),
+- **Parity set** $P(j) = \{i < j : (\pi_M B^{-1})_{ji} = 1\}$ (qubits whose XOR gives $\bigoplus_{k<j} n_k$),
+- **Remainder set** $\rho(j) = P(j) \triangle F(j)$.
+
+The Majorana operators $\gamma_{2j} = a_j + a_j^\dagger$ and $\gamma_{2j+1} = i(a_j^\dagger - a_j)$ then take the exact closed form
+
+$$
+\gamma_{2j} = \left(\prod_{i \in U(j)} X_i\right) X_j \left(\prod_{i \in P(j)} Z_i\right), \qquad
+\gamma_{2j+1} = \left(\prod_{i \in U(j)} X_i\right) Y_j \left(\prod_{i \in \rho(j)} Z_i\right).
+$$
+
+Every Hermitian one-body hopping term and two-body number-number interaction maps directly without intermediate dense matrices:
+
+$$
+a_p^\dagger a_q + a_q^\dagger a_p = \frac{i}{2}\left(\gamma_{2p}\gamma_{2q+1} - \gamma_{2p+1}\gamma_{2q}\right) \quad (p \neq q), \qquad
+n_p n_q = \frac{1}{4}\left(I - Z_{F'(p)}\right)\left(I - Z_{F'(q)}\right),
+$$
+
+where $F'(p) = F(p) \cup \{p\}$. In JW, $\lvert P(j) \rvert = j$ so worst-case Pauli weight grows linearly as $O(M)$. In BK, every index set has size at most $\lceil \log_2 M \rceil$, capping worst-case Pauli weight at $O(\log M)$.
+
+## Algorithm and complexity
+
+### Explicit Pauli-gadget second-order Trotter–Suzuki ($S_2$) evolution
+
+To simulate $U(t) = e^{-i H_{\rm FH} t}$ using only elementary gates, we decompose each mapped Pauli exponential $\exp(-i\theta P)$ on support $S = \{k : P_k \neq I\}$ into a basis-change layer (`H` for $X$, `Sdg` followed by `H` for $Y$), a linear CNOT parity ladder of length $\lvert S \rvert - 1$, a single `RZ(2\theta)` rotation on the final qubit of $S$, the inverse CNOT ladder, and the inverse basis-change layer. Each Pauli term of weight $w$ uses $2(w-1)$ `CX` gates and one arbitrary-angle `RZ` gate.
+
+We partition $H_{\rm FH}$ into mutually commuting layers $H_{\rm FH} = H_0 + H_1 + \dots + H_{K-1}$:
+
+1. **Interaction layer $H_0$:** all diagonal Pauli-$Z$ terms from $U \sum_i n_{i\uparrow} n_{i\downarrow}$, which mutually commute in both JW and BK.
+2. **Edge-colored hopping layers $H_1, \dots, H_{K-1}$:** nearest-neighbor lattice bonds partitioned into at most four disjoint layers (horizontal-even, horizontal-odd, vertical-even, vertical-odd). Because the two Majorana products in $a_p^\dagger a_q + a_q^\dagger a_p$ always commute and disjoint bonds act on distinct fermionic modes, every Pauli string inside a single layer commutes regardless of encoding.
+
+For $r$ steps of duration $\Delta t = t / r$, the symmetric second-order Trotter–Suzuki formula {cite:p}`chem_suzuki_1991` is
+
+$$
+S_2(\Delta t) = \left(\prod_{\ell=0}^{K-2} e^{-i \frac{\Delta t}{2} H_\ell}\right) e^{-i \Delta t H_{K-1}} \left(\prod_{\ell=K-2}^{0} e^{-i \frac{\Delta t}{2} H_\ell}\right),
+$$
+
+with trailing and leading $H_0$ half-steps merged across consecutive steps. By commutator scaling {cite:p}`chem_childs_trotter_2021`, the global simulation error decays quadratically with step count as
+
+$$
+\left\lVert S_2(t/r)^r - e^{-i H_{\rm FH} t} \right\rVert = O\!\left(\frac{\alpha_{\rm comm}\, t^3}{r^2}\right),
+$$
+
+so achieving target accuracy $\epsilon$ requires $r = O(t^{3/2} \epsilon^{-1/2})$ steps and $O(L \bar{w}\, t^{3/2} \epsilon^{-1/2})$ elementary two-qubit gates, where $L$ is the number of non-identity Pauli terms and $\bar{w}$ is their average weight.
+
+Because both JW and BK map occupation states $|n\rangle$ to computational-basis states $|B n \bmod 2\rangle$, preparing any Slater determinant (such as the Néel state $|\uparrow_0, \downarrow_1\rangle$) requires only single-qubit `X` gates, and measuring occupation observables such as $\langle n_{0\uparrow} n_{0\downarrow}\rangle$ requires only standard $Z$-basis measurement followed by classical inversion $n = B^{-1} x \pmod 2$.
+
+## Small circuit and classical verification: 2-site Hubbard dimer
+
+Our executed benchmark is the 2-site spinful Fermi–Hubbard dimer ($L_x = 2, L_y = 1$, $M = 4$ spin-orbitals) with $t_{\rm hop} = 1.0$ and $U = 4.0$.
+
+### Exact algebraic and spectral checks
+
+Independent dense verification over the full $16$-dimensional Fock space confirms:
+
+- **Canonical anticommutation:** maximum Frobenius-norm residual across all $\{a_p, a_q\}$, $\{a_p^\dagger, a_q^\dagger\}$, and $\{a_p, a_q^\dagger\}$ pairs is $0.0$ for both JW and BK.
+- **Exact isospectral equivalence:** $\max_k \lvert \lambda_k(H_{\rm JW}) - \lambda_k(H_{\rm BK}) \rvert = 2.22 \times 10^{-16}$.
+- **Closed-form half-filled singlet ground energy:** in the conserved half-filled sector ($N_\uparrow = 1, N_\downarrow = 1$), the four basis states decouple into a triplet ($E = 0$), an antisymmetric doubly occupied state ($E = U = 4$), and a $2 \times 2$ singlet block $\begin{pmatrix}0 & -2t_{\rm hop} \\ -2t_{\rm hop} & U\end{pmatrix}$ whose exact ground-state energy is
+
+$$
+E_0 = \frac{U - \sqrt{U^2 + 16 t_{\rm hop}^2}}{2} = 2 - 2\sqrt{2} \approx -0.828427124746190.
+$$
+
+Exact diagonalization yields $E_0 = -0.828427124746190$ in both JW and BK, matching the closed form to $10^{-16}$ (and matching all four half-filled eigenvalues $\{2-2\sqrt{2},\, 0,\, 4,\, 2+2\sqrt{2}\}$). Note that in the unconstrained grand-canonical Fock space with chemical potential $\mu = 0$, the single-particle sector reaches $E = -t_{\rm hop} = -1.0$; the Hubbard singlet ground state is specifically the ground state of the half-filled ($N_\uparrow = N_\downarrow = 1$) sector inhabited by the Néel initial state.
+
+### Explicit circuit and Néel-state dynamics
+
+Preparing the localized Néel state $|\uparrow_0, \downarrow_1\rangle$ (occupation vector $n = (1, 0, 0, 1)$) applies `X(0), X(3)` in JW and `X(0), X(1)` in BK (since $\beta_4 (1,0,0,1)^T \bmod 2 = (1,1,0,0)^T$). Below is one step of the explicit elementary JW $S_2$ circuit before transpilation:
+
+![4-qubit Fermi-Hubbard dimer explicit S2 Jordan-Wigner circuit](../../assets/generated/chemistry-materials/hubbard-circuit.svg)
+
+Starting from $|\uparrow_0, \downarrow_1\rangle$, exact analytical evolution exhibits coherent Rabi oscillations between singly and doubly occupied configurations with frequency $\Omega = \frac{1}{2}\sqrt{U^2 + 16 t_{\rm hop}^2} = 2\sqrt{2}$:
+
+$$
+\langle n_{0\uparrow} n_{0\downarrow}\rangle(t) = \frac{4 t_{\rm hop}^2}{U^2 + 16 t_{\rm hop}^2}\sin^2(\Omega t) = \frac{1}{8}\sin^2(2\sqrt{2}\, t),
+$$
+
+$$
+\langle n_{0\uparrow} - n_{0\downarrow}\rangle(t) = \cos\!\left(\frac{U}{2} t\right)\cos(\Omega t) + \frac{U}{2\Omega}\sin\!\left(\frac{U}{2} t\right)\sin(\Omega t).
+$$
+
+Our dense `scipy.linalg.expm(-i H t)` reference reproduces both closed-form curves to $< 10^{-12}$. At $t = 1.5$ with $r = 4$ steps of $S_2$, both JW and BK produce identical state fidelity **$0.977666$** (state $L_2$ error $0.14987$, site-0 double occupancy $0.09702$ vs. exact $0.09939$). Sweeping $r \in \{1, 2, 4, 8, 16, 32\}$ confirms clean second-order error decay: doubling $r$ from $4 \to 8 \to 16 \to 32$ reduces the phase-aligned state error from $0.14987 \to 0.03557 \to 0.00876 \to 0.00218$ (ratios $4.21\times$, $4.06\times$, and $4.01\times$, matching the asymptotic $4\times$ factor of $O(1/r^2)$).
+
+![Fermi-Hubbard dimer dynamics against exact matrix exponential and S2 O(1/r^2) error scaling](../../assets/generated/chemistry-materials/hubbard-dynamics.svg)
+
+## Size scaling: Jordan–Wigner vs. Bravyi–Kitaev up to $4\times 4$ ($M = 32$)
+
+To move beyond the 4-qubit dimer without attempting exponentially costly classical statevector simulation, the scalable 2D generator builds and decomposes 1-step $S_2$ circuits into the logical basis (`h, x, z, s, sdg, t, tdg, rx, ry, rz, cx`) across five lattice sizes from $2\times 1$ ($M = 4$) up to $4\times 4$ ($M = 32$). All rows with $M > 4$ are generated and compiled only—never simulated.
+
+| Lattice | Qubits $M$ | Encoding | Non-ID Terms | 2D Max Weight | 2D Avg Weight | All-to-All Max Weight | 1-Step CX | 1-Step RZ | Total Logical Ops |
+|---|---:|---|---:|---:|---:|---:|---:|---:|---:|
+| $2\times 1$ | 4 | JW | 10 | 3 | 2.00 | 4 | 24 | 16 | 57 |
+| $2\times 1$ | 4 | BK | 10 | 3 | 2.10 | 3 | 30 | 16 | 62 |
+| $2\times 2$ | 8 | JW | 28 | 5 | 2.86 | 8 | 144 | 48 | 274 |
+| $2\times 2$ | 8 | BK | 28 | 5 | 2.86 | 5 | 150 | 48 | 278 |
+| $3\times 2$ | 12 | JW | 46 | 7 | 3.39 | 12 | 296 | 80 | 524 |
+| $3\times 2$ | 12 | BK | 46 | 7 | 3.54 | 7 | 344 | 80 | 577 |
+| $4\times 2$ | 16 | JW | 64 | 9 | 3.88 | 16 | 480 | 112 | 808 |
+| $4\times 2$ | 16 | BK | 64 | 7 | 3.53 | 7 | 466 | 112 | 788 |
+| $4\times 4$ | 32 | JW | 144 | 9 | 4.44 | 32 | 1,728 | 272 | 2,588 |
+| $4\times 4$ | 32 | BK | 144 | 9 | 4.06 | 9 | 1,478 | 272 | 2,348 |
+
+Two structural lessons emerge directly from the compiled data:
+
+1. **Locality vs. tree overhead on small lattices:** On $2\times 1$, $2\times 2$, and $3\times 2$, JW matches or beats BK on `CX` count because horizontal bonds and on-site interactions are nearly adjacent in JW while BK spreads number-operator parity bits across tree ancestors.
+2. **Crossover at $M = 16$ and widening gap at $M = 32$:** By $4\times 2$ ($M = 16$), BK overtakes JW on maximum Pauli weight ($7$ vs. $9$), average weight ($3.53$ vs. $3.88$), and `CX` count ($466$ vs. $480$). On the $4\times 4$ lattice ($M = 32$), BK cuts compiled `CX` gates by **14.5%** ($1{,}478$ vs. $1{,}728$) and reduces average Pauli weight from $4.44$ to $4.06$, while keeping the exact same number of non-Clifford `RZ` rotations ($272$). For non-local all-to-all molecular one-body operators at $M = 32$, the separation is dramatic: JW reaches weight $32$ ($O(M)$) whereas BK stays capped at weight $9$ ($O(\log M)$).
+
+![Jordan-Wigner vs Bravyi-Kitaev Pauli weights and compiled S2 CX/RZ gate counts up to 4x4](../../assets/generated/chemistry-materials/jw-vs-bk-scaling.svg)
+
+## QDK surface-code physical resource estimates (JW vs. BK)
+
+We pass the fully decomposed, measured 4-qubit Fermi–Hubbard dimer $S_2$ circuits ($t = 1.5$, $r = 4$ steps, starting from $|\uparrow_0, \downarrow_1\rangle$) to the local Microsoft QDK 1.34.0 `qdk.qre` rotated surface-code estimator under two illustrative hardware profiles ($p = 10^{-3}$ and $p = 10^{-4}$, 100 ns gate time, 500 ns measurement time). Both JW and BK share an identical single-execution budget: synthesis-model error allowance $\epsilon_{\rm syn} = 10^{-4}$ and physical-fault budget $1\%$ ($0.01$).
+
+Both circuits lower to **46 canonical arbitrary rotations** and four final $Z$-basis measurements, requiring **15 T states per rotation** under QDK's PSSPC mixed-fallback mean fit (per-execution synthesis model scalar $8.01 \times 10^{-5} < 10^{-4}$). Compiled logical counts differ in Clifford depth: JW lowers to 188 operations (`84 CX`, depth 126), whereas BK lowers to 196 operations (`96 CX`, depth 158).
+
+| Encoding | Physical Error $p$ | Pareto Choice | Data Distance $d$ | Peak Physical Qubits | Runtime (ms) | Space-Time Proxy (qubit-s) | Modeled Physical Fault |
+|---|---:|---|---:|---:|---:|---:|---:|
+| JW | $10^{-3}$ | Fewest qubits | 25 | 70,255 | 11.00 | 772.81 | $0.149\%$ |
+| JW | $10^{-3}$ | Shortest runtime | 9 | 137,655 | 3.96 | 545.11 | $0.347\%$ |
+| BK | $10^{-3}$ | Fewest qubits | 23 | 54,495 | 13.57 | 739.50 | $0.149\%$ |
+| BK | $10^{-3}$ | Shortest runtime | 9 | 105,455 | 5.31 | 559.97 | $0.415\%$ |
+| JW | $10^{-4}$ | Fewest qubits | 13 | 12,895 | 5.72 | 73.76 | $0.015\%$ |
+| JW | $10^{-4}$ | Shortest runtime | 5 | 21,315 | 2.20 | 46.89 | $0.034\%$ |
+| BK | $10^{-4}$ | Fewest qubits | 11 | 10,475 | 6.49 | 67.98 | $0.015\%$ |
+| BK | $10^{-4}$ | Shortest runtime | 5 | 16,415 | 2.95 | 48.42 | $0.041\%$ |
+
+Even at identical non-Clifford rotation count ($46$ arbitrary rotations), the Pareto frontiers differ noticeably: JW exposes slightly more parallel rotation layers (shorter runtime $2.20\text{ ms}$ vs. $2.95\text{ ms}$ at $p = 10^{-4}$), causing the scheduler to allocate more concurrent magic-state factories ($21{,}315$ vs. $16{,}415$ physical qubits), while the rectangular space-time products at the fastest points remain nearly identical ($46.89$ vs. $48.42\text{ qubit-s}$). Because magic-state factories dominate a 4-qubit circuit, reducing rotation counts—rather than Clifford `CX` counts alone—drives fault-tolerant cost.
+
+### Scope and explicit exclusions
+
+The surface-code numbers above are **conditional mean-fit projections** for a single circuit execution ($r = 4$ Trotter steps plus final readout). They explicitly **exclude**:
+
+- Shot repetition overhead required to estimate $\langle n_{0\uparrow} n_{0\downarrow}\rangle(t)$ to a stated statistical confidence,
+- Non-trivial initial state preparation beyond computational-basis `X` gates (e.g., adiabatic or quantum phase estimation ground-state preparation),
+- Classical fermion-to-qubit mapping, circuit transpilation, and classical observable decoding,
+- Concrete Clifford+T synthesis sequences (QDK's PSSPC formula is an expected linear fit over random angles rather than a per-angle approximation certificate) and classical decoder/control latency.
+
+## Electronic structure representations: double factorization, THC, and first quantization
+
+Why are raw Jordan–Wigner or Bravyi–Kitaev molecular Hamiltonians too expensive for industrial catalysis and materials design? In a general second-quantized molecular orbital basis of $N$ spatial orbitals ($M = 2N$ spin-orbitals), the electronic Hamiltonian
+
+$$
+H_{\rm chem} = \sum_{p,q,\sigma} h_{pq}\, a_{p\sigma}^\dagger a_{q\sigma} + \frac{1}{2} \sum_{p,q,r,s,\sigma,\tau} h_{pqrs}\, a_{p\sigma}^\dagger a_{r\tau}^\dagger a_{s\tau} a_{q\sigma}
+$$
+
+contains up to $O(N^4)$ two-electron Coulomb integrals $h_{pqrs}$. Under naive Pauli expansion, both the term count and the LCU 1-norm $\lambda = \sum_j \lvert c_j \rvert$ grow steeply with $N$, driving early Trotterized estimates for the nitrogenase active site FeMoco (54 spatial orbitals, chemical accuracy $1.6\text{ mHa}$) to $\sim 10^{14}\text{--}10^{15}$ T gates {cite:p}`chem_reiher_femoco_2017`.
+
+Modern fault-tolerant quantum chemistry replaces raw $O(N^4)$ Pauli lists with structured low-rank factorizations or continuum-basis first quantization, coupled to block-encoding qubitization rather than naive Trotterization {cite:p}`chem_berry_qubitization_2019,chem_von_burg_df_2021,chem_lee_thc_2021,chem_su_first_quantized_2021`. The table below contrasts asymptotic scaling and **cited literature** resource benchmarks (clearly distinct from our executed 4-qubit Hubbard benchmark above):
+
+| Representation | Basis & Target Regime | Qubit Scaling | 1-Norm $\lambda$ / Query Structure | Cited Literature Toffoli Scaling & Benchmark |
+|---|---|---|---|---|
+| Raw 2nd-quantized JW/BK | $N$ spatial orbitals | $2N$ | $O(N^4)$ terms, large $\lambda$ | Early FeMoco (54 orb.) Trotter estimates $\sim 10^{14}\text{--}10^{15}$ T gates {cite:p}`chem_reiher_femoco_2017` |
+| 2D Fermi–Hubbard (Trotter / Qubitization) | $N_{\rm sites}$ lattice sites | $2 N_{\rm sites}$ | $O(N_{\rm sites})$ local terms | $8\times 8$ to $10\times 10$ benchmarks: $\sim 10^6\text{--}10^8$ Toffolis for dynamics/QPE {cite:p}`chem_kivlichan_hubbard_2020,chem_campbell_hubbard_2022` |
+| Double Factorization (DF) | Compact molecular active spaces | $O(N)$ + ancillas | Low-rank eigendecomposed Cholesky factors; $\tilde{O}(N^{3/2})$–$\tilde{O}(N^2)$ block-encoding cost | $\sim 1.0 \times 10^{10}$ Toffolis on Reiher 54-orb. FeMoco; $\sim 6.4 \times 10^{10}$ on Li 76-orb. FeMoco {cite:p}`chem_von_burg_df_2021,chem_lee_thc_2021` |
+| Tensor Hypercontraction (THC) | Strongly correlated active spaces | $O(N)$ + QROM ancillas | Non-orthogonal rank-$M_{\rm THC} = O(N)$ factorization; $\tilde{O}(N \lambda / \epsilon)$ | $\sim 3.2 \times 10^{10}$ Toffolis and $\sim 2{,}142$ logical qubits on Li 76-orb. FeMoco {cite:p}`chem_lee_thc_2021` |
+| First-Quantized Plane Waves | Periodic materials & large basis sets ($\eta \ll N$) | $O(\eta \log N)$ | Analytic Coulomb kernel $4\pi / \lvert k_\nu \rvert^2$; zero integral loading | $\tilde{O}(\eta^{8/3} N^{1/3} / \epsilon)$ Toffolis; beats 2nd quantization when $N \gg \eta$ {cite:p}`chem_babbush_plane_waves_2018,chem_su_first_quantized_2021` |
+
+### Why each representation wins in its regime
+
+- **Double Factorization (DF)** first performs a Cholesky or density-fitting decomposition of the Coulomb tensor $h_{pqrs} \approx \sum_{\ell=1}^L L_{pq}^{(\ell)} L_{rs}^{(\ell)}$ ($L = O(N)$), then diagonalizes each $N \times N$ symmetric matrix $L^{(\ell)}$ via orbital rotations $U^{(\ell)}$. Inside a Givens-rotation basis, each factor becomes a square of one-body number operators, collapsing the 1-norm and reducing block-encoding cost relative to raw sparse lists {cite:p}`chem_von_burg_df_2021`.
+- **Tensor Hypercontraction (THC)** goes one step further by factoring $h_{pqrs} \approx \sum_{\mu,\nu=1}^{M_{\rm THC}} \chi_p^{(\mu)} \chi_q^{(\mu)} \zeta_{\mu\nu} \chi_r^{(\nu)} \chi_s^{(\nu)}$ with $M_{\rm THC} = O(N)$, avoiding the $O(N^2)$ rank of nested DF rotations. Using QROM lookup of the $M_{\rm THC}$ non-orthogonal orbitals lowers the block-encoding Toffoli count to $\tilde{O}(N \lambda / \epsilon)$, cutting the 76-orbital Li et al. FeMoco cost roughly in half relative to DF {cite:p}`chem_lee_thc_2021`.
+- **First-Quantized Plane Waves** store the momentum index of each of the $\eta$ electrons explicitly in $\eta \lceil \log_2 N \rceil$ qubits rather than allocating one qubit per orbital. Because kinetic and Coulomb operators are diagonal or analytically computable in momentum space, no classical $O(N^4)$ integral tensor needs to be loaded onto the quantum computer, making first quantization the architecture of choice for crystalline solids, batteries, and continuum-limit chemistry where $N \gg \eta$ {cite:p}`chem_su_first_quantized_2021`.
+
+## Verification and formalization
+
+The pytest suite `tests/test_chemistry_materials.py` verifies:
+
+- Canonical anticommutation relations $\{a_p, a_q\} = 0$, $\{a_p^\dagger, a_q^\dagger\} = 0$, and $\{a_p, a_q^\dagger\} = \delta_{pq} I$ for both JW and BK across $M \in \{2, 3, 4, 5\}$ modes (residuals $< 10^{-13}$),
+- Full Fock-space isospectral equivalence between $H_{\rm JW}$ and $H_{\rm BK}$ ($\max_k \lvert \lambda_k^{\rm JW} - \lambda_k^{\rm BK} \rvert < 10^{-12}$) and exact match to the closed-form singlet ground energy $2 - 2\sqrt{2}$ and full half-filled spectrum,
+- Exact agreement between `scipy.linalg.expm(-i H t)` and the analytic Néel-state Rabi oscillation formulas,
+- Pure elementary-gate construction (no `PauliEvolutionGate` or dense unitaries) and $O(1/r^2)$ Trotter convergence across $r \in \{2, 4, 8, 16\}$ for both JW and BK,
+- Scalable circuit generation up to $4\times 4$ ($M = 32$) without simulation, and QDK `qdk.qre` schema compliance.
+
+**Formalization status:** All checks are bounded numerical and structural tests over the verified instances; **no formal proof (Lean or Coq/Rocq) is integrated** for this generator or its surface-code compilation.
+
+## Reproduce and downloads
+
+From a project checkout using the pinned environment:
+
+```bash
+python scripts/generate_chemistry_materials.py
+python -m pytest tests/test_chemistry_materials.py
+```
+
+- [Executable notebook](../../notebooks/chemistry_materials.ipynb)
+- [4-qubit dimer circuit, Jordan–Wigner (OpenQASM 3)](../../assets/generated/chemistry-materials/hubbard-dimer-jw.qasm)
+- [4-qubit dimer circuit, Bravyi–Kitaev (OpenQASM 3)](../../assets/generated/chemistry-materials/hubbard-dimer-bk.qasm)
+- [2D Fermi–Hubbard JW vs. BK logical scaling CSV](../../assets/generated/chemistry-materials/logical-scaling.csv)
+- [QDK surface-code Pareto frontier CSV](../../assets/generated/chemistry-materials/surface-code.csv)
+- [Full QDK surface-code report JSON](../../assets/generated/chemistry-materials/surface-code.json)
+- [Verified benchmark summary JSON](../../assets/generated/chemistry-materials/summary.json)

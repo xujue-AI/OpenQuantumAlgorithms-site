@@ -1,0 +1,20 @@
+{
+  "excluded_or_unmeasured": [
+    "native Clifford+T words",
+    "factory and physical runtime",
+    "external I/O latency",
+    "classical controller timing or bit-cost",
+    "generic Hamiltonian/eigenstate preparation"
+  ],
+  "full_end_to_end_physical_result_validated": false,
+  "present_classical_cost": "input and angle loading, 2N Bernoulli inclusion choices, every measurement RNG draw, source construction, dense partial Fourier matrices, real-l1 optimizer and fresh validation",
+  "present_quantum_source_cost": "2 MH times sums of (nRY+2H+(2n+3)k+Y Sdagger), plus all n+1 resets and readout",
+  "required_mapping": [
+    "actual phase-preserving P/RY/RZ synthesis",
+    "one reset-aware provisioned machine for all fresh experiments",
+    "routing, scheduling, controller, readout and source preparation",
+    "code distance, factories, repetitions and physical-fault allocation"
+  ],
+  "status": "source_workload_complete_physical_mapping_pending",
+  "unchanged_frozen_surface_code_baseline": true
+}

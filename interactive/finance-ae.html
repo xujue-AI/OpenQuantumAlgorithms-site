@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Explore Quantum Option Pricing & Amplitude Estimation</title>
+  <style>
+    :root { color-scheme: light dark; --bg:#fafcfb; --ink:#172b3a; --muted:#5b6e7c; --line:#dfe8eb; --accent:#087e8b; --itm:#c05621; --bar:#bbcecf; }
+    @media(prefers-color-scheme:dark){ :root:not(.light){--bg:#132126;--ink:#e4eef1;--muted:#adbec7;--line:#354751;--accent:#70c9cd;--itm:#f6ad55;--bar:#526e78} }
+    :root.dark{ --bg:#132126;--ink:#e4eef1;--muted:#adbec7;--line:#354751;--accent:#70c9cd;--itm:#f6ad55;--bar:#526e78 }
+    :root.light{ --bg:#fafcfb;--ink:#172b3a;--muted:#5b6e7c;--line:#dfe8eb;--accent:#087e8b;--itm:#c05621;--bar:#bbcecf }
+    *{box-sizing:border-box} body{margin:0;padding:24px;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+    h1{font-size:22px;margin:0 0 5px;font-weight:650} p{margin:0 0 16px;color:var(--muted)}
+    .controls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;padding:16px 0;border-block:1px solid var(--line)}
+    label{display:block;font-size:13px;font-weight:600;margin-bottom:6px} input[type=range]{width:100%;accent-color:var(--accent)}
+    .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:16px 0}
+    .value{display:block;font-size:21px;font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700}
+    .caption{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+    svg{width:100%;height:230px;display:block} .foot{font-size:12px;margin-top:12px}
+    @media(max-width:600px){.controls,.metrics{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <h1>Explore European call option pricing with Amplitude Estimation</h1>
+  <p>Adjust strike K, volatility σ, and QAE phase qubits m to compare discretized log-normal option pricing against Black–Scholes and classical Monte Carlo sample counts.</p>
+  <div class="controls">
+    <div><label for="strike">Strike K (S₀ = 100): <output id="k-val">100</output></label><input id="strike" type="range" min="75" max="130" step="5" value="100"></div>
+    <div><label for="vol">Volatility σ: <output id="v-val">0.20</output></label><input id="vol" type="range" min="0.10" max="0.50" step="0.05" value="0.20"></div>
+    <div><label for="mbits">QAE phase qubits m: <output id="m-val">5</output></label><input id="mbits" type="range" min="3" max="10" step="1" value="5"></div>
+  </div>
+  <div class="metrics" aria-live="polite">
+    <div><strong class="value" id="bs">—</strong><span class="caption">Black–Scholes exact (r=5%, T=1y)</span></div>
+    <div><strong class="value" id="disc">—</strong><span class="caption">16-bin discrete price (4 qubits)</span></div>
+    <div><strong class="value" id="qae-q">—</strong><span class="caption">QAE queries M = 2ᵐ (ε ≈ π/M)</span></div>
+    <div><strong class="value" id="mc-q">—</strong><span class="caption">Classical MC shots at same ε</span></div>
+  </div>
+  <svg id="chart" viewBox="0 0 720 230" role="img" aria-label="Discretized terminal price probabilities highlighting in-the-money bins"></svg>
+  <p class="foot">Orange bars show in-the-money bins (S<sub>T</sub> &gt; K) contributing to the call payoff. Classical shot count uses Hoeffding ⌈ln(2/0.05)/(2ε²)⌉ vs QAE M = 2ᵐ queries; gate-level circuit depth and T-factory overhead are accounted for separately in the chapter.</p>
+  <script>
+    (function syncTheme(){try{const p=window.parent&&window.parent.document&&window.parent.document.documentElement;if(!p)return;const a=()=>{const d=p.classList.contains('dark');document.documentElement.classList.toggle('dark',d);document.documentElement.classList.toggle('light',!d)};a();new MutationObserver(a).observe(p,{attributes:true,attributeFilter:['class']});}catch{}})();
+    const NS='http://www.w3.org/2000/svg';
+    const el=(n,a,t)=>{const e=document.createElementNS(NS,n);for(const[k,v]of Object.entries(a))e.setAttribute(k,v);if(t!==undefined)e.textContent=t;return e};
+    function erf(x){const s=x>=0?1:-1;x=Math.abs(x);const t=1/(1+0.3275911*x);const y=1-(((((1.061405429*t-1.453152027)*t)+1.421413741)*t-0.284496736)*t+0.254829592)*t*Math.exp(-x*x);return s*y;}
+    const normCDF=x=>0.5*(1+erf(x/Math.SQRT2));
+    function bsCall(S0,K,r,sig,T){
+      const d1=(Math.log(S0/K)+(r+0.5*sig*sig)*T)/(sig*Math.sqrt(T));
+      const d2=d1-sig*Math.sqrt(T);
+      return S0*normCDF(d1)-K*Math.exp(-r*T)*normCDF(d2);
+    }
+    function update(){
+      const S0=100, r=0.05, T=1.0;
+      const K=Number(document.getElementById('strike').value), sig=Number(document.getElementById('vol').value), m=Number(document.getElementById('mbits').value);
+      document.getElementById('k-val').value=K; document.getElementById('v-val').value=sig.toFixed(2); document.getElementById('m-val').value=m;
+      const bs=bsCall(S0,K,r,sig,T);
+      const bins=16, mu=Math.log(S0)+(r-0.5*sig*sig)*T, lo=mu-3*sig, hi=mu+3*sig;
+      const probs=[], prices=[];
+      let sumP=0;
+      for(let i=0;i<bins;i++){
+        const z=lo+(i+0.5)*(hi-lo)/bins;
+        const p=Math.exp(-0.5*((z-mu)/sig)**2);
+        probs.push(p); prices.push(Math.exp(z)); sumP+=p;
+      }
+      let discVal=0;
+      for(let i=0;i<bins;i++){probs[i]/=sumP; discVal+=probs[i]*Math.max(0,prices[i]-K);}
+      discVal*=Math.exp(-r*T);
+      const M=2**m, eps=Math.min(0.5,Math.PI/M);
+      const mcShots=Math.ceil(Math.log(40)/(2*eps*eps));
+      document.getElementById('bs').textContent='$'+bs.toFixed(2);
+      document.getElementById('disc').textContent='$'+discVal.toFixed(2);
+      document.getElementById('qae-q').textContent=M.toLocaleString();
+      document.getElementById('mc-q').textContent=mcShots.toLocaleString();
+      const svg=document.getElementById('chart'); svg.replaceChildren();
+      const L=42,W=656,Tp=16,H=172,B=Tp+H;
+      const maxP=Math.max(...probs);
+      const bw=W/bins;
+      for(let i=0;i<bins;i++){
+        const h=probs[i]/maxP*H;
+        const itm=prices[i]>K;
+        const rect=el('rect',{x:L+i*bw+bw*0.12,y:B-h,width:bw*0.76,height:Math.max(1,h),fill:itm?'var(--itm)':'var(--bar)'});
+        rect.append(el('title',{},`S_T=$${prices[i].toFixed(1)}, p=${(probs[i]*100).toFixed(1)}%, payoff=$${Math.max(0,prices[i]-K).toFixed(1)}`));
+        svg.append(rect);
+        if(i%2===0) svg.append(el('text',{x:L+(i+0.5)*bw,y:B+16,'text-anchor':'middle',fill:'var(--muted)','font-size':10},'$'+Math.round(prices[i])));
+      }
+      svg.append(el('line',{x1:L,y1:B,x2:L+W,y2:B,stroke:'var(--line)'}));
+    }
+    for(const id of ['strike','vol','mbits']) document.getElementById(id).addEventListener('input',update);
+    update();
+  </script>
+</body>
+</html>

@@ -1,0 +1,901 @@
+{
+  "schema": "openquantum.matched_surface_code_baseline.v1",
+  "case": "q31-dqi",
+  "article": "algorithms/optimization/dqi-path-majority-q31.md",
+  "input_pins": [
+    {
+      "file": "assets/generated/optimization/dqi-q31-full-output/source/assets/generated/optimization/dqi-path-majority/generated/program.qasm",
+      "bytes": 39912,
+      "sha256": "a43c9d0ae35facdf0f19d68053bff42488db092ca9ba96f24eac787ab52fc1bd"
+    }
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "python_binary_sha256": "fd6a9a25baeac2f807628268048be5473a498e781ab7a45941fdf35c8050f365",
+    "packages": {
+      "qiskit": "2.6.2",
+      "qdk": "1.34.0",
+      "numpy": "2.5.4"
+    }
+  },
+  "source_wires": 31,
+  "source_event_counts_per_preparation": {
+    "reset": 31,
+    "ry": 57,
+    "h": 385,
+    "cx": 1272,
+    "tdg": 558,
+    "t": 744,
+    "x": 84,
+    "z": 14,
+    "measure": 13
+  },
+  "complete_preparations": 227,
+  "preparation_populations_executed": false,
+  "full_native_circuit_materialized": false,
+  "native_single_gate_words_compiled_and_numerically_checked": true,
+  "full_native_output_correctness_or_hardware_certificate": false,
+  "native_words": {
+    "file": "q31-dqi-native-words.json",
+    "sha256": "b157a5c7d1af5b79e6e89d7206d8ab481e2b6af3cf77c131e8a109aed9c0403f",
+    "targets": 57
+  },
+  "native_synthesis_envelope": {
+    "maxima_by_rotation_kind": {
+      "ry": {
+        "h": 104,
+        "t": 101,
+        "s": 62,
+        "sdg": 1,
+        "x": 1
+      }
+    },
+    "per_kind_maximum_numerical_error_guard": {
+      "ry": 1.6998184871169224e-10
+    },
+    "complete_preparation_operator_error_guard_upper": 9.688965376566457e-09,
+    "per_rotation_operator_allowance": 1.932143133163305e-09,
+    "rotation_occurrences_per_preparation": 57,
+    "native_event_envelope": {
+      "h": 6313,
+      "x": 141,
+      "z": 14,
+      "measure": 13,
+      "initial_reset": 31,
+      "cx": 46434,
+      "t_q30": 6501,
+      "tdg_q30": 558,
+      "s": 3534,
+      "sdg": 57
+    }
+  },
+  "source_global_phase_records": [],
+  "physical_failure_budget": 6e-05,
+  "factory_availability_budget": 5e-06,
+  "sampling_failure": 0.009921530752037257,
+  "conditional_total_failure_target": 0.01,
+  "synthesis_operator_allowance_per_preparation": 1.1013215859030838e-07,
+  "sampling_or_algorithm_target_inferred_from_physical_price": false,
+  "method_notes": [
+    "Same 227 ideal draws; no 13-draw price transfer.",
+    "The achieved numerical whole-population synthesis guard is below .0000025, tighter than the .000025 compilation request. Allocate .00006 physical, .000005 factory availability and .000005 classical/recovery reserve; remaining slack is not a measured guarantee."
+  ],
+  "accounting_scope": [
+    "Per-kind maxima over all recorded single-gate words give a conservative native-count envelope, not exact compiled-circuit counts.",
+    "Line routing uses6(distance-1)+1CX per nonlocalCX; aggregate-only sources use the full-width worst case.",
+    "T/Tdg transport is charged at the furthest data wire; all reserved patches stay live during serialized factory, control and postprocessing slots.",
+    "Known synthesis global phases are retained analytically without fitting. Further coherent control needs the corresponding conditional phase gates.",
+    "Finite2x2 numerical Frobenius guards are not interval/formal numerical-backend certificates.",
+    "Frozen Grover/PSSPC baselines unchanged; this is the existing measured-instrument surface-code scenario with its frozen profile and supplied factory catalogue."
+  ],
+  "model_source_pins": [
+    {
+      "file": "src/openquantum/instrument_resources.py",
+      "bytes": 52381,
+      "sha256": "fb8893b8db2ebfe142168e893c630cf5c00aa51d1772fc2cf0b9e9024ce0d863"
+    },
+    {
+      "file": "src/openquantum/scalable_instrument_model.py",
+      "bytes": 38394,
+      "sha256": "d638fe5239a042367d1a5e33f49e5f7c5b662b8afcc58dbfdcc890ab829cd89c"
+    },
+    {
+      "file": "src/openquantum/scalable_instrument_resources.py",
+      "bytes": 30592,
+      "sha256": "b818117da2d1f38150bcdf36aa54ce1f5e048d113152f622093f0336ad4df2b6"
+    }
+  ],
+  "synthesis_output_distribution_guard_per_preparation": 9.688965376566457e-09,
+  "synthesis_event_probability_guard_whole_population": 2.1993951404805855e-06,
+  "classical_recovery_failure_reserve": 5e-06,
+  "pricing_status": "admissible_conditional_native_count_envelope",
+  "physical_projection": {
+    "schema_version": 1,
+    "status": "computed_conditional_scalable_workload_model",
+    "profile": {
+      "physical_error_rate": 0.0001,
+      "physical_gate_time_ns": 100,
+      "physical_measurement_time_ns": 500,
+      "physical_initialization_time_ns": 100,
+      "code_cycle_time_ns": 1000,
+      "reaction_time_ns": 10000,
+      "controller_failure_per_decision": 1e-15,
+      "memory_prefactor": 0.1,
+      "initialization_residual_prefactor": 0.1,
+      "memory_threshold": 0.01,
+      "factory_pipeline_failure_bound": 0.01,
+      "factory_feedback_rounds_reserved": 3,
+      "maximum_code_distance": 49
+    },
+    "source_qubits": 31,
+    "source_class_count": 1,
+    "frozen_macro_source_sha256": "fb8893b8db2ebfe142168e893c630cf5c00aa51d1772fc2cf0b9e9024ce0d863",
+    "complete_algorithm_attempts": 227,
+    "physical_failure_budget": 6e-05,
+    "factory_availability_budget": 5e-06,
+    "workspace_initializations_per_attempt": 92,
+    "source_classes": [
+      {
+        "class_index": 0,
+        "multiplicity": 227,
+        "raw_source_event_counts": {
+          "h": 6313,
+          "x": 141,
+          "z": 14,
+          "measure": 13,
+          "initial_reset": 31,
+          "cx": 46434,
+          "t_q30": 6501,
+          "tdg_q30": 558,
+          "s": 3534,
+          "sdg": 57
+        },
+        "accounted_event_counts": {
+          "h": 6313,
+          "x": 141,
+          "z": 14,
+          "measure": 13,
+          "initial_reset": 123,
+          "cx": 46434,
+          "t_q30": 6501,
+          "tdg_q30": 558,
+          "s": 3534,
+          "sdg": 57,
+          "trial_control": 1
+        },
+        "declared_source_provenance": null,
+        "source_provenance_verified_by_model": false
+      }
+    ],
+    "pareto_points": [
+      {
+        "data_code_distance": 15,
+        "reserved_logical_patches": 123,
+        "peak_physical_qubits": 207887,
+        "data_workspace_physical_qubits": 55227,
+        "factory_physical_qubits": 152660,
+        "worst_case_runtime_all_attempts_ns": 44073706419000,
+        "code_cycles_all_attempts": 44073706419,
+        "full_physical_failure_model": 5.605156671489543e-05,
+        "failure_components_all_attempts": {
+          "data_workspace_code_exposure": 5.421065889537001e-05,
+          "factory_output_handoff_storage": 1.2562761120000003e-08,
+          "logical_readout_scenario": 7.837867451679814e-11,
+          "logical_initialization_scenario": 9.686289760000002e-09,
+          "controller_scenario": 1.8185462590000002e-06,
+          "factory_output_quality_model": 3.4130970900002415e-11
+        },
+        "class_ledgers": [
+          {
+            "class_index": 0,
+            "multiplicity": 227,
+            "raw_source_event_counts": {
+              "h": 6313,
+              "x": 141,
+              "z": 14,
+              "measure": 13,
+              "initial_reset": 31,
+              "cx": 46434,
+              "t_q30": 6501,
+              "tdg_q30": 558,
+              "s": 3534,
+              "sdg": 57
+            },
+            "accounted_event_counts": {
+              "h": 6313,
+              "x": 141,
+              "z": 14,
+              "measure": 13,
+              "initial_reset": 123,
+              "cx": 46434,
+              "t_q30": 6501,
+              "tdg_q30": 558,
+              "s": 3534,
+              "sdg": 57,
+              "trial_control": 1
+            },
+            "event_counts_sha256": "b79ad60a0cd8b65fbac6e173350575c0513ddcf45409066c9c3e3022871c89d9",
+            "declared_source_provenance": null,
+            "source_provenance_verified_by_model": false,
+            "executed": true,
+            "runtime_per_complete_attempt_ns": 194156657000,
+            "code_cycles_per_complete_attempt": 194156657,
+            "macro_ledger_per_complete_attempt": [
+              {
+                "operation": "cx",
+                "count": 46434,
+                "time_ns": 247100,
+                "readouts": 3,
+                "preparations": 6,
+                "decisions": 11,
+                "event_failure_model": 1.1060484714879204e-14
+              },
+              {
+                "operation": "h",
+                "count": 6313,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "initial_reset",
+                "count": 123,
+                "time_ns": 25100,
+                "readouts": 0,
+                "preparations": 1,
+                "decisions": 1,
+                "event_failure_model": 1.01e-15
+              },
+              {
+                "operation": "measure",
+                "count": 13,
+                "time_ns": 75700,
+                "readouts": 1,
+                "preparations": 2,
+                "decisions": 3,
+                "event_failure_model": 3.0201615716264015e-15
+              },
+              {
+                "operation": "s",
+                "count": 3534,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "sdg",
+                "count": 57,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "t_q30",
+                "count": 6501,
+                "time_ns": 25863800,
+                "readouts": 283,
+                "preparations": 565,
+                "decisions": 1061,
+                "event_failure_model": 1.0666957247702716e-12
+              },
+              {
+                "operation": "tdg_q30",
+                "count": 558,
+                "time_ns": 25873800,
+                "readouts": 283,
+                "preparations": 565,
+                "decisions": 1062,
+                "event_failure_model": 1.0676957247702717e-12
+              },
+              {
+                "operation": "trial_control",
+                "count": 1,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "x",
+                "count": 141,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "z",
+                "count": 14,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              }
+            ]
+          }
+        ],
+        "factory_supply": {
+          "output_error": 2.1300000000001506e-17,
+          "pipeline_time_ns": 390000,
+          "fixed_logical_distillation_distance": 15,
+          "native_qec_crossing_prefactor": 0.03,
+          "native_qec_threshold": 0.01,
+          "native_code_cycle_time_ns": 1000,
+          "quality_calibration_scope": "retained QDK factory calibration; no new native estimate",
+          "full_pipeline_retry_cap_per_state": 6,
+          "states_all_complete_attempts": 1602393,
+          "worst_case_pipeline_attempts": 9614358,
+          "availability_failure_union_bound": 1.602393e-06,
+          "retry_cap_arithmetic": "existing exact Fraction search over decimal input strings; cap<=16",
+          "pipeline_feedback_rounds_reserved": 3,
+          "extra_init_readout_feedback_dispatch_ns_per_pipeline": 41800,
+          "extra_output_port_hold_ns_per_state": 783100
+        },
+        "common_factory_configuration": {
+          "data_code_distance": 15,
+          "factory_physical_qubits": 152660,
+          "factory_output_error": 2.1300000000001506e-17,
+          "factory_pipeline_time_ns": 390000,
+          "full_pipeline_retry_cap_per_state": 6,
+          "profile_sha256": "fffff639630b66264155c2ba7b0dfa7bab41a029d24700cf11a1899fe651ac50",
+          "scope": "one supplied frozen factory/distance/retry cap for all workload classes"
+        },
+        "postprocessing_all_attempts": {
+          "controller_decisions": 14528,
+          "time_ns": 145280000,
+          "code_exposure_failure_model": 1.7869440000000004e-10,
+          "controller_failure_model": 1.4528000000000001e-11
+        },
+        "factory_calibration": {
+          "data_code_distance": 15,
+          "output_error": 2.1300000000001506e-17,
+          "pipeline_time_ns": 390000,
+          "factory_physical_qubits": 152660,
+          "profile": {
+            "code_cycle_time_ns": 1000,
+            "controller_failure_per_decision": 1e-15,
+            "factory_feedback_rounds_reserved": 3,
+            "factory_pipeline_failure_bound": 0.01,
+            "initialization_residual_prefactor": 0.1,
+            "maximum_code_distance": 49,
+            "memory_prefactor": 0.1,
+            "memory_threshold": 0.01,
+            "physical_error_rate": 0.0001,
+            "physical_gate_time_ns": 100,
+            "physical_initialization_time_ns": 100,
+            "physical_measurement_time_ns": 500,
+            "reaction_time_ns": 10000
+          },
+          "retained_records": [
+            {
+              "file": "report.json",
+              "sha256": "2447b61a6c36a393d02683242a544e68105c0a9ac43cda7ca7270374678fbae5",
+              "json_pointer": "/physical_profiles/1/pareto_points/0"
+            },
+            {
+              "file": "report.json",
+              "sha256": "80188830b9bca6c96ac58dcd7406f9bc00370205b455338bb445a35e6207817f",
+              "json_pointer": "/physical_profiles/1/pareto_points/0"
+            },
+            {
+              "file": "report.json",
+              "sha256": "d78d8d06e5c85812a02604e1fabfb951a0121613a8b656bda314c4e4e9563b75",
+              "json_pointer": "/physical_profiles/1/pareto_points/0"
+            }
+          ]
+        },
+        "native_backend": "none; count-based reuse of explicit serialized equations and retained factory calibration",
+        "conditional_failure_union_bound": 0.009986384106892633
+      },
+      {
+        "data_code_distance": 15,
+        "reserved_logical_patches": 123,
+        "peak_physical_qubits": 286911,
+        "data_workspace_physical_qubits": 55227,
+        "factory_physical_qubits": 231684,
+        "worst_case_runtime_all_attempts_ns": 43785275679000,
+        "code_cycles_all_attempts": 43785275679,
+        "full_physical_failure_model": 5.5696796904695434e-05,
+        "failure_components_all_attempts": {
+          "data_workspace_code_exposure": 5.3855889085170014e-05,
+          "factory_output_handoff_storage": 1.2562761120000003e-08,
+          "logical_readout_scenario": 7.837867451679814e-11,
+          "logical_initialization_scenario": 9.686289760000002e-09,
+          "controller_scenario": 1.8185462590000002e-06,
+          "factory_output_quality_model": 3.4130970900002415e-11
+        },
+        "class_ledgers": [
+          {
+            "class_index": 0,
+            "multiplicity": 227,
+            "raw_source_event_counts": {
+              "h": 6313,
+              "x": 141,
+              "z": 14,
+              "measure": 13,
+              "initial_reset": 31,
+              "cx": 46434,
+              "t_q30": 6501,
+              "tdg_q30": 558,
+              "s": 3534,
+              "sdg": 57
+            },
+            "accounted_event_counts": {
+              "h": 6313,
+              "x": 141,
+              "z": 14,
+              "measure": 13,
+              "initial_reset": 123,
+              "cx": 46434,
+              "t_q30": 6501,
+              "tdg_q30": 558,
+              "s": 3534,
+              "sdg": 57,
+              "trial_control": 1
+            },
+            "event_counts_sha256": "b79ad60a0cd8b65fbac6e173350575c0513ddcf45409066c9c3e3022871c89d9",
+            "declared_source_provenance": null,
+            "source_provenance_verified_by_model": false,
+            "executed": true,
+            "runtime_per_complete_attempt_ns": 192886037000,
+            "code_cycles_per_complete_attempt": 192886037,
+            "macro_ledger_per_complete_attempt": [
+              {
+                "operation": "cx",
+                "count": 46434,
+                "time_ns": 247100,
+                "readouts": 3,
+                "preparations": 6,
+                "decisions": 11,
+                "event_failure_model": 1.1060484714879204e-14
+              },
+              {
+                "operation": "h",
+                "count": 6313,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "initial_reset",
+                "count": 123,
+                "time_ns": 25100,
+                "readouts": 0,
+                "preparations": 1,
+                "decisions": 1,
+                "event_failure_model": 1.01e-15
+              },
+              {
+                "operation": "measure",
+                "count": 13,
+                "time_ns": 75700,
+                "readouts": 1,
+                "preparations": 2,
+                "decisions": 3,
+                "event_failure_model": 3.0201615716264015e-15
+              },
+              {
+                "operation": "s",
+                "count": 3534,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "sdg",
+                "count": 57,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "t_q30",
+                "count": 6501,
+                "time_ns": 25683800,
+                "readouts": 283,
+                "preparations": 565,
+                "decisions": 1061,
+                "event_failure_model": 1.0666957247702716e-12
+              },
+              {
+                "operation": "tdg_q30",
+                "count": 558,
+                "time_ns": 25693800,
+                "readouts": 283,
+                "preparations": 565,
+                "decisions": 1062,
+                "event_failure_model": 1.0676957247702717e-12
+              },
+              {
+                "operation": "trial_control",
+                "count": 1,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "x",
+                "count": 141,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "z",
+                "count": 14,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              }
+            ]
+          }
+        ],
+        "factory_supply": {
+          "output_error": 2.1300000000001506e-17,
+          "pipeline_time_ns": 360000,
+          "fixed_logical_distillation_distance": 15,
+          "native_qec_crossing_prefactor": 0.03,
+          "native_qec_threshold": 0.01,
+          "native_code_cycle_time_ns": 1000,
+          "quality_calibration_scope": "retained QDK factory calibration; no new native estimate",
+          "full_pipeline_retry_cap_per_state": 6,
+          "states_all_complete_attempts": 1602393,
+          "worst_case_pipeline_attempts": 9614358,
+          "availability_failure_union_bound": 1.602393e-06,
+          "retry_cap_arithmetic": "existing exact Fraction search over decimal input strings; cap<=16",
+          "pipeline_feedback_rounds_reserved": 3,
+          "extra_init_readout_feedback_dispatch_ns_per_pipeline": 41800,
+          "extra_output_port_hold_ns_per_state": 783100
+        },
+        "common_factory_configuration": {
+          "data_code_distance": 15,
+          "factory_physical_qubits": 231684,
+          "factory_output_error": 2.1300000000001506e-17,
+          "factory_pipeline_time_ns": 360000,
+          "full_pipeline_retry_cap_per_state": 6,
+          "profile_sha256": "fffff639630b66264155c2ba7b0dfa7bab41a029d24700cf11a1899fe651ac50",
+          "scope": "one supplied frozen factory/distance/retry cap for all workload classes"
+        },
+        "postprocessing_all_attempts": {
+          "controller_decisions": 14528,
+          "time_ns": 145280000,
+          "code_exposure_failure_model": 1.7869440000000004e-10,
+          "controller_failure_model": 1.4528000000000001e-11
+        },
+        "factory_calibration": {
+          "data_code_distance": 15,
+          "output_error": 2.1300000000001506e-17,
+          "pipeline_time_ns": 360000,
+          "factory_physical_qubits": 231684,
+          "profile": {
+            "code_cycle_time_ns": 1000,
+            "controller_failure_per_decision": 1e-15,
+            "factory_feedback_rounds_reserved": 3,
+            "factory_pipeline_failure_bound": 0.01,
+            "initialization_residual_prefactor": 0.1,
+            "maximum_code_distance": 49,
+            "memory_prefactor": 0.1,
+            "memory_threshold": 0.01,
+            "physical_error_rate": 0.0001,
+            "physical_gate_time_ns": 100,
+            "physical_initialization_time_ns": 100,
+            "physical_measurement_time_ns": 500,
+            "reaction_time_ns": 10000
+          },
+          "retained_records": [
+            {
+              "file": "report.json",
+              "sha256": "2447b61a6c36a393d02683242a544e68105c0a9ac43cda7ca7270374678fbae5",
+              "json_pointer": "/physical_profiles/1/pareto_points/1"
+            },
+            {
+              "file": "report.json",
+              "sha256": "80188830b9bca6c96ac58dcd7406f9bc00370205b455338bb445a35e6207817f",
+              "json_pointer": "/physical_profiles/1/pareto_points/1"
+            },
+            {
+              "file": "report.json",
+              "sha256": "d78d8d06e5c85812a02604e1fabfb951a0121613a8b656bda314c4e4e9563b75",
+              "json_pointer": "/physical_profiles/1/pareto_points/1"
+            }
+          ]
+        },
+        "native_backend": "none; count-based reuse of explicit serialized equations and retained factory calibration",
+        "conditional_failure_union_bound": 0.009986029337082434
+      },
+      {
+        "data_code_distance": 15,
+        "reserved_logical_patches": 123,
+        "peak_physical_qubits": 291850,
+        "data_workspace_physical_qubits": 55227,
+        "factory_physical_qubits": 236623,
+        "worst_case_runtime_all_attempts_ns": 43496844939000,
+        "code_cycles_all_attempts": 43496844939,
+        "full_physical_failure_model": 5.5342027094495436e-05,
+        "failure_components_all_attempts": {
+          "data_workspace_code_exposure": 5.3501119274970016e-05,
+          "factory_output_handoff_storage": 1.2562761120000003e-08,
+          "logical_readout_scenario": 7.837867451679814e-11,
+          "logical_initialization_scenario": 9.686289760000002e-09,
+          "controller_scenario": 1.8185462590000002e-06,
+          "factory_output_quality_model": 3.4130970900002415e-11
+        },
+        "class_ledgers": [
+          {
+            "class_index": 0,
+            "multiplicity": 227,
+            "raw_source_event_counts": {
+              "h": 6313,
+              "x": 141,
+              "z": 14,
+              "measure": 13,
+              "initial_reset": 31,
+              "cx": 46434,
+              "t_q30": 6501,
+              "tdg_q30": 558,
+              "s": 3534,
+              "sdg": 57
+            },
+            "accounted_event_counts": {
+              "h": 6313,
+              "x": 141,
+              "z": 14,
+              "measure": 13,
+              "initial_reset": 123,
+              "cx": 46434,
+              "t_q30": 6501,
+              "tdg_q30": 558,
+              "s": 3534,
+              "sdg": 57,
+              "trial_control": 1
+            },
+            "event_counts_sha256": "b79ad60a0cd8b65fbac6e173350575c0513ddcf45409066c9c3e3022871c89d9",
+            "declared_source_provenance": null,
+            "source_provenance_verified_by_model": false,
+            "executed": true,
+            "runtime_per_complete_attempt_ns": 191615417000,
+            "code_cycles_per_complete_attempt": 191615417,
+            "macro_ledger_per_complete_attempt": [
+              {
+                "operation": "cx",
+                "count": 46434,
+                "time_ns": 247100,
+                "readouts": 3,
+                "preparations": 6,
+                "decisions": 11,
+                "event_failure_model": 1.1060484714879204e-14
+              },
+              {
+                "operation": "h",
+                "count": 6313,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "initial_reset",
+                "count": 123,
+                "time_ns": 25100,
+                "readouts": 0,
+                "preparations": 1,
+                "decisions": 1,
+                "event_failure_model": 1.01e-15
+              },
+              {
+                "operation": "measure",
+                "count": 13,
+                "time_ns": 75700,
+                "readouts": 1,
+                "preparations": 2,
+                "decisions": 3,
+                "event_failure_model": 3.0201615716264015e-15
+              },
+              {
+                "operation": "s",
+                "count": 3534,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "sdg",
+                "count": 57,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "t_q30",
+                "count": 6501,
+                "time_ns": 25503800,
+                "readouts": 283,
+                "preparations": 565,
+                "decisions": 1061,
+                "event_failure_model": 1.0666957247702716e-12
+              },
+              {
+                "operation": "tdg_q30",
+                "count": 558,
+                "time_ns": 25513800,
+                "readouts": 283,
+                "preparations": 565,
+                "decisions": 1062,
+                "event_failure_model": 1.0676957247702717e-12
+              },
+              {
+                "operation": "trial_control",
+                "count": 1,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "x",
+                "count": 141,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              },
+              {
+                "operation": "z",
+                "count": 14,
+                "time_ns": 10000,
+                "readouts": 0,
+                "preparations": 0,
+                "decisions": 1,
+                "event_failure_model": 1e-15
+              }
+            ]
+          }
+        ],
+        "factory_supply": {
+          "output_error": 2.1300000000001506e-17,
+          "pipeline_time_ns": 330000,
+          "fixed_logical_distillation_distance": 15,
+          "native_qec_crossing_prefactor": 0.03,
+          "native_qec_threshold": 0.01,
+          "native_code_cycle_time_ns": 1000,
+          "quality_calibration_scope": "retained QDK factory calibration; no new native estimate",
+          "full_pipeline_retry_cap_per_state": 6,
+          "states_all_complete_attempts": 1602393,
+          "worst_case_pipeline_attempts": 9614358,
+          "availability_failure_union_bound": 1.602393e-06,
+          "retry_cap_arithmetic": "existing exact Fraction search over decimal input strings; cap<=16",
+          "pipeline_feedback_rounds_reserved": 3,
+          "extra_init_readout_feedback_dispatch_ns_per_pipeline": 41800,
+          "extra_output_port_hold_ns_per_state": 783100
+        },
+        "common_factory_configuration": {
+          "data_code_distance": 15,
+          "factory_physical_qubits": 236623,
+          "factory_output_error": 2.1300000000001506e-17,
+          "factory_pipeline_time_ns": 330000,
+          "full_pipeline_retry_cap_per_state": 6,
+          "profile_sha256": "fffff639630b66264155c2ba7b0dfa7bab41a029d24700cf11a1899fe651ac50",
+          "scope": "one supplied frozen factory/distance/retry cap for all workload classes"
+        },
+        "postprocessing_all_attempts": {
+          "controller_decisions": 14528,
+          "time_ns": 145280000,
+          "code_exposure_failure_model": 1.7869440000000004e-10,
+          "controller_failure_model": 1.4528000000000001e-11
+        },
+        "factory_calibration": {
+          "data_code_distance": 15,
+          "output_error": 2.1300000000001506e-17,
+          "pipeline_time_ns": 330000,
+          "factory_physical_qubits": 236623,
+          "profile": {
+            "code_cycle_time_ns": 1000,
+            "controller_failure_per_decision": 1e-15,
+            "factory_feedback_rounds_reserved": 3,
+            "factory_pipeline_failure_bound": 0.01,
+            "initialization_residual_prefactor": 0.1,
+            "maximum_code_distance": 49,
+            "memory_prefactor": 0.1,
+            "memory_threshold": 0.01,
+            "physical_error_rate": 0.0001,
+            "physical_gate_time_ns": 100,
+            "physical_initialization_time_ns": 100,
+            "physical_measurement_time_ns": 500,
+            "reaction_time_ns": 10000
+          },
+          "retained_records": [
+            {
+              "file": "report.json",
+              "sha256": "2447b61a6c36a393d02683242a544e68105c0a9ac43cda7ca7270374678fbae5",
+              "json_pointer": "/physical_profiles/1/pareto_points/2"
+            },
+            {
+              "file": "report.json",
+              "sha256": "80188830b9bca6c96ac58dcd7406f9bc00370205b455338bb445a35e6207817f",
+              "json_pointer": "/physical_profiles/1/pareto_points/2"
+            },
+            {
+              "file": "report.json",
+              "sha256": "d78d8d06e5c85812a02604e1fabfb951a0121613a8b656bda314c4e4e9563b75",
+              "json_pointer": "/physical_profiles/1/pareto_points/2"
+            }
+          ]
+        },
+        "native_backend": "none; count-based reuse of explicit serialized equations and retained factory calibration",
+        "conditional_failure_union_bound": 0.009985674567272233
+      }
+    ],
+    "feasible_candidate_count": 3,
+    "factory_catalog_provenance": [
+      {
+        "file": "report.json",
+        "sha256": "7b6a81da033ef2015132e346752ce0a94c7fba29628730b11547156a81cda6f4"
+      },
+      {
+        "file": "report.json",
+        "sha256": "80188830b9bca6c96ac58dcd7406f9bc00370205b455338bb445a35e6207817f"
+      },
+      {
+        "file": "report.json",
+        "sha256": "2447b61a6c36a393d02683242a544e68105c0a9ac43cda7ca7270374678fbae5"
+      },
+      {
+        "file": "report.json",
+        "sha256": "d78d8d06e5c85812a02604e1fabfb951a0121613a8b656bda314c4e4e9563b75"
+      }
+    ],
+    "search_scope": "supplied frozen factory catalog only; not an exhaustive native factory search",
+    "native_qdk_execution_performed": false,
+    "quantum_simulation_performed": false,
+    "adaptive_policy_coverage_validated": false,
+    "comparison_scope": "new count-based extension of the separate serialized instrument scenario; not the frozen Grover/PSSPC baseline",
+    "assumptions": [
+      "Events come from actual routed Clifford+T sources with separately verified synthesis, source identity and output-correctness evidence",
+      "One fixed machine and global factory retry cap serve every declared source class; no independently optimized per-class machines are added",
+      "Every executed attempt runs its complete supplied schedule, including failed algorithm attempts and padded false feedback slots",
+      "Class multiplicities are externally declared complete workload counts; zero counts do not prove safe pruning of reachable adaptive branches",
+      "The unchanged profile and serial macro equations charge reset, readout, scratch preparation, controller decisions, T transport and injection",
+      "All reserved data/workspace patches remain exposed during active, idle, factory-supply and declared postprocessing slots",
+      "Factory output quality is a retained native model calibration; its memory contribution is not charged twice",
+      "The existing conditional factory handoff, tracked-axis, independent-readout and residual-initialization scenarios remain assumptions",
+      "Counting does not certify a routed lattice layout, coherent synthesis error, quantum behavior, adaptive policy coverage or measured hardware performance"
+    ],
+    "excluded": [
+      "offline classical coefficient/circuit/synthesis preprocessing and presentation-only final reporting wall time",
+      "unprovided classical postprocessing decisions; pass their explicit whole-task count separately",
+      "factory/data interface layout certification and measured hardware/decoder throughput validation"
+    ],
+    "unsupported": [
+      "unqualified rotations/T counts, hidden operations, unsupported dynamic semantics or expected-cost pruning"
+    ]
+  },
+  "generation_seconds": 0.34406687499722466
+}

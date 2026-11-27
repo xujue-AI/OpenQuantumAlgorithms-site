@@ -164,11 +164,55 @@ a {
   margin-bottom: 0;
 }
 
+.grover-explorer div:has(> iframe) {
+  height: 620px;
+  padding-bottom: 0 !important;
+  width: 100% !important;
+}
+
 .grover-explorer iframe {
   width: 100%;
-  height: 580px;
+  height: 100%;
   border: 1px solid var(--oq-line);
   border-radius: 10px;
+}
+
+.qpe-explorer div:has(> iframe) {
+  height: 1000px;
+  padding-bottom: 0 !important;
+  width: 100% !important;
+}
+
+.qpe-explorer iframe {
+  border: 1px solid var(--oq-line);
+  border-radius: 10px;
+}
+
+.explorer-frame div:has(> iframe) {
+  height: 680px;
+  padding-bottom: 0 !important;
+  width: 100% !important;
+}
+
+.explorer-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 1px solid var(--oq-line);
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .grover-explorer div:has(> iframe) {
+    height: 700px;
+  }
+
+  .qpe-explorer div:has(> iframe) {
+    height: 1250px;
+  }
+
+  .explorer-frame div:has(> iframe) {
+    height: 820px;
+  }
 }
 
 div.callout {
@@ -221,6 +265,22 @@ pre.sourceCode {
 .dark .primary-link:focus-visible {
   background: #91d8dc;
   color: #132b33;
+}
+
+/* Give opaque white-background scientific figures a clean framed card in dark mode */
+.dark main img:not(.myst-home-link-logo img),
+.dark figure img,
+.dark article img {
+  background: #f7fafb;
+  border: 1px solid var(--oq-line);
+  border-radius: 8px;
+  padding: 0.45rem;
+}
+
+main figure img,
+article img {
+  max-width: 100%;
+  height: auto;
 }
 
 @media (max-width: 640px) {

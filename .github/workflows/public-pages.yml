@@ -1,0 +1,72 @@
+name: Deploy public handbook to GitHub Pages
+
+on:
+  push:
+    branches: [gh-pages]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: openquantum-public-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.repository == 'xujue-AI/OpenQuantumAlgorithms-site' && github.ref == 'refs/heads/gh-pages'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out static site
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 1
+      - name: Configure Pages
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+        with:
+          enablement: false
+      - name: Package static site without .git or .github
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, tarfile
+          from pathlib import Path
+
+          root = Path.cwd().resolve()
+          runner = Path(os.environ['RUNNER_TEMP'])
+          with tarfile.open(runner / 'artifact.tar', 'w', format=tarfile.PAX_FORMAT, dereference=True) as tar:
+              for path in [root, *sorted(root.rglob('*'))]:
+                  rel = path.relative_to(root)
+                  if rel.parts and rel.parts[0] in ('.git', '.github'):
+                      continue
+                  if path.is_symlink():
+                      continue
+                  name = '.' if path == root else './' + rel.as_posix()
+                  info = tar.gettarinfo(str(path), arcname=name)
+                  if not (info.isfile() or info.isdir()):
+                      continue
+                  info.uid = info.gid = 0
+                  info.uname = info.gname = ''
+                  info.mtime = 0
+                  if info.isfile():
+                      with path.open('rb') as stream:
+                          tar.addfile(info, stream)
+                  else:
+                      tar.addfile(info)
+          PY
+      - name: Upload Pages artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

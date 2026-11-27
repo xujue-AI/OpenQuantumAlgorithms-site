@@ -1,0 +1,537 @@
+{
+  "case": {
+    "coordinate_bits": 3,
+    "dimension": 2,
+    "gaussian_radius": [
+      5,
+      2
+    ],
+    "grid": 8,
+    "modulus": 35,
+    "prime_roots": [
+      2,
+      3
+    ],
+    "raw_squared_primes": [
+      4,
+      9
+    ],
+    "reduced_bases": [
+      4,
+      9
+    ],
+    "required_samples_per_batch": 6,
+    "short_vector_bound": [
+      2,
+      1
+    ]
+  },
+  "classical_performance": {
+    "fresh_validation_plus_sampling_recovery_wall_seconds": 0.39708241703920066,
+    "quantum_validation_wall_seconds": 0.3770523749990389,
+    "source_export_wall_seconds": 1.217443916015327
+  },
+  "factoring": {
+    "all_samples_from": "actual checked full ideal primitive law",
+    "batches": [
+      {
+        "attempts": [
+          {
+            "gcd_minus": 1,
+            "modular_relation": 9,
+            "projected_integral": true,
+            "relation_vector": [
+              -1,
+              0
+            ],
+            "square_root": 18,
+            "useful": false
+          },
+          {
+            "gcd_minus": 1,
+            "modular_relation": 4,
+            "projected_integral": true,
+            "relation_vector": [
+              0,
+              -1
+            ],
+            "square_root": 12,
+            "useful": false
+          },
+          {
+            "gcd_minus": 1,
+            "modular_relation": 9,
+            "projected_integral": true,
+            "relation_vector": [
+              0,
+              1
+            ],
+            "square_root": 3,
+            "useful": false
+          },
+          {
+            "gcd_minus": 1,
+            "modular_relation": 9,
+            "projected_integral": true,
+            "relation_vector": [
+              -1,
+              0
+            ],
+            "square_root": 18,
+            "useful": false
+          },
+          {
+            "gcd_minus": 5,
+            "modular_relation": 1,
+            "projected_integral": true,
+            "relation_vector": [
+              -1,
+              -1
+            ],
+            "square_root": 6,
+            "useful": true
+          },
+          {
+            "gcd_minus": 1,
+            "modular_relation": 1,
+            "projected_integral": true,
+            "relation_vector": [
+              0,
+              0
+            ],
+            "square_root": 1,
+            "useful": false
+          },
+          {
+            "gcd_minus": 1,
+            "modular_relation": 1,
+            "projected_integral": true,
+            "relation_vector": [
+              0,
+              0
+            ],
+            "square_root": 1,
+            "useful": false
+          },
+          {
+            "gcd_minus": 1,
+            "modular_relation": 1,
+            "projected_integral": true,
+            "relation_vector": [
+              0,
+              0
+            ],
+            "square_root": 1,
+            "useful": false
+          }
+        ],
+        "certificate": {
+          "gcd_minus": 5,
+          "modular_relation": 1,
+          "projected_integral": true,
+          "relation_vector": [
+            -1,
+            -1
+          ],
+          "square_root": 6,
+          "useful": true
+        },
+        "cofactor": 7,
+        "factor": 5,
+        "gram_schmidt_norms_squared": [
+          [
+            556,
+            1
+          ],
+          [
+            431411,
+            556
+          ],
+          [
+            490097600,
+            431411
+          ],
+          [
+            266977600,
+            306311
+          ],
+          [
+            189777600,
+            166861
+          ],
+          [
+            19726400,
+            13179
+          ],
+          [
+            13926400,
+            12329
+          ],
+          [
+            204800,
+            153
+          ]
+        ],
+        "lattice_run": true,
+        "lll": {
+          "delta_denominator": 4,
+          "delta_numerator": 3,
+          "dimension": 8,
+          "gram_schmidt_work_units": 80896,
+          "iterations": 58,
+          "size_reductions": 20,
+          "swaps": 27
+        },
+        "number_theoretic_short_vector_promise_proved": false,
+        "paper_criterion_lhs_squared": [
+          57344,
+          1
+        ],
+        "paper_criterion_min_scale_squared": [
+          25,
+          4
+        ],
+        "paper_recovery_regime_admitted": false,
+        "prefix_length": 8,
+        "prefix_threshold_squared": [
+          1835008,
+          1
+        ],
+        "samples": [
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            7,
+            6
+          ]
+        ],
+        "scope": "exact LLL/prefix/modular certificate; small finite sampling is separate"
+      }
+    ],
+    "classical_preprocessing": {
+      "cofactor": null,
+      "factor": null,
+      "gcd_checks": [
+        {
+          "gcd": 1,
+          "prime": 2
+        },
+        {
+          "gcd": 1,
+          "prime": 3
+        }
+      ],
+      "perfect_power_checks": 10
+    },
+    "cofactor": 7,
+    "factor": 5,
+    "failure_is_retained": false,
+    "hardware_shots_sampled": false,
+    "paper_recovery_regime_admitted": false,
+    "quantum_samples_used": 6,
+    "seed": 7
+  },
+  "physical_resource_estimation_executed": false,
+  "provenance": {
+    "base_commit": "f271129d8bd268bee1dfcdc435f61075dcf2c008",
+    "device": "CPU sparse primitive simulation; no GPU or native resource estimate",
+    "environment": {
+      "machine": "arm64",
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.4",
+      "python": "3.12.14",
+      "qiskit": "2.6.2",
+      "system": "Darwin"
+    },
+    "new_sources_committed": false,
+    "source_commit": null,
+    "source_files": {
+      "requirements-lock.txt": {
+        "bytes": 1974,
+        "sha256": "6a74e5959e5b64c95e820aad7032b4240747cb92541878ea72c9cc55b86a3088"
+      },
+      "scripts/generate_regev_factoring.py": {
+        "bytes": 17758,
+        "sha256": "08500dab20038b03a032684a5ba88e4dd2be330c7e56528426fce826c74ea725"
+      },
+      "src/openquantum/regev_factoring.py": {
+        "bytes": 34953,
+        "sha256": "8838967b38c30008a912aa417cb4bddc12a57589e7b2fdf0b2950d15adfd1266"
+      },
+      "src/openquantum/shor.py": {
+        "bytes": 13356,
+        "sha256": "e4b80e2e9ef62e1c62ac80a4bb0f9bbde694cb659579c58b7563656aaadb4ce3"
+      },
+      "src/openquantum/shor_ripple.py": {
+        "bytes": 15354,
+        "sha256": "fb3acf345459446d20109d698efefdabd8f906d5ebaf48c8febd1a7a3bfcb282"
+      }
+    }
+  },
+  "quantum_sample": {
+    "counters": {
+      "gate_state_applications": 1169654,
+      "peak_nonzero_amplitudes": 384,
+      "source_primitives": 18241
+    },
+    "max_probability_error": 2.7755575615628914e-17,
+    "probabilities": [
+      0.03988744244129272,
+      0.028298073248571694,
+      0.011450844914474356,
+      0.002532076246174922,
+      0.0005732931523234129,
+      0.002532076246174922,
+      0.011450844914474356,
+      0.02829807324857169,
+      0.028298073248571698,
+      0.011703835386907615,
+      0.002454242909269457,
+      0.0005851518656378567,
+      0.002532076246174922,
+      0.0111978554748389,
+      0.029176240312510378,
+      0.03905252455608925,
+      0.011450844914474352,
+      0.002454242909269457,
+      0.00059701074725532,
+      0.0024542429092694563,
+      0.011450844914474352,
+      0.029176240312510374,
+      0.038217608568178386,
+      0.02917624031251037,
+      0.0025320762461749215,
+      0.0005851518656378565,
+      0.002454242909269457,
+      0.011703835386907616,
+      0.028298073248571694,
+      0.03905252455608925,
+      0.029176240312510378,
+      0.0111978554748389,
+      0.0005732931523234129,
+      0.002532076246174922,
+      0.011450844914474356,
+      0.02829807324857169,
+      0.03988744244129272,
+      0.028298073248571694,
+      0.011450844914474356,
+      0.002532076246174922,
+      0.002532076246174922,
+      0.0111978554748389,
+      0.029176240312510378,
+      0.03905252455608925,
+      0.028298073248571698,
+      0.011703835386907615,
+      0.002454242909269457,
+      0.0005851518656378567,
+      0.011450844914474352,
+      0.029176240312510374,
+      0.038217608568178386,
+      0.02917624031251037,
+      0.011450844914474352,
+      0.002454242909269457,
+      0.00059701074725532,
+      0.0024542429092694563,
+      0.028298073248571694,
+      0.03905252455608925,
+      0.029176240312510378,
+      0.0111978554748389,
+      0.0025320762461749215,
+      0.0005851518656378565,
+      0.002454242909269457,
+      0.011703835386907616
+    ],
+    "qiskit_amplitude_error": null,
+    "quantum_wires": 28,
+    "readouts_per_sample": 28,
+    "reference_probabilities": [
+      0.03988744244129271,
+      0.02829807324857167,
+      0.011450844914474347,
+      0.002532076246174921,
+      0.0005732931523234136,
+      0.002532076246174921,
+      0.011450844914474347,
+      0.02829807324857167,
+      0.02829807324857167,
+      0.01170383538690761,
+      0.0024542429092694563,
+      0.0005851518656378571,
+      0.00253207624617492,
+      0.011197855474838892,
+      0.029176240312510354,
+      0.03905252455608924,
+      0.011450844914474349,
+      0.002454242909269456,
+      0.0005970107472553203,
+      0.002454242909269456,
+      0.011450844914474349,
+      0.029176240312510354,
+      0.03821760856817837,
+      0.029176240312510354,
+      0.00253207624617492,
+      0.0005851518656378571,
+      0.0024542429092694563,
+      0.01170383538690761,
+      0.02829807324857167,
+      0.03905252455608924,
+      0.029176240312510354,
+      0.011197855474838892,
+      0.0005732931523234136,
+      0.002532076246174921,
+      0.011450844914474347,
+      0.02829807324857167,
+      0.03988744244129271,
+      0.02829807324857167,
+      0.011450844914474347,
+      0.002532076246174921,
+      0.00253207624617492,
+      0.011197855474838892,
+      0.029176240312510354,
+      0.03905252455608924,
+      0.02829807324857167,
+      0.01170383538690761,
+      0.0024542429092694563,
+      0.0005851518656378571,
+      0.011450844914474349,
+      0.029176240312510354,
+      0.03821760856817837,
+      0.029176240312510354,
+      0.011450844914474349,
+      0.002454242909269456,
+      0.0005970107472553203,
+      0.002454242909269456,
+      0.02829807324857167,
+      0.03905252455608924,
+      0.029176240312510354,
+      0.011197855474838892,
+      0.00253207624617492,
+      0.0005851518656378571,
+      0.0024542429092694563,
+      0.01170383538690761
+    ],
+    "sample_encoding": "y0 + D*y1 + ...",
+    "scope": "fixed ideal gate/instrument law; no hardware or full theorem claim",
+    "total_probability": 0.9999999999999991,
+    "workspace_zero_probability": 0.9999999999999991
+  },
+  "resource_ledger": {
+    "bounds": {
+      "gate_state_applications": 20000000,
+      "lll_arithmetic_work_units": 2000000,
+      "lll_rational_bits": 8192,
+      "lowered_operations": 1000000,
+      "primitive_operations": 250000,
+      "reference_grid_points": 4096,
+      "source_qubits": 64,
+      "sparse_states": 8192
+    },
+    "classical_preprocessing_record": {
+      "cofactor": null,
+      "factor": null,
+      "gcd_checks": [
+        {
+          "gcd": 1,
+          "prime": 2
+        },
+        {
+          "gcd": 1,
+          "prime": 3
+        }
+      ],
+      "perfect_power_checks": 10
+    },
+    "classical_readout_bits": 28,
+    "clifford_t_sequences_generated": false,
+    "controlled_multiplier_calls": 6,
+    "excluded": [
+      "Clifford+T synthesis execution/certificate",
+      "surface-code factories/routing/controller/readout timing and physical fault model",
+      "offline compiler wall time from quantum runtime"
+    ],
+    "fixed_clifford_rotation_counts": {
+      "cx": 48882,
+      "h": 12694,
+      "measure": 28,
+      "p": 102,
+      "reset": 28,
+      "ry": 58,
+      "t": 25376,
+      "tdg": 19032,
+      "x": 885
+    },
+    "fixed_clifford_rotation_depth": 63110,
+    "fixed_clifford_rotation_operations": 107085,
+    "fixed_t_count_per_sample": 44408,
+    "full_trial_readouts": 28,
+    "full_trial_resets": 28,
+    "gaussian_tree_ry_nodes_before_lowering": 14,
+    "included": [
+      "explicit Gaussian loading",
+      "classical small-prime gcd/power constants",
+      "modular compute-swap-uncompute",
+      "positive QFT",
+      "all workspace reset and terminal readout",
+      "all provisioned failed batches",
+      "actual LLL and modular/gcd certificate"
+    ],
+    "no_end_to_end_advantage_claim": true,
+    "per_rotation_synthesis_allowance": 7.038288288288288e-07,
+    "per_sample_physical_failure_budget": 0.00010416666666666667,
+    "physical_estimate_available": false,
+    "physical_total_failure_budget": 0.005,
+    "provisioned_arbitrary_rotations": 7104,
+    "provisioned_batches": 8,
+    "provisioned_quantum_samples": 48,
+    "provisioned_source_operations": 875568,
+    "quantum_wires": 28,
+    "raw_squared_prime_bit_lengths": [
+      3,
+      4
+    ],
+    "scaling": {
+      "classical_constants": "d gcd screens and d*ell pow calls; straightforward repeated calls cost O(d*ell^2*M(n)) modular bit work",
+      "classical_lattice": "LLL on d+m dimensions with bounded exact-rational arithmetic; measured counters per batch",
+      "fourier": "O(d*ell^2) gates",
+      "gaussian_loading": "O(d*2^ell*ell^2) explicit controlled-rotation work, O(2^ell) classical memory",
+      "modular_oracle": "d*ell standard controlled multiplications; O(d*ell*n^2) source ripple operations up to implementation-dependent constants",
+      "parameters": "n integer bits, d coordinates, ell grid bits, R Gaussian radius, m=d+4, batchesB",
+      "published_faster_arithmetic_reproduced": false,
+      "quantum_width": "d*ell + 3*n + 4",
+      "total_quantum_work": "B*(d+4) times the complete measured sample circuit"
+    },
+    "source_counts": {
+      "ccx": 6344,
+      "cp": 6,
+      "cx": 10800,
+      "h": 6,
+      "measure": 28,
+      "p": 84,
+      "reset": 28,
+      "ry": 58,
+      "swap": 2,
+      "x": 885
+    },
+    "source_operations": 18241,
+    "synthesis_total_allowance": 0.005
+  },
+  "scope": "actual finite Gaussian/ripple/QFT circuit and exact LLL certificate; unoptimized arithmetic and conditional theorem promises"
+}

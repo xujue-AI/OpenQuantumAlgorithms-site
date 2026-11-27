@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Explore Surface-Code Resource Scaling</title>
+  <style>
+    :root { color-scheme: light dark; --bg:#fafcfb; --ink:#172b3a; --muted:#5b6e7c; --line:#dfe8eb; --accent:#087e8b; --fac:#c05621; --wash:#edf5f5; }
+    @media(prefers-color-scheme:dark){ :root:not(.light){--bg:#132126;--ink:#e4eef1;--muted:#adbec7;--line:#354751;--accent:#70c9cd;--fac:#f6ad55;--wash:#1d3438} }
+    :root.dark{ --bg:#132126;--ink:#e4eef1;--muted:#adbec7;--line:#354751;--accent:#70c9cd;--fac:#f6ad55;--wash:#1d3438 }
+    :root.light{ --bg:#fafcfb;--ink:#172b3a;--muted:#5b6e7c;--line:#dfe8eb;--accent:#087e8b;--fac:#c05621;--wash:#edf5f5 }
+    *{box-sizing:border-box} body{margin:0;padding:24px;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+    h1{font-size:22px;margin:0 0 5px;font-weight:650} p{margin:0 0 16px;color:var(--muted)}
+    .controls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;padding:16px 0;border-block:1px solid var(--line)}
+    label{display:block;font-size:13px;font-weight:600;margin-bottom:6px} input[type=range],select{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px}
+    input[type=range]{accent-color:var(--accent);border:none;padding:6px 0}
+    .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:16px 0}
+    .value{display:block;font-size:21px;font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700}
+    .caption{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+    svg{width:100%;height:230px;display:block} .foot{font-size:12px;margin-top:12px}
+    @media(max-width:600px){.controls,.metrics{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <h1>Explore surface-code physical footprint &amp; runtime</h1>
+  <p>Adjust logical qubits, non-Clifford T-count, and physical error rate p to see how code distance d, data patches, and magic-state factories shape the Pareto frontier.</p>
+  <div class="controls">
+    <div><label for="lq">Logical qubits Q<sub>L</sub>: <output id="lq-val">50</output></label><input id="lq" type="range" min="5" max="400" step="5" value="50"></div>
+    <div><label for="tc">Log₁₀(T-count): <output id="tc-val">10⁶</output></label><input id="tc" type="range" min="2" max="10" step="0.5" value="6"></div>
+    <div><label for="perr">Physical error rate p</label><select id="perr"><option value="0.001">10⁻³ (near threshold)</option><option value="0.0003">3×10⁻⁴</option><option value="0.0001" selected>10⁻⁴ (baseline)</option><option value="0.00001">10⁻⁵ (high fidelity)</option></select></div>
+  </div>
+  <div class="metrics" aria-live="polite">
+    <div><strong class="value" id="dist">—</strong><span class="caption">Rotated code distance d</span></div>
+    <div><strong class="value" id="pqubits">—</strong><span class="caption">Total physical qubits (1 factory)</span></div>
+    <div><strong class="value" id="facshare" style="color:var(--fac)">—</strong><span class="caption">Factory share of qubits</span></div>
+    <div><strong class="value" id="runtime">—</strong><span class="caption">Serial runtime (1 µs cycle)</span></div>
+  </div>
+  <svg id="chart" viewBox="0 0 720 230" role="img" aria-label="Pareto tradeoff between physical qubits and runtime across factory counts"></svg>
+  <p class="foot">Illustrative analytic rotated-surface-code model (p<sub>L</sub> ≈ 0.1 (100 p)<sup>(d+1)/2</sup>, 2d² physical qubits/patch, 2Q<sub>L</sub>+√(8Q<sub>L</sub>)+1 patches, 1% total error budget). Exact QDK qdk.qre reports with concrete factory catalogs appear in the chapter tables.</p>
+  <script>
+    (function syncTheme(){try{const p=window.parent&&window.parent.document&&window.parent.document.documentElement;if(!p)return;const a=()=>{const d=p.classList.contains('dark');document.documentElement.classList.toggle('dark',d);document.documentElement.classList.toggle('light',!d)};a();new MutationObserver(a).observe(p,{attributes:true,attributeFilter:['class']});}catch{}})();
+    const NS='http://www.w3.org/2000/svg';
+    const el=(n,a,t)=>{const e=document.createElementNS(NS,n);for(const[k,v]of Object.entries(a))e.setAttribute(k,v);if(t!==undefined)e.textContent=t;return e};
+    function findDist(p,vol,budget=0.005){
+      for(let d=3;d<=61;d+=2){
+        const pL=0.1*Math.pow(100*p,(d+1)/2);
+        if(vol*pL<=budget) return d;
+      }
+      return 61;
+    }
+    function fmtTime(sec){
+      if(sec<1e-3) return (sec*1e6).toFixed(1)+' µs';
+      if(sec<1) return (sec*1e3).toFixed(1)+' ms';
+      if(sec<60) return sec.toFixed(2)+' s';
+      if(sec<3600) return (sec/60).toFixed(1)+' min';
+      if(sec<86400) return (sec/3600).toFixed(1)+' hr';
+      return (sec/86400).toFixed(1)+' days';
+    }
+    function update(){
+      const ql=Number(document.getElementById('lq').value);
+      const texp=Number(document.getElementById('tc').value);
+      const nT=Math.round(Math.pow(10,texp));
+      const p=Number(document.getElementById('perr').value);
+      document.getElementById('lq-val').value=ql;
+      document.getElementById('tc-val').value=`10^${texp.toFixed(1)}`;
+      const patches=Math.ceil(2*ql+Math.sqrt(8*ql)+1);
+      const facCounts=[1,2,4,8,16];
+      const pts=facCounts.map(nf=>{
+        const cyclesPerT=11/nf;
+        const d0=findDist(p,patches*nT*Math.max(1,cyclesPerT));
+        const d=findDist(p,patches*nT*Math.max(1,cyclesPerT)*d0);
+        const dataQ=patches*2*d*d;
+        const facQ=nf*(15*2*Math.max(3,Math.floor(d*0.75))**2);
+        const totQ=dataQ+facQ;
+        const timeSec=nT*cyclesPerT*d*1e-6;
+        return {nf,d,dataQ,facQ,totQ,timeSec};
+      });
+      const base=pts[0];
+      document.getElementById('dist').textContent='d = '+base.d;
+      document.getElementById('pqubits').textContent=base.totQ.toLocaleString();
+      document.getElementById('facshare').textContent=(100*base.facQ/base.totQ).toFixed(1)+'%';
+      document.getElementById('runtime').textContent=fmtTime(base.timeSec);
+      const svg=document.getElementById('chart'); svg.replaceChildren();
+      const L=68,W=620,T=20,H=165,B=T+H;
+      const minT=Math.min(...pts.map(x=>x.timeSec)), maxT=Math.max(...pts.map(x=>x.timeSec));
+      const minQ=Math.min(...pts.map(x=>x.totQ)), maxQ=Math.max(...pts.map(x=>x.totQ));
+      const mapX=ts=>L+(Math.log10(ts)-Math.log10(minT))/Math.max(0.2,Math.log10(maxT)-Math.log10(minT))*W;
+      const mapY=q=>B-(q-minQ*0.9)/Math.max(1,maxQ*1.08-minQ*0.9)*H;
+      svg.append(el('line',{x1:L,y1:B,x2:L+W,y2:B,stroke:'var(--line)'}));
+      svg.append(el('line',{x1:L,y1:T,x2:L,y2:B,stroke:'var(--line)'}));
+      const pathD=pts.map((pt,i)=>`${i?'L':'M'}${mapX(pt.timeSec).toFixed(1)},${mapY(pt.totQ).toFixed(1)}`).join(' ');
+      svg.append(el('path',{d:pathD,fill:'none',stroke:'var(--accent)','stroke-width':2.5}));
+      for(const pt of pts){
+        const x=mapX(pt.timeSec), y=mapY(pt.totQ);
+        svg.append(el('circle',{cx:x,cy:y,r:5.5,fill:'var(--accent)'}));
+        svg.append(el('text',{x:x,y:y-10,'text-anchor':'middle',fill:'var(--ink)','font-size':11},`${pt.nf}× fac (${fmtTime(pt.timeSec)})`));
+      }
+      svg.append(el('text',{x:L+W/2,y:B+30,'text-anchor':'middle',fill:'var(--muted)','font-size':12},'Elapsed runtime (log scale) ← more parallel factories'));
+      svg.append(el('text',{x:L-8,y:T+8,'text-anchor':'end',fill:'var(--muted)','font-size':11},Math.round(maxQ/1000)+'k Q'));
+      svg.append(el('text',{x:L-8,y:B,'text-anchor':'end',fill:'var(--muted)','font-size':11},Math.round(minQ/1000)+'k Q'));
+    }
+    for(const id of ['lq','tc','perr']) document.getElementById(id).addEventListener('input',update);
+    update();
+  </script>
+</body>
+</html>

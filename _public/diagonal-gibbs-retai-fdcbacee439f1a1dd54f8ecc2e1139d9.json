@@ -1,0 +1,301 @@
+{
+  "additive_annotation_only": true,
+  "applies_to_alias": "simulation-11",
+  "date": "2026-11-25",
+  "existing_raw_cost_budget_record_or_map_modified": false,
+  "original_Gibbs_target_kept_separate": {
+    "extension_if_independently_bounded_later": "A Gibbs-target statement would additionally require a separately justified delta_CG = D(rho_C,rho_beta); the execution mixture bound would become at most 3/200 + delta_CG. No such Gibbs bound is established or charged by this addendum.",
+    "numerical_comparison_tolerance_exact": "1/1000000000000",
+    "numerical_realization_allowance_to_true_Gibbs_target": null,
+    "original_statistical_confidence_accepted": false,
+    "original_target_met": null,
+    "status": "unproved_and_unallocated_for_this_execution_diagnostic",
+    "target_expression": "rho_beta = exp(-beta H)/Tr(exp(-beta H))",
+    "tolerance_is_full_source_operator_or_state_accuracy_certificate": false
+  },
+  "publication_binding": {
+    "additive_anchor": "diagonal-gibbs-retained-source-reference-20261125",
+    "additive_fragment": "fragments/resources/20261125/diagonal-gibbs-retained-source-premise.md",
+    "additive_heading": "What the retained-state fidelity reference means",
+    "assembly_scope": "Optional additive paragraph inside the existing Gibbs resource section; existing fragments/maps/records remain unchanged.",
+    "existing_fragment": {
+      "bytes": 3790,
+      "path": "fragments/resources/20261125/diagonal-gibbs-retained-state-surface.md",
+      "sha256": "ab9bb8ce8e2582d129bbd69be31370a7d9fcb3eea59b959cb61db461d8e231c4"
+    },
+    "insert_after_existing_anchor": "diagonal-gibbs-retained-state-surface-baseline-20261125",
+    "original_publication_map": {
+      "bytes": 128097,
+      "path": "fragments/resources/20261125/thermal-publication-map.json",
+      "sha256": "3405d1263bedae2d2cec7df031ec218abfe35c7759144fc02fc0237fde66118c"
+    },
+    "target_article": "algorithms/simulation/gibbs-preparation.md"
+  },
+  "record_binding": {
+    "execution_budget_json_pointer": "/cases/0/execution_diagnostic_budget",
+    "frozen_source_adapter": {
+      "bytes": 34799,
+      "path": "assets/generated/resource-baseline-20261125/thermal-state/code/openquantum/conditional_surface_resources.py",
+      "sha256": "f286f19333aec7085b6bc60c09b1b23aabc913586e68bf4f6be2a731961b3198"
+    },
+    "frozen_workload_mapper": {
+      "bytes": 41082,
+      "path": "assets/generated/resource-baseline-20261125/thermal-state/code/openquantum/conditional_surface_workloads.py",
+      "sha256": "f68e02de03faedc3f9fcc5dcc1dbae01e5747370f6a18668d298531d6eb8aa30"
+    },
+    "id": "diagonal-gibbs-retained-n2-beta5_4",
+    "intake": {
+      "bytes": 13708,
+      "path": "assets/generated/resource-baseline-20261125/thermal-state/intake.json",
+      "sha256": "1e412e3aef7989f8d48198eaeda6721d3f050baf3eaeb6b446068bb4a12a959c"
+    },
+    "original_accuracy_json_pointer": "/cases/0/original_accuracy",
+    "original_operand_tape": {
+      "bytes": 373,
+      "path": "assets/generated/resource-baseline-20261125/thermal-state/original/retained-mixed-state.qasm",
+      "sha256": "52ab2b8ea822251a0865a39da2e3836a64861d686fac93039b6486f19c678901"
+    },
+    "packet_manifest": {
+      "bytes": 4990,
+      "path": "assets/generated/resource-baseline-20261125/thermal-state/manifest.json",
+      "sha256": "76e16d53d52665593f5ce285edc24a40159a88cce6cff9946db6e63593ac393b"
+    },
+    "record_json_pointer": "/cases/0",
+    "routed_signature": "c7a70f2afe0e2304a0404e78129e13401f8893e4409e015e0b731560a3a9acc3",
+    "source_json_pointer": "/cases/0/source_classes/0/source",
+    "source_signature": "6b4d6d3e6e5ec477aed46f5e6eb8763a08fc3138121dfbb1d1111a3c60826545",
+    "study": {
+      "bytes": 391130,
+      "path": "assets/generated/resource-baseline-20261125/thermal-state/study.json",
+      "sha256": "b04f8f9246ff6f09524fc0f11473f7f36d69607421af207e507739a76ee9e821"
+    }
+  },
+  "reference_definition": {
+    "angle_binding_scope": "The nominal reference uses the saved canonical angle_hex values, not mathematical exact-real decimal values of the printed QASM tokens. Equality to the frozen parser/adapter interpretation is an explicit conditional source premise.",
+    "canonical_operation_tape": [
+      {
+        "opcode": "reset",
+        "ordinal": 1,
+        "role": "first_source_reset",
+        "statement": "reset q[0]",
+        "wires": [
+          0
+        ]
+      },
+      {
+        "angle_hex": "0x1.46579ec135147p+0",
+        "opcode": "ry",
+        "ordinal": 2,
+        "statement": "ry(1.274774477166902) q[0]",
+        "wires": [
+          0
+        ]
+      },
+      {
+        "opcode": "reset",
+        "ordinal": 3,
+        "role": "first_source_reset",
+        "statement": "reset q[1]",
+        "wires": [
+          1
+        ]
+      },
+      {
+        "angle_hex": "0x1.1329a38007d46p+0",
+        "opcode": "ry",
+        "ordinal": 4,
+        "statement": "ry(1.0748541057181042) q[1]",
+        "wires": [
+          1
+        ]
+      },
+      {
+        "opcode": "x",
+        "ordinal": 5,
+        "statement": "x q[1]",
+        "wires": [
+          1
+        ]
+      },
+      {
+        "opcode": "cx",
+        "ordinal": 6,
+        "statement": "cx q[1], q[0]",
+        "wires": [
+          1,
+          0
+        ]
+      },
+      {
+        "angle_hex": "-0x1.46579ec135147p+0",
+        "opcode": "ry",
+        "ordinal": 7,
+        "statement": "ry(-1.274774477166902) q[0]",
+        "wires": [
+          0
+        ]
+      },
+      {
+        "opcode": "cx",
+        "ordinal": 8,
+        "statement": "cx q[1], q[0]",
+        "wires": [
+          1,
+          0
+        ]
+      },
+      {
+        "angle_hex": "0x1.43652099ec956p-1",
+        "opcode": "ry",
+        "ordinal": 9,
+        "statement": "ry(0.6316309154411026) q[0]",
+        "wires": [
+          0
+        ]
+      },
+      {
+        "opcode": "x",
+        "ordinal": 10,
+        "statement": "x q[1]",
+        "wires": [
+          1
+        ]
+      },
+      {
+        "opcode": "cx",
+        "ordinal": 11,
+        "statement": "cx q[1], q[0]",
+        "wires": [
+          1,
+          0
+        ]
+      },
+      {
+        "angle_hex": "-0x1.43652099ec956p-1",
+        "opcode": "ry",
+        "ordinal": 12,
+        "statement": "ry(-0.6316309154411026) q[0]",
+        "wires": [
+          0
+        ]
+      },
+      {
+        "opcode": "cx",
+        "ordinal": 13,
+        "statement": "cx q[1], q[0]",
+        "wires": [
+          1,
+          0
+        ]
+      },
+      {
+        "opcode": "reset",
+        "ordinal": 14,
+        "role": "first_source_reset",
+        "statement": "reset q[2]",
+        "wires": [
+          2
+        ]
+      },
+      {
+        "opcode": "cx",
+        "ordinal": 15,
+        "statement": "cx q[0], q[2]",
+        "wires": [
+          0,
+          2
+        ]
+      },
+      {
+        "opcode": "reset",
+        "ordinal": 16,
+        "role": "later_reference_reset",
+        "statement": "reset q[2]",
+        "wires": [
+          2
+        ]
+      },
+      {
+        "opcode": "reset",
+        "ordinal": 17,
+        "role": "first_source_reset",
+        "statement": "reset q[3]",
+        "wires": [
+          3
+        ]
+      },
+      {
+        "opcode": "cx",
+        "ordinal": 18,
+        "statement": "cx q[1], q[3]",
+        "wires": [
+          1,
+          3
+        ]
+      },
+      {
+        "opcode": "reset",
+        "ordinal": 19,
+        "role": "later_reference_reset",
+        "statement": "reset q[3]",
+        "wires": [
+          3
+        ]
+      }
+    ],
+    "definition": "Apply the ordered canonical operation tape below to the ideal four-wire all-zero reference input, including every literal reset as its exact CPTP map; then retain wires [0,1] and trace out [2,3]. Resets remain literal source operations and their physical costs stay charged.",
+    "gate_conventions": {
+      "cx": "Ideal controlled X, with wires ordered [control,target].",
+      "reset": "Exact local CPTP replacement by |0><0| with the rest of the register retaining its partial trace, in the original wire placement.",
+      "ry": "RY(theta)=exp(-i theta Y/2); each canonical angle_hex denotes its exact binary64 dyadic-rational radian value as an ideal gate parameter.",
+      "x": "Ideal Pauli X on the indicated wire."
+    },
+    "initial_global_phase_hex": "0x0.0p+0",
+    "kind": "exact_intended_represented_finite_circuit",
+    "reference_is_independently_bounded_true_Gibbs_state": false,
+    "reference_label": "rho_C: retained system output of the exact canonical finite circuit C",
+    "reset_positions": {
+      "first_per_wire": [
+        1,
+        3,
+        14,
+        17
+      ],
+      "later_reference": [
+        16,
+        19
+      ]
+    },
+    "retained_output_wires": [
+      0,
+      1
+    ],
+    "wire_order": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "schema": "openquantum.retained_gibbs_source_reference_premise_addendum.v1",
+  "source_realization_annotation": {
+    "actual_SDK_native_or_hardware_equivalence_certified": false,
+    "allowance_metric": "half trace-distance of the defined represented nominal source output from rho_C",
+    "covered": "Nominal finite-circuit reference identity only; no source coefficient/preparation/serialization accuracy relative to the true Gibbs density is asserted.",
+    "not_an_added_or_reallocated_raw_budget_category": true,
+    "proof_or_conditional_premise": "Define the ideal intended represented source to be exactly C with this operand order, canonical dyadic angles and ideal primitive/reset conventions. Its output is rho_C by definition, so the nominal source-reference distance is zero. Conditional application to the counted/routed representation requires that the frozen parser/adapter assigns exactly this tape and that the declared ideal move/apply/restore routing preserves the represented channel. These are representation/source premises, not a claim of independently certified SDK/native/physical equivalence.",
+    "source_numerical_Gibbs_residual_used_as_allowance": false,
+    "source_or_routing_semantic_equality_mechanized_or_independently_certified": false,
+    "source_realization_allowance_exact": "0",
+    "status": "zero_by_reference_definition_under_declared_conditional_source_equality"
+  },
+  "static_only_no_project_source_model_science_native_execution": true,
+  "unchanged_execution_budget_binding": {
+    "conditional_successful_execution_bound": "D(rho_hw,rho_C) <= 0 + 1/100 under source equality, synthesis and successful physical execution premises.",
+    "conditional_unconditional_mixture_bound_exact": "3/200",
+    "factory_availability_failure_reserve_exact": "1/400",
+    "physical_failure_reserve_exact": "1/400",
+    "scope": "Synthesis is a separate operator-error premise; physical/reset/controller/factory faults remain under the existing conditional failure model. The zero nominal source allowance supplies no hardware or synthesis certificate.",
+    "synthesis_output_allowance_exact": "1/100"
+  }
+}

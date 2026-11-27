@@ -1,0 +1,3758 @@
+{
+  "cases": [
+    {
+      "accepted_output_budget": {
+        "accepted_samples_projected": 14360,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 744442,
+        "compiled_success_lower_bound": 0.0771585886768228,
+        "complete_attempts_projected": 372221,
+        "complete_source_work_projected": 3349989,
+        "conditional_bias_formula": "4eta/(p_min-2eta); requires certified whole-unitary eta and fresh iid trials",
+        "continuous_rotations_per_trial": 3,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 0.07812500000000001,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "normalized data0-Z on accepted ancilla-zero outputs",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 0,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "retry_failure_probability": 0.022500000000000003,
+        "rotation_synthesis_performed": false,
+        "rounding_and_source_error_certified": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.022500000000000003,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 0,
+        "source_bias_allowance": 0.02,
+        "source_conditional_bias_bound": 0.02,
+        "source_instructions_per_trial": 9,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "source_success_lower_bound": 0.07735148514851486,
+        "source_unitary_allowance": 0.00038675742574257433,
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_conditional_bias_bound": 0.005000000000000001,
+        "synthesis_operator_allowance": 9.644823584602852e-05,
+        "total_quantum_wires": 2
+      },
+      "actual_P_block": {
+        "imag": [
+          [
+            0.12500000000000003,
+            0.0
+          ],
+          [
+            0.0,
+            0.12500000000000003
+          ]
+        ],
+        "real": [
+          [
+            0.25000000000000006,
+            0.0
+          ],
+          [
+            0.0,
+            0.25000000000000006
+          ]
+        ]
+      },
+      "actual_Q_block": {
+        "imag": [
+          [
+            3.4643346528336673e-17,
+            0.0
+          ],
+          [
+            0.0,
+            3.4643346528336673e-17
+          ]
+        ],
+        "real": [
+          [
+            0.960143218483576,
+            0.0
+          ],
+          [
+            0.0,
+            0.960143218483576
+          ]
+        ]
+      },
+      "actual_ideal_acceptance": 0.07812500000000004,
+      "actual_joint_density": {
+        "imag": [
+          [
+            -1.3834916683914403e-18,
+            0.060008951155223506,
+            -0.03906250000000002,
+            -0.12001790231044701
+          ],
+          [
+            -0.060008951155223506,
+            -4.5548217460421974e-18,
+            -0.12001790231044701,
+            -0.4609374999999999
+          ],
+          [
+            0.03906250000000002,
+            0.12001790231044701,
+            -1.3834916683914403e-18,
+            0.060008951155223506
+          ],
+          [
+            0.12001790231044701,
+            0.4609374999999999,
+            -0.060008951155223506,
+            -4.5548217460421974e-18
+          ]
+        ],
+        "real": [
+          [
+            0.03906250000000002,
+            0.12001790231044701,
+            -1.3834916683914403e-18,
+            0.060008951155223506
+          ],
+          [
+            0.12001790231044701,
+            0.4609374999999999,
+            -0.060008951155223506,
+            -4.5548217460421974e-18
+          ],
+          [
+            1.3834916683914403e-18,
+            -0.060008951155223506,
+            0.03906250000000002,
+            0.12001790231044701
+          ],
+          [
+            0.060008951155223506,
+            4.5548217460421974e-18,
+            0.12001790231044701,
+            0.4609374999999999
+          ]
+        ]
+      },
+      "actual_unconditional_probabilities": [
+        0.03906250000000002,
+        0.4609374999999999,
+        0.03906250000000002,
+        0.4609374999999999
+      ],
+      "chronological_euler_angles": [
+        [
+          1.2875141614843575,
+          -0.4636476090008061,
+          -0.4636476090008061
+        ]
+      ],
+      "classical_compile_seconds": 0.0003488339716568589,
+      "compiled_degree": 0,
+      "compiler": {
+        "arithmetic": "complex binary64",
+        "compiled_degree": 0,
+        "complement_coefficient_l1_error": 0.0,
+        "complementary_factorization": {
+          "active_polynomial_degree": 0,
+          "minimum_root_circle_gap": null,
+          "normalization_coefficient_defect_sum": 1.1102230246251565e-16,
+          "normalization_max_lag_residual": 1.1102230246251565e-16,
+          "requested_polynomial_degree": 0,
+          "residual_laurent_degree": 0,
+          "root_count": 0,
+          "strict_target_domain": "sum(abs(p_j))<=1/2",
+          "target_coefficient_l1": 0.2795084971874737
+        },
+        "global_phase_alignment": false,
+        "interval_certificate": false,
+        "largest_removed_coefficient": 0.0,
+        "method": "coefficient-normalized backward SU(2) peeling",
+        "normalization_coefficient_defect_sum": 1.1102230246251565e-16,
+        "normalization_max_lag_residual": 1.1102230246251565e-16,
+        "requested_pair_degree": 0,
+        "rotation_synthesis_performed": false,
+        "target_coefficient_l1_error": 6.206335383118183e-17,
+        "tolerance": 5e-10
+      },
+      "complement_coefficients": {
+        "imag": [
+          0.0
+        ],
+        "real": [
+          0.960143218483576
+        ]
+      },
+      "complete_source_budget": {
+        "accepted_samples_projected": 3506,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "complete_attempts_projected": 89754,
+        "complete_source_work_projected": 807786,
+        "continuous_rotations_per_trial": 3,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 0.07812500000000001,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "physical_resources_computed": false,
+        "polynomial_degree": 0,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "rotation_synthesis_performed": false,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 0,
+        "source_instructions_per_trial": 9,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "total_quantum_wires": 2
+      },
+      "conditional_data0_Z_mean": 0.0,
+      "data_qubits": 1,
+      "gate_counts": {
+        "h": 1,
+        "measure": 2,
+        "reset": 2,
+        "ry": 1,
+        "rz": 2,
+        "s": 1
+      },
+      "hardware_shots_sampled": false,
+      "id": "constant",
+      "input_mode": "plus_i",
+      "mechanized_proof_reproduced": false,
+      "physical_resources_computed": false,
+      "reference_P_block": {
+        "imag": [
+          [
+            0.125,
+            0.0
+          ],
+          [
+            0.0,
+            0.125
+          ]
+        ],
+        "real": [
+          [
+            0.25,
+            0.0
+          ],
+          [
+            0.0,
+            0.25
+          ]
+        ]
+      },
+      "reference_Q_block": {
+        "imag": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "real": [
+          [
+            0.960143218483576,
+            0.0
+          ],
+          [
+            0.0,
+            0.960143218483576
+          ]
+        ]
+      },
+      "reference_joint_density": {
+        "imag": [
+          [
+            -6.990982240861682e-19,
+            0.060008951155223485,
+            -0.03906249999999999,
+            -0.12001790231044697
+          ],
+          [
+            -0.060008951155223485,
+            0.0,
+            -0.12001790231044697,
+            -0.46093749999999983
+          ],
+          [
+            0.03906249999999999,
+            0.12001790231044697,
+            6.990982240861682e-19,
+            0.060008951155223485
+          ],
+          [
+            0.12001790231044697,
+            0.46093749999999983,
+            -0.060008951155223485,
+            0.0
+          ]
+        ],
+        "real": [
+          [
+            0.03906249999999999,
+            0.12001790231044697,
+            -6.990982240861682e-19,
+            0.060008951155223485
+          ],
+          [
+            0.12001790231044697,
+            0.46093749999999983,
+            -0.060008951155223485,
+            0.0
+          ],
+          [
+            -6.990982240861682e-19,
+            -0.060008951155223485,
+            0.03906249999999999,
+            0.12001790231044697
+          ],
+          [
+            0.060008951155223485,
+            0.0,
+            0.12001790231044697,
+            0.46093749999999983
+          ]
+        ]
+      },
+      "reference_unconditional_probabilities": [
+        0.03906249999999999,
+        0.46093749999999983,
+        0.03906249999999999,
+        0.46093749999999983
+      ],
+      "requested_coefficients": {
+        "imag": [
+          0.125
+        ],
+        "real": [
+          0.25
+        ]
+      },
+      "residuals": {
+        "P_block_max_entry_error": 6.206335383118183e-17,
+        "Q_block_max_entry_error": 3.4643346528336673e-17,
+        "core_unitarity_max_entry_error": 1.1102230246251565e-16,
+        "joint_density_max_entry_error": 5.569770472970854e-17,
+        "joint_probability_max_error": 5.551115123125783e-17,
+        "trace_error": 2.223620040410353e-16
+      },
+      "rotation_synthesis_performed": false,
+      "scope": "bounded ideal inverse-compiler/circuit/instrument check",
+      "signal_parameters": {
+        "chi": 0.4487989505128276,
+        "y": [
+          0
+        ],
+        "z": [
+          0.6283185307179586
+        ]
+      },
+      "source_instructions": 9,
+      "unconditional_accepted_Z_score_mean": 0.0,
+      "unconditional_score_budget": {
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 24284,
+        "complete_source_work_projected": 109278,
+        "continuous_rotations_per_trial": 3,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "Z(data0) when ancilla=0; zero on every failed ancilla outcome",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 0,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "rotation_synthesis_performed": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.045000000000000005,
+        "sampling_workload_executed": false,
+        "shots_projected": 12142,
+        "signal_calls_per_trial": 0,
+        "source_allowance": 0.02,
+        "source_instructions_per_trial": 9,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_operator_allowance": 0.0025,
+        "total_quantum_wires": 2
+      }
+    },
+    {
+      "accepted_output_budget": {
+        "accepted_samples_projected": 14360,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 5293802,
+        "compiled_success_lower_bound": 0.010850426532678207,
+        "complete_attempts_projected": 2646901,
+        "complete_source_work_projected": 97935337,
+        "conditional_bias_formula": "4eta/(p_min-2eta); requires certified whole-unitary eta and fresh iid trials",
+        "continuous_rotations_per_trial": 19,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "normalized data0-Z on accepted ancilla-zero outputs",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "retry_failure_probability": 0.022500000000000003,
+        "rotation_synthesis_performed": false,
+        "rounding_and_source_error_certified": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.022500000000000003,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 2,
+        "source_bias_allowance": 0.02,
+        "source_conditional_bias_bound": 0.02,
+        "source_instructions_per_trial": 37,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "source_success_lower_bound": 0.010877552599009903,
+        "source_unitary_allowance": 5.438776299504951e-05,
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_conditional_bias_bound": 0.005,
+        "synthesis_operator_allowance": 1.356303316584776e-05,
+        "total_quantum_wires": 2
+      },
+      "actual_P_block": {
+        "imag": [
+          [
+            0.04483299546396,
+            0.0
+          ],
+          [
+            0.0,
+            0.2229302989211314
+          ]
+        ],
+        "real": [
+          [
+            0.3965789639836767,
+            0.0
+          ],
+          [
+            0.0,
+            0.3340150657903974
+          ]
+        ]
+      },
+      "actual_Q_block": {
+        "imag": [
+          [
+            0.3562801383398837,
+            0.0
+          ],
+          [
+            0.0,
+            -0.7532201979305401
+          ]
+        ],
+        "real": [
+          [
+            -0.8448547750163194,
+            0.0
+          ],
+          [
+            0.0,
+            0.5209561892111945
+          ]
+        ]
+      },
+      "actual_ideal_acceptance": 0.16027442725433313,
+      "actual_joint_density": {
+        "imag": [
+          [
+            -8.648222519676892e-18,
+            -0.08958528922340178,
+            -0.07122899091320288,
+            -0.0864155740405383
+          ],
+          [
+            0.08958528922340181,
+            2.718083248757322e-17,
+            0.10138429276031746,
+            0.3542448601742348
+          ],
+          [
+            0.07122899091320288,
+            -0.1013842927603175,
+            -4.575340500594148e-19,
+            0.1838619064760452
+          ],
+          [
+            0.08641557404053836,
+            -0.3542448601742348,
+            -0.1838619064760452,
+            -2.5222299938917106e-17
+          ]
+        ],
+        "real": [
+          [
+            0.07964243607831888,
+            -0.15953926278327157,
+            -0.03671728552861923,
+            0.16103365610735026
+          ],
+          [
+            -0.15953926278327155,
+            0.42035756392168105,
+            0.15367333069337066,
+            -0.22537766884958543
+          ],
+          [
+            -0.03671728552861922,
+            0.1536733306933706,
+            0.08063199117601426,
+            0.0030458059676013354
+          ],
+          [
+            0.1610336561073503,
+            -0.22537766884958535,
+            0.00304580596760137,
+            0.41936800882398567
+          ]
+        ]
+      },
+      "actual_unconditional_probabilities": [
+        0.07964243607831888,
+        0.42035756392168105,
+        0.08063199117601426,
+        0.41936800882398567
+      ],
+      "chronological_euler_angles": [
+        [
+          0.28660931852350086,
+          0.4636476090008062,
+          -0.4636476090008062
+        ],
+        [
+          0.1458952500413385,
+          -0.4531927441121139,
+          0.4531927441121139
+        ],
+        [
+          1.5339724948036007,
+          -3.6052402625905993,
+          2.677945044588987
+        ]
+      ],
+      "classical_compile_seconds": 0.00034383300226181746,
+      "compiled_degree": 2,
+      "compiler": {
+        "arithmetic": "complex binary64",
+        "compiled_degree": 2,
+        "complement_coefficient_l1_error": 2.538476903160203e-16,
+        "complementary_factorization": {
+          "active_polynomial_degree": 2,
+          "minimum_root_circle_gap": 0.8797567478653503,
+          "normalization_coefficient_defect_sum": 2.651010445498628e-16,
+          "normalization_max_lag_residual": 2.220446049250313e-16,
+          "requested_polynomial_degree": 2,
+          "residual_laurent_degree": 2,
+          "root_count": 4,
+          "strict_target_domain": "sum(abs(p_j))<=1/2",
+          "target_coefficient_l1": 0.4542013079296448
+        },
+        "global_phase_alignment": false,
+        "interval_certificate": false,
+        "largest_removed_coefficient": 2.2215299868541707e-17,
+        "method": "coefficient-normalized backward SU(2) peeling",
+        "normalization_coefficient_defect_sum": 2.651010445498628e-16,
+        "normalization_max_lag_residual": 2.220446049250313e-16,
+        "requested_pair_degree": 2,
+        "rotation_synthesis_performed": false,
+        "target_coefficient_l1_error": 9.440747680461429e-17,
+        "tolerance": 5e-10
+      },
+      "complement_coefficients": {
+        "imag": [
+          4.384634072076735e-19,
+          0.02852254903047061,
+          -1.161423306960818e-16
+        ],
+        "real": [
+          0.010297228690216766,
+          0.028107704478629085,
+          -0.9483741008178408
+        ]
+      },
+      "complete_source_budget": {
+        "accepted_samples_projected": 3506,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "complete_attempts_projected": 638248,
+        "complete_source_work_projected": 23615176,
+        "continuous_rotations_per_trial": 19,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "rotation_synthesis_performed": false,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 2,
+        "source_instructions_per_trial": 37,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "total_quantum_wires": 2
+      },
+      "conditional_data0_Z_mean": -0.006174129676502271,
+      "data_qubits": 1,
+      "gate_counts": {
+        "cx": 8,
+        "h": 1,
+        "measure": 2,
+        "p": 2,
+        "reset": 2,
+        "ry": 7,
+        "rz": 10,
+        "s": 1,
+        "x": 4
+      },
+      "hardware_shots_sampled": false,
+      "id": "mixed-complex",
+      "input_mode": "plus_i",
+      "mechanized_proof_reproduced": false,
+      "physical_resources_computed": false,
+      "reference_P_block": {
+        "imag": [
+          [
+            0.044832995463959996,
+            0.0
+          ],
+          [
+            0.0,
+            0.22293029892113145
+          ]
+        ],
+        "real": [
+          [
+            0.3965789639836767,
+            0.0
+          ],
+          [
+            0.0,
+            0.33401506579039736
+          ]
+        ]
+      },
+      "reference_Q_block": {
+        "imag": [
+          [
+            0.3562801383398838,
+            0.0
+          ],
+          [
+            0.0,
+            -0.75322019793054
+          ]
+        ],
+        "real": [
+          [
+            -0.8448547750163194,
+            0.0
+          ],
+          [
+            0.0,
+            0.5209561892111945
+          ]
+        ]
+      },
+      "reference_joint_density": {
+        "imag": [
+          [
+            5.130258216393812e-19,
+            -0.08958528922340185,
+            -0.07122899091320285,
+            -0.08641557404053839
+          ],
+          [
+            0.08958528922340184,
+            -3.353567669246884e-18,
+            0.10138429276031743,
+            0.35424486017423507
+          ],
+          [
+            0.07122899091320284,
+            -0.10138429276031743,
+            8.845111110106985e-20,
+            0.18386190647604525
+          ],
+          [
+            0.08641557404053839,
+            -0.35424486017423507,
+            -0.18386190647604522,
+            -2.3754444245440904e-18
+          ]
+        ],
+        "real": [
+          [
+            0.07964243607831889,
+            -0.15953926278327155,
+            -0.036717285528619234,
+            0.1610336561073504
+          ],
+          [
+            -0.15953926278327155,
+            0.42035756392168117,
+            0.15367333069337072,
+            -0.22537766884958543
+          ],
+          [
+            -0.036717285528619234,
+            0.15367333069337072,
+            0.08063199117601423,
+            0.003045805967601356
+          ],
+          [
+            0.1610336561073504,
+            -0.22537766884958543,
+            0.003045805967601356,
+            0.4193680088239858
+          ]
+        ]
+      },
+      "reference_unconditional_probabilities": [
+        0.07964243607831892,
+        0.4203575639216812,
+        0.08063199117601422,
+        0.41936800882398584
+      ],
+      "requested_coefficients": {
+        "imag": [
+          0.125,
+          -0.0625,
+          0.015625
+        ],
+        "real": [
+          0.25,
+          0.125,
+          0.03125
+        ]
+      },
+      "residuals": {
+        "P_block_max_entry_error": 7.850462293418876e-17,
+        "Q_block_max_entry_error": 1.1102230246251565e-16,
+        "core_unitarity_max_entry_error": 4.440892098500626e-16,
+        "joint_density_max_entry_error": 2.897767167584095e-16,
+        "joint_probability_max_error": 1.6653345369377348e-16,
+        "trace_error": 1.1125212112713094e-16
+      },
+      "rotation_synthesis_performed": false,
+      "scope": "bounded ideal inverse-compiler/circuit/instrument check",
+      "signal_parameters": {
+        "chi": 0.4487989505128276,
+        "y": [
+          0
+        ],
+        "z": [
+          0.6283185307179586
+        ]
+      },
+      "source_instructions": 37,
+      "unconditional_accepted_Z_score_mean": -0.0009895550976953826,
+      "unconditional_score_budget": {
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 24284,
+        "complete_source_work_projected": 449254,
+        "continuous_rotations_per_trial": 19,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "Z(data0) when ancilla=0; zero on every failed ancilla outcome",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "rotation_synthesis_performed": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.045000000000000005,
+        "sampling_workload_executed": false,
+        "shots_projected": 12142,
+        "signal_calls_per_trial": 2,
+        "source_allowance": 0.02,
+        "source_instructions_per_trial": 37,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_operator_allowance": 0.0025,
+        "total_quantum_wires": 2
+      }
+    },
+    {
+      "accepted_output_budget": {
+        "accepted_samples_projected": 14360,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 6892971,
+        "compiled_success_lower_bound": 0.01249969136564529,
+        "complete_attempts_projected": 2297657,
+        "complete_source_work_projected": 296397753,
+        "conditional_bias_formula": "4eta/(p_min-2eta); requires certified whole-unitary eta and fresh iid trials",
+        "continuous_rotations_per_trial": 39,
+        "data_qubits": 2,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 0.012656249999999997,
+        "input_mode": "plus_i_x",
+        "literal_t_and_tdg_per_trial": 21,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "normalized data0-Z on accepted ancilla-zero outputs",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 3,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 3,
+        "resets_per_trial": 3,
+        "retry_failure_probability": 0.022500000000000003,
+        "rotation_synthesis_performed": false,
+        "rounding_and_source_error_certified": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.022500000000000003,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 3,
+        "source_bias_allowance": 0.02,
+        "source_conditional_bias_bound": 0.02,
+        "source_instructions_per_trial": 129,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "source_success_lower_bound": 0.012530940594059403,
+        "source_unitary_allowance": 6.265470297029702e-05,
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_conditional_bias_bound": 0.005,
+        "synthesis_operator_allowance": 1.5624614207056612e-05,
+        "total_quantum_wires": 3
+      },
+      "actual_P_block": {
+        "imag": [
+          [
+            0.05605500273547248,
+            -0.014483873733360178,
+            0.01846622327624421,
+            -0.003352029172850145
+          ],
+          [
+            0.014370232024887228,
+            0.05786581338119156,
+            0.004515771548580379,
+            0.014684475631695663
+          ],
+          [
+            -0.020002106785437738,
+            0.0042972386540777565,
+            0.06397641557183961,
+            -0.010587330127461334
+          ],
+          [
+            0.0033762129397205227,
+            0.014138956535346418,
+            -0.01140212011457228,
+            -0.06659765464650774
+          ]
+        ],
+        "real": [
+          [
+            0.2288981004523026,
+            -0.004443998228777145,
+            0.00907744129057805,
+            -0.0015294011925498358
+          ],
+          [
+            -0.004798765480016804,
+            0.17481536015015117,
+            -0.0003542144985637083,
+            -0.0008779091292836376
+          ],
+          [
+            -0.004828774856621489,
+            0.0014322711125554144,
+            0.21062128243929265,
+            -0.0047937205859996685
+          ],
+          [
+            -0.0014752470196800918,
+            -0.004061336862257112,
+            0.0022501051480661146,
+            0.19604156588292718
+          ]
+        ]
+      },
+      "actual_Q_block": {
+        "imag": [
+          [
+            0.25616381526563153,
+            0.15127576504094664,
+            0.01910935644864046,
+            -0.003382108268566957
+          ],
+          [
+            -0.32351292548054605,
+            -0.8657136749978949,
+            -0.11959914376715237,
+            -0.19124133994888118
+          ],
+          [
+            0.10775342153684937,
+            -0.07039763721270284,
+            -0.3509106309848032,
+            0.08621661070786969
+          ],
+          [
+            -0.06439966752031914,
+            -0.17143259726685606,
+            0.0821611696762999,
+            0.7484837443833284
+          ]
+        ],
+        "real": [
+          [
+            -0.6264684407412381,
+            0.3448893507808812,
+            -0.5792164783540236,
+            0.08951549712185165
+          ],
+          [
+            -0.19280147410691692,
+            0.0904352513687357,
+            -0.1021021988631716,
+            0.06964837486885035
+          ],
+          [
+            0.5694261114910524,
+            -0.14061645308213147,
+            -0.6777783533489782,
+            0.02063786914997637
+          ],
+          [
+            -0.062266730318725504,
+            0.1097041969190577,
+            -0.03329816515104331,
+            -0.5824359668574282
+          ]
+        ]
+      },
+      "actual_ideal_acceptance": 0.0459741622719917,
+      "actual_joint_density": {
+        "imag": [
+          [
+            0.0,
+            -0.005551476842431121,
+            -0.00014996216129933883,
+            0.0010652976899544837,
+            0.001505480677575708,
+            -0.0044172656204842335,
+            -0.0005644541395299481,
+            -0.0035113751474370692
+          ],
+          [
+            0.005551476842431118,
+            -2.290377089375628e-18,
+            0.00023061535069092968,
+            -0.009540321698001628,
+            0.029054091517863107,
+            -0.13658562443340502,
+            0.05690015838664522,
+            -0.18649818407582758
+          ],
+          [
+            0.00014996216129933886,
+            -0.00023061535069093158,
+            -2.837560373301906e-20,
+            -0.00021345910189283308,
+            0.0008473783547235345,
+            -0.0038730891459866417,
+            0.0015135970443712846,
+            -0.005183746341783238
+          ],
+          [
+            -0.0010652976899544835,
+            0.009540321698001598,
+            0.0002134591018928351,
+            -2.4919709308221516e-18,
+            -0.008162517441405618,
+            0.03380118310151584,
+            -0.00994880007249859,
+            0.041822336609788936
+          ],
+          [
+            -0.0015054806775757087,
+            -0.029054091517863114,
+            -0.0008473783547235337,
+            0.008162517441405615,
+            1.6263032587282567e-19,
+            0.01392194924278892,
+            -0.018384619827565767,
+            0.03219856674456579
+          ],
+          [
+            0.004417265620484232,
+            0.13658562443340502,
+            0.00387308914598664,
+            -0.03380118310151588,
+            -0.013921949242788934,
+            -4.87890977618477e-19,
+            0.05916253347988791,
+            -0.062003077638260566
+          ],
+          [
+            0.0005644541395299477,
+            -0.05690015838664522,
+            -0.0015135970443712846,
+            0.009948800072498586,
+            0.018384619827565764,
+            -0.059162533479887924,
+            3.2526065174565143e-19,
+            -0.05495248971027352
+          ],
+          [
+            0.003511375147437066,
+            0.18649818407582772,
+            0.005183746341783231,
+            -0.04182233660978891,
+            -0.032198566744565726,
+            0.062003077638260844,
+            0.05495248971027351,
+            -4.5211230592645535e-17
+          ]
+        ],
+        "real": [
+          [
+            0.00022067383914797532,
+            -0.002658778238006588,
+            -6.265456311106055e-05,
+            0.0001309725177429554,
+            0.0018759363457815585,
+            -0.007544911923119645,
+            0.001991473319725209,
+            -0.009095100193106498
+          ],
+          [
+            -0.0026587782380065894,
+            0.1716922902924627,
+            0.004527478465336991,
+            -0.028377638057179886,
+            -0.060475405249055286,
+            0.202029364241753,
+            -0.00979423681658944,
+            0.19791730841606123
+          ],
+          [
+            -6.265456311106059e-05,
+            0.004527478465336993,
+            0.00011969812190784614,
+            -0.000761124973127783,
+            -0.0015556946382871634,
+            0.005143998328566667,
+            -0.00018184361241632517,
+            0.004968522501471675
+          ],
+          [
+            0.00013097251774295794,
+            -0.028377638057179917,
+            -0.0007611249731277828,
+            0.005220432893514783,
+            0.008381062302472783,
+            -0.02580223824500986,
+            -0.0015429260556610413,
+            -0.022349128576300118
+          ],
+          [
+            0.0018759363457815598,
+            -0.06047540524905533,
+            -0.001555694638287163,
+            0.0083810623024728,
+            0.026217920829747585,
+            -0.09427434906640189,
+            0.013078588711874952,
+            -0.10127225113427986
+          ],
+          [
+            -0.007544911923119645,
+            0.20202936424175286,
+            0.005143998328566661,
+            -0.025802238245009823,
+            -0.09427434906640189,
+            0.3463842011571143,
+            -0.05679036073360811,
+            0.38125229040818764
+          ],
+          [
+            0.0019914733197252095,
+            -0.009794236816589448,
+            -0.00018184361241632528,
+            -0.0015429260556610483,
+            0.01307858871187495,
+            -0.05679036073360812,
+            0.019415869481188293,
+            -0.07309719720138269
+          ],
+          [
+            -0.009095100193106507,
+            0.19791730841606128,
+            0.004968522501471679,
+            -0.0223491285763001,
+            -0.10127225113427978,
+            0.38125229040818776,
+            -0.07309719720138266,
+            0.43072891338491354
+          ]
+        ]
+      },
+      "actual_unconditional_probabilities": [
+        0.00022067383914797532,
+        0.1716922902924627,
+        0.00011969812190784614,
+        0.005220432893514783,
+        0.026217920829747585,
+        0.3463842011571143,
+        0.019415869481188293,
+        0.43072891338491354
+      ],
+      "chronological_euler_angles": [
+        [
+          0.20170926594367508,
+          1.5707963267948966,
+          -1.5707963267948966
+        ],
+        [
+          0.05127782063488678,
+          3.141592653589793,
+          -3.141592653589793
+        ],
+        [
+          0.025405001929128573,
+          -1.5707963267948966,
+          1.5707963267948966
+        ],
+        [
+          1.5580163878574094,
+          -3.141592653589793,
+          0.0
+        ]
+      ],
+      "classical_compile_seconds": 0.00022491696290671825,
+      "compiled_degree": 3,
+      "compiler": {
+        "arithmetic": "complex binary64",
+        "compiled_degree": 3,
+        "complement_coefficient_l1_error": 5.404843074111387e-16,
+        "complementary_factorization": {
+          "active_polynomial_degree": 3,
+          "minimum_root_circle_gap": 0.8552839537131498,
+          "normalization_coefficient_defect_sum": 9.492562053353596e-16,
+          "normalization_max_lag_residual": 3.417428948986515e-16,
+          "requested_polynomial_degree": 3,
+          "residual_laurent_degree": 3,
+          "root_count": 6,
+          "strict_target_domain": "sum(abs(p_j))<=1/2",
+          "target_coefficient_l1": 0.28750000000000003
+        },
+        "global_phase_alignment": false,
+        "interval_certificate": false,
+        "largest_removed_coefficient": 3.5007220468827637e-16,
+        "method": "coefficient-normalized backward SU(2) peeling",
+        "normalization_coefficient_defect_sum": 9.492562053353596e-16,
+        "normalization_max_lag_residual": 3.417428948986515e-16,
+        "requested_pair_degree": 3,
+        "rotation_synthesis_performed": false,
+        "target_coefficient_l1_error": 9.307457302225453e-17,
+        "tolerance": 5e-10
+      },
+      "complement_coefficients": {
+        "imag": [
+          -5.556145899494443e-20,
+          -0.004443892179677814,
+          -2.029087538784282e-16,
+          -0.9780421898127383
+        ],
+        "real": [
+          0.002556126950391238,
+          -4.7233607003909884e-17,
+          0.01122243216118803,
+          5.98878118592619e-17
+        ]
+      },
+      "complete_source_budget": {
+        "accepted_samples_projected": 3506,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "complete_attempts_projected": 554035,
+        "complete_source_work_projected": 71470515,
+        "continuous_rotations_per_trial": 39,
+        "data_qubits": 2,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 0.012656249999999997,
+        "input_mode": "plus_i_x",
+        "literal_t_and_tdg_per_trial": 21,
+        "max_projected_attempts": 1000000000000000000,
+        "physical_resources_computed": false,
+        "polynomial_degree": 3,
+        "readouts_per_trial": 3,
+        "resets_per_trial": 3,
+        "rotation_synthesis_performed": false,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 3,
+        "source_instructions_per_trial": 129,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "total_quantum_wires": 3
+      },
+      "conditional_data0_Z_mean": 0.15015014357324943,
+      "data_qubits": 2,
+      "gate_counts": {
+        "cx": 54,
+        "h": 1,
+        "measure": 3,
+        "p": 3,
+        "reset": 3,
+        "ry": 16,
+        "rz": 20,
+        "s": 1,
+        "t": 12,
+        "tdg": 9,
+        "x": 7
+      },
+      "hardware_shots_sampled": false,
+      "id": "coupled-complex",
+      "input_mode": "plus_i_x",
+      "mechanized_proof_reproduced": false,
+      "physical_resources_computed": false,
+      "reference_P_block": {
+        "imag": [
+          [
+            0.056055002735472516,
+            -0.014483873733360197,
+            0.018466223276244226,
+            -0.0033520291728501494
+          ],
+          [
+            0.014370232024887249,
+            0.05786581338119164,
+            0.004515771548580384,
+            0.014684475631695688
+          ],
+          [
+            -0.02000210678543776,
+            0.004297238654077765,
+            0.0639764155718397,
+            -0.01058733012746135
+          ],
+          [
+            0.0033762129397205275,
+            0.01413895653534643,
+            -0.011402120114572294,
+            -0.06659765464650778
+          ]
+        ],
+        "real": [
+          [
+            0.22889810045230255,
+            -0.004443998228777163,
+            0.009077441290578057,
+            -0.0015294011925498386
+          ],
+          [
+            -0.0047987654800168075,
+            0.17481536015015128,
+            -0.00035421449856370794,
+            -0.0008779091292836459
+          ],
+          [
+            -0.004828774856621495,
+            0.0014322711125554187,
+            0.21062128243929285,
+            -0.004793720585999671
+          ],
+          [
+            -0.0014752470196800923,
+            -0.004061336862257124,
+            0.0022501051480661215,
+            0.19604156588292732
+          ]
+        ]
+      },
+      "reference_Q_block": {
+        "imag": [
+          [
+            0.25616381526563164,
+            0.1512757650409469,
+            0.019109356448640445,
+            -0.00338210826856693
+          ],
+          [
+            -0.32351292548054655,
+            -0.8657136749978968,
+            -0.11959914376715251,
+            -0.19124133994888146
+          ],
+          [
+            0.10775342153684955,
+            -0.07039763721270292,
+            -0.35091063098480413,
+            0.08621661070786985
+          ],
+          [
+            -0.06439966752031925,
+            -0.17143259726685633,
+            0.08216116967630006,
+            0.7484837443833292
+          ]
+        ],
+        "real": [
+          [
+            -0.6264684407412386,
+            0.3448893507808818,
+            -0.5792164783540245,
+            0.08951549712185179
+          ],
+          [
+            -0.1928014741069171,
+            0.09043525136873602,
+            -0.10210219886317173,
+            0.06964837486885045
+          ],
+          [
+            0.5694261114910529,
+            -0.14061645308213166,
+            -0.6777783533489793,
+            0.020637869149976496
+          ],
+          [
+            -0.0622667303187256,
+            0.1097041969190578,
+            -0.033298165151043314,
+            -0.5824359668574287
+          ]
+        ]
+      },
+      "reference_joint_density": {
+        "imag": [
+          [
+            -5.706171842877365e-21,
+            -0.005551476842431135,
+            -0.00014996216129933919,
+            0.001065297689954486,
+            0.001505480677575709,
+            -0.004417265620484246,
+            -0.0005644541395299483,
+            -0.003511375147437076
+          ],
+          [
+            0.005551476842431135,
+            3.2067625705891777e-18,
+            0.00023061535069093093,
+            -0.009540321698001682,
+            0.029054091517863184,
+            -0.1365856244334055,
+            0.05690015838664535,
+            -0.1864981840758281
+          ],
+          [
+            0.00014996216129933919,
+            -0.00023061535069093095,
+            1.1633456431265974e-21,
+            -0.00021345910189283498,
+            0.0008473783547235358,
+            -0.0038730891459866535,
+            0.001513597044371287,
+            -0.005183746341783247
+          ],
+          [
+            -0.001065297689954486,
+            0.009540321698001682,
+            0.00021345910189283498,
+            -1.0830314745474237e-19,
+            -0.008162517441405647,
+            0.03380118310151598,
+            -0.00994880007249861,
+            0.04182233660978909
+          ],
+          [
+            -0.0015054806775757093,
+            -0.029054091517863184,
+            -0.0008473783547235357,
+            0.008162517441405647,
+            3.3354298023147967e-19,
+            0.013921949242788974,
+            -0.018384619827565805,
+            0.03219856674456573
+          ],
+          [
+            0.004417265620484246,
+            0.1365856244334055,
+            0.0038730891459866535,
+            -0.03380118310151599,
+            -0.013921949242788974,
+            -2.5942738859286752e-18,
+            0.059162533479888084,
+            -0.06200307763826065
+          ],
+          [
+            0.0005644541395299483,
+            -0.05690015838664534,
+            -0.001513597044371287,
+            0.00994880007249861,
+            0.018384619827565805,
+            -0.059162533479888084,
+            -1.4705192650121635e-20,
+            -0.05495248971027362
+          ],
+          [
+            0.003511375147437076,
+            0.1864981840758281,
+            0.005183746341783248,
+            -0.04182233660978909,
+            -0.03219856674456573,
+            0.062003077638260656,
+            0.054952489710273625,
+            -5.964377049765937e-18
+          ]
+        ],
+        "real": [
+          [
+            0.000220673839147976,
+            -0.0026587782380065985,
+            -6.265456311106076e-05,
+            0.00013097251774295575,
+            0.0018759363457815641,
+            -0.0075449119231196715,
+            0.0019914733197252113,
+            -0.009095100193106526
+          ],
+          [
+            -0.0026587782380065985,
+            0.17169229029246322,
+            0.004527478465337005,
+            -0.028377638057179973,
+            -0.06047540524905546,
+            0.20202936424175358,
+            -0.00979423681658947,
+            0.1979173084160618
+          ],
+          [
+            -6.265456311106076e-05,
+            0.004527478465337005,
+            0.00011969812190784641,
+            -0.000761124973127786,
+            -0.0015556946382871656,
+            0.005143998328566678,
+            -0.00018184361241632558,
+            0.004968522501471692
+          ],
+          [
+            0.00013097251774295575,
+            -0.028377638057179973,
+            -0.000761124973127786,
+            0.005220432893514823,
+            0.008381062302472804,
+            -0.025802238245009886,
+            -0.0015429260556610504,
+            -0.022349128576300246
+          ],
+          [
+            0.0018759363457815641,
+            -0.06047540524905546,
+            -0.0015556946382871656,
+            0.008381062302472804,
+            0.02621792082974766,
+            -0.0942743490664022,
+            0.013078588711874976,
+            -0.10127225113427998
+          ],
+          [
+            -0.0075449119231196715,
+            0.20202936424175358,
+            0.005143998328566678,
+            -0.025802238245009886,
+            -0.0942743490664022,
+            0.34638420115711543,
+            -0.05679036073360827,
+            0.38125229040818864
+          ],
+          [
+            0.0019914733197252113,
+            -0.00979423681658947,
+            -0.00018184361241632558,
+            -0.0015429260556610504,
+            0.013078588711874976,
+            -0.05679036073360827,
+            0.019415869481188324,
+            -0.07309719720138279
+          ],
+          [
+            -0.009095100193106526,
+            0.1979173084160618,
+            0.004968522501471692,
+            -0.022349128576300246,
+            -0.10127225113427998,
+            0.38125229040818864,
+            -0.07309719720138279,
+            0.43072891338491454
+          ]
+        ]
+      },
+      "reference_unconditional_probabilities": [
+        0.00022067383914797597,
+        0.17169229029246322,
+        0.00011969812190784641,
+        0.0052204328935148234,
+        0.02621792082974767,
+        0.3463842011571154,
+        0.01941586948118832,
+        0.4307289133849146
+      ],
+      "requested_coefficients": {
+        "imag": [
+          0.0,
+          0.05,
+          0.0,
+          0.0125
+        ],
+        "real": [
+          0.2,
+          0.0,
+          -0.025,
+          0.0
+        ]
+      },
+      "residuals": {
+        "P_block_max_entry_error": 2.1138016631127878e-16,
+        "Q_block_max_entry_error": 1.9141791241147514e-15,
+        "core_unitarity_max_entry_error": 3.1086244689504383e-15,
+        "joint_density_max_entry_error": 1.1102250228024891e-15,
+        "joint_probability_max_error": 1.0547118733938987e-15,
+        "trace_error": 2.9980195036785087e-15
+      },
+      "rotation_synthesis_performed": false,
+      "scope": "bounded ideal inverse-compiler/circuit/instrument check",
+      "signal_parameters": {
+        "chi": -0.19,
+        "y": [
+          0.17,
+          -0.23
+        ],
+        "z": [
+          0.31,
+          0.11
+        ]
+      },
+      "source_instructions": 129,
+      "unconditional_accepted_Z_score_mean": 0.0069030270657994205,
+      "unconditional_score_budget": {
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 36426,
+        "complete_source_work_projected": 1566318,
+        "continuous_rotations_per_trial": 39,
+        "data_qubits": 2,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "input_mode": "plus_i_x",
+        "literal_t_and_tdg_per_trial": 21,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "Z(data0) when ancilla=0; zero on every failed ancilla outcome",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 3,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 3,
+        "resets_per_trial": 3,
+        "rotation_synthesis_performed": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.045000000000000005,
+        "sampling_workload_executed": false,
+        "shots_projected": 12142,
+        "signal_calls_per_trial": 3,
+        "source_allowance": 0.02,
+        "source_instructions_per_trial": 129,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_operator_allowance": 0.0025,
+        "total_quantum_wires": 3
+      }
+    },
+    {
+      "accepted_output_budget": {
+        "accepted_samples_projected": 14360,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 195150684044,
+        "compiled_success_lower_bound": 2.943366572449404e-07,
+        "complete_attempts_projected": 97575342022,
+        "complete_source_work_projected": 11806616384662,
+        "conditional_bias_formula": "4eta/(p_min-2eta); requires certified whole-unitary eta and fresh iid trials",
+        "continuous_rotations_per_trial": 67,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 2.9802322387693327e-07,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "normalized data0-Z on accepted ancilla-zero outputs",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 8,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "retry_failure_probability": 0.022500000000000003,
+        "rotation_synthesis_performed": false,
+        "rounding_and_source_error_certified": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.022500000000000003,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 8,
+        "source_bias_allowance": 0.02,
+        "source_conditional_bias_bound": 0.02,
+        "source_instructions_per_trial": 121,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "source_success_lower_bound": 2.9507249888805276e-07,
+        "source_unitary_allowance": 1.4753624944402638e-09,
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_conditional_bias_bound": 0.005000000000000001,
+        "synthesis_operator_allowance": 3.6792082155617555e-10,
+        "total_quantum_wires": 2
+      },
+      "actual_P_block": {
+        "imag": [
+          [
+            0.10273442842364196,
+            -0.02156564865701893
+          ],
+          [
+            0.015052815904703969,
+            0.06479342106968093
+          ]
+        ],
+        "real": [
+          [
+            0.2159624433232166,
+            -0.027462108618590112
+          ],
+          [
+            0.03150646513203784,
+            0.23952315278012948
+          ]
+        ]
+      },
+      "actual_Q_block": {
+        "imag": [
+          [
+            0.18956454832926004,
+            0.7574624121817692
+          ],
+          [
+            -0.8050466837133147,
+            -0.08764127972912437
+          ]
+        ],
+        "real": [
+          [
+            0.4907916723206938,
+            -0.3017053632398911
+          ],
+          [
+            0.12913275772681984,
+            -0.5145432938714495
+          ]
+        ]
+      },
+      "actual_ideal_acceptance": 0.06400123093801048,
+      "actual_joint_density": {
+        "imag": [
+          [
+            -6.841526395003398e-20,
+            0.0032818342926790992,
+            -0.03148726524920178,
+            0.16487838712238334
+          ],
+          [
+            -0.0032818342926791114,
+            1.0864939230267268e-16,
+            0.035810394142388006,
+            -0.1881026264237834
+          ],
+          [
+            0.031487265249201785,
+            -0.03581039414238796,
+            -1.8514556371105067e-18,
+            0.005630163565725032
+          ],
+          [
+            -0.16487838712238337,
+            0.18810262642378345,
+            -0.005630163565725065,
+            -1.4662711835109913e-16
+          ]
+        ],
+        "real": [
+          [
+            0.031042758304302594,
+            -0.035891445654655546,
+            0.0056279682989135585,
+            -0.023919337648269423
+          ],
+          [
+            -0.035891445654655525,
+            0.04184442293343693,
+            -0.009835849708683057,
+            0.04508630124160354
+          ],
+          [
+            0.005627968298913564,
+            -0.009835849708683092,
+            0.03295847263370789,
+            -0.17157582232182983
+          ],
+          [
+            -0.023919337648269482,
+            0.04508630124160337,
+            -0.1715758223218299,
+            0.8941543461285547
+          ]
+        ]
+      },
+      "actual_unconditional_probabilities": [
+        0.031042758304302594,
+        0.04184442293343693,
+        0.03295847263370789,
+        0.8941543461285547
+      ],
+      "chronological_euler_angles": [
+        [
+          0.14068614069683202,
+          0.4636476090008052,
+          -0.4636476090008052
+        ],
+        [
+          0.07068492954530431,
+          -0.4584592922668838,
+          0.4584592922668838
+        ],
+        [
+          0.035627098401043486,
+          0.46235743719834377,
+          -0.46235743719834377
+        ],
+        [
+          0.017728571138273613,
+          -0.45813442672812443,
+          0.45813442672812443
+        ],
+        [
+          0.008913786475176308,
+          0.462281943931663,
+          -0.462281943931663
+        ],
+        [
+          0.004432565915334118,
+          -0.45813907244039215,
+          0.45813907244039215
+        ],
+        [
+          0.0022275931918640892,
+          0.46235939561934447,
+          -0.46235939561934447
+        ],
+        [
+          0.0011062954244134562,
+          -0.4584938498123321,
+          0.4584938498123321
+        ],
+        [
+          1.5702431169703606,
+          2.6779450445889856,
+          -3.605240262590598
+        ]
+      ],
+      "classical_compile_seconds": 0.00032833300065249205,
+      "compiled_degree": 8,
+      "compiler": {
+        "arithmetic": "complex binary64",
+        "compiled_degree": 8,
+        "complement_coefficient_l1_error": 2.0723875234889355e-15,
+        "complementary_factorization": {
+          "active_polynomial_degree": 8,
+          "minimum_root_circle_gap": 0.6436524866586579,
+          "normalization_coefficient_defect_sum": 3.642739742299711e-15,
+          "normalization_max_lag_residual": 1.0583707721596642e-15,
+          "requested_polynomial_degree": 8,
+          "residual_laurent_degree": 8,
+          "root_count": 16,
+          "strict_target_domain": "sum(abs(p_j))<=1/2",
+          "target_coefficient_l1": 0.27896258215390446
+        },
+        "global_phase_alignment": false,
+        "interval_certificate": false,
+        "largest_removed_coefficient": 1.0673977821702439e-15,
+        "method": "coefficient-normalized backward SU(2) peeling",
+        "normalization_coefficient_defect_sum": 3.642739742299711e-15,
+        "normalization_max_lag_residual": 1.0583707721596642e-15,
+        "requested_pair_degree": 8,
+        "rotation_synthesis_performed": false,
+        "target_coefficient_l1_error": 2.8407457566652314e-16,
+        "tolerance": 5e-10
+      },
+      "complement_coefficients": {
+        "imag": [
+          4.132630164353613e-21,
+          9.228257152625447e-05,
+          2.724660974378577e-09,
+          0.00039219158777588315,
+          2.0900424011221225e-09,
+          0.0015745224223380357,
+          9.815317924596316e-10,
+          0.006299524504411395,
+          1.4355496256899757e-15
+        ],
+        "real": [
+          7.731343122972827e-05,
+          0.00011659600875675864,
+          0.0004079484492891741,
+          0.0004971161256651431,
+          0.001657527018429915,
+          0.0019965620616035564,
+          0.0066368156731620945,
+          0.007988379717653604,
+          -0.9868135988661699
+        ]
+      },
+      "complete_source_budget": {
+        "accepted_samples_projected": 3506,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "complete_attempts_projected": 23528367719,
+        "complete_source_work_projected": 2846932493999,
+        "continuous_rotations_per_trial": 67,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 2.9802322387693327e-07,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "physical_resources_computed": false,
+        "polynomial_degree": 8,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "rotation_synthesis_performed": false,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 8,
+        "source_instructions_per_trial": 121,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "total_quantum_wires": 2
+      },
+      "conditional_data0_Z_mean": -0.029932460693776225,
+      "data_qubits": 1,
+      "gate_counts": {
+        "cx": 32,
+        "h": 1,
+        "measure": 2,
+        "p": 8,
+        "reset": 2,
+        "ry": 25,
+        "rz": 34,
+        "s": 1,
+        "x": 16
+      },
+      "hardware_shots_sampled": false,
+      "id": "degree-eight",
+      "input_mode": "plus_i",
+      "mechanized_proof_reproduced": false,
+      "physical_resources_computed": false,
+      "reference_P_block": {
+        "imag": [
+          [
+            0.10273442842364176,
+            -0.02156564865701887
+          ],
+          [
+            0.015052815904703889,
+            0.06479342106968061
+          ]
+        ],
+        "real": [
+          [
+            0.21596244332321649,
+            -0.02746210861859017
+          ],
+          [
+            0.03150646513203787,
+            0.23952315278012937
+          ]
+        ]
+      },
+      "reference_Q_block": {
+        "imag": [
+          [
+            0.18956454832925992,
+            0.7574624121817687
+          ],
+          [
+            -0.8050466837133136,
+            -0.08764127972912339
+          ]
+        ],
+        "real": [
+          [
+            0.49079167232069265,
+            -0.30170536323988967
+          ],
+          [
+            0.1291327577268186,
+            -0.5145432938714493
+          ]
+        ]
+      },
+      "reference_joint_density": {
+        "imag": [
+          [
+            -9.60730452259002e-20,
+            0.003281834292678982,
+            -0.03148726524920174,
+            0.16487838712238306
+          ],
+          [
+            -0.003281834292678982,
+            1.905421398602069e-19,
+            0.03581039414238805,
+            -0.18810262642378311
+          ],
+          [
+            0.03148726524920174,
+            -0.03581039414238805,
+            3.804953747976969e-19,
+            0.0056301635657248885
+          ],
+          [
+            -0.16487838712238306,
+            0.18810262642378311,
+            -0.0056301635657248885,
+            6.405603623100524e-19
+          ]
+        ],
+        "real": [
+          [
+            0.031042758304302552,
+            -0.03589144565465556,
+            0.0056279682989135585,
+            -0.02391933764826958
+          ],
+          [
+            -0.03589144565465556,
+            0.04184442293343692,
+            -0.00983584970868296,
+            0.04508630124160311
+          ],
+          [
+            0.0056279682989135585,
+            -0.00983584970868296,
+            0.03295847263370788,
+            -0.1715758223218296
+          ],
+          [
+            -0.02391933764826958,
+            0.04508630124160311,
+            -0.1715758223218296,
+            0.8941543461285525
+          ]
+        ]
+      },
+      "reference_unconditional_probabilities": [
+        0.03104275830430255,
+        0.04184442293343691,
+        0.03295847263370787,
+        0.8941543461285524
+      ],
+      "requested_coefficients": {
+        "imag": [
+          0.0625,
+          -0.03125,
+          0.015625,
+          -0.0078125,
+          0.00390625,
+          -0.001953125,
+          0.0009765625,
+          -0.00048828125,
+          0.000244140625
+        ],
+        "real": [
+          0.125,
+          0.0625,
+          0.03125,
+          0.015625,
+          0.0078125,
+          0.00390625,
+          0.001953125,
+          0.0009765625,
+          0.00048828125
+        ]
+      },
+      "residuals": {
+        "P_block_max_entry_error": 3.379462171739212e-16,
+        "Q_block_max_entry_error": 1.6711069443220837e-15,
+        "core_unitarity_max_entry_error": 2.220446049250313e-15,
+        "joint_density_max_entry_error": 2.2253243419387117e-15,
+        "joint_probability_max_error": 2.3314683517128287e-15,
+        "trace_error": 2.22080446592528e-15
+      },
+      "rotation_synthesis_performed": false,
+      "scope": "bounded ideal inverse-compiler/circuit/instrument check",
+      "signal_parameters": {
+        "chi": 0.23,
+        "y": [
+          0.17
+        ],
+        "z": [
+          -0.11
+        ]
+      },
+      "source_instructions": 121,
+      "unconditional_accepted_Z_score_mean": -0.0019157143294052936,
+      "unconditional_score_budget": {
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 24284,
+        "complete_source_work_projected": 1469182,
+        "continuous_rotations_per_trial": 67,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "Z(data0) when ancilla=0; zero on every failed ancilla outcome",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 8,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "rotation_synthesis_performed": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.045000000000000005,
+        "sampling_workload_executed": false,
+        "shots_projected": 12142,
+        "signal_calls_per_trial": 8,
+        "source_allowance": 0.02,
+        "source_instructions_per_trial": 121,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_operator_allowance": 0.0025,
+        "total_quantum_wires": 2
+      }
+    },
+    {
+      "accepted_output_budget": {
+        "accepted_samples_projected": 14360,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 12789395229364066,
+        "compiled_success_lower_bound": 4.491220966267388e-12,
+        "complete_attempts_projected": 6394697614682033,
+        "complete_source_work_projected": 1489964544220913689,
+        "conditional_bias_formula": "4eta/(p_min-2eta); requires certified whole-unitary eta and fresh iid trials",
+        "continuous_rotations_per_trial": 131,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 4.547473508869887e-12,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "normalized data0-Z on accepted ancilla-zero outputs",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 16,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "retry_failure_probability": 0.022500000000000003,
+        "rotation_synthesis_performed": false,
+        "rounding_and_source_error_certified": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.022500000000000003,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 16,
+        "source_bias_allowance": 0.02,
+        "source_conditional_bias_bound": 0.02,
+        "source_instructions_per_trial": 233,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "source_success_lower_bound": 4.502449018683057e-12,
+        "source_unitary_allowance": 2.2512245093415283e-14,
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_conditional_bias_bound": 0.005,
+        "synthesis_operator_allowance": 5.614026207834235e-15,
+        "total_quantum_wires": 2
+      },
+      "actual_P_block": {
+        "imag": [
+          [
+            0.10251007824972078,
+            -0.021849732877933868
+          ],
+          [
+            0.015370387976730154,
+            0.0647641569441199
+          ]
+        ],
+        "real": [
+          [
+            0.2158964078585823,
+            -0.02727728034060114
+          ],
+          [
+            0.031388087279437704,
+            0.23984422937168254
+          ]
+        ]
+      },
+      "actual_Q_block": {
+        "imag": [
+          [
+            -0.5400969540929882,
+            0.04809432880887401
+          ],
+          [
+            -0.03240727353031957,
+            -0.4487108088746779
+          ]
+        ],
+        "real": [
+          [
+            -0.8020033813956532,
+            0.06657143552021023
+          ],
+          [
+            -0.07546250137073818,
+            -0.8537989683005247
+          ]
+        ]
+      },
+      "actual_ideal_acceptance": 0.06421583212545008,
+      "actual_joint_density": {
+        "imag": [
+          [
+            -2.0801240421481102e-19,
+            0.024311817673056364,
+            -0.03159363271910779,
+            0.11938631419013013
+          ],
+          [
+            -0.024311817673056332,
+            -2.341666827997799e-17,
+            0.11638089125725003,
+            -0.4650522476582877
+          ],
+          [
+            0.031593632719107805,
+            -0.11638089125725007,
+            5.381670987073673e-18,
+            0.03284017135546903
+          ],
+          [
+            -0.11938631419013011,
+            0.4650522476582875,
+            -0.032840171355468996,
+            -1.5986007823060166e-16
+          ]
+        ],
+        "real": [
+          [
+            0.03109160065817086,
+            -0.11886604974683644,
+            0.005632738987347569,
+            0.011033284774018992
+          ],
+          [
+            -0.1188660497468364,
+            0.4734462668172993,
+            -0.046238856814843535,
+            0.05117186933928436
+          ],
+          [
+            0.005632738987347558,
+            -0.04623885681484353,
+            0.03312423146727922,
+            -0.11931517420705517
+          ],
+          [
+            0.011033284774018937,
+            0.051171869339284456,
+            -0.1193151742070551,
+            0.46233790105725314
+          ]
+        ]
+      },
+      "actual_unconditional_probabilities": [
+        0.03109160065817086,
+        0.4734462668172993,
+        0.03312423146727922,
+        0.46233790105725314
+      ],
+      "chronological_euler_angles": [
+        [
+          0.1406861505427825,
+          0.46364760900080365,
+          -0.46364760900080365
+        ],
+        [
+          0.07068495837138053,
+          -0.45845915747886895,
+          0.45845915747886895
+        ],
+        [
+          0.03562716810597718,
+          0.462357085919952,
+          -0.462357085919952
+        ],
+        [
+          0.017728702191607985,
+          -0.45813252830217527,
+          0.45813252830217527
+        ],
+        [
+          0.00891405736786363,
+          0.46227628136838994,
+          -0.46227628136838994
+        ],
+        [
+          0.004433077993477099,
+          -0.4581121053252649,
+          0.4581121053252649
+        ],
+        [
+          0.002228627991343235,
+          0.4622712319002797,
+          -0.4622712319002797
+        ],
+        [
+          0.0011082835717095387,
+          -0.4581108373058714,
+          0.4581108373058714
+        ],
+        [
+          0.0005571587061566616,
+          0.4622709380594485,
+          -0.4622709380594485
+        ],
+        [
+          0.0002770709890445983,
+          -0.458110879928116,
+          0.458110879928116
+        ],
+        [
+          0.00013928944509352615,
+          0.46227125913203204,
+          -0.46227125913203204
+        ],
+        [
+          6.92672683214194e-05,
+          -0.4581126313874419,
+          0.4581126313874419
+        ],
+        [
+          3.482137205324767e-05,
+          0.46227656484207047,
+          -0.46227656484207047
+        ],
+        [
+          1.73149448892156e-05,
+          -0.45813769874137633,
+          0.45813769874137633
+        ],
+        [
+          8.70156530400494e-06,
+          0.46235906919485587,
+          -0.46235906919485587
+        ],
+        [
+          4.321469935105472e-06,
+          -0.45849375679024984,
+          0.45849375679024984
+        ],
+        [
+          1.5707941658186457,
+          2.6779450445889843,
+          -3.6052402625905966
+        ]
+      ],
+      "classical_compile_seconds": 0.0006482499884441495,
+      "compiled_degree": 16,
+      "compiler": {
+        "arithmetic": "complex binary64",
+        "compiled_degree": 16,
+        "complement_coefficient_l1_error": 5.328719723296232e-15,
+        "complementary_factorization": {
+          "active_polynomial_degree": 16,
+          "minimum_root_circle_gap": 0.5525017770849288,
+          "normalization_coefficient_defect_sum": 9.317146295276545e-15,
+          "normalization_max_lag_residual": 1.4383073020126737e-15,
+          "requested_polynomial_degree": 16,
+          "residual_laurent_degree": 16,
+          "root_count": 32,
+          "strict_target_domain": "sum(abs(p_j))<=1/2",
+          "target_coefficient_l1": 0.27950636470687384
+        },
+        "global_phase_alignment": false,
+        "interval_certificate": false,
+        "largest_removed_coefficient": 1.4632398081429567e-15,
+        "method": "coefficient-normalized backward SU(2) peeling",
+        "normalization_coefficient_defect_sum": 9.317146295276545e-15,
+        "normalization_max_lag_residual": 1.4383073020126737e-15,
+        "requested_pair_degree": 16,
+        "rotation_synthesis_performed": false,
+        "target_coefficient_l1_error": 3.6308532720476087e-16,
+        "tolerance": 5e-10
+      },
+      "complement_coefficients": {
+        "imag": [
+          -1.725387317717534e-23,
+          3.6047879127379897e-07,
+          1.0656375492966992e-11,
+          1.5319983977760875e-06,
+          8.250296768476259e-12,
+          6.150478309353983e-06,
+          4.258323409076005e-12,
+          2.4607518121450346e-05,
+          1.831493162279715e-12,
+          9.843146767403412e-05,
+          7.084734370906635e-13,
+          0.0003937262174582077,
+          2.545423399771668e-13,
+          0.0015749049558726844,
+          8.036905597634045e-14,
+          0.006299619844800635,
+          2.750249244819102e-15
+        ],
+        "real": [
+          3.020056121585387e-07,
+          4.5545323978107117e-07,
+          1.5935489954923036e-06,
+          1.9418606533992747e-06,
+          6.474717555795994e-06,
+          7.79907550678659e-06,
+          2.5925076337799715e-05,
+          3.1204634974978665e-05,
+          0.00010370713637929675,
+          0.00012482073438589098,
+          0.00041483032589031515,
+          0.0004992835152935912,
+          0.0016593217675164014,
+          0.0019971342132284395,
+          0.006637287190937337,
+          0.007988536892898478,
+          -0.9868135288840387
+        ]
+      },
+      "complete_source_budget": {
+        "accepted_samples_projected": 3506,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "complete_attempts_projected": 1541955106791284,
+        "complete_source_work_projected": 359275539882369172,
+        "continuous_rotations_per_trial": 131,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 4.547473508869887e-12,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "physical_resources_computed": false,
+        "polynomial_degree": 16,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "rotation_synthesis_performed": false,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 16,
+        "source_instructions_per_trial": 233,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "total_quantum_wires": 2
+      },
+      "conditional_data0_Z_mean": -0.031653110172853875,
+      "data_qubits": 1,
+      "gate_counts": {
+        "cx": 64,
+        "h": 1,
+        "measure": 2,
+        "p": 16,
+        "reset": 2,
+        "ry": 49,
+        "rz": 66,
+        "s": 1,
+        "x": 32
+      },
+      "hardware_shots_sampled": false,
+      "id": "degree-sixteen",
+      "input_mode": "plus_i",
+      "mechanized_proof_reproduced": false,
+      "physical_resources_computed": false,
+      "reference_P_block": {
+        "imag": [
+          [
+            0.10251007824972054,
+            -0.021849732877933854
+          ],
+          [
+            0.015370387976730127,
+            0.06476415694411967
+          ]
+        ],
+        "real": [
+          [
+            0.2158964078585821,
+            -0.02727728034060114
+          ],
+          [
+            0.0313880872794377,
+            0.2398442293716823
+          ]
+        ]
+      },
+      "reference_Q_block": {
+        "imag": [
+          [
+            -0.5400969540929875,
+            0.048094328808873876
+          ],
+          [
+            -0.03240727353031961,
+            -0.44871080887467607
+          ]
+        ],
+        "real": [
+          [
+            -0.8020033813956512,
+            0.06657143552021133
+          ],
+          [
+            -0.07546250137073932,
+            -0.8537989683005228
+          ]
+        ]
+      },
+      "reference_joint_density": {
+        "imag": [
+          [
+            -7.363162669111601e-19,
+            0.024311817673056374,
+            -0.031593632719107714,
+            0.1193863141901294
+          ],
+          [
+            -0.024311817673056377,
+            -1.0313897681866115e-17,
+            0.11638089125724954,
+            -0.4650522476582846
+          ],
+          [
+            0.031593632719107714,
+            -0.11638089125724954,
+            3.7565277056738086e-19,
+            0.03284017135546879
+          ],
+          [
+            -0.1193863141901294,
+            0.4650522476582846,
+            -0.03284017135546879,
+            -2.4955964486372667e-18
+          ]
+        ],
+        "real": [
+          [
+            0.03109160065817082,
+            -0.11886604974683579,
+            0.0056327389873475535,
+            0.011033284774018683
+          ],
+          [
+            -0.11886604974683579,
+            0.4734462668172967,
+            -0.04623885681484338,
+            0.0511718693392848
+          ],
+          [
+            0.0056327389873475535,
+            -0.04623885681484338,
+            0.033124231467279136,
+            -0.11931517420705454
+          ],
+          [
+            0.011033284774018683,
+            0.0511718693392848,
+            -0.11931517420705454,
+            0.46233790105724926
+          ]
+        ]
+      },
+      "reference_unconditional_probabilities": [
+        0.03109160065817082,
+        0.4734462668172966,
+        0.03312423146727912,
+        0.46233790105724915
+      ],
+      "requested_coefficients": {
+        "imag": [
+          0.0625,
+          -0.03125,
+          0.015625,
+          -0.0078125,
+          0.00390625,
+          -0.001953125,
+          0.0009765625,
+          -0.00048828125,
+          0.000244140625,
+          -0.0001220703125,
+          6.103515625e-05,
+          -3.0517578125e-05,
+          1.52587890625e-05,
+          -7.62939453125e-06,
+          3.814697265625e-06,
+          -1.9073486328125e-06,
+          9.5367431640625e-07
+        ],
+        "real": [
+          0.125,
+          0.0625,
+          0.03125,
+          0.015625,
+          0.0078125,
+          0.00390625,
+          0.001953125,
+          0.0009765625,
+          0.00048828125,
+          0.000244140625,
+          0.0001220703125,
+          6.103515625e-05,
+          3.0517578125e-05,
+          1.52587890625e-05,
+          7.62939453125e-06,
+          3.814697265625e-06,
+          1.9073486328125e-06
+        ]
+      },
+      "residuals": {
+        "P_block_max_entry_error": 3.3422138886441676e-16,
+        "Q_block_max_entry_error": 2.630197779681017e-15,
+        "core_unitarity_max_entry_error": 2.6645352591003757e-15,
+        "joint_density_max_entry_error": 3.888965716501296e-15,
+        "joint_probability_max_error": 3.9968028886505635e-15,
+        "trace_error": 2.4489755624879744e-15
+      },
+      "rotation_synthesis_performed": false,
+      "scope": "bounded ideal inverse-compiler/circuit/instrument check",
+      "signal_parameters": {
+        "chi": 0.23,
+        "y": [
+          0.17
+        ],
+        "z": [
+          -0.11
+        ]
+      },
+      "source_instructions": 233,
+      "unconditional_accepted_Z_score_mean": -0.0020326308091083607,
+      "unconditional_score_budget": {
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 24284,
+        "complete_source_work_projected": 2829086,
+        "continuous_rotations_per_trial": 131,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "Z(data0) when ancilla=0; zero on every failed ancilla outcome",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 16,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "rotation_synthesis_performed": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.045000000000000005,
+        "sampling_workload_executed": false,
+        "shots_projected": 12142,
+        "signal_calls_per_trial": 16,
+        "source_allowance": 0.02,
+        "source_instructions_per_trial": 233,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_operator_allowance": 0.0025,
+        "total_quantum_wires": 2
+      }
+    }
+  ],
+  "environment": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4",
+    "python": "3.12.14",
+    "qiskit": "2.6.2"
+  },
+  "scaling": [
+    {
+      "accepted_output_budget": {
+        "accepted_samples_projected": 14360,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 5293802,
+        "compiled_success_lower_bound": 0.010850426532678207,
+        "complete_attempts_projected": 2646901,
+        "complete_source_work_projected": 97935337,
+        "conditional_bias_formula": "4eta/(p_min-2eta); requires certified whole-unitary eta and fresh iid trials",
+        "continuous_rotations_per_trial": 19,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "normalized data0-Z on accepted ancilla-zero outputs",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "retry_failure_probability": 0.022500000000000003,
+        "rotation_synthesis_performed": false,
+        "rounding_and_source_error_certified": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.022500000000000003,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 2,
+        "source_bias_allowance": 0.02,
+        "source_conditional_bias_bound": 0.02,
+        "source_instructions_per_trial": 37,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "source_success_lower_bound": 0.010877552599009903,
+        "source_unitary_allowance": 5.438776299504951e-05,
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_conditional_bias_bound": 0.005,
+        "synthesis_operator_allowance": 1.356303316584776e-05,
+        "total_quantum_wires": 2
+      },
+      "accepted_samples_projected": 3506,
+      "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+      "complete_attempts_projected": 638248,
+      "complete_source_work_projected": 23615176,
+      "continuous_rotations_per_trial": 19,
+      "data_qubits": 1,
+      "epsilon": 0.05,
+      "exclusions": [
+        "certified coefficient/phase rounding",
+        "concrete synthesis of continuous RY/RZ/P",
+        "routing and Clifford scheduling",
+        "factory and physical fault model",
+        "classical compilation/controller latency",
+        "reset/readout time and faults"
+      ],
+      "failure_probability": 0.05,
+      "gate_counts": {
+        "cx": 8,
+        "h": 1,
+        "measure": 2,
+        "p": 2,
+        "reset": 2,
+        "ry": 7,
+        "rz": 10,
+        "s": 1,
+        "x": 4
+      },
+      "hardware_advantage_claimed": false,
+      "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+      "input_mode": "plus_i",
+      "literal_t_and_tdg_per_trial": 0,
+      "max_projected_attempts": 1000000000000000000,
+      "numerical_simulation_performed": false,
+      "physical_resources_computed": false,
+      "polynomial_degree": 2,
+      "readouts_per_trial": 2,
+      "resets_per_trial": 2,
+      "rotation_synthesis_performed": false,
+      "sampling_workload_executed": false,
+      "signal_calls_per_trial": 2,
+      "source_instructions_per_trial": 37,
+      "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+      "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+      "total_quantum_wires": 2,
+      "unconditional_score_budget": {
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 24284,
+        "complete_source_work_projected": 449254,
+        "continuous_rotations_per_trial": 19,
+        "data_qubits": 1,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 0,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "Z(data0) when ancilla=0; zero on every failed ancilla outcome",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 2,
+        "resets_per_trial": 2,
+        "rotation_synthesis_performed": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.045000000000000005,
+        "sampling_workload_executed": false,
+        "shots_projected": 12142,
+        "signal_calls_per_trial": 2,
+        "source_allowance": 0.02,
+        "source_instructions_per_trial": 37,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_operator_allowance": 0.0025,
+        "total_quantum_wires": 2
+      }
+    },
+    {
+      "accepted_output_budget": {
+        "accepted_samples_projected": 14360,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 7940703,
+        "compiled_success_lower_bound": 0.010850426532678207,
+        "complete_attempts_projected": 2646901,
+        "complete_source_work_projected": 235574189,
+        "conditional_bias_formula": "4eta/(p_min-2eta); requires certified whole-unitary eta and fresh iid trials",
+        "continuous_rotations_per_trial": 27,
+        "data_qubits": 2,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 14,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "normalized data0-Z on accepted ancilla-zero outputs",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 3,
+        "resets_per_trial": 3,
+        "retry_failure_probability": 0.022500000000000003,
+        "rotation_synthesis_performed": false,
+        "rounding_and_source_error_certified": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.022500000000000003,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 2,
+        "source_bias_allowance": 0.02,
+        "source_conditional_bias_bound": 0.02,
+        "source_instructions_per_trial": 89,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "source_success_lower_bound": 0.010877552599009903,
+        "source_unitary_allowance": 5.438776299504951e-05,
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_conditional_bias_bound": 0.005,
+        "synthesis_operator_allowance": 1.356303316584776e-05,
+        "total_quantum_wires": 3
+      },
+      "accepted_samples_projected": 3506,
+      "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+      "complete_attempts_projected": 638248,
+      "complete_source_work_projected": 56804072,
+      "continuous_rotations_per_trial": 27,
+      "data_qubits": 2,
+      "epsilon": 0.05,
+      "exclusions": [
+        "certified coefficient/phase rounding",
+        "concrete synthesis of continuous RY/RZ/P",
+        "routing and Clifford scheduling",
+        "factory and physical fault model",
+        "classical compilation/controller latency",
+        "reset/readout time and faults"
+      ],
+      "failure_probability": 0.05,
+      "gate_counts": {
+        "cx": 36,
+        "h": 1,
+        "measure": 3,
+        "p": 2,
+        "reset": 3,
+        "ry": 11,
+        "rz": 14,
+        "s": 1,
+        "t": 8,
+        "tdg": 6,
+        "x": 4
+      },
+      "hardware_advantage_claimed": false,
+      "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+      "input_mode": "plus_i",
+      "literal_t_and_tdg_per_trial": 14,
+      "max_projected_attempts": 1000000000000000000,
+      "numerical_simulation_performed": false,
+      "physical_resources_computed": false,
+      "polynomial_degree": 2,
+      "readouts_per_trial": 3,
+      "resets_per_trial": 3,
+      "rotation_synthesis_performed": false,
+      "sampling_workload_executed": false,
+      "signal_calls_per_trial": 2,
+      "source_instructions_per_trial": 89,
+      "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+      "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+      "total_quantum_wires": 3,
+      "unconditional_score_budget": {
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 36426,
+        "complete_source_work_projected": 1080638,
+        "continuous_rotations_per_trial": 27,
+        "data_qubits": 2,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 14,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "Z(data0) when ancilla=0; zero on every failed ancilla outcome",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 3,
+        "resets_per_trial": 3,
+        "rotation_synthesis_performed": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.045000000000000005,
+        "sampling_workload_executed": false,
+        "shots_projected": 12142,
+        "signal_calls_per_trial": 2,
+        "source_allowance": 0.02,
+        "source_instructions_per_trial": 89,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_operator_allowance": 0.0025,
+        "total_quantum_wires": 3
+      }
+    },
+    {
+      "accepted_output_budget": {
+        "accepted_samples_projected": 14360,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 13234505,
+        "compiled_success_lower_bound": 0.010850426532678207,
+        "complete_attempts_projected": 2646901,
+        "complete_source_work_projected": 510851893,
+        "conditional_bias_formula": "4eta/(p_min-2eta); requires certified whole-unitary eta and fresh iid trials",
+        "continuous_rotations_per_trial": 43,
+        "data_qubits": 4,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 42,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "normalized data0-Z on accepted ancilla-zero outputs",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 5,
+        "resets_per_trial": 5,
+        "retry_failure_probability": 0.022500000000000003,
+        "rotation_synthesis_performed": false,
+        "rounding_and_source_error_certified": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.022500000000000003,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 2,
+        "source_bias_allowance": 0.02,
+        "source_conditional_bias_bound": 0.02,
+        "source_instructions_per_trial": 193,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "source_success_lower_bound": 0.010877552599009903,
+        "source_unitary_allowance": 5.438776299504951e-05,
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_conditional_bias_bound": 0.005,
+        "synthesis_operator_allowance": 1.356303316584776e-05,
+        "total_quantum_wires": 5
+      },
+      "accepted_samples_projected": 3506,
+      "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+      "complete_attempts_projected": 638248,
+      "complete_source_work_projected": 123181864,
+      "continuous_rotations_per_trial": 43,
+      "data_qubits": 4,
+      "epsilon": 0.05,
+      "exclusions": [
+        "certified coefficient/phase rounding",
+        "concrete synthesis of continuous RY/RZ/P",
+        "routing and Clifford scheduling",
+        "factory and physical fault model",
+        "classical compilation/controller latency",
+        "reset/readout time and faults"
+      ],
+      "failure_probability": 0.05,
+      "gate_counts": {
+        "cx": 92,
+        "h": 1,
+        "measure": 5,
+        "p": 2,
+        "reset": 5,
+        "ry": 19,
+        "rz": 22,
+        "s": 1,
+        "t": 24,
+        "tdg": 18,
+        "x": 4
+      },
+      "hardware_advantage_claimed": false,
+      "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+      "input_mode": "plus_i",
+      "literal_t_and_tdg_per_trial": 42,
+      "max_projected_attempts": 1000000000000000000,
+      "numerical_simulation_performed": false,
+      "physical_resources_computed": false,
+      "polynomial_degree": 2,
+      "readouts_per_trial": 5,
+      "resets_per_trial": 5,
+      "rotation_synthesis_performed": false,
+      "sampling_workload_executed": false,
+      "signal_calls_per_trial": 2,
+      "source_instructions_per_trial": 193,
+      "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+      "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+      "total_quantum_wires": 5,
+      "unconditional_score_budget": {
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 60710,
+        "complete_source_work_projected": 2343406,
+        "continuous_rotations_per_trial": 43,
+        "data_qubits": 4,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 42,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "Z(data0) when ancilla=0; zero on every failed ancilla outcome",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 5,
+        "resets_per_trial": 5,
+        "rotation_synthesis_performed": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.045000000000000005,
+        "sampling_workload_executed": false,
+        "shots_projected": 12142,
+        "signal_calls_per_trial": 2,
+        "source_allowance": 0.02,
+        "source_instructions_per_trial": 193,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_operator_allowance": 0.0025,
+        "total_quantum_wires": 5
+      }
+    },
+    {
+      "accepted_output_budget": {
+        "accepted_samples_projected": 14360,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 23822109,
+        "compiled_success_lower_bound": 0.010850426532678207,
+        "complete_attempts_projected": 2646901,
+        "complete_source_work_projected": 1061407301,
+        "conditional_bias_formula": "4eta/(p_min-2eta); requires certified whole-unitary eta and fresh iid trials",
+        "continuous_rotations_per_trial": 75,
+        "data_qubits": 8,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 98,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "normalized data0-Z on accepted ancilla-zero outputs",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 9,
+        "resets_per_trial": 9,
+        "retry_failure_probability": 0.022500000000000003,
+        "rotation_synthesis_performed": false,
+        "rounding_and_source_error_certified": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.022500000000000003,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 2,
+        "source_bias_allowance": 0.02,
+        "source_conditional_bias_bound": 0.02,
+        "source_instructions_per_trial": 401,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "source_success_lower_bound": 0.010877552599009903,
+        "source_unitary_allowance": 5.438776299504951e-05,
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_conditional_bias_bound": 0.005,
+        "synthesis_operator_allowance": 1.356303316584776e-05,
+        "total_quantum_wires": 9
+      },
+      "accepted_samples_projected": 3506,
+      "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+      "complete_attempts_projected": 638248,
+      "complete_source_work_projected": 255937448,
+      "continuous_rotations_per_trial": 75,
+      "data_qubits": 8,
+      "epsilon": 0.05,
+      "exclusions": [
+        "certified coefficient/phase rounding",
+        "concrete synthesis of continuous RY/RZ/P",
+        "routing and Clifford scheduling",
+        "factory and physical fault model",
+        "classical compilation/controller latency",
+        "reset/readout time and faults"
+      ],
+      "failure_probability": 0.05,
+      "gate_counts": {
+        "cx": 204,
+        "h": 1,
+        "measure": 9,
+        "p": 2,
+        "reset": 9,
+        "ry": 35,
+        "rz": 38,
+        "s": 1,
+        "t": 56,
+        "tdg": 42,
+        "x": 4
+      },
+      "hardware_advantage_claimed": false,
+      "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+      "input_mode": "plus_i",
+      "literal_t_and_tdg_per_trial": 98,
+      "max_projected_attempts": 1000000000000000000,
+      "numerical_simulation_performed": false,
+      "physical_resources_computed": false,
+      "polynomial_degree": 2,
+      "readouts_per_trial": 9,
+      "resets_per_trial": 9,
+      "rotation_synthesis_performed": false,
+      "sampling_workload_executed": false,
+      "signal_calls_per_trial": 2,
+      "source_instructions_per_trial": 401,
+      "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+      "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+      "total_quantum_wires": 9,
+      "unconditional_score_budget": {
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 109278,
+        "complete_source_work_projected": 4868942,
+        "continuous_rotations_per_trial": 75,
+        "data_qubits": 8,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 98,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "Z(data0) when ancilla=0; zero on every failed ancilla outcome",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 9,
+        "resets_per_trial": 9,
+        "rotation_synthesis_performed": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.045000000000000005,
+        "sampling_workload_executed": false,
+        "shots_projected": 12142,
+        "signal_calls_per_trial": 2,
+        "source_allowance": 0.02,
+        "source_instructions_per_trial": 401,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_operator_allowance": 0.0025,
+        "total_quantum_wires": 9
+      }
+    },
+    {
+      "accepted_output_budget": {
+        "accepted_samples_projected": 14360,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 44997317,
+        "compiled_success_lower_bound": 0.010850426532678207,
+        "complete_attempts_projected": 2646901,
+        "complete_source_work_projected": 2162518117,
+        "conditional_bias_formula": "4eta/(p_min-2eta); requires certified whole-unitary eta and fresh iid trials",
+        "continuous_rotations_per_trial": 139,
+        "data_qubits": 16,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 210,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "normalized data0-Z on accepted ancilla-zero outputs",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 17,
+        "resets_per_trial": 17,
+        "retry_failure_probability": 0.022500000000000003,
+        "rotation_synthesis_performed": false,
+        "rounding_and_source_error_certified": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.022500000000000003,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 2,
+        "source_bias_allowance": 0.02,
+        "source_conditional_bias_bound": 0.02,
+        "source_instructions_per_trial": 817,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "source_success_lower_bound": 0.010877552599009903,
+        "source_unitary_allowance": 5.438776299504951e-05,
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_conditional_bias_bound": 0.005,
+        "synthesis_operator_allowance": 1.356303316584776e-05,
+        "total_quantum_wires": 17
+      },
+      "accepted_samples_projected": 3506,
+      "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+      "complete_attempts_projected": 638248,
+      "complete_source_work_projected": 521448616,
+      "continuous_rotations_per_trial": 139,
+      "data_qubits": 16,
+      "epsilon": 0.05,
+      "exclusions": [
+        "certified coefficient/phase rounding",
+        "concrete synthesis of continuous RY/RZ/P",
+        "routing and Clifford scheduling",
+        "factory and physical fault model",
+        "classical compilation/controller latency",
+        "reset/readout time and faults"
+      ],
+      "failure_probability": 0.05,
+      "gate_counts": {
+        "cx": 428,
+        "h": 1,
+        "measure": 17,
+        "p": 2,
+        "reset": 17,
+        "ry": 67,
+        "rz": 70,
+        "s": 1,
+        "t": 120,
+        "tdg": 90,
+        "x": 4
+      },
+      "hardware_advantage_claimed": false,
+      "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+      "input_mode": "plus_i",
+      "literal_t_and_tdg_per_trial": 210,
+      "max_projected_attempts": 1000000000000000000,
+      "numerical_simulation_performed": false,
+      "physical_resources_computed": false,
+      "polynomial_degree": 2,
+      "readouts_per_trial": 17,
+      "resets_per_trial": 17,
+      "rotation_synthesis_performed": false,
+      "sampling_workload_executed": false,
+      "signal_calls_per_trial": 2,
+      "source_instructions_per_trial": 817,
+      "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+      "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+      "total_quantum_wires": 17,
+      "unconditional_score_budget": {
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 206414,
+        "complete_source_work_projected": 9920014,
+        "continuous_rotations_per_trial": 139,
+        "data_qubits": 16,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 210,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "Z(data0) when ancilla=0; zero on every failed ancilla outcome",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 17,
+        "resets_per_trial": 17,
+        "rotation_synthesis_performed": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.045000000000000005,
+        "sampling_workload_executed": false,
+        "shots_projected": 12142,
+        "signal_calls_per_trial": 2,
+        "source_allowance": 0.02,
+        "source_instructions_per_trial": 817,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_operator_allowance": 0.0025,
+        "total_quantum_wires": 17
+      }
+    },
+    {
+      "accepted_output_budget": {
+        "accepted_samples_projected": 14360,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 87347733,
+        "compiled_success_lower_bound": 0.010850426532678207,
+        "complete_attempts_projected": 2646901,
+        "complete_source_work_projected": 4364739749,
+        "conditional_bias_formula": "4eta/(p_min-2eta); requires certified whole-unitary eta and fresh iid trials",
+        "continuous_rotations_per_trial": 267,
+        "data_qubits": 32,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 434,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "normalized data0-Z on accepted ancilla-zero outputs",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 33,
+        "resets_per_trial": 33,
+        "retry_failure_probability": 0.022500000000000003,
+        "rotation_synthesis_performed": false,
+        "rounding_and_source_error_certified": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.022500000000000003,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 2,
+        "source_bias_allowance": 0.02,
+        "source_conditional_bias_bound": 0.02,
+        "source_instructions_per_trial": 1649,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "source_success_lower_bound": 0.010877552599009903,
+        "source_unitary_allowance": 5.438776299504951e-05,
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_conditional_bias_bound": 0.005,
+        "synthesis_operator_allowance": 1.356303316584776e-05,
+        "total_quantum_wires": 33
+      },
+      "accepted_samples_projected": 3506,
+      "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+      "complete_attempts_projected": 638248,
+      "complete_source_work_projected": 1052470952,
+      "continuous_rotations_per_trial": 267,
+      "data_qubits": 32,
+      "epsilon": 0.05,
+      "exclusions": [
+        "certified coefficient/phase rounding",
+        "concrete synthesis of continuous RY/RZ/P",
+        "routing and Clifford scheduling",
+        "factory and physical fault model",
+        "classical compilation/controller latency",
+        "reset/readout time and faults"
+      ],
+      "failure_probability": 0.05,
+      "gate_counts": {
+        "cx": 876,
+        "h": 1,
+        "measure": 33,
+        "p": 2,
+        "reset": 33,
+        "ry": 131,
+        "rz": 134,
+        "s": 1,
+        "t": 248,
+        "tdg": 186,
+        "x": 4
+      },
+      "hardware_advantage_claimed": false,
+      "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+      "input_mode": "plus_i",
+      "literal_t_and_tdg_per_trial": 434,
+      "max_projected_attempts": 1000000000000000000,
+      "numerical_simulation_performed": false,
+      "physical_resources_computed": false,
+      "polynomial_degree": 2,
+      "readouts_per_trial": 33,
+      "resets_per_trial": 33,
+      "rotation_synthesis_performed": false,
+      "sampling_workload_executed": false,
+      "signal_calls_per_trial": 2,
+      "source_instructions_per_trial": 1649,
+      "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+      "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+      "total_quantum_wires": 33,
+      "unconditional_score_budget": {
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 400686,
+        "complete_source_work_projected": 20022158,
+        "continuous_rotations_per_trial": 267,
+        "data_qubits": 32,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 434,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "Z(data0) when ancilla=0; zero on every failed ancilla outcome",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 33,
+        "resets_per_trial": 33,
+        "rotation_synthesis_performed": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.045000000000000005,
+        "sampling_workload_executed": false,
+        "shots_projected": 12142,
+        "signal_calls_per_trial": 2,
+        "source_allowance": 0.02,
+        "source_instructions_per_trial": 1649,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_operator_allowance": 0.0025,
+        "total_quantum_wires": 33
+      }
+    },
+    {
+      "accepted_output_budget": {
+        "accepted_samples_projected": 14360,
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 172048565,
+        "compiled_success_lower_bound": 0.010850426532678207,
+        "complete_attempts_projected": 2646901,
+        "complete_source_work_projected": 8769183013,
+        "conditional_bias_formula": "4eta/(p_min-2eta); requires certified whole-unitary eta and fresh iid trials",
+        "continuous_rotations_per_trial": 523,
+        "data_qubits": 64,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 882,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "normalized data0-Z on accepted ancilla-zero outputs",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 65,
+        "resets_per_trial": 65,
+        "retry_failure_probability": 0.022500000000000003,
+        "rotation_synthesis_performed": false,
+        "rounding_and_source_error_certified": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.022500000000000003,
+        "sampling_workload_executed": false,
+        "signal_calls_per_trial": 2,
+        "source_bias_allowance": 0.02,
+        "source_conditional_bias_bound": 0.02,
+        "source_instructions_per_trial": 3313,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "source_success_lower_bound": 0.010877552599009903,
+        "source_unitary_allowance": 5.438776299504951e-05,
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_conditional_bias_bound": 0.005,
+        "synthesis_operator_allowance": 1.356303316584776e-05,
+        "total_quantum_wires": 65
+      },
+      "accepted_samples_projected": 3506,
+      "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+      "complete_attempts_projected": 638248,
+      "complete_source_work_projected": 2114515624,
+      "continuous_rotations_per_trial": 523,
+      "data_qubits": 64,
+      "epsilon": 0.05,
+      "exclusions": [
+        "certified coefficient/phase rounding",
+        "concrete synthesis of continuous RY/RZ/P",
+        "routing and Clifford scheduling",
+        "factory and physical fault model",
+        "classical compilation/controller latency",
+        "reset/readout time and faults"
+      ],
+      "failure_probability": 0.05,
+      "gate_counts": {
+        "cx": 1772,
+        "h": 1,
+        "measure": 65,
+        "p": 2,
+        "reset": 65,
+        "ry": 259,
+        "rz": 262,
+        "s": 1,
+        "t": 504,
+        "tdg": 378,
+        "x": 4
+      },
+      "hardware_advantage_claimed": false,
+      "ideal_coefficient_success_lower_bound": 0.010986328125000002,
+      "input_mode": "plus_i",
+      "literal_t_and_tdg_per_trial": 882,
+      "max_projected_attempts": 1000000000000000000,
+      "numerical_simulation_performed": false,
+      "physical_resources_computed": false,
+      "polynomial_degree": 2,
+      "readouts_per_trial": 65,
+      "resets_per_trial": 65,
+      "rotation_synthesis_performed": false,
+      "sampling_workload_executed": false,
+      "signal_calls_per_trial": 2,
+      "source_instructions_per_trial": 3313,
+      "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+      "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+      "total_quantum_wires": 65,
+      "unconditional_score_budget": {
+        "bound_scope": "ideal polynomial/explicit unitary signal and independent fresh trials; coefficient and gate rounding must be certified separately",
+        "classical_readout_bits_projected": 789230,
+        "complete_source_work_projected": 40226446,
+        "continuous_rotations_per_trial": 523,
+        "data_qubits": 64,
+        "epsilon": 0.05,
+        "exclusions": [
+          "certified coefficient/phase rounding",
+          "concrete synthesis of continuous RY/RZ/P",
+          "routing and Clifford scheduling",
+          "factory and physical fault model",
+          "classical compilation/controller latency",
+          "reset/readout time and faults"
+        ],
+        "failure_probability": 0.05,
+        "hardware_advantage_claimed": false,
+        "input_mode": "plus_i",
+        "literal_t_and_tdg_per_trial": 882,
+        "max_projected_attempts": 1000000000000000000,
+        "output_mode": "Z(data0) when ancilla=0; zero on every failed ancilla outcome",
+        "physical_failure_probability": 0.005,
+        "physical_resources_computed": false,
+        "polynomial_degree": 2,
+        "postselection_retry_discount": false,
+        "readouts_per_trial": 65,
+        "resets_per_trial": 65,
+        "rotation_synthesis_performed": false,
+        "sampling_allowance": 0.025,
+        "sampling_failure_probability": 0.045000000000000005,
+        "sampling_workload_executed": false,
+        "shots_projected": 12142,
+        "signal_calls_per_trial": 2,
+        "source_allowance": 0.02,
+        "source_instructions_per_trial": 3313,
+        "source_scaling": "d(25n-14)+3(d+1)+preparation+2(n+1)",
+        "success_bound_formula": "[max_j(|pj|-sum_{k!=j}|pk|)]^2 when positive",
+        "synthesis_bias_allowance": 0.005,
+        "synthesis_operator_allowance": 0.0025,
+        "total_quantum_wires": 65
+      }
+    }
+  ],
+  "schema": "openquantum.gqsp.inverse_study.v1",
+  "scope": "five bounded ideal cases; large size exports are generation-only; no synthesis/physical/hardware/formal claims",
+  "source_commit": "f271129d8bd268bee1dfcdc435f61075dcf2c008",
+  "source_sha256": {
+    "LICENSE.txt": "5040a62bb2735a171968f6ed4f10ebdb1f066a05d5549e3b3181129cda4ef67c",
+    "generate_simulation_gqsp_phase_generation.py": "6836d11db9ccc665ad607d883da7d75c601cabdf9f6bb545420f22c487dbf6a3",
+    "gqsp.py": "a013aeae83968d071f76093647d0c9f68498718a035c215998c8c85d325a68d2",
+    "gqsp_phase_generation.py": "d10979af7141a47ea05a3157ab2918b232eb255cf95b943e261ba2861d1b8b25",
+    "requirements-lock.txt": "6a74e5959e5b64c95e820aad7032b4240747cb92541878ea72c9cc55b86a3088"
+  },
+  "source_worktree_dirty": true
+}

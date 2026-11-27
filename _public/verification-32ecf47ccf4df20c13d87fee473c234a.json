@@ -1,0 +1,297 @@
+{
+  "full_unitary_scope": "all main and normalized-chain rows with at most two system/five total wires; no phase alignment",
+  "inverse_phase_solver_calls": 0,
+  "jupyter_kernel_executed": false,
+  "native_grid_synthesis_calls": 0,
+  "native_qdk_calls": 0,
+  "new_verifier_exporter_pins": {
+    "phase_exporter": {
+      "file": "src/openquantum/phase_safe_qasm.py",
+      "sha256": "2c82a55b1053bfac9ca89c03724b3a1f9cebe04d4d540e6c6d8d0e72fb37343a"
+    },
+    "qasm_parser": {
+      "file": "scripts/tail_resource_qasm.py",
+      "sha256": "881b21fed5bae0bc4702f09f6b392823537582bf0e27b938929afa56372d3154"
+    },
+    "reconstruction": {
+      "file": "src/openquantum/scalable_instrument_reconstruction.py",
+      "sha256": "26e3527e4c46bb39c3c2e05e37bc0e6d88dece7dd3e422416269f00a27fa5100"
+    },
+    "replay": {
+      "file": "src/openquantum/scalable_instrument_replay.py",
+      "sha256": "947274996179d94595339afaf261030c346ba999b284d408068d026ed7e2a163"
+    },
+    "verifier": {
+      "file": "scripts/verify_simulation_gqsp_hamiltonian_physical_saved.py",
+      "sha256": "c9ef2e40a0e22586348d9958766660850709b100c60d5416ea59389951e8c4ad"
+    }
+  },
+  "original_evidence_pins": {
+    "logical_manifest_sha256": "e04db2ceea93cb9b1b80c4e505c837f522ce820952801c72ac6f0b37a3ec506c",
+    "logical_study_sha256": "cbc8259bd35a6bdbf3e35a4fb96c72177c7ac856341e53fd951f8f686a8598b3",
+    "physical_manifest_sha256": "963b50b5e9c564197c9460338af2e816e8cfe75f8d96d04be0556c7210b38722",
+    "physical_report_sha256": "e1779387599a5cb121fedbb52caf1271bf15d31359cc05f85b3c28454c3bd93f"
+  },
+  "original_source_pins": {
+    "baseline_macro_source": {
+      "file": "src/openquantum/instrument_resources.py",
+      "sha256": "fb8893b8db2ebfe142168e893c630cf5c00aa51d1772fc2cf0b9e9024ce0d863"
+    },
+    "hamiltonian": {
+      "file": "src/openquantum/simulation/gqsp_hamiltonian.py",
+      "sha256": "756f0e878b45ea3a8997c58432adca562497b17d811b287df4b6690465ffdf5f"
+    },
+    "instrument_compiler": {
+      "file": "src/openquantum/scalable_instrument_resources.py",
+      "sha256": "b818117da2d1f38150bcdf36aa54ce1f5e048d113152f622093f0336ad4df2b6"
+    },
+    "inverse_compiler": {
+      "file": "src/openquantum/simulation/gqsp_phase_generation.py",
+      "sha256": "d10979af7141a47ea05a3157ab2918b232eb255cf95b943e261ba2861d1b8b25"
+    },
+    "lock": {
+      "file": "requirements-lock.txt",
+      "sha256": "6a74e5959e5b64c95e820aad7032b4240747cb92541878ea72c9cc55b86a3088"
+    },
+    "pauli_access": {
+      "file": "src/openquantum/simulation/lcu.py",
+      "sha256": "aceb7c03b49e9b65ed71313ad6b283f2d143ac1d2fceceea1ddfa94dc44fffe6"
+    },
+    "physical_model": {
+      "file": "src/openquantum/scalable_instrument_model.py",
+      "sha256": "d638fe5239a042367d1a5e33f49e5f7c5b662b8afcc58dbfdcc890ab829cd89c"
+    },
+    "producer": {
+      "file": "scripts/generate_simulation_gqsp_hamiltonian_physical.py",
+      "sha256": "0ddb8e7281f8756e54482cf29a09bdfdcf421681799bd3dfac0cfdff6cb5a718"
+    },
+    "project_license": {
+      "file": "LICENSE",
+      "sha256": "5040a62bb2735a171968f6ed4f10ebdb1f066a05d5549e3b3181129cda4ef67c"
+    },
+    "signal_generator": {
+      "file": "src/openquantum/simulation/gqsp.py",
+      "sha256": "a013aeae83968d071f76093647d0c9f68498718a035c215998c8c85d325a68d2"
+    },
+    "walk_generator": {
+      "file": "src/openquantum/simulation/qsp.py",
+      "sha256": "bbcf502c58847c52b9d7e7c2ba8d66516609cbf0307046373cb1eb25c0aebb9f"
+    }
+  },
+  "physical_profile_unchanged": {
+    "code_cycle_time_ns": 1000,
+    "controller_failure_per_decision": 1e-15,
+    "factory_feedback_rounds_reserved": 3,
+    "factory_pipeline_failure_bound": 0.01,
+    "initialization_residual_prefactor": 0.1,
+    "maximum_code_distance": 49,
+    "memory_prefactor": 0.1,
+    "memory_threshold": 0.01,
+    "physical_error_rate": 0.0001,
+    "physical_gate_time_ns": 100,
+    "physical_initialization_time_ns": 100,
+    "physical_measurement_time_ns": 500,
+    "reaction_time_ns": 10000
+  },
+  "remaining_scope": "numerical saved-word and finite full-unitary checks; conditional retained-catalog model, no interval/formal/hardware guarantee",
+  "rows": [
+    {
+      "case_name": "one-spin",
+      "compiled_global_phase_hex": "0x1.921fb54442d05p+2",
+      "compiled_operations": 7117,
+      "compiled_signature_sha256": "8a7f6b4a6c87c6bfb0c2a9ab4faaecaaf2290479db8c22168162127f11916e0d",
+      "complete_attempts": 428435,
+      "controller_slots": 36417364,
+      "corrected_qasm_full_unitary_error": 0.0,
+      "corrected_qasm_sha256": "11a105ef723a531d40baf52cbfa6e234cefaa4adf562374a816a743edfb4f46d",
+      "full_unitary_checked": true,
+      "full_unitary_error": 1.8599656027651023e-06,
+      "global_phase_alignment_used": false,
+      "historical_compiled_qasm_phase_omitted": true,
+      "physical_model_status": "computed_conditional_restricted_catalog_model",
+      "physical_pareto_points_reproduced": 3,
+      "replay_mapping_authenticated_by_physical_report_sha256": "e1779387599a5cb121fedbb52caf1271bf15d31359cc05f85b3c28454c3bd93f",
+      "retained_dense_result_max_discrepancy": 9.40569146022928e-14,
+      "retained_dense_result_numerical_guard": 5e-10,
+      "retained_dense_results_reproduced": true,
+      "saved_word_replay": {
+        "compiled_signature_sha256": "8a7f6b4a6c87c6bfb0c2a9ab4faaecaaf2290479db8c22168162127f11916e0d",
+        "formal_interval_certificate": false,
+        "guarded_numerical_operator_error_upper_estimate": 4.922283582965336e-06,
+        "guarded_replayed_operator_error_upper_estimate": 4.922283551839966e-06,
+        "large_quantum_simulation_performed": false,
+        "native_grid_synthesis_calls": 0,
+        "native_qdk_calls": 0,
+        "original_source_signature_sha256": "c2cca8ce4bcd48bbcbcbdb147d2b2ff3d6b4ca771016cb75ece96d383ad2c75a",
+        "retained_report_authentication_scope": "semantic-only mapping; caller is responsible for authenticating retained report metadata",
+        "status": "passed_regenerated_source_retained_report_replay"
+      },
+      "strategy": "offset",
+      "system_qubits": 1
+    },
+    {
+      "case_name": "one-spin",
+      "compiled_global_phase_hex": "0x1.921fb54442ca0p-2",
+      "compiled_operations": 5417,
+      "compiled_signature_sha256": "943ea54327dcac108b7e4ff5ce73077d91922e8735450b8b44d375a94452a4b9",
+      "complete_attempts": 428435,
+      "controller_slots": 36417364,
+      "corrected_qasm_full_unitary_error": 0.0,
+      "corrected_qasm_sha256": "714b221c7646d4e1b83cfd5905031a8fed22d6cf69ec09a92328484240780c57",
+      "full_unitary_checked": true,
+      "full_unitary_error": 1.4743774019328957e-06,
+      "global_phase_alignment_used": false,
+      "historical_compiled_qasm_phase_omitted": true,
+      "physical_model_status": "computed_conditional_restricted_catalog_model",
+      "physical_pareto_points_reproduced": 3,
+      "replay_mapping_authenticated_by_physical_report_sha256": "e1779387599a5cb121fedbb52caf1271bf15d31359cc05f85b3c28454c3bd93f",
+      "retained_dense_result_max_discrepancy": 7.421840919619171e-14,
+      "retained_dense_result_numerical_guard": 5e-10,
+      "retained_dense_results_reproduced": true,
+      "saved_word_replay": {
+        "compiled_signature_sha256": "943ea54327dcac108b7e4ff5ce73077d91922e8735450b8b44d375a94452a4b9",
+        "formal_interval_certificate": false,
+        "guarded_numerical_operator_error_upper_estimate": 4.866021606675155e-06,
+        "guarded_replayed_operator_error_upper_estimate": 4.8660216046560995e-06,
+        "large_quantum_simulation_performed": false,
+        "native_grid_synthesis_calls": 0,
+        "native_qdk_calls": 0,
+        "original_source_signature_sha256": "2cd8f93629c370d59737aa06ef9b657ec22f2c338dc7b9e2851643d86c5eb69d",
+        "retained_report_authentication_scope": "semantic-only mapping; caller is responsible for authenticating retained report metadata",
+        "status": "passed_regenerated_source_retained_report_replay"
+      },
+      "strategy": "mixed",
+      "system_qubits": 1
+    },
+    {
+      "case_name": "normalized-chain-n1",
+      "compiled_global_phase_hex": "0x1.921fb54442ca0p-2",
+      "compiled_operations": 5417,
+      "compiled_signature_sha256": "90b9ca8115be01d490f0e89aca8e26fac870c5104592692cbf424444f0ae1a7f",
+      "complete_attempts": 428435,
+      "controller_slots": 36417364,
+      "full_unitary_checked": true,
+      "full_unitary_error": 1.4743774012118142e-06,
+      "global_phase_alignment_used": false,
+      "physical_model_status": "computed_conditional_restricted_catalog_model",
+      "physical_pareto_points_reproduced": 3,
+      "replay_mapping_authenticated_by_physical_report_sha256": "e1779387599a5cb121fedbb52caf1271bf15d31359cc05f85b3c28454c3bd93f",
+      "saved_word_replay": {
+        "compiled_signature_sha256": "90b9ca8115be01d490f0e89aca8e26fac870c5104592692cbf424444f0ae1a7f",
+        "formal_interval_certificate": false,
+        "guarded_numerical_operator_error_upper_estimate": 4.866021606675155e-06,
+        "guarded_replayed_operator_error_upper_estimate": 4.8660216046560995e-06,
+        "large_quantum_simulation_performed": false,
+        "native_grid_synthesis_calls": 0,
+        "native_qdk_calls": 0,
+        "original_source_signature_sha256": "c3f58b943d9908b748cd1ba80c1bd1d882205bd2292000215f58805f615b3df4",
+        "retained_report_authentication_scope": "semantic-only mapping; caller is responsible for authenticating retained report metadata",
+        "status": "passed_regenerated_source_retained_report_replay"
+      },
+      "strategy": "mixed",
+      "system_qubits": 1
+    },
+    {
+      "case_name": "normalized-chain-n2",
+      "catalog_refusal_reproduced": "No feasible common machine in the supplied frozen catalog/scenario domain",
+      "compiled_global_phase_hex": "0x1.f6a7a295537e0p+0",
+      "compiled_operations": 209058,
+      "compiled_signature_sha256": "6e4760bcbde722ad6684869f0f9057cd171b6f302ae81689b2436f86c9109b17",
+      "complete_attempts": 428435,
+      "controller_slots": 38131104,
+      "full_unitary_checked": true,
+      "full_unitary_error": 3.861040133059228e-06,
+      "global_phase_alignment_used": false,
+      "physical_model_status": "restricted_catalog_infeasible",
+      "replay_mapping_authenticated_by_physical_report_sha256": "e1779387599a5cb121fedbb52caf1271bf15d31359cc05f85b3c28454c3bd93f",
+      "saved_word_replay": {
+        "compiled_signature_sha256": "6e4760bcbde722ad6684869f0f9057cd171b6f302ae81689b2436f86c9109b17",
+        "formal_interval_certificate": false,
+        "guarded_numerical_operator_error_upper_estimate": 2.011450743719686e-05,
+        "guarded_replayed_operator_error_upper_estimate": 2.0114507274647707e-05,
+        "large_quantum_simulation_performed": false,
+        "native_grid_synthesis_calls": 0,
+        "native_qdk_calls": 0,
+        "original_source_signature_sha256": "71fd5dfa1ed2f8cbc58affb65f5d8375b23afc30dac4b8a3204e01ec718dbe0e",
+        "retained_report_authentication_scope": "semantic-only mapping; caller is responsible for authenticating retained report metadata",
+        "status": "passed_regenerated_source_retained_report_replay"
+      },
+      "strategy": "mixed",
+      "system_qubits": 2
+    },
+    {
+      "case_name": "normalized-chain-n4",
+      "catalog_refusal_reproduced": "No feasible common machine in the supplied frozen catalog/scenario domain",
+      "compiled_global_phase_hex": "0x1.f6a7a295537e0p+0",
+      "compiled_operations": 222324,
+      "compiled_signature_sha256": "1ae25d3d167c46809d1da6461729f97ec3ba23edcbdaee3c27d89c3e7c381b19",
+      "complete_attempts": 428435,
+      "controller_slots": 40273279,
+      "full_unitary_checked": false,
+      "physical_model_status": "restricted_catalog_infeasible",
+      "replay_mapping_authenticated_by_physical_report_sha256": "e1779387599a5cb121fedbb52caf1271bf15d31359cc05f85b3c28454c3bd93f",
+      "saved_word_replay": {
+        "compiled_signature_sha256": "1ae25d3d167c46809d1da6461729f97ec3ba23edcbdaee3c27d89c3e7c381b19",
+        "formal_interval_certificate": false,
+        "guarded_numerical_operator_error_upper_estimate": 4.254419048074601e-06,
+        "guarded_replayed_operator_error_upper_estimate": 4.254419048074601e-06,
+        "large_quantum_simulation_performed": false,
+        "native_grid_synthesis_calls": 0,
+        "native_qdk_calls": 0,
+        "original_source_signature_sha256": "44f1523adc914137bf3f1c32ba3f1b0d6547a9a884f5e8a540a465ffb6ca8a43",
+        "retained_report_authentication_scope": "semantic-only mapping; caller is responsible for authenticating retained report metadata",
+        "status": "passed_regenerated_source_retained_report_replay"
+      },
+      "strategy": "mixed",
+      "system_qubits": 4
+    },
+    {
+      "case_name": "normalized-chain-n8",
+      "catalog_refusal_reproduced": "No feasible common machine in the supplied frozen catalog/scenario domain",
+      "compiled_global_phase_hex": "0x1.921fb54441f38p+0",
+      "compiled_operations": 1238996,
+      "compiled_signature_sha256": "81c59f474348ad6e2f7195572916382aad934f59b66c61b9426cbfbdf3f4d2fd",
+      "complete_attempts": 428435,
+      "controller_slots": 43272324,
+      "full_unitary_checked": false,
+      "physical_model_status": "restricted_catalog_infeasible",
+      "replay_mapping_authenticated_by_physical_report_sha256": "e1779387599a5cb121fedbb52caf1271bf15d31359cc05f85b3c28454c3bd93f",
+      "saved_word_replay": {
+        "compiled_signature_sha256": "81c59f474348ad6e2f7195572916382aad934f59b66c61b9426cbfbdf3f4d2fd",
+        "formal_interval_certificate": false,
+        "guarded_numerical_operator_error_upper_estimate": 2.9445460647183625e-06,
+        "guarded_replayed_operator_error_upper_estimate": 2.9445460647183625e-06,
+        "large_quantum_simulation_performed": false,
+        "native_grid_synthesis_calls": 0,
+        "native_qdk_calls": 0,
+        "original_source_signature_sha256": "ea60121b80756510f35895bf0a71923da7a54bad5ba4d86b1801cced915d2f13",
+        "retained_report_authentication_scope": "semantic-only mapping; caller is responsible for authenticating retained report metadata",
+        "status": "passed_regenerated_source_retained_report_replay"
+      },
+      "strategy": "mixed",
+      "system_qubits": 8
+    },
+    {
+      "case_name": "normalized-chain-n16",
+      "compiler_refusal_reproduced": "Logical routing exceeds the lowering-operation bound",
+      "complete_attempts": 428435,
+      "controller_slots": 47985109,
+      "full_unitary_checked": false,
+      "physical_model_status": "compiler_domain_refusal",
+      "strategy": "mixed",
+      "system_qubits": 16
+    },
+    {
+      "case_name": "normalized-chain-n32",
+      "compiler_refusal_reproduced": "Source exceeds the operation bound",
+      "complete_attempts": 428435,
+      "controller_slots": 56125374,
+      "full_unitary_checked": false,
+      "physical_model_status": "compiler_domain_refusal",
+      "strategy": "mixed",
+      "system_qubits": 32
+    }
+  ],
+  "schema": "openquantum.gqsp.hamiltonian_saved_verification.v1",
+  "status": "passed_saved_only_phase_safe_verification"
+}

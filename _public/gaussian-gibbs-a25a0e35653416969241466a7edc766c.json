@@ -1,0 +1,200 @@
+{
+  "schema": "openquantum.matched_surface_code_baseline.v1",
+  "case": "gaussian-gibbs",
+  "article": "algorithms/simulation/detailed-balance-gibbs.md",
+  "input_pins": [
+    {
+      "file": "assets/generated/simulation/gaussian-gibbs-sampler-20261123/circuits/measured-preparation.phase-aware.qasm3",
+      "bytes": 520460,
+      "sha256": "5ef0b99f3ce46fec5143b47968aba486205d0621b08a185599df24502c6868f1"
+    },
+    {
+      "file": "assets/generated/simulation/gaussian-gibbs-sampler-20261123/resources.json",
+      "bytes": 5681,
+      "sha256": "a14f11d1ff5af6323b47d9255bacbdae99e518b0ac0ca197e0923095716cc543"
+    }
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "python_binary_sha256": "fd6a9a25baeac2f807628268048be5473a498e781ab7a45941fdf35c8050f365",
+    "packages": {
+      "qiskit": "2.6.2",
+      "qdk": "1.34.0",
+      "numpy": "2.5.4"
+    }
+  },
+  "source_wires": 24,
+  "source_event_counts_per_preparation": {
+    "reset": 12399,
+    "h": 197001,
+    "ry": 657125,
+    "rz": 139500,
+    "cx": 1284750,
+    "p": 293250,
+    "x": 83875,
+    "tdg": 159875,
+    "t": 177000,
+    "measure": 1
+  },
+  "complete_preparations": 4789,
+  "preparation_populations_executed": false,
+  "full_native_circuit_materialized": false,
+  "native_single_gate_words_compiled_and_numerically_checked": true,
+  "full_native_output_correctness_or_hardware_certificate": false,
+  "native_words": {
+    "file": "gaussian-gibbs-native-words.json",
+    "sha256": "b38de1bb1a44045116825c32f091d61a17efe47ac7dba903391c3afb2aca2be3",
+    "targets": 405
+  },
+  "native_synthesis_envelope": {
+    "maxima_by_rotation_kind": {
+      "p": {
+        "s": 52,
+        "t": 96,
+        "h": 97,
+        "x": 1
+      },
+      "ry": {
+        "h": 101,
+        "sdg": 1,
+        "s": 64,
+        "t": 98,
+        "x": 1
+      },
+      "rz": {
+        "t": 98,
+        "h": 98,
+        "s": 57,
+        "x": 1
+      }
+    },
+    "per_kind_maximum_numerical_error_guard": {
+      "p": 4.0585570132469734e-10,
+      "ry": 4.0603006584684773e-10,
+      "rz": 4.022622971187052e-10
+    },
+    "complete_preparation_operator_error_guard_upper": 0.0004419452818811367,
+    "per_rotation_operator_allowance": 4.587682073632298e-09,
+    "rotation_occurrences_per_preparation": 1089875,
+    "native_event_envelope": {
+      "h": 108682876,
+      "x": 1173750,
+      "measure": 1,
+      "initial_reset": 24,
+      "reset": 12375,
+      "cx": 26361000,
+      "t_q23": 106398250,
+      "tdg_q23": 159875,
+      "s": 65256500,
+      "sdg": 657125
+    }
+  },
+  "source_global_phase_records": [
+    {
+      "angle_hex": "0x0.0p+0",
+      "multiplicity": 1
+    },
+    {
+      "angle_hex": "0x0.0p+0",
+      "multiplicity": 125
+    }
+  ],
+  "physical_failure_budget": 0.0095,
+  "factory_availability_budget": 0.0005,
+  "sampling_failure": 0.04,
+  "conditional_total_failure_target": 0.05,
+  "synthesis_operator_allowance_per_preparation": 0.005,
+  "sampling_or_algorithm_target_inferred_from_physical_price": false,
+  "method_notes": [
+    "One-spin125-round initialized/readout sampler; loop expansion counts every discarded/reset outcome.",
+    "P gates are compiled with their known angle/2 scalar retained, not silently replaced by RZ.",
+    "4789Z-mean preparations remain unexecuted; their budget does not transfer to interactingn2/R512."
+  ],
+  "accounting_scope": [
+    "Per-kind maxima over all recorded single-gate words give a conservative native-count envelope, not exact compiled-circuit counts.",
+    "Line routing uses6(distance-1)+1CX per nonlocalCX; aggregate-only sources use the full-width worst case.",
+    "T/Tdg transport is charged at the furthest data wire; all reserved patches stay live during serialized factory, control and postprocessing slots.",
+    "Known synthesis global phases are retained analytically without fitting. Further coherent control needs the corresponding conditional phase gates.",
+    "Finite2x2 numerical Frobenius guards are not interval/formal numerical-backend certificates.",
+    "Frozen Grover/PSSPC baselines unchanged; this is the existing measured-instrument surface-code scenario with its frozen profile and supplied factory catalogue."
+  ],
+  "model_source_pins": [
+    {
+      "file": "src/openquantum/instrument_resources.py",
+      "bytes": 52381,
+      "sha256": "fb8893b8db2ebfe142168e893c630cf5c00aa51d1772fc2cf0b9e9024ce0d863"
+    },
+    {
+      "file": "src/openquantum/scalable_instrument_model.py",
+      "bytes": 38394,
+      "sha256": "d638fe5239a042367d1a5e33f49e5f7c5b662b8afcc58dbfdcc890ab829cd89c"
+    },
+    {
+      "file": "src/openquantum/scalable_instrument_resources.py",
+      "bytes": 30592,
+      "sha256": "b818117da2d1f38150bcdf36aa54ce1f5e048d113152f622093f0336ad4df2b6"
+    }
+  ],
+  "synthesis_output_distribution_guard_per_preparation": 0.0004419452818811367,
+  "synthesis_bounded_Z_mean_bias_guard": 0.0008838905637622734,
+  "pricing_status": "no_admissible_point_for_selected_envelope_and_retained_catalogue",
+  "inadmissible_candidate_prices": [
+    {
+      "data_code_distance": 11,
+      "peak_physical_qubits": 30366,
+      "serialized_runtime_ns": 8584915012865289800,
+      "full_physical_failure_model": 81632.15811331526,
+      "probability_upper_bound_capped_at_one": 1.0,
+      "distance_independent_controller_contribution": 0.42986864656148505,
+      "factory_output_quality_contribution": 17.96943548318813,
+      "factory_retry_cap": 8,
+      "admissible": false
+    },
+    {
+      "data_code_distance": 11,
+      "peak_physical_qubits": 27715,
+      "serialized_runtime_ns": 8674729020335289800,
+      "full_physical_failure_model": 82485.39118428025,
+      "probability_upper_bound_capped_at_one": 1.0,
+      "distance_independent_controller_contribution": 0.42986864656148505,
+      "factory_output_quality_contribution": 17.96943548318813,
+      "factory_retry_cap": 8,
+      "admissible": false
+    },
+    {
+      "data_code_distance": 15,
+      "peak_physical_qubits": 279278,
+      "serialized_runtime_ns": 10785821432938577800,
+      "full_physical_failure_model": 10.682676706503443,
+      "probability_upper_bound_capped_at_one": 1.0,
+      "distance_independent_controller_contribution": 0.42986864656148505,
+      "factory_output_quality_contribution": 1.0869536131313268e-05,
+      "factory_retry_cap": 8,
+      "admissible": false
+    },
+    {
+      "data_code_distance": 15,
+      "peak_physical_qubits": 274339,
+      "serialized_runtime_ns": 10908295079488577800,
+      "full_physical_failure_model": 10.799026670725944,
+      "probability_upper_bound_capped_at_one": 1.0,
+      "distance_independent_controller_contribution": 0.42986864656148505,
+      "factory_output_quality_contribution": 1.0869536131313268e-05,
+      "factory_retry_cap": 8,
+      "admissible": false
+    },
+    {
+      "data_code_distance": 15,
+      "peak_physical_qubits": 195315,
+      "serialized_runtime_ns": 11030768726038577800,
+      "full_physical_failure_model": 10.915376634948442,
+      "probability_upper_bound_capped_at_one": 1.0,
+      "distance_independent_controller_contribution": 0.42986864656148505,
+      "factory_output_quality_contribution": 1.0869536131313268e-05,
+      "factory_retry_cap": 8,
+      "admissible": false
+    }
+  ],
+  "infeasibility_scope": "Rejection of this conservative native-count/routing envelope and frozen factory catalogue; not an impossibility bound on other implementations or architectures.",
+  "generation_seconds": 2.178111125016585
+}

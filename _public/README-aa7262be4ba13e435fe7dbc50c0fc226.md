@@ -1,0 +1,5 @@
+# Phase-safe saved Hamiltonian GQSP verification
+
+The two compiled QASM downloads explicitly retain their whole scalar with built-in zero-wire gphase. The old logical and native-physical packets are historical evidence and remain byte-for-byte unchanged. All eight rows reconstruct exact saved Euler values and replay retained native words; one/two-system-wire full unitaries, counts, normalized-output budgets, controller totals, feasible physical points and unavailable-domain outcomes are independently rechecked. No inverse phase solver, Ross-Selinger resynthesis, native QDK search, or Jupyter kernel is invoked.
+
+Use the complete locked repository/public source package with verify_simulation_gqsp_hamiltonian_physical_saved.py. Supply independently retained logical/physical manifest+study/report hashes; saved-companion verification additionally requires its independent manifest+verification hashes. Source snapshots are evidence, not a standalone flat Python environment. The original experiment source pins remain distinct from the new verifier/exporter pins. Numerical guards and a conditional serial model are not formal or hardware certificates.

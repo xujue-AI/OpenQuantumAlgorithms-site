@@ -1,0 +1,29 @@
+category,model_tier,scenario_id,hardware_or_architecture,factory_family,physical_error_rate,gate_time_ns,measurement_time_ns,data_code_distance,min_physical_qubits,runtime_at_min_qubits_ms,min_runtime_ms,qubits_at_min_runtime,full_failure_union_bound
+qdk_hardware_sweep,qdk_native_surface_code,sc-fast-1e-3,superconducting,RoundBasedFactory,0.001,50,300,21,26092,0.7161,0.2387,55484,0.00418548
+qdk_hardware_sweep,qdk_native_surface_code,sc-baseline-1e-3,superconducting,RoundBasedFactory,0.001,100,500,21,26092,1.302,0.434,55484,0.00418548
+qdk_hardware_sweep,qdk_native_surface_code,sc-baseline-3e-4,superconducting,RoundBasedFactory,0.0003,100,500,11,8772,0.682,0.31,14308,0.00331285
+qdk_hardware_sweep,qdk_native_surface_code,sc-baseline-1e-4,superconducting,RoundBasedFactory,0.0001,100,500,7,3204,0.434,0.186,4964,0.00418375
+qdk_hardware_sweep,qdk_native_surface_code,sc-ultra-1e-5,superconducting,RoundBasedFactory,1e-05,100,500,3,205,0.186,0.186,205,0.00357304
+qdk_hardware_sweep,qdk_native_surface_code,neutral-atom-1e-4,neutral_atom,RoundBasedFactory,0.0001,10000,100000,7,3204,65.1,27.9,4964,0.00418375
+qdk_hardware_sweep,qdk_native_surface_code,trapped-ion-1e-4,trapped_ion,RoundBasedFactory,0.0001,50000,100000,7,3204,151.9,65.1,4964,0.00418375
+qdk_hardware_sweep,qdk_native_surface_code,trapped-ion-1e-5,trapped_ion,RoundBasedFactory,1e-05,100000,100000,3,205,111.6,111.6,205,0.00357304
+qdk_factory_comparison,qdk_native_surface_code,RoundBasedFactory-p-0.001,superconducting,RoundBasedFactory,0.001,100,500,21,26092,1.302,0.434,55484,0.00418548
+qdk_factory_comparison,qdk_native_surface_code,Litinski19Factory-p-0.001,superconducting,Litinski19Factory,0.001,100,500,15,19248,0.93,0.434,28884,0.00299347
+qdk_factory_comparison,qdk_native_surface_code,GSJ24Factory-p-0.001,superconducting,GSJ24Factory,0.001,100,500,7,1618,0.434,0.434,1618,0.00686402
+qdk_factory_comparison,qdk_native_surface_code,RoundBasedFactory-p-0.0001,superconducting,RoundBasedFactory,0.0001,100,500,7,3204,0.434,0.186,4964,0.00418375
+qdk_factory_comparison,qdk_native_surface_code,Litinski19Factory-p-0.0001,superconducting,Litinski19Factory,0.0001,100,500,9,3552,0.558,0.186,5064,0.00299319
+qdk_factory_comparison,qdk_native_surface_code,GSJ24Factory-p-0.0001,superconducting,GSJ24Factory,0.0001,100,500,3,658,0.186,0.186,658,0.00594654
+qdk_synthesis_sweep,qdk_native_surface_code,qpe-m3-p-0.001-eps-0.001,superconducting,RoundBasedFactory,0.001,100,500,23,48055,43.47,20.79,74455,0.005
+qdk_synthesis_sweep,qdk_native_surface_code,qpe-m3-p-0.001-eps-0.0001,superconducting,RoundBasedFactory,0.001,100,500,23,48055,49.68,23.76,119295,0.005
+qdk_synthesis_sweep,qdk_native_surface_code,qpe-m3-p-0.001-eps-1e-06,superconducting,RoundBasedFactory,0.001,100,500,23,73695,62.1,29.7,128935,0.005
+qdk_synthesis_sweep,qdk_native_surface_code,qpe-m3-p-0.0001-eps-0.001,superconducting,RoundBasedFactory,0.0001,100,500,9,9275,17.01,9.45,13475,0.005
+qdk_synthesis_sweep,qdk_native_surface_code,qpe-m3-p-0.0001-eps-0.0001,superconducting,RoundBasedFactory,0.0001,100,500,9,9275,19.44,10.8,12495,0.005
+qdk_synthesis_sweep,qdk_native_surface_code,qpe-m3-p-0.0001-eps-1e-06,superconducting,RoundBasedFactory,0.0001,100,500,9,9275,24.3,13.5,13475,0.005
+parametric_cultivation,parametric_sensitivity_model,cult-dc3-p-0.001-tgt-2.5e-05,magic_state_cultivation_parametric,cultivation_d3_valid_True,0.001,100,500,11,3376,7.479616,7.479616,3376,0.005
+parametric_cultivation,parametric_sensitivity_model,cult-dc5-p-0.001-tgt-2.5e-05,magic_state_cultivation_parametric,cultivation_d5_valid_True,0.001,100,500,11,3376,48.533333,48.533333,3376,0.005
+parametric_cultivation,parametric_sensitivity_model,cult-dc3-p-0.0001-tgt-2.5e-05,magic_state_cultivation_parametric,cultivation_d3_valid_True,0.0001,100,500,5,784,0.58056,0.58056,784,0.005
+parametric_cultivation,parametric_sensitivity_model,cult-dc5-p-0.001-tgt-1e-11,magic_state_cultivation_parametric,cultivation_d5_valid_False,0.001,100,500,19,10096,63.466667,63.466667,10096,0.005
+parametric_qldpc_hybrid,parametric_sensitivity_model,grover-3q-compute-only,qldpc_memory_surface_compute_hybrid,"[[144, 12, 12]]-inspired",0.001,100,500,21,28735,1.953,1.953,28735,0.005
+parametric_qldpc_hybrid,parametric_sensitivity_model,memory-heavy-100q-50pct,qldpc_memory_surface_compute_hybrid,"[[144, 12, 12]]-inspired",0.001,100,500,19,67332,334.875,334.875,67332,0.005
+parametric_qldpc_hybrid,parametric_sensitivity_model,memory-heavy-100q-85pct,qldpc_memory_surface_compute_hybrid,"[[144, 12, 12]]-inspired",0.001,100,500,19,37510,369.7875,369.7875,37510,0.005
+parametric_qldpc_hybrid,parametric_sensitivity_model,memory-heavy-100q-85pct-yoked-p1e-4,qldpc_memory_surface_compute_hybrid,"[[72, 12, 12]]-inspired",0.0001,100,500,11,9071,178.40625,178.40625,9071,0.005

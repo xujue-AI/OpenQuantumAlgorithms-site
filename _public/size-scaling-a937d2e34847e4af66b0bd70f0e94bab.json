@@ -1,0 +1,899 @@
+{
+  "held_fixed": {
+    "n_gamma": 1.0,
+    "shots": 3329,
+    "slices": 128,
+    "time": 4.442882938158366
+  },
+  "provenance": {
+    "device": "CPU",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.4",
+      "qiskit": "2.6.2",
+      "scipy": "1.18.1"
+    },
+    "python": "3.12.14",
+    "seed": 731,
+    "sha256": {
+      "requirements-lock.txt": "6a74e5959e5b64c95e820aad7032b4240747cb92541878ea72c9cc55b86a3088",
+      "scripts/generate_continuous_search.py": "4b69477c19d987bbf8f3d0a1afa3fbf6a00a80e358a0c41bcee35adf7a9a1f0d",
+      "src/openquantum/quantum_walks_ct_search.py": "b49068239c55edcc3e5fe709d429b160ca2c8106122acd51d3a0f15d8accaab6",
+      "src/openquantum/resource_estimation.py": "1e5342f83432e4db1b1593e31fd793b462ec7a577ee5835c79bdaa5f74c37c8b"
+    },
+    "source_commit_at_generation": "f271129d8bd268bee1dfcdc435f61075dcf2c008",
+    "source_commit_scope": "source hashes are authoritative if generation precedes a commit"
+  },
+  "rows": [
+    {
+      "Strang_operator_bound": 0.002676360900877236,
+      "algorithm_operator_bound": 0.0026763609008772365,
+      "binary_angle_operator_bound": 0.0,
+      "checked_marked_probability": 0.8746740470707286,
+      "decoder_boolean_operations_all_readouts": 3329,
+      "decoder_boolean_operations_per_readout": 1,
+      "dependency_depth": 774,
+      "executions": 3329,
+      "fixed_margin_search_projection": {
+        "assumptions": [
+          "independent identical complete trials",
+          "the numerical probability margin bounds the ideal-source calculation",
+          "compiled-source probability deviation is at most the declared synthesis margin",
+          "the physical model bounds all faults across every trial"
+        ],
+        "certified_success_lower": null,
+        "complete_trials": 3,
+        "conditional_marked_probability_lower": 0.8696740470507285,
+        "conditional_success_lower": 0.9927864327151641,
+        "ideal_digital_probability": 0.8746740470707286,
+        "numerical_probability_margin": 2e-11,
+        "random_search_failure_allowance": 0.005,
+        "scope": "conditional fixed digital-source output contract; no continuous-time query or hardware theorem",
+        "synthesis_probability_margin": 0.005,
+        "tail_arithmetic_scope": "exact rational iid tail for <=4096 proposed trials, rounded downward",
+        "task": "at least one measured supplied mark from independent digital trials",
+        "whole_run_physical_failure_allowance": 0.005
+      },
+      "gamma": 1.0,
+      "global_phase_radians": 2.2214414690791893,
+      "ideal_search_projection": {
+        "all_oracle_queries": 384,
+        "all_primitive_gate_counts": {
+          "h": 777,
+          "measure": 3,
+          "reset": 3,
+          "rz": 771,
+          "x": 768
+        },
+        "complete_trials": 3,
+        "probability": 0.8746740470707286,
+        "probability_kind": "bounded circuit/reference check",
+        "scope": "ideal iid model projection; no large quantum replay or synthesis/physical success guarantee"
+      },
+      "included": [
+        "all position/work readouts",
+        "all supplied repetitions",
+        "all requested initial resets",
+        "uniform H preparation",
+        "explicit matched equality predicate",
+        "driver rotations"
+      ],
+      "literal_Toffoli_T_states_per_trial": 0,
+      "logical_qubits": 1,
+      "n": 1,
+      "phase_scope": "internal lowering retains global phase; source P-gate QASM preserves phase; exporter of lowered RZ circuit may omit global phase",
+      "position_qubits": 1,
+      "primitive_gate_counts": {
+        "h": 259,
+        "measure": 1,
+        "reset": 1,
+        "rz": 257,
+        "x": 256
+      },
+      "primitive_operations": 774,
+      "quantum_circuit_validation_performed": true,
+      "remaining": [
+        "continuous RZ synthesis or conditional scalar model",
+        "routed scheduling and factory allocation",
+        "physical fault/QEC model"
+      ],
+      "shot_weighted_primitive_gate_counts": {
+        "h": 862211,
+        "measure": 3329,
+        "reset": 3329,
+        "rz": 855553,
+        "x": 852224
+      },
+      "slices": 128,
+      "source_gate_counts": {
+        "h": 1,
+        "measure": 1,
+        "p": 128,
+        "reset": 1,
+        "rx": 129,
+        "x": 256
+      },
+      "source_operations": 516,
+      "symmetric_reference_only": false,
+      "time": 4.442882938158366,
+      "unmeasured": [
+        "classical parameter selection/compilation",
+        "classical n-bit decoding and communication"
+      ],
+      "unsynthesized_rotations_per_trial": 257,
+      "vertices": 2,
+      "work_qubits": 0
+    },
+    {
+      "Strang_operator_bound": 0.002676360900877236,
+      "algorithm_operator_bound": 0.0026763609008772365,
+      "binary_angle_operator_bound": 0.0,
+      "checked_marked_probability": 0.6333746441135903,
+      "decoder_boolean_operations_all_readouts": 9987,
+      "decoder_boolean_operations_per_readout": 3,
+      "dependency_depth": 3334,
+      "executions": 3329,
+      "fixed_margin_search_projection": {
+        "assumptions": [
+          "independent identical complete trials",
+          "the numerical probability margin bounds the ideal-source calculation",
+          "compiled-source probability deviation is at most the declared synthesis margin",
+          "the physical model bounds all faults across every trial"
+        ],
+        "certified_success_lower": null,
+        "complete_trials": 6,
+        "conditional_marked_probability_lower": 0.6283746440935902,
+        "conditional_success_lower": 0.9923659013920105,
+        "ideal_digital_probability": 0.6333746441135903,
+        "numerical_probability_margin": 2e-11,
+        "random_search_failure_allowance": 0.005,
+        "scope": "conditional fixed digital-source output contract; no continuous-time query or hardware theorem",
+        "synthesis_probability_margin": 0.005,
+        "tail_arithmetic_scope": "exact rational iid tail for <=4096 proposed trials, rounded downward",
+        "task": "at least one measured supplied mark from independent digital trials",
+        "whole_run_physical_failure_allowance": 0.005
+      },
+      "gamma": 0.5,
+      "global_phase_radians": 2.2214414690791893,
+      "ideal_search_projection": {
+        "all_oracle_queries": 640,
+        "all_primitive_gate_counts": {
+          "cx": 7680,
+          "h": 5150,
+          "measure": 15,
+          "reset": 15,
+          "rz": 1930,
+          "t": 5120,
+          "tdg": 3840,
+          "x": 2560
+        },
+        "complete_trials": 5,
+        "probability": 0.6333746441135903,
+        "probability_kind": "bounded circuit/reference check",
+        "scope": "ideal iid model projection; no large quantum replay or synthesis/physical success guarantee"
+      },
+      "included": [
+        "all position/work readouts",
+        "all supplied repetitions",
+        "all requested initial resets",
+        "uniform H preparation",
+        "explicit matched equality predicate",
+        "clean-work compute/uncompute",
+        "driver rotations"
+      ],
+      "literal_Toffoli_T_states_per_trial": 1792,
+      "logical_qubits": 3,
+      "n": 2,
+      "phase_scope": "internal lowering retains global phase; source P-gate QASM preserves phase; exporter of lowered RZ circuit may omit global phase",
+      "position_qubits": 2,
+      "primitive_gate_counts": {
+        "cx": 1536,
+        "h": 1030,
+        "measure": 3,
+        "reset": 3,
+        "rz": 386,
+        "t": 1024,
+        "tdg": 768,
+        "x": 512
+      },
+      "primitive_operations": 5262,
+      "quantum_circuit_validation_performed": true,
+      "remaining": [
+        "continuous RZ synthesis or conditional scalar model",
+        "routed scheduling and factory allocation",
+        "physical fault/QEC model"
+      ],
+      "shot_weighted_primitive_gate_counts": {
+        "cx": 5113344,
+        "h": 3428870,
+        "measure": 9987,
+        "reset": 9987,
+        "rz": 1284994,
+        "t": 3408896,
+        "tdg": 2556672,
+        "x": 1704448
+      },
+      "slices": 128,
+      "source_gate_counts": {
+        "ccx": 256,
+        "h": 2,
+        "measure": 3,
+        "p": 128,
+        "reset": 3,
+        "rx": 258,
+        "x": 512
+      },
+      "source_operations": 1162,
+      "symmetric_reference_only": false,
+      "time": 4.442882938158366,
+      "unmeasured": [
+        "classical parameter selection/compilation",
+        "classical n-bit decoding and communication"
+      ],
+      "unsynthesized_rotations_per_trial": 386,
+      "vertices": 4,
+      "work_qubits": 1
+    },
+    {
+      "Strang_operator_bound": 0.0026763609008772357,
+      "algorithm_operator_bound": 0.002676360900877483,
+      "binary_angle_operator_bound": 2.4662954668288423e-16,
+      "checked_marked_probability": 0.8011739196928532,
+      "decoder_boolean_operations_all_readouts": 16645,
+      "decoder_boolean_operations_per_readout": 5,
+      "dependency_depth": 5638,
+      "executions": 3329,
+      "fixed_margin_search_projection": {
+        "assumptions": [
+          "independent identical complete trials",
+          "the numerical probability margin bounds the ideal-source calculation",
+          "compiled-source probability deviation is at most the declared synthesis margin",
+          "the physical model bounds all faults across every trial"
+        ],
+        "certified_success_lower": null,
+        "complete_trials": 4,
+        "conditional_marked_probability_lower": 0.7961739196728531,
+        "conditional_success_lower": 0.9932740070738161,
+        "ideal_digital_probability": 0.8011739196928532,
+        "numerical_probability_margin": 2e-11,
+        "random_search_failure_allowance": 0.005,
+        "scope": "conditional fixed digital-source output contract; no continuous-time query or hardware theorem",
+        "synthesis_probability_margin": 0.005,
+        "tail_arithmetic_scope": "exact rational iid tail for <=4096 proposed trials, rounded downward",
+        "task": "at least one measured supplied mark from independent digital trials",
+        "whole_run_physical_failure_allowance": 0.005
+      },
+      "gamma": 0.3333333333333333,
+      "global_phase_radians": 2.2214414690791893,
+      "ideal_search_projection": {
+        "all_oracle_queries": 384,
+        "all_primitive_gate_counts": {
+          "cx": 9216,
+          "h": 5403,
+          "measure": 15,
+          "reset": 15,
+          "rz": 1545,
+          "t": 6144,
+          "tdg": 4608,
+          "x": 2304
+        },
+        "complete_trials": 3,
+        "probability": 0.8011739196928532,
+        "probability_kind": "bounded circuit/reference check",
+        "scope": "ideal iid model projection; no large quantum replay or synthesis/physical success guarantee"
+      },
+      "included": [
+        "all position/work readouts",
+        "all supplied repetitions",
+        "all requested initial resets",
+        "uniform H preparation",
+        "explicit matched equality predicate",
+        "clean-work compute/uncompute",
+        "driver rotations"
+      ],
+      "literal_Toffoli_T_states_per_trial": 3584,
+      "logical_qubits": 5,
+      "n": 3,
+      "phase_scope": "internal lowering retains global phase; source P-gate QASM preserves phase; exporter of lowered RZ circuit may omit global phase",
+      "position_qubits": 3,
+      "primitive_gate_counts": {
+        "cx": 3072,
+        "h": 1801,
+        "measure": 5,
+        "reset": 5,
+        "rz": 515,
+        "t": 2048,
+        "tdg": 1536,
+        "x": 768
+      },
+      "primitive_operations": 9750,
+      "quantum_circuit_validation_performed": true,
+      "remaining": [
+        "continuous RZ synthesis or conditional scalar model",
+        "routed scheduling and factory allocation",
+        "physical fault/QEC model"
+      ],
+      "shot_weighted_primitive_gate_counts": {
+        "cx": 10226688,
+        "h": 5995529,
+        "measure": 16645,
+        "reset": 16645,
+        "rz": 1714435,
+        "t": 6817792,
+        "tdg": 5113344,
+        "x": 2556672
+      },
+      "slices": 128,
+      "source_gate_counts": {
+        "ccx": 512,
+        "h": 3,
+        "measure": 5,
+        "p": 128,
+        "reset": 5,
+        "rx": 387,
+        "x": 768
+      },
+      "source_operations": 1808,
+      "symmetric_reference_only": false,
+      "time": 4.442882938158366,
+      "unmeasured": [
+        "classical parameter selection/compilation",
+        "classical n-bit decoding and communication"
+      ],
+      "unsynthesized_rotations_per_trial": 515,
+      "vertices": 8,
+      "work_qubits": 2
+    },
+    {
+      "Strang_operator_bound": 0.002676360900877236,
+      "algorithm_operator_bound": 0.0026763609008772365,
+      "binary_angle_operator_bound": 0.0,
+      "checked_marked_probability": 0.550642870842251,
+      "decoder_boolean_operations_all_readouts": 23303,
+      "decoder_boolean_operations_per_readout": 7,
+      "dependency_depth": 7942,
+      "executions": 3329,
+      "fixed_margin_search_projection": {
+        "assumptions": [
+          "independent identical complete trials",
+          "the numerical probability margin bounds the ideal-source calculation",
+          "compiled-source probability deviation is at most the declared synthesis margin",
+          "the physical model bounds all faults across every trial"
+        ],
+        "certified_success_lower": null,
+        "complete_trials": 7,
+        "conditional_marked_probability_lower": 0.5456428708222509,
+        "conditional_success_lower": 0.9910025648426175,
+        "ideal_digital_probability": 0.550642870842251,
+        "numerical_probability_margin": 2e-11,
+        "random_search_failure_allowance": 0.005,
+        "scope": "conditional fixed digital-source output contract; no continuous-time query or hardware theorem",
+        "synthesis_probability_margin": 0.005,
+        "tail_arithmetic_scope": "exact rational iid tail for <=4096 proposed trials, rounded downward",
+        "task": "at least one measured supplied mark from independent digital trials",
+        "whole_run_physical_failure_allowance": 0.005
+      },
+      "gamma": 0.25,
+      "global_phase_radians": 2.2214414690791893,
+      "ideal_search_projection": {
+        "all_oracle_queries": 768,
+        "all_primitive_gate_counts": {
+          "cx": 27648,
+          "h": 15432,
+          "measure": 42,
+          "reset": 42,
+          "rz": 3864,
+          "t": 18432,
+          "tdg": 13824,
+          "x": 6144
+        },
+        "complete_trials": 6,
+        "probability": 0.550642870842251,
+        "probability_kind": "bounded circuit/reference check",
+        "scope": "ideal iid model projection; no large quantum replay or synthesis/physical success guarantee"
+      },
+      "included": [
+        "all position/work readouts",
+        "all supplied repetitions",
+        "all requested initial resets",
+        "uniform H preparation",
+        "explicit matched equality predicate",
+        "clean-work compute/uncompute",
+        "driver rotations"
+      ],
+      "literal_Toffoli_T_states_per_trial": 5376,
+      "logical_qubits": 7,
+      "n": 4,
+      "phase_scope": "internal lowering retains global phase; source P-gate QASM preserves phase; exporter of lowered RZ circuit may omit global phase",
+      "position_qubits": 4,
+      "primitive_gate_counts": {
+        "cx": 4608,
+        "h": 2572,
+        "measure": 7,
+        "reset": 7,
+        "rz": 644,
+        "t": 3072,
+        "tdg": 2304,
+        "x": 1024
+      },
+      "primitive_operations": 14238,
+      "quantum_circuit_validation_performed": true,
+      "remaining": [
+        "continuous RZ synthesis or conditional scalar model",
+        "routed scheduling and factory allocation",
+        "physical fault/QEC model"
+      ],
+      "shot_weighted_primitive_gate_counts": {
+        "cx": 15340032,
+        "h": 8562188,
+        "measure": 23303,
+        "reset": 23303,
+        "rz": 2143876,
+        "t": 10226688,
+        "tdg": 7670016,
+        "x": 3408896
+      },
+      "slices": 128,
+      "source_gate_counts": {
+        "ccx": 768,
+        "h": 4,
+        "measure": 7,
+        "p": 128,
+        "reset": 7,
+        "rx": 516,
+        "x": 1024
+      },
+      "source_operations": 2454,
+      "symmetric_reference_only": false,
+      "time": 4.442882938158366,
+      "unmeasured": [
+        "classical parameter selection/compilation",
+        "classical n-bit decoding and communication"
+      ],
+      "unsynthesized_rotations_per_trial": 644,
+      "vertices": 16,
+      "work_qubits": 3
+    },
+    {
+      "Strang_operator_bound": 0.0026763609008772357,
+      "algorithm_operator_bound": 0.002676360900877483,
+      "binary_angle_operator_bound": 2.4662954668288423e-16,
+      "decoder_boolean_operations_all_readouts": 36619,
+      "decoder_boolean_operations_per_readout": 11,
+      "dependency_depth": 12550,
+      "executions": 3329,
+      "fixed_margin_search_projection": {
+        "assumptions": [
+          "independent identical complete trials",
+          "the numerical probability margin bounds the ideal-source calculation",
+          "compiled-source probability deviation is at most the declared synthesis margin",
+          "the physical model bounds all faults across every trial"
+        ],
+        "certified_success_lower": null,
+        "complete_trials": 27,
+        "conditional_marked_probability_lower": 0.18041858158770974,
+        "conditional_success_lower": 0.990354988490879,
+        "ideal_digital_probability": 0.18541858160770977,
+        "numerical_probability_margin": 2e-11,
+        "random_search_failure_allowance": 0.005,
+        "scope": "conditional fixed digital-source output contract; no continuous-time query or hardware theorem",
+        "synthesis_probability_margin": 0.005,
+        "tail_arithmetic_scope": "exact rational iid tail for <=4096 proposed trials, rounded downward",
+        "task": "at least one measured supplied mark from independent digital trials",
+        "whole_run_physical_failure_allowance": 0.005
+      },
+      "gamma": 0.16666666666666666,
+      "global_phase_radians": 2.2214414690791893,
+      "ideal_search_projection": {
+        "all_oracle_queries": 2944,
+        "all_primitive_gate_counts": {
+          "cx": 176640,
+          "h": 94622,
+          "measure": 253,
+          "reset": 253,
+          "rz": 20746,
+          "t": 117760,
+          "tdg": 88320,
+          "x": 35328
+        },
+        "complete_trials": 23,
+        "probability": 0.18541858160770977,
+        "probability_kind": "floating symmetry quotient only",
+        "scope": "ideal iid model projection; no large quantum replay or synthesis/physical success guarantee"
+      },
+      "included": [
+        "all position/work readouts",
+        "all supplied repetitions",
+        "all requested initial resets",
+        "uniform H preparation",
+        "explicit matched equality predicate",
+        "clean-work compute/uncompute",
+        "driver rotations"
+      ],
+      "literal_Toffoli_T_states_per_trial": 8960,
+      "logical_qubits": 11,
+      "n": 6,
+      "phase_scope": "internal lowering retains global phase; source P-gate QASM preserves phase; exporter of lowered RZ circuit may omit global phase",
+      "position_qubits": 6,
+      "primitive_gate_counts": {
+        "cx": 7680,
+        "h": 4114,
+        "measure": 11,
+        "reset": 11,
+        "rz": 902,
+        "t": 5120,
+        "tdg": 3840,
+        "x": 1536
+      },
+      "primitive_operations": 23214,
+      "quantum_circuit_validation_performed": false,
+      "quotient_marked_probability": 0.18541858160770977,
+      "remaining": [
+        "continuous RZ synthesis or conditional scalar model",
+        "routed scheduling and factory allocation",
+        "physical fault/QEC model"
+      ],
+      "shot_weighted_primitive_gate_counts": {
+        "cx": 25566720,
+        "h": 13695506,
+        "measure": 36619,
+        "reset": 36619,
+        "rz": 3002758,
+        "t": 17044480,
+        "tdg": 12783360,
+        "x": 5113344
+      },
+      "slices": 128,
+      "source_gate_counts": {
+        "ccx": 1280,
+        "h": 6,
+        "measure": 11,
+        "p": 128,
+        "reset": 11,
+        "rx": 774,
+        "x": 1536
+      },
+      "source_operations": 3746,
+      "symmetric_reference_only": true,
+      "time": 4.442882938158366,
+      "unmeasured": [
+        "classical parameter selection/compilation",
+        "classical n-bit decoding and communication"
+      ],
+      "unsynthesized_rotations_per_trial": 902,
+      "vertices": 64,
+      "work_qubits": 5
+    },
+    {
+      "Strang_operator_bound": 0.002676360900877236,
+      "algorithm_operator_bound": 0.0026763609008772365,
+      "binary_angle_operator_bound": 0.0,
+      "decoder_boolean_operations_all_readouts": 49935,
+      "decoder_boolean_operations_per_readout": 15,
+      "dependency_depth": 17158,
+      "executions": 3329,
+      "fixed_margin_search_projection": {
+        "assumptions": [
+          "independent identical complete trials",
+          "the numerical probability margin bounds the ideal-source calculation",
+          "compiled-source probability deviation is at most the declared synthesis margin",
+          "the physical model bounds all faults across every trial"
+        ],
+        "certified_success_lower": null,
+        "complete_trials": 107,
+        "conditional_marked_probability_lower": 0.048544434938154114,
+        "conditional_success_lower": 0.9901295326159961,
+        "ideal_digital_probability": 0.05354443495815412,
+        "numerical_probability_margin": 2e-11,
+        "random_search_failure_allowance": 0.005,
+        "scope": "conditional fixed digital-source output contract; no continuous-time query or hardware theorem",
+        "synthesis_probability_margin": 0.005,
+        "tail_arithmetic_scope": "exact rational iid tail for <=4096 proposed trials, rounded downward",
+        "task": "at least one measured supplied mark from independent digital trials",
+        "whole_run_physical_failure_allowance": 0.005
+      },
+      "gamma": 0.125,
+      "global_phase_radians": 2.2214414690791893,
+      "ideal_search_projection": {
+        "all_oracle_queries": 10752,
+        "all_primitive_gate_counts": {
+          "cx": 903168,
+          "h": 475104,
+          "measure": 1260,
+          "reset": 1260,
+          "rz": 97440,
+          "t": 602112,
+          "tdg": 451584,
+          "x": 172032
+        },
+        "complete_trials": 84,
+        "probability": 0.05354443495815412,
+        "probability_kind": "floating symmetry quotient only",
+        "scope": "ideal iid model projection; no large quantum replay or synthesis/physical success guarantee"
+      },
+      "included": [
+        "all position/work readouts",
+        "all supplied repetitions",
+        "all requested initial resets",
+        "uniform H preparation",
+        "explicit matched equality predicate",
+        "clean-work compute/uncompute",
+        "driver rotations"
+      ],
+      "literal_Toffoli_T_states_per_trial": 12544,
+      "logical_qubits": 15,
+      "n": 8,
+      "phase_scope": "internal lowering retains global phase; source P-gate QASM preserves phase; exporter of lowered RZ circuit may omit global phase",
+      "position_qubits": 8,
+      "primitive_gate_counts": {
+        "cx": 10752,
+        "h": 5656,
+        "measure": 15,
+        "reset": 15,
+        "rz": 1160,
+        "t": 7168,
+        "tdg": 5376,
+        "x": 2048
+      },
+      "primitive_operations": 32190,
+      "quantum_circuit_validation_performed": false,
+      "quotient_marked_probability": 0.05354443495815412,
+      "remaining": [
+        "continuous RZ synthesis or conditional scalar model",
+        "routed scheduling and factory allocation",
+        "physical fault/QEC model"
+      ],
+      "shot_weighted_primitive_gate_counts": {
+        "cx": 35793408,
+        "h": 18828824,
+        "measure": 49935,
+        "reset": 49935,
+        "rz": 3861640,
+        "t": 23862272,
+        "tdg": 17896704,
+        "x": 6817792
+      },
+      "slices": 128,
+      "source_gate_counts": {
+        "ccx": 1792,
+        "h": 8,
+        "measure": 15,
+        "p": 128,
+        "reset": 15,
+        "rx": 1032,
+        "x": 2048
+      },
+      "source_operations": 5038,
+      "symmetric_reference_only": true,
+      "time": 4.442882938158366,
+      "unmeasured": [
+        "classical parameter selection/compilation",
+        "classical n-bit decoding and communication"
+      ],
+      "unsynthesized_rotations_per_trial": 1160,
+      "vertices": 256,
+      "work_qubits": 7
+    },
+    {
+      "Strang_operator_bound": 0.002676360900877236,
+      "algorithm_operator_bound": 0.0026763609008772365,
+      "binary_angle_operator_bound": 0.0,
+      "decoder_boolean_operations_all_readouts": 103199,
+      "decoder_boolean_operations_per_readout": 31,
+      "dependency_depth": 35590,
+      "executions": 3329,
+      "fixed_margin_search_projection": {
+        "assumptions": [
+          "independent identical complete trials",
+          "the numerical probability margin bounds the ideal-source calculation",
+          "compiled-source probability deviation is at most the declared synthesis margin",
+          "the physical model bounds all faults across every trial"
+        ],
+        "certified_success_lower": null,
+        "complete_trials": null,
+        "conditional_marked_probability_lower": 0.0,
+        "conditional_success_lower": null,
+        "ideal_digital_probability": 0.00025833421658239854,
+        "numerical_probability_margin": 2e-11,
+        "random_search_failure_allowance": 0.005,
+        "scope": "conditional fixed digital-source output contract; no continuous-time query or hardware theorem",
+        "synthesis_probability_margin": 0.005,
+        "tail_arithmetic_scope": "zero lower probability or projection exceeds counted-trial bound",
+        "task": "at least one measured supplied mark from independent digital trials",
+        "whole_run_physical_failure_allowance": 0.005
+      },
+      "gamma": 0.0625,
+      "global_phase_radians": 2.2214414690791893,
+      "ideal_search_projection": {
+        "all_oracle_queries": 2281600,
+        "all_primitive_gate_counts": {
+          "cx": 410688000,
+          "h": 210762800,
+          "measure": 552575,
+          "reset": 552575,
+          "rz": 39072400,
+          "t": 273792000,
+          "tdg": 205344000,
+          "x": 73011200
+        },
+        "complete_trials": 17825,
+        "probability": 0.00025833421658239854,
+        "probability_kind": "floating symmetry quotient only",
+        "scope": "ideal iid model projection; no large quantum replay or synthesis/physical success guarantee"
+      },
+      "included": [
+        "all position/work readouts",
+        "all supplied repetitions",
+        "all requested initial resets",
+        "uniform H preparation",
+        "explicit matched equality predicate",
+        "clean-work compute/uncompute",
+        "driver rotations"
+      ],
+      "literal_Toffoli_T_states_per_trial": 26880,
+      "logical_qubits": 31,
+      "n": 16,
+      "phase_scope": "internal lowering retains global phase; source P-gate QASM preserves phase; exporter of lowered RZ circuit may omit global phase",
+      "position_qubits": 16,
+      "primitive_gate_counts": {
+        "cx": 23040,
+        "h": 11824,
+        "measure": 31,
+        "reset": 31,
+        "rz": 2192,
+        "t": 15360,
+        "tdg": 11520,
+        "x": 4096
+      },
+      "primitive_operations": 68094,
+      "quantum_circuit_validation_performed": false,
+      "quotient_marked_probability": 0.00025833421658239854,
+      "remaining": [
+        "continuous RZ synthesis or conditional scalar model",
+        "routed scheduling and factory allocation",
+        "physical fault/QEC model"
+      ],
+      "shot_weighted_primitive_gate_counts": {
+        "cx": 76700160,
+        "h": 39362096,
+        "measure": 103199,
+        "reset": 103199,
+        "rz": 7297168,
+        "t": 51133440,
+        "tdg": 38350080,
+        "x": 13635584
+      },
+      "slices": 128,
+      "source_gate_counts": {
+        "ccx": 3840,
+        "h": 16,
+        "measure": 31,
+        "p": 128,
+        "reset": 31,
+        "rx": 2064,
+        "x": 4096
+      },
+      "source_operations": 10206,
+      "symmetric_reference_only": true,
+      "time": 4.442882938158366,
+      "unmeasured": [
+        "classical parameter selection/compilation",
+        "classical n-bit decoding and communication"
+      ],
+      "unsynthesized_rotations_per_trial": 2192,
+      "vertices": 65536,
+      "work_qubits": 15
+    },
+    {
+      "Strang_operator_bound": 0.002676360900877236,
+      "algorithm_operator_bound": 0.0026763609008772365,
+      "binary_angle_operator_bound": 0.0,
+      "decoder_boolean_operations_all_readouts": 209727,
+      "decoder_boolean_operations_per_readout": 63,
+      "dependency_depth": 72454,
+      "executions": 3329,
+      "fixed_margin_search_projection": {
+        "assumptions": [
+          "independent identical complete trials",
+          "the numerical probability margin bounds the ideal-source calculation",
+          "compiled-source probability deviation is at most the declared synthesis margin",
+          "the physical model bounds all faults across every trial"
+        ],
+        "certified_success_lower": null,
+        "complete_trials": null,
+        "conditional_marked_probability_lower": 0.0,
+        "conditional_success_lower": null,
+        "ideal_digital_probability": 4.368567745574233e-09,
+        "numerical_probability_margin": 2e-11,
+        "random_search_failure_allowance": 0.005,
+        "scope": "conditional fixed digital-source output contract; no continuous-time query or hardware theorem",
+        "synthesis_probability_margin": 0.005,
+        "tail_arithmetic_scope": "zero lower probability or projection exceeds counted-trial bound",
+        "task": "at least one measured supplied mark from independent digital trials",
+        "whole_run_physical_failure_allowance": 0.005
+      },
+      "gamma": 0.03125,
+      "global_phase_radians": 2.2214414690791893,
+      "ideal_search_projection": {
+        "all_oracle_queries": 134932503552,
+        "all_primitive_gate_counts": {
+          "cx": 50194891321344,
+          "h": 25468510045440,
+          "measure": 66412091592,
+          "reset": 66412091592,
+          "rz": 4486505743104,
+          "t": 33463260880896,
+          "tdg": 25097445660672,
+          "x": 8635680227328
+        },
+        "complete_trials": 1054160184,
+        "probability": 4.368567745574233e-09,
+        "probability_kind": "floating symmetry quotient only",
+        "scope": "ideal iid model projection; no large quantum replay or synthesis/physical success guarantee"
+      },
+      "included": [
+        "all position/work readouts",
+        "all supplied repetitions",
+        "all requested initial resets",
+        "uniform H preparation",
+        "explicit matched equality predicate",
+        "clean-work compute/uncompute",
+        "driver rotations"
+      ],
+      "literal_Toffoli_T_states_per_trial": 55552,
+      "logical_qubits": 63,
+      "n": 32,
+      "phase_scope": "internal lowering retains global phase; source P-gate QASM preserves phase; exporter of lowered RZ circuit may omit global phase",
+      "position_qubits": 32,
+      "primitive_gate_counts": {
+        "cx": 47616,
+        "h": 24160,
+        "measure": 63,
+        "reset": 63,
+        "rz": 4256,
+        "t": 31744,
+        "tdg": 23808,
+        "x": 8192
+      },
+      "primitive_operations": 139902,
+      "quantum_circuit_validation_performed": false,
+      "quotient_marked_probability": 4.368567745574233e-09,
+      "remaining": [
+        "continuous RZ synthesis or conditional scalar model",
+        "routed scheduling and factory allocation",
+        "physical fault/QEC model"
+      ],
+      "shot_weighted_primitive_gate_counts": {
+        "cx": 158513664,
+        "h": 80428640,
+        "measure": 209727,
+        "reset": 209727,
+        "rz": 14168224,
+        "t": 105675776,
+        "tdg": 79256832,
+        "x": 27271168
+      },
+      "slices": 128,
+      "source_gate_counts": {
+        "ccx": 7936,
+        "h": 32,
+        "measure": 63,
+        "p": 128,
+        "reset": 63,
+        "rx": 4128,
+        "x": 8192
+      },
+      "source_operations": 20542,
+      "symmetric_reference_only": true,
+      "time": 4.442882938158366,
+      "unmeasured": [
+        "classical parameter selection/compilation",
+        "classical n-bit decoding and communication"
+      ],
+      "unsynthesized_rotations_per_trial": 4256,
+      "vertices": 4294967296,
+      "work_qubits": 31
+    }
+  ],
+  "scope": "actual generated/lowered counts; circuitsabove4positions not quantum-simulated"
+}

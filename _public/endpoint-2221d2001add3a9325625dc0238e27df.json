@@ -1,0 +1,4031 @@
+{
+  "configuration": {
+    "a": "4",
+    "coefficients": [
+      "1/5",
+      "3/20",
+      "1/8",
+      "1/10"
+    ],
+    "convention": "little-endian basis; rightmost Pauli letter is qubit zero",
+    "grouping": {
+      "block1": [
+        0,
+        1
+      ],
+      "block2": [
+        2,
+        3
+      ]
+    },
+    "n": 2,
+    "pauli_words_qiskit_order": [
+      "XX",
+      "IY",
+      "XZ",
+      "YI"
+    ],
+    "segments": 8,
+    "time": "1/8",
+    "time_bits": 2
+  },
+  "core_records": {
+    "block1": {
+      "Euler_rotation_calls": 15,
+      "OAA_zero_ancilla_reflections": 2,
+      "all_outcomes_kept_after_reset": true,
+      "amplification_exact_unitary_claimed": false,
+      "amplified_ideal_scale": 0.9999557066093359,
+      "amplified_operations": 915,
+      "amplified_prepare_calls": 18,
+      "amplified_primitive_counts": {
+        "cx": 260,
+        "h": 76,
+        "p": 54,
+        "ry": 51,
+        "rz": 30,
+        "s": 18,
+        "sdg": 18,
+        "t": 132,
+        "tdg": 120,
+        "x": 142,
+        "z": 14
+      },
+      "amplified_signal_queries": 18,
+      "amplified_unprepare_calls": 18,
+      "base_operations": 299,
+      "base_primitive_counts": {
+        "cx": 86,
+        "h": 24,
+        "p": 18,
+        "ry": 17,
+        "rz": 10,
+        "s": 6,
+        "sdg": 6,
+        "t": 48,
+        "tdg": 36,
+        "x": 44,
+        "z": 4
+      },
+      "base_signal_queries": 6,
+      "conditional_all_bad_ancilla_mass_bound": 8.86253031193662e-05,
+      "conditional_amplified_good_operator_error": 4.431363340873604e-05,
+      "conditional_base_block_error_projection": 3.3921906544071015e-09,
+      "conditional_complete_channel_diamond_bound": 0.00017725453363494416,
+      "conditional_input_isometry_norm_bound": 0.009414205586106141,
+      "controlled_SELECT_calls_forward": 8,
+      "controlled_SELECT_calls_inverse": 4,
+      "exact_rational_requested_block_error": "21247654472944945153307074933661353557549816517755524461292756351482909/6265544160313290950023601851818051986275724550476990428561276928000000000000000",
+      "group": "block1",
+      "interval_representation_or_backend_synthesis_certificate": false,
+      "n_flag": 1,
+      "n_index": 1,
+      "normalization": 0.35,
+      "numerical_phase_reconstruction_l1": 5.239520627744441e-17,
+      "phase_recipe": {
+        "Bessel_series_order": 4,
+        "Euler_rotations": [
+          {
+            "lam": 3.1415926535897785,
+            "phi": -3.1415926535897785,
+            "theta": 2.142752741465632e-06
+          },
+          {
+            "lam": 1.570796326794878,
+            "phi": -1.570796326794878,
+            "theta": 0.0015672673403374889
+          },
+          {
+            "lam": -1.877421267940019e-14,
+            "phi": 1.877421267940019e-14,
+            "theta": 0.520457126807524
+          },
+          {
+            "lam": 1.570796326794878,
+            "phi": -1.570796326794878,
+            "theta": 0.0015672673403374872
+          },
+          {
+            "lam": -1.865174681370263e-14,
+            "phi": -6.283185307179568,
+            "theta": 1.570794184042155
+          }
+        ],
+        "complement_coefficients_float": [
+          [
+            3.983442629115544e-12,
+            -5.809143956410602e-28
+          ],
+          [
+            -4.1982728540444486e-23,
+            4.3465241852335783e-23
+          ],
+          [
+            5.311258669297751e-12,
+            1.5719169278978593e-20
+          ],
+          [
+            -3.7625710736765483e-19,
+            -3.939304686926703e-18
+          ],
+          [
+            -0.8675898206908437,
+            -1.6288314783359465e-14
+          ]
+        ],
+        "construction": "bounded rational Bessel series, numerical complementary polynomial and SU(2) peeling",
+        "laurent_cutoff": 2,
+        "normalized_time": "7/1280",
+        "phase_compiler": {
+          "arithmetic": "complex binary64",
+          "compiled_degree": 4,
+          "complement_coefficient_l1_error": 1.4351729763116748e-16,
+          "complementary_factorization": {
+            "active_polynomial_degree": 4,
+            "minimum_root_circle_gap": 0.9985361845053429,
+            "normalization_coefficient_defect_sum": 7.172563347618142e-18,
+            "normalization_max_lag_residual": 3.4332548289624843e-18,
+            "requested_polynomial_degree": 4,
+            "residual_laurent_degree": 4,
+            "root_count": 8,
+            "strict_target_domain": "sum(abs(p_j))<=1/2",
+            "target_coefficient_l1": 0.4999999999995
+          },
+          "global_phase_alignment": false,
+          "interval_certificate": false,
+          "largest_removed_coefficient": 5.551115123125783e-17,
+          "method": "coefficient-normalized backward SU(2) peeling",
+          "normalization_coefficient_defect_sum": 7.172563347618142e-18,
+          "normalization_max_lag_residual": 3.4332548289624843e-18,
+          "requested_pair_degree": 4,
+          "rotation_synthesis_performed": false,
+          "target_coefficient_l1_error": 5.239520627744441e-17,
+          "tolerance": 5e-10
+        },
+        "phase_or_gate_interval_certificate": false,
+        "polynomial_degree": 4,
+        "rational_Bessel_coefficient_series_bound": "5558753309328023/3422656620616219384041098654515200000000000000",
+        "rational_float_cast_coefficient_bound": "48123825723173884546988813064164728465772753680759/15135323811394430699666908280041668604993699665063968768000000000000",
+        "rational_tail_bound": "5488/804754361349",
+        "scale": "261127977036498773759497256098263465984/525112030642733661883293376505868081845",
+        "target_coefficients_exact": [
+          [
+            "-780959410739918734903215081174535044219131151/420089624514186929506634701204694465476000000000000",
+            "0"
+          ],
+          [
+            "0",
+            "-111565491079842047287499201560042420844827179/82048754787927134669264590079041887788281250000"
+          ],
+          [
+            "102002353373732596454768778751687857386649504/205121886969817836673161475197604719470703125",
+            "0"
+          ],
+          [
+            "0",
+            "-111565491079842047287499201560042420844827179/82048754787927134669264590079041887788281250000"
+          ],
+          [
+            "-780959410739918734903215081174535044219131151/420089624514186929506634701204694465476000000000000",
+            "0"
+          ]
+        ],
+        "target_coefficients_float": [
+          [
+            -1.8590304667558978e-06,
+            0.0
+          ],
+          [
+            0.0,
+            -0.00135974630411159
+          ],
+          [
+            0.4972767893303433,
+            0.0
+          ],
+          [
+            0.0,
+            -0.00135974630411159
+          ],
+          [
+            -1.8590304667558978e-06,
+            0.0
+          ]
+        ]
+      },
+      "terms": [
+        [
+          0.2,
+          "XX"
+        ],
+        [
+          0.15,
+          "IY"
+        ]
+      ],
+      "uncontrolled_SELECT_calls_forward": 2,
+      "uncontrolled_SELECT_calls_inverse": 4,
+      "walk_reflection_calls": 18
+    },
+    "block2": {
+      "Euler_rotation_calls": 15,
+      "OAA_zero_ancilla_reflections": 2,
+      "all_outcomes_kept_after_reset": true,
+      "amplification_exact_unitary_claimed": false,
+      "amplified_ideal_scale": 0.9999816117973725,
+      "amplified_operations": 951,
+      "amplified_prepare_calls": 18,
+      "amplified_primitive_counts": {
+        "cx": 260,
+        "h": 112,
+        "p": 54,
+        "ry": 51,
+        "rz": 30,
+        "s": 18,
+        "sdg": 18,
+        "t": 132,
+        "tdg": 120,
+        "x": 142,
+        "z": 14
+      },
+      "amplified_signal_queries": 18,
+      "amplified_unprepare_calls": 18,
+      "base_operations": 311,
+      "base_primitive_counts": {
+        "cx": 86,
+        "h": 36,
+        "p": 18,
+        "ry": 17,
+        "rz": 10,
+        "s": 6,
+        "sdg": 6,
+        "t": 48,
+        "tdg": 36,
+        "x": 44,
+        "z": 4
+      },
+      "base_signal_queries": 6,
+      "conditional_all_bad_ancilla_mass_bound": 3.678687067461465e-05,
+      "conditional_amplified_good_operator_error": 1.839360449965057e-05,
+      "conditional_base_block_error_projection": 9.034716233978104e-10,
+      "conditional_complete_channel_diamond_bound": 7.357441799860228e-05,
+      "conditional_input_isometry_norm_bound": 0.006065245996602376,
+      "controlled_SELECT_calls_forward": 8,
+      "controlled_SELECT_calls_inverse": 4,
+      "exact_rational_requested_block_error": "104878834964017137396171641373965615210185926966699309929863548324090121/116212904716479489577918505589645758331276626112364719548936486912000000000000000",
+      "group": "block2",
+      "interval_representation_or_backend_synthesis_certificate": false,
+      "n_flag": 1,
+      "n_index": 1,
+      "normalization": 0.225,
+      "numerical_phase_reconstruction_l1": 1.1887870105895594e-16,
+      "phase_recipe": {
+        "Bessel_series_order": 4,
+        "Euler_rotations": [
+          {
+            "lam": 3.1415926535897802,
+            "phi": -3.1415926535897802,
+            "theta": 8.878185451149839e-07
+          },
+          {
+            "lam": 1.5707963267948841,
+            "phi": -1.5707963267948841,
+            "theta": 0.0010101393475479168
+          },
+          {
+            "lam": -1.2556962365134722e-14,
+            "phi": 1.2556962365134722e-14,
+            "theta": 0.521575545095122
+          },
+          {
+            "lam": 1.5707963267948841,
+            "phi": -1.5707963267948841,
+            "theta": 0.0010101393475479158
+          },
+          {
+            "lam": -1.2434497875801753e-14,
+            "phi": -6.283185307179574,
+            "theta": 1.5707954389763514
+          }
+        ],
+        "complement_coefficients_float": [
+          [
+            6.834153579482475e-13,
+            1.282562911823842e-28
+          ],
+          [
+            -1.0488962453791798e-23,
+            -1.9339572597040508e-23
+          ],
+          [
+            9.112204367540465e-13,
+            -5.288616176014098e-22
+          ],
+          [
+            9.400405379445016e-20,
+            -2.293533318626502e-18
+          ],
+          [
+            -0.867034361118458,
+            -1.0887318007084045e-14
+          ]
+        ],
+        "construction": "bounded rational Bessel series, numerical complementary polynomial and SU(2) peeling",
+        "laurent_cutoff": 2,
+        "normalized_time": "9/2560",
+        "phase_compiler": {
+          "arithmetic": "complex binary64",
+          "compiled_degree": 4,
+          "complement_coefficient_l1_error": 1.4843426860994443e-16,
+          "complementary_factorization": {
+            "active_polynomial_degree": 4,
+            "minimum_root_circle_gap": 0.9990577584860576,
+            "normalization_coefficient_defect_sum": 2.262989245987826e-16,
+            "normalization_max_lag_residual": 2.220446049250313e-16,
+            "requested_polynomial_degree": 4,
+            "residual_laurent_degree": 4,
+            "root_count": 8,
+            "strict_target_domain": "sum(abs(p_j))<=1/2",
+            "target_coefficient_l1": 0.4999999999995
+          },
+          "global_phase_alignment": false,
+          "interval_certificate": false,
+          "largest_removed_coefficient": 1.995780696910608e-18,
+          "method": "coefficient-normalized backward SU(2) peeling",
+          "normalization_coefficient_defect_sum": 2.262989245987826e-16,
+          "normalization_max_lag_residual": 2.220446049250313e-16,
+          "requested_pair_degree": 4,
+          "rotation_synthesis_performed": false,
+          "target_coefficient_l1_error": 1.1887870105895594e-16,
+          "tolerance": 5e-10
+        },
+        "phase_or_gate_interval_certificate": false,
+        "polynomial_degree": 4,
+        "rational_Bessel_coefficient_series_bound": "71133635579221683/3634607800974379339971347430454067200000000000000",
+        "rational_float_cast_coefficient_bound": "12066825539869/576460752303423488000000000000",
+        "rational_tail_bound": "3888/2146538271449",
+        "scale": "900320028570285334443519159072800636928/1806970422561706546907263140020081628365",
+        "target_coefficients_exact": [
+          [
+            "-1112760119672190594124274800783152688259498967/1445576338049365237525810512016065302692000000000000",
+            "0"
+          ],
+          [
+            "0",
+            "-123639949624248883655437617879915028918687389/141169564262633323977129932814068877216015625000"
+          ],
+          [
+            "351686424480183529821986798059320078121269888/705847821313166619885649664070344386080078125",
+            "0"
+          ],
+          [
+            "0",
+            "-123639949624248883655437617879915028918687389/141169564262633323977129932814068877216015625000"
+          ],
+          [
+            "-1112760119672190594124274800783152688259498967/1445576338049365237525810512016065302692000000000000",
+            "0"
+          ]
+        ],
+        "target_coefficients_float": [
+          [
+            -7.697691850530212e-07,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0008758258217346895
+          ],
+          [
+            0.49824680881766054,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0008758258217346895
+          ],
+          [
+            -7.697691850530212e-07,
+            0.0
+          ]
+        ]
+      },
+      "terms": [
+        [
+          0.125,
+          "XZ"
+        ],
+        [
+          0.1,
+          "YI"
+        ]
+      ],
+      "uncontrolled_SELECT_calls_forward": 2,
+      "uncontrolled_SELECT_calls_inverse": 4,
+      "walk_reflection_calls": 18
+    },
+    "whole": {
+      "Euler_rotation_calls": 15,
+      "OAA_zero_ancilla_reflections": 2,
+      "all_outcomes_kept_after_reset": true,
+      "amplification_exact_unitary_claimed": false,
+      "amplified_ideal_scale": 0.9998814235386895,
+      "amplified_operations": 3857,
+      "amplified_prepare_calls": 18,
+      "amplified_primitive_counts": {
+        "cx": 1472,
+        "h": 252,
+        "p": 1122,
+        "ry": 195,
+        "rz": 102,
+        "s": 36,
+        "sdg": 36,
+        "t": 128,
+        "tdg": 138,
+        "x": 362,
+        "z": 14
+      },
+      "amplified_signal_queries": 18,
+      "amplified_unprepare_calls": 18,
+      "base_operations": 1269,
+      "base_primitive_counts": {
+        "cx": 484,
+        "h": 84,
+        "p": 374,
+        "ry": 65,
+        "rz": 34,
+        "s": 12,
+        "sdg": 12,
+        "t": 36,
+        "tdg": 48,
+        "x": 116,
+        "z": 4
+      },
+      "base_signal_queries": 6,
+      "conditional_all_bad_ancilla_mass_bound": 0.00023731714931282818,
+      "conditional_amplified_good_operator_error": 0.00011866561542055567,
+      "conditional_base_block_error_projection": 1.499191609241041e-08,
+      "conditional_complete_channel_diamond_bound": 0.00047466246168222266,
+      "conditional_input_isometry_norm_bound": 0.015405558439768138,
+      "controlled_SELECT_calls_forward": 8,
+      "controlled_SELECT_calls_inverse": 4,
+      "exact_rational_requested_block_error": "105244379931115361310429133616990859657639853547455231687028817243939374051/7020543625517203093753006235753031187543418464113731756856419811328000000000000000",
+      "group": "whole",
+      "interval_representation_or_backend_synthesis_certificate": false,
+      "n_flag": 1,
+      "n_index": 2,
+      "normalization": 0.575,
+      "numerical_phase_reconstruction_l1": 6.867271797457336e-17,
+      "phase_recipe": {
+        "Bessel_series_order": 4,
+        "Euler_rotations": [
+          {
+            "lam": 3.141592653589789,
+            "phi": -3.141592653589789,
+            "theta": 5.756497131039243e-06
+          },
+          {
+            "lam": 1.5707963267948966,
+            "phi": -1.5707963267948966,
+            "theta": 0.002562878404601172
+          },
+          {
+            "lam": 2.787075918458849e-15,
+            "phi": -2.787075918458849e-15,
+            "theta": 0.5184539551219524
+          },
+          {
+            "lam": 1.5707963267948994,
+            "phi": -1.5707963267948994,
+            "theta": 0.0025628784046011718
+          },
+          {
+            "lam": -6.283185307179584,
+            "phi": -2.6645352591003757e-15,
+            "theta": 1.5707905702977656
+          }
+        ],
+        "complement_coefficients_float": [
+          [
+            2.8782381689539275e-11,
+            -6.366288713013933e-27
+          ],
+          [
+            3.161281475232715e-23,
+            4.263760843827627e-22
+          ],
+          [
+            3.837654145189145e-11,
+            -1.5345154353459268e-20
+          ],
+          [
+            1.46907853957699e-17,
+            -1.2747101150533267e-18
+          ],
+          [
+            -0.8685806360178118,
+            2.4207341796113478e-15
+          ]
+        ],
+        "construction": "bounded rational Bessel series, numerical complementary polynomial and SU(2) peeling",
+        "laurent_cutoff": 2,
+        "normalized_time": "23/2560",
+        "phase_compiler": {
+          "arithmetic": "complex binary64",
+          "compiled_degree": 4,
+          "complement_coefficient_l1_error": 1.2557056266312247e-16,
+          "complementary_factorization": {
+            "active_polynomial_degree": 4,
+            "minimum_root_circle_gap": 0.997600725271531,
+            "normalization_coefficient_defect_sum": 2.607475774524803e-17,
+            "normalization_max_lag_residual": 1.2808076670196087e-17,
+            "requested_polynomial_degree": 4,
+            "residual_laurent_degree": 4,
+            "root_count": 8,
+            "strict_target_domain": "sum(abs(p_j))<=1/2",
+            "target_coefficient_l1": 0.4999999999995
+          },
+          "global_phase_alignment": false,
+          "interval_certificate": false,
+          "largest_removed_coefficient": 1.2798219118394528e-17,
+          "method": "coefficient-normalized backward SU(2) peeling",
+          "normalization_coefficient_defect_sum": 2.607475774524803e-17,
+          "normalization_max_lag_residual": 1.2808076670196087e-17,
+          "requested_pair_degree": 4,
+          "rotation_synthesis_performed": false,
+          "target_coefficient_l1_error": 6.867271797457336e-17,
+          "tolerance": 5e-10
+        },
+        "phase_or_gate_interval_certificate": false,
+        "polynomial_degree": 4,
+        "rational_Bessel_coefficient_series_bound": "22839564463088754421601/98134410626308242179226380622259814400000000000000",
+        "rational_float_cast_coefficient_bound": "715231854593/72057594037927936000000000000",
+        "rational_tail_bound": "194672/6435183304341",
+        "scale": "267395048485374744329725190244621789167616/539594803251403978428564672551812090097045",
+        "target_coefficients_exact": [
+          [
+            "-2158371416667128077084314690031199065023520299951/431675842601123182742851738041449672077636000000000000",
+            "0"
+          ],
+          [
+            "0",
+            "-93841919887949925470608401285985892554946623611/42155844004015935814731615043110319538831640625000"
+          ],
+          [
+            "104449083026468361679850136104314627291084922496/210779220020079679073658075215551597694158203125",
+            "0"
+          ],
+          [
+            "0",
+            "-93841919887949925470608401285985892554946623611/42155844004015935814731615043110319538831640625000"
+          ],
+          [
+            "-2158371416667128077084314690031199065023520299951/431675842601123182742851738041449672077636000000000000",
+            "0"
+          ]
+        ],
+        "target_coefficients_float": [
+          [
+            -4.999981939368113e-06,
+            0.0
+          ],
+          [
+            0.0,
+            -0.002226071428649612
+          ],
+          [
+            0.49553785717832205,
+            0.0
+          ],
+          [
+            0.0,
+            -0.002226071428649612
+          ],
+          [
+            -4.999981939368113e-06,
+            0.0
+          ]
+        ]
+      },
+      "terms": [
+        [
+          0.2,
+          "XX"
+        ],
+        [
+          0.15,
+          "IY"
+        ],
+        [
+          0.125,
+          "XZ"
+        ],
+        [
+          0.1,
+          "YI"
+        ]
+      ],
+      "uncontrolled_SELECT_calls_forward": 2,
+      "uncontrolled_SELECT_calls_inverse": 4,
+      "walk_reflection_calls": 18
+    }
+  },
+  "environment": {
+    "packages": {
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.4",
+      "pytest": "9.2.0",
+      "qiskit": "2.6.2",
+      "scipy": "1.18.1"
+    },
+    "python": "3.12.14"
+  },
+  "figure_scope": "One actual zero-controlled qubitization walk, not the complete many-query amplified trajectory. All full QASM sources are supplied.",
+  "hardware_shots": 0,
+  "modes": {
+    "continuous": {
+      "channel_error_budget": {
+        "Trotter_cross_time_triangle_bound": "0",
+        "all_OAA_and_phase_channel_error_projection": 0.0037972996934577813,
+        "all_ancillary_outcomes_included": true,
+        "allocation_met": true,
+        "continuous_qdrift_exact_bound": "529/204800",
+        "finite_time_sampler_exact_bound": "31/20480",
+        "norm": "complete data-channel diamond error projection",
+        "phase_interval_certificate": false,
+        "physical_failure_budget_included": false,
+        "represented_gate_backend_synthesis_error_included": false,
+        "requested_channel_error": 0.01,
+        "total_conditional_projection": 0.007893979380957782
+      },
+      "complete_time_labels": [
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "full_channel_check": {
+        "actual_core_bound_scope": "Numerical complete good-map plus all-bad-map norm bound, not a formal interval or hardware certificate.",
+        "all_time_paths_enumerated": false,
+        "branches": [
+          {
+            "actual_frame_absolute_operator_error": 1.1102232918761396e-16,
+            "actual_inverse_frame_operator_error": 1.1102232918761396e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 0,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 0
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1123893155135927e-16,
+            "actual_inverse_frame_operator_error": 1.1123893155135927e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 1,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 0
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.3877787807814457e-17,
+            "actual_inverse_frame_operator_error": 1.3877787807814457e-17,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 2,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 0
+          },
+          {
+            "actual_frame_absolute_operator_error": 2.0044415929910087e-18,
+            "actual_inverse_frame_operator_error": 2.0044415929910087e-18,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 3,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 0
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.4245822466475298e-18,
+            "actual_inverse_frame_operator_error": 1.4245822466475298e-18,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 0,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 1
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.3994317957948068e-18,
+            "actual_inverse_frame_operator_error": 1.3994317957948068e-18,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 1,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 1
+          },
+          {
+            "actual_frame_absolute_operator_error": 3.470320740563662e-19,
+            "actual_inverse_frame_operator_error": 3.470320740563662e-19,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 2,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 1
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1114541144026554e-16,
+            "actual_inverse_frame_operator_error": 1.1114541144026554e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 3,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 1
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.2412670766236366e-16,
+            "actual_inverse_frame_operator_error": 1.2412670766236366e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 0,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 2
+          },
+          {
+            "actual_frame_absolute_operator_error": 5.551115123125783e-17,
+            "actual_inverse_frame_operator_error": 5.551115123125783e-17,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 1,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 2
+          },
+          {
+            "actual_frame_absolute_operator_error": 6.7456868535461715e-18,
+            "actual_inverse_frame_operator_error": 6.7456868535461715e-18,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 2,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 2
+          },
+          {
+            "actual_frame_absolute_operator_error": 8.923151175143046e-18,
+            "actual_inverse_frame_operator_error": 8.923151175143046e-18,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 3,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 2
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.2412670766236366e-16,
+            "actual_inverse_frame_operator_error": 1.2412670766236366e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 0,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 3
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1108355636309396e-16,
+            "actual_inverse_frame_operator_error": 1.1108355636309396e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 1,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 3
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1106090107642164e-16,
+            "actual_inverse_frame_operator_error": 1.1106090107642164e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 2,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 3
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1104120047260044e-16,
+            "actual_inverse_frame_operator_error": 1.1104120047260044e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 3,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 3
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.2412670766236366e-16,
+            "actual_inverse_frame_operator_error": 1.2412670766236366e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 0,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 4
+          },
+          {
+            "actual_frame_absolute_operator_error": 7.008103761251688e-18,
+            "actual_inverse_frame_operator_error": 7.008103761251688e-18,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 1,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 4
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.928963924276679e-17,
+            "actual_inverse_frame_operator_error": 1.928963924276679e-17,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 2,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 4
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1373727851259263e-16,
+            "actual_inverse_frame_operator_error": 1.1373727851259263e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 3,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 4
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1177480329548422e-16,
+            "actual_inverse_frame_operator_error": 1.1177480329548422e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 0,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 5
+          },
+          {
+            "actual_frame_absolute_operator_error": 2.0024874293868097e-17,
+            "actual_inverse_frame_operator_error": 2.0024874293868097e-17,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 1,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 5
+          },
+          {
+            "actual_frame_absolute_operator_error": 7.676310808995589e-18,
+            "actual_inverse_frame_operator_error": 7.676310808995589e-18,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 2,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 5
+          },
+          {
+            "actual_frame_absolute_operator_error": 8.488520083291532e-18,
+            "actual_inverse_frame_operator_error": 8.488520083291532e-18,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 3,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 5
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1311823602188112e-16,
+            "actual_inverse_frame_operator_error": 1.1311823602188112e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 0,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 6
+          },
+          {
+            "actual_frame_absolute_operator_error": 2.0232525872600203e-17,
+            "actual_inverse_frame_operator_error": 2.0232525872600203e-17,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 1,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 6
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1105423579098975e-16,
+            "actual_inverse_frame_operator_error": 1.1105423579098975e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 2,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 6
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.696716208934581e-17,
+            "actual_inverse_frame_operator_error": 1.696716208934581e-17,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 3,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 6
+          },
+          {
+            "actual_frame_absolute_operator_error": 2.68542153364302e-17,
+            "actual_inverse_frame_operator_error": 2.68542153364302e-17,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 0,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 7
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1102230246251565e-16,
+            "actual_inverse_frame_operator_error": 1.1102230246251565e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 1,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 7
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1102230246251565e-16,
+            "actual_inverse_frame_operator_error": 1.1102230246251565e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 2,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 7
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.5700924586837752e-16,
+            "actual_inverse_frame_operator_error": 1.5700924586837752e-16,
+            "all_ancillary_outcomes_included": 8,
+            "group": "whole",
+            "label": 3,
+            "literal_component_operations": 3861,
+            "probability": "1/4",
+            "segment": 7
+          }
+        ],
+        "channel_budget": {
+          "Trotter_cross_time_triangle_bound": "0",
+          "all_OAA_and_phase_channel_error_projection": 0.0037972996934577813,
+          "all_ancillary_outcomes_included": true,
+          "allocation_met": true,
+          "continuous_qdrift_exact_bound": "529/204800",
+          "finite_time_sampler_exact_bound": "31/20480",
+          "norm": "complete data-channel diamond error projection",
+          "phase_interval_certificate": false,
+          "physical_failure_budget_included": false,
+          "represented_gate_backend_synthesis_error_included": false,
+          "requested_channel_error": 0.01,
+          "total_conditional_projection": 0.007893979380957782
+        },
+        "channel_replay": "complete Kraus maps of actual primitive core matrices and all primitive time-frame layers; every reset outcome is retained",
+        "core_checks": {
+          "whole": {
+            "OAA_good_block_identity_error": 4.450244390138354e-14,
+            "SELECT_full_operator_error": 2.220446049250313e-16,
+            "all_bad_ancilla_gram_operator_norm": 0.0002371388687776159,
+            "amplified_good_target_operator_error": 0.00011857646801669186,
+            "bad_gram_complement_identity_error": 8.983546297835073e-14,
+            "base_good_symmetric_polynomial_identity_error": 7.522523938627522e-15,
+            "base_near_scaled_target_operator_error": 1.442017120553086e-08,
+            "controlled_walk_all_active_inactive_columns_error": 2.1143518465260153e-15,
+            "data_channel_diamond_upper_from_Choi": 0.0014803186105684818,
+            "full_Kraus_trace_preservation_error": 8.97236137177837e-14,
+            "full_OAA_polynomial_operator_error": 4.307802939208318e-14,
+            "full_base_polynomial_operator_error": 7.330285742269956e-15,
+            "full_dilation_unitarity_error": 9.484026119947844e-14,
+            "prepare_full_operator_error": 0.0,
+            "walk_full_operator_error": 1.5905664321074658e-15,
+            "whole_input_isometry_target_error": 0.015399770425444107,
+            "zero_ancilla_reflector_all_columns_error": 4.510834742634815e-16
+          }
+        },
+        "full_independent_channel_entry_error": 6.873390745454344e-13,
+        "mode": "continuous",
+        "n2_complete_channel_bound_from_actual_core_matrices": 0.007891014125987996,
+        "output": {
+          "Z0_absolute_error": 0.0002606911570331099,
+          "actual_Z0": -0.030709155573590035,
+          "all_ancillary_outcomes_kept": true,
+          "full_data_probabilities": [
+            0.4834747502501336,
+            0.514776792939446,
+            0.001170671962717003,
+            0.0005777848469946239
+          ],
+          "minimum_eigenvalue": 0.00010520322290784597,
+          "numerical_diamond_upper_from_Choi": 0.011808217820671858,
+          "numerical_not_interval_or_hardware": true,
+          "target_Z0": -0.030448464416556926,
+          "trace": 0.9999999999992911,
+          "trace_distance": 0.001297221522882254
+        },
+        "sampled_time_components_checked": 32
+      },
+      "prospective_full_repetition_workload": {
+        "all_outcome_reset_stages": 8,
+        "all_trials_unconditional": true,
+        "allocated_operations": 524333375,
+        "allocated_readout_bits": 84775,
+        "allocated_reset_operations": 491695,
+        "ancillary_qubits": 3,
+        "ancillary_reset_operations": 24,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 8
+        },
+        "code_distance": null,
+        "complete_trial_operations": 30925,
+        "continuous_rotation_occurrences": 11386,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 2128,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 5,
+        "initial_resets": 5,
+        "logical_qubits": 5,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 11776,
+          "h": 2017,
+          "measure": 5,
+          "p": 8976,
+          "reset": 29,
+          "ry": 1560,
+          "rz": 850,
+          "s": 288,
+          "sdg": 288,
+          "t": 1024,
+          "tdg": 1104,
+          "x": 2896,
+          "z": 112
+        },
+        "random_time_bits": 16,
+        "random_time_words": 8,
+        "rejection_retries": 0,
+        "repetitions": 16955,
+        "single_trial_OAA_reflections": 16,
+        "single_trial_SELECT_calls": 144,
+        "single_trial_prepare_calls": 144,
+        "single_trial_unprepare_calls": 144,
+        "single_trial_walk_reflections": 144,
+        "system_qubits": 2
+      },
+      "prospective_readout_plan": {
+        "algorithmic_IID_sampling_failure": 0.01,
+        "channel_bias_projection": 0.007893979380957782,
+        "complete_trials": 16955,
+        "complete_trials_executed": 0,
+        "conditioning_or_acceptance_retries": 0,
+        "hardware_shots": 0,
+        "observable": "unconditional data Z0; all data/ancillary final bits retained",
+        "physical_failure_budget_allocated": false,
+        "prospective_representation_synthesis_bias": 0.005,
+        "representation_synthesis_reserve_realized": false,
+        "requested_absolute_error": 0.05,
+        "scope": "Conditional Hoeffding plan for independent ideal time bits and complete +/-1 readout, not executed hardware confidence.",
+        "statistical_error": 0.025
+      },
+      "simulation_executed": true,
+      "source_workload": {
+        "all_outcome_reset_stages": 8,
+        "all_trials_unconditional": true,
+        "allocated_operations": 30925,
+        "allocated_readout_bits": 5,
+        "allocated_reset_operations": 29,
+        "ancillary_qubits": 3,
+        "ancillary_reset_operations": 24,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 8
+        },
+        "code_distance": null,
+        "complete_trial_operations": 30925,
+        "continuous_rotation_occurrences": 11386,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 2128,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 5,
+        "initial_resets": 5,
+        "logical_qubits": 5,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 11776,
+          "h": 2017,
+          "measure": 5,
+          "p": 8976,
+          "reset": 29,
+          "ry": 1560,
+          "rz": 850,
+          "s": 288,
+          "sdg": 288,
+          "t": 1024,
+          "tdg": 1104,
+          "x": 2896,
+          "z": 112
+        },
+        "random_time_bits": 16,
+        "random_time_words": 8,
+        "rejection_retries": 0,
+        "repetitions": 1,
+        "single_trial_OAA_reflections": 16,
+        "single_trial_SELECT_calls": 144,
+        "single_trial_prepare_calls": 144,
+        "single_trial_unprepare_calls": 144,
+        "single_trial_walk_reflections": 144,
+        "system_qubits": 2
+      }
+    },
+    "trotter": {
+      "channel_error_budget": {
+        "Trotter_cross_time_triangle_bound": "63/204800",
+        "all_OAA_and_phase_channel_error_projection": 0.0020066316130683713,
+        "all_ancillary_outcomes_included": true,
+        "allocation_met": true,
+        "continuous_qdrift_exact_bound": "277/204800",
+        "finite_time_sampler_exact_bound": "31/20480",
+        "norm": "complete data-channel diamond error projection",
+        "phase_interval_certificate": false,
+        "physical_failure_budget_included": false,
+        "represented_gate_backend_synthesis_error_included": false,
+        "requested_channel_error": 0.01,
+        "total_conditional_projection": 0.005180459738068371
+      },
+      "complete_time_labels": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "full_channel_check": {
+        "actual_core_bound_scope": "Numerical complete good-map plus all-bad-map norm bound, not a formal interval or hardware certificate.",
+        "all_time_paths_enumerated": false,
+        "branches": [
+          {
+            "actual_frame_absolute_operator_error": 1.1102232918761396e-16,
+            "actual_inverse_frame_operator_error": 1.1102232918761396e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 0,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 0
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1123893155135927e-16,
+            "actual_inverse_frame_operator_error": 1.1123893155135927e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 1,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 0
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.3877787807814457e-17,
+            "actual_inverse_frame_operator_error": 1.3877787807814457e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 2,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 0
+          },
+          {
+            "actual_frame_absolute_operator_error": 2.0044415929910087e-18,
+            "actual_inverse_frame_operator_error": 2.0044415929910087e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 3,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 0
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1102232918761396e-16,
+            "actual_inverse_frame_operator_error": 1.1102232918761396e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 0,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 0
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1123893155135927e-16,
+            "actual_inverse_frame_operator_error": 1.1123893155135927e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 1,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 0
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.3877787807814457e-17,
+            "actual_inverse_frame_operator_error": 1.3877787807814457e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 2,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 0
+          },
+          {
+            "actual_frame_absolute_operator_error": 2.0044415929910087e-18,
+            "actual_inverse_frame_operator_error": 2.0044415929910087e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 3,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 0
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.4245822466475298e-18,
+            "actual_inverse_frame_operator_error": 1.4245822466475298e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 0,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 1
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.3994317957948068e-18,
+            "actual_inverse_frame_operator_error": 1.3994317957948068e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 1,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 1
+          },
+          {
+            "actual_frame_absolute_operator_error": 3.470320740563662e-19,
+            "actual_inverse_frame_operator_error": 3.470320740563662e-19,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 2,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 1
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1114541144026554e-16,
+            "actual_inverse_frame_operator_error": 1.1114541144026554e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 3,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 1
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.4245822466475298e-18,
+            "actual_inverse_frame_operator_error": 1.4245822466475298e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 0,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 1
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.3994317957948068e-18,
+            "actual_inverse_frame_operator_error": 1.3994317957948068e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 1,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 1
+          },
+          {
+            "actual_frame_absolute_operator_error": 3.470320740563662e-19,
+            "actual_inverse_frame_operator_error": 3.470320740563662e-19,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 2,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 1
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1114541144026554e-16,
+            "actual_inverse_frame_operator_error": 1.1114541144026554e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 3,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 1
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.2412670766236366e-16,
+            "actual_inverse_frame_operator_error": 1.2412670766236366e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 0,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 2
+          },
+          {
+            "actual_frame_absolute_operator_error": 5.551115123125783e-17,
+            "actual_inverse_frame_operator_error": 5.551115123125783e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 1,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 2
+          },
+          {
+            "actual_frame_absolute_operator_error": 6.7456868535461715e-18,
+            "actual_inverse_frame_operator_error": 6.7456868535461715e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 2,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 2
+          },
+          {
+            "actual_frame_absolute_operator_error": 8.923151175143046e-18,
+            "actual_inverse_frame_operator_error": 8.923151175143046e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 3,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 2
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.2412670766236366e-16,
+            "actual_inverse_frame_operator_error": 1.2412670766236366e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 0,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 2
+          },
+          {
+            "actual_frame_absolute_operator_error": 5.551115123125783e-17,
+            "actual_inverse_frame_operator_error": 5.551115123125783e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 1,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 2
+          },
+          {
+            "actual_frame_absolute_operator_error": 6.7456868535461715e-18,
+            "actual_inverse_frame_operator_error": 6.7456868535461715e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 2,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 2
+          },
+          {
+            "actual_frame_absolute_operator_error": 8.923151175143046e-18,
+            "actual_inverse_frame_operator_error": 8.923151175143046e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 3,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 2
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.2412670766236366e-16,
+            "actual_inverse_frame_operator_error": 1.2412670766236366e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 0,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 3
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1108355636309396e-16,
+            "actual_inverse_frame_operator_error": 1.1108355636309396e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 1,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 3
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1106090107642164e-16,
+            "actual_inverse_frame_operator_error": 1.1106090107642164e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 2,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 3
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1104120047260044e-16,
+            "actual_inverse_frame_operator_error": 1.1104120047260044e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 3,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 3
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.2412670766236366e-16,
+            "actual_inverse_frame_operator_error": 1.2412670766236366e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 0,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 3
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1108355636309396e-16,
+            "actual_inverse_frame_operator_error": 1.1108355636309396e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 1,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 3
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1106090107642164e-16,
+            "actual_inverse_frame_operator_error": 1.1106090107642164e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 2,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 3
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1104120047260044e-16,
+            "actual_inverse_frame_operator_error": 1.1104120047260044e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 3,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 3
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.2412670766236366e-16,
+            "actual_inverse_frame_operator_error": 1.2412670766236366e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 0,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 4
+          },
+          {
+            "actual_frame_absolute_operator_error": 7.008103761251688e-18,
+            "actual_inverse_frame_operator_error": 7.008103761251688e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 1,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 4
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.928963924276679e-17,
+            "actual_inverse_frame_operator_error": 1.928963924276679e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 2,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 4
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1373727851259263e-16,
+            "actual_inverse_frame_operator_error": 1.1373727851259263e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 3,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 4
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.2412670766236366e-16,
+            "actual_inverse_frame_operator_error": 1.2412670766236366e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 0,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 4
+          },
+          {
+            "actual_frame_absolute_operator_error": 7.008103761251688e-18,
+            "actual_inverse_frame_operator_error": 7.008103761251688e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 1,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 4
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.928963924276679e-17,
+            "actual_inverse_frame_operator_error": 1.928963924276679e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 2,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 4
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1373727851259263e-16,
+            "actual_inverse_frame_operator_error": 1.1373727851259263e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 3,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 4
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1177480329548422e-16,
+            "actual_inverse_frame_operator_error": 1.1177480329548422e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 0,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 5
+          },
+          {
+            "actual_frame_absolute_operator_error": 2.0024874293868097e-17,
+            "actual_inverse_frame_operator_error": 2.0024874293868097e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 1,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 5
+          },
+          {
+            "actual_frame_absolute_operator_error": 7.676310808995589e-18,
+            "actual_inverse_frame_operator_error": 7.676310808995589e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 2,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 5
+          },
+          {
+            "actual_frame_absolute_operator_error": 8.488520083291532e-18,
+            "actual_inverse_frame_operator_error": 8.488520083291532e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 3,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 5
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1177480329548422e-16,
+            "actual_inverse_frame_operator_error": 1.1177480329548422e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 0,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 5
+          },
+          {
+            "actual_frame_absolute_operator_error": 2.0024874293868097e-17,
+            "actual_inverse_frame_operator_error": 2.0024874293868097e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 1,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 5
+          },
+          {
+            "actual_frame_absolute_operator_error": 7.676310808995589e-18,
+            "actual_inverse_frame_operator_error": 7.676310808995589e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 2,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 5
+          },
+          {
+            "actual_frame_absolute_operator_error": 8.488520083291532e-18,
+            "actual_inverse_frame_operator_error": 8.488520083291532e-18,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 3,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 5
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1311823602188112e-16,
+            "actual_inverse_frame_operator_error": 1.1311823602188112e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 0,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 6
+          },
+          {
+            "actual_frame_absolute_operator_error": 2.0232525872600203e-17,
+            "actual_inverse_frame_operator_error": 2.0232525872600203e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 1,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 6
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1105423579098975e-16,
+            "actual_inverse_frame_operator_error": 1.1105423579098975e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 2,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 6
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.696716208934581e-17,
+            "actual_inverse_frame_operator_error": 1.696716208934581e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 3,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 6
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1311823602188112e-16,
+            "actual_inverse_frame_operator_error": 1.1311823602188112e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 0,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 6
+          },
+          {
+            "actual_frame_absolute_operator_error": 2.0232525872600203e-17,
+            "actual_inverse_frame_operator_error": 2.0232525872600203e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 1,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 6
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1105423579098975e-16,
+            "actual_inverse_frame_operator_error": 1.1105423579098975e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 2,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 6
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.696716208934581e-17,
+            "actual_inverse_frame_operator_error": 1.696716208934581e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 3,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 6
+          },
+          {
+            "actual_frame_absolute_operator_error": 2.68542153364302e-17,
+            "actual_inverse_frame_operator_error": 2.68542153364302e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 0,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 7
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1102230246251565e-16,
+            "actual_inverse_frame_operator_error": 1.1102230246251565e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 1,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 7
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1102230246251565e-16,
+            "actual_inverse_frame_operator_error": 1.1102230246251565e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 2,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 7
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.5700924586837752e-16,
+            "actual_inverse_frame_operator_error": 1.5700924586837752e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block1",
+            "label": 3,
+            "literal_component_operations": 919,
+            "probability": "1/4",
+            "segment": 7
+          },
+          {
+            "actual_frame_absolute_operator_error": 2.68542153364302e-17,
+            "actual_inverse_frame_operator_error": 2.68542153364302e-17,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 0,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 7
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1102230246251565e-16,
+            "actual_inverse_frame_operator_error": 1.1102230246251565e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 1,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 7
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.1102230246251565e-16,
+            "actual_inverse_frame_operator_error": 1.1102230246251565e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 2,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 7
+          },
+          {
+            "actual_frame_absolute_operator_error": 1.5700924586837752e-16,
+            "actual_inverse_frame_operator_error": 1.5700924586837752e-16,
+            "all_ancillary_outcomes_included": 4,
+            "group": "block2",
+            "label": 3,
+            "literal_component_operations": 955,
+            "probability": "1/4",
+            "segment": 7
+          }
+        ],
+        "channel_budget": {
+          "Trotter_cross_time_triangle_bound": "63/204800",
+          "all_OAA_and_phase_channel_error_projection": 0.0020066316130683713,
+          "all_ancillary_outcomes_included": true,
+          "allocation_met": true,
+          "continuous_qdrift_exact_bound": "277/204800",
+          "finite_time_sampler_exact_bound": "31/20480",
+          "norm": "complete data-channel diamond error projection",
+          "phase_interval_certificate": false,
+          "physical_failure_budget_included": false,
+          "represented_gate_backend_synthesis_error_included": false,
+          "requested_channel_error": 0.01,
+          "total_conditional_projection": 0.005180459738068371
+        },
+        "channel_replay": "complete Kraus maps of actual primitive core matrices and all primitive time-frame layers; every reset outcome is retained",
+        "core_checks": {
+          "block1": {
+            "OAA_good_block_identity_error": 2.0592369659743945e-14,
+            "SELECT_full_operator_error": 0.0,
+            "all_bad_ancilla_gram_operator_norm": 8.858481986360935e-05,
+            "amplified_good_target_operator_error": 4.429339115087528e-05,
+            "bad_gram_complement_identity_error": 4.1567712280116084e-14,
+            "base_good_symmetric_polynomial_identity_error": 3.3780208584340266e-15,
+            "base_near_scaled_target_operator_error": 2.3218139085464213e-09,
+            "controlled_walk_all_active_inactive_columns_error": 1.5543976924315263e-15,
+            "data_channel_diamond_upper_from_Choi": 0.0007012639062798323,
+            "full_Kraus_trace_preservation_error": 4.165061791536697e-14,
+            "full_OAA_polynomial_operator_error": 1.8874206843996312e-14,
+            "full_base_polynomial_operator_error": 5.888050552002427e-15,
+            "full_dilation_unitarity_error": 4.287093359038905e-14,
+            "prepare_full_operator_error": 0.0,
+            "walk_full_operator_error": 1.399596341882689e-16,
+            "whole_input_isometry_target_error": 0.009412055129891078,
+            "zero_ancilla_reflector_all_columns_error": 2.220446049250313e-16
+          },
+          "block2": {
+            "OAA_good_block_identity_error": 2.087335746182586e-14,
+            "SELECT_full_operator_error": 2.220446049250313e-16,
+            "all_bad_ancilla_gram_operator_norm": 3.67760671778424e-05,
+            "amplified_good_target_operator_error": 1.8388202715690253e-05,
+            "bad_gram_complement_identity_error": 4.1684292087650464e-14,
+            "base_good_symmetric_polynomial_identity_error": 3.492417522718648e-15,
+            "base_near_scaled_target_operator_error": 6.25941276439684e-10,
+            "controlled_walk_all_active_inactive_columns_error": 1.556230980603707e-15,
+            "data_channel_diamond_upper_from_Choi": 0.0002923645245743685,
+            "full_Kraus_trace_preservation_error": 4.1631170269053286e-14,
+            "full_OAA_polynomial_operator_error": 2.1538338392694152e-14,
+            "full_base_polynomial_operator_error": 6.955527313080394e-15,
+            "full_dilation_unitarity_error": 4.345407125135574e-14,
+            "prepare_full_operator_error": 0.0,
+            "walk_full_operator_error": 2.7755575615628914e-16,
+            "whole_input_isometry_target_error": 0.00606435530817922,
+            "zero_ancilla_reflector_all_columns_error": 2.220446049250313e-16
+          }
+        },
+        "full_independent_channel_entry_error": 6.448175327022926e-13,
+        "mode": "trotter",
+        "n2_complete_channel_bound_from_actual_core_matrices": 0.0051796207231966625,
+        "output": {
+          "Z0_absolute_error": 9.924964270268739e-05,
+          "actual_Z0": -0.030547714059259615,
+          "all_ancillary_outcomes_kept": true,
+          "full_data_probabilities": [
+            0.48341827284536,
+            0.5149168949418352,
+            0.0013078701246938384,
+            0.00035696208747820334
+          ],
+          "minimum_eigenvalue": 3.9866197533356567e-07,
+          "numerical_diamond_upper_from_Choi": 0.007963484928962539,
+          "numerical_not_interval_or_hardware": true,
+          "target_Z0": -0.030448464416556926,
+          "trace": 0.9999999999993673,
+          "trace_distance": 0.0009945802659323767
+        },
+        "sampled_time_components_checked": 64
+      },
+      "prospective_full_repetition_workload": {
+        "all_outcome_reset_stages": 16,
+        "all_trials_unconditional": true,
+        "allocated_operations": 254918425,
+        "allocated_readout_bits": 67820,
+        "allocated_reset_operations": 610380,
+        "ancillary_qubits": 2,
+        "ancillary_reset_operations": 32,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 16
+        },
+        "code_distance": null,
+        "complete_trial_operations": 15035,
+        "continuous_rotation_occurrences": 2226,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 4032,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 4,
+        "initial_resets": 4,
+        "logical_qubits": 4,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 4160,
+          "h": 1505,
+          "measure": 4,
+          "p": 864,
+          "reset": 36,
+          "ry": 816,
+          "rz": 546,
+          "s": 288,
+          "sdg": 288,
+          "t": 2112,
+          "tdg": 1920,
+          "x": 2272,
+          "z": 224
+        },
+        "random_time_bits": 32,
+        "random_time_words": 16,
+        "rejection_retries": 0,
+        "repetitions": 16955,
+        "single_trial_OAA_reflections": 32,
+        "single_trial_SELECT_calls": 288,
+        "single_trial_prepare_calls": 288,
+        "single_trial_unprepare_calls": 288,
+        "single_trial_walk_reflections": 288,
+        "system_qubits": 2
+      },
+      "prospective_readout_plan": {
+        "algorithmic_IID_sampling_failure": 0.01,
+        "channel_bias_projection": 0.005180459738068371,
+        "complete_trials": 16955,
+        "complete_trials_executed": 0,
+        "conditioning_or_acceptance_retries": 0,
+        "hardware_shots": 0,
+        "observable": "unconditional data Z0; all data/ancillary final bits retained",
+        "physical_failure_budget_allocated": false,
+        "prospective_representation_synthesis_bias": 0.005,
+        "representation_synthesis_reserve_realized": false,
+        "requested_absolute_error": 0.05,
+        "scope": "Conditional Hoeffding plan for independent ideal time bits and complete +/-1 readout, not executed hardware confidence.",
+        "statistical_error": 0.025
+      },
+      "simulation_executed": true,
+      "source_workload": {
+        "all_outcome_reset_stages": 16,
+        "all_trials_unconditional": true,
+        "allocated_operations": 15035,
+        "allocated_readout_bits": 4,
+        "allocated_reset_operations": 36,
+        "ancillary_qubits": 2,
+        "ancillary_reset_operations": 32,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 16
+        },
+        "code_distance": null,
+        "complete_trial_operations": 15035,
+        "continuous_rotation_occurrences": 2226,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 4032,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 4,
+        "initial_resets": 4,
+        "logical_qubits": 4,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 4160,
+          "h": 1505,
+          "measure": 4,
+          "p": 864,
+          "reset": 36,
+          "ry": 816,
+          "rz": 546,
+          "s": 288,
+          "sdg": 288,
+          "t": 2112,
+          "tdg": 1920,
+          "x": 2272,
+          "z": 224
+        },
+        "random_time_bits": 32,
+        "random_time_words": 16,
+        "rejection_retries": 0,
+        "repetitions": 1,
+        "single_trial_OAA_reflections": 32,
+        "single_trial_SELECT_calls": 288,
+        "single_trial_prepare_calls": 288,
+        "single_trial_unprepare_calls": 288,
+        "single_trial_walk_reflections": 288,
+        "system_qubits": 2
+      }
+    }
+  },
+  "old_science_or_physical_acceptance_transferred": false,
+  "primary_method": "Rajput-Roggero-Wiebe Section4 hybrid qubitization; GQSP is a newer explicit walk spectral-transform implementation",
+  "real_notebook_kernel_executed": false,
+  "schema": "openquantum.hybrid_qubitization.matched_channels.v1",
+  "separate_direct_small_source_replays": [
+    {
+      "all_nonzero_ancilla_output_mass_after_reset": 0.0,
+      "complete_density_source_executed": true,
+      "configuration": {
+        "a": "4",
+        "coefficients": [
+          "1/5",
+          "3/20",
+          "1/8",
+          "1/10"
+        ],
+        "convention": "little-endian basis; rightmost Pauli letter is qubit zero",
+        "grouping": {
+          "block1": [
+            0,
+            1
+          ],
+          "block2": [
+            2,
+            3
+          ]
+        },
+        "n": 2,
+        "pauli_words_qiskit_order": [
+          "XX",
+          "IY",
+          "XZ",
+          "YI"
+        ],
+        "segments": 1,
+        "time": "1/64",
+        "time_bits": 1
+      },
+      "full_data_density_entry_error": 4.184633828407663e-14,
+      "mode": "continuous",
+      "source_operations_without_final_readout": 3872,
+      "time_labels": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "all_nonzero_ancilla_output_mass_after_reset": 0.0,
+      "complete_density_source_executed": true,
+      "configuration": {
+        "a": "4",
+        "coefficients": [
+          "1/5",
+          "3/20",
+          "1/8",
+          "1/10"
+        ],
+        "convention": "little-endian basis; rightmost Pauli letter is qubit zero",
+        "grouping": {
+          "block1": [
+            0,
+            1
+          ],
+          "block2": [
+            2,
+            3
+          ]
+        },
+        "n": 2,
+        "pauli_words_qiskit_order": [
+          "XX",
+          "IY",
+          "XZ",
+          "YI"
+        ],
+        "segments": 1,
+        "time": "1/64",
+        "time_bits": 1
+      },
+      "full_data_density_entry_error": 4.0523222967008355e-14,
+      "mode": "trotter",
+      "source_operations_without_final_readout": 1885,
+      "time_labels": [
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "source_files": {
+    "src/openquantum/__init__.py": {
+      "bytes": 67,
+      "sha256": "6c9dcfc45c0b13ff43c45aad0ddd1541a7a48215777f41afe1f23d0eba4e3840"
+    },
+    "src/openquantum/hybrid_qubitization.py": {
+      "bytes": 24700,
+      "sha256": "f248d8f07750e211e1274ae460365d7136b1065374181acbd8c122242354233e"
+    },
+    "src/openquantum/hybrid_qubitization_checks.py": {
+      "bytes": 8704,
+      "sha256": "d99d200c7a45b0885465d0bc0c6ee89633da566042bdc64143b999b73a0130d2"
+    },
+    "src/openquantum/hybrid_qubitization_reference.py": {
+      "bytes": 7845,
+      "sha256": "9211b7d449777d49d8467434fbc4342efbc079e67fe93b9cecfbd1f07ab00347"
+    },
+    "src/openquantum/hybrid_qubitization_support/__init__.py": {
+      "bytes": 78,
+      "sha256": "baf9a94352571466edfc3c91dbe31af8586eacbaf0fe9e08bc4b898edd28778e"
+    },
+    "src/openquantum/hybrid_qubitization_support/gqsp.py": {
+      "bytes": 12842,
+      "sha256": "a013aeae83968d071f76093647d0c9f68498718a035c215998c8c85d325a68d2"
+    },
+    "src/openquantum/hybrid_qubitization_support/gqsp_hamiltonian.py": {
+      "bytes": 25739,
+      "sha256": "756f0e878b45ea3a8997c58432adca562497b17d811b287df4b6690465ffdf5f"
+    },
+    "src/openquantum/hybrid_qubitization_support/gqsp_phase_generation.py": {
+      "bytes": 23096,
+      "sha256": "d10979af7141a47ea05a3157ab2918b232eb255cf95b943e261ba2861d1b8b25"
+    },
+    "src/openquantum/hybrid_qubitization_support/lcu.py": {
+      "bytes": 14488,
+      "sha256": "aceb7c03b49e9b65ed71313ad6b283f2d143ac1d2fceceea1ddfa94dc44fffe6"
+    },
+    "src/openquantum/hybrid_qubitization_support/qsp.py": {
+      "bytes": 11548,
+      "sha256": "bbcf502c58847c52b9d7e7c2ba8d66516609cbf0307046373cb1eb25c0aebb9f"
+    }
+  },
+  "source_scaling": [
+    {
+      "channel_error_budget": {
+        "Trotter_cross_time_triangle_bound": "0",
+        "all_OAA_and_phase_channel_error_projection": 0.0037972996934577813,
+        "all_ancillary_outcomes_included": true,
+        "allocation_met": true,
+        "continuous_qdrift_exact_bound": "529/204800",
+        "finite_time_sampler_exact_bound": "31/20480",
+        "norm": "complete data-channel diamond error projection",
+        "phase_interval_certificate": false,
+        "physical_failure_budget_included": false,
+        "represented_gate_backend_synthesis_error_included": false,
+        "requested_channel_error": 0.01,
+        "total_conditional_projection": 0.007893979380957782
+      },
+      "complete_source_generated": true,
+      "configuration": {
+        "a": "4",
+        "coefficients": [
+          "1/5",
+          "3/20",
+          "1/8",
+          "1/10"
+        ],
+        "convention": "little-endian basis; rightmost Pauli letter is qubit zero",
+        "grouping": {
+          "block1": [
+            0,
+            1
+          ],
+          "block2": [
+            2,
+            3
+          ]
+        },
+        "n": 2,
+        "pauli_words_qiskit_order": [
+          "XX",
+          "IY",
+          "XZ",
+          "YI"
+        ],
+        "segments": 8,
+        "time": "1/8",
+        "time_bits": 2
+      },
+      "mode": "continuous",
+      "physical_pricing_executed": false,
+      "prospective_full_repetition_workload": {
+        "all_outcome_reset_stages": 8,
+        "all_trials_unconditional": true,
+        "allocated_operations": 524333375,
+        "allocated_readout_bits": 84775,
+        "allocated_reset_operations": 491695,
+        "ancillary_qubits": 3,
+        "ancillary_reset_operations": 24,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 8
+        },
+        "code_distance": null,
+        "complete_trial_operations": 30925,
+        "continuous_rotation_occurrences": 11386,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 2128,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 5,
+        "initial_resets": 5,
+        "logical_qubits": 5,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 11776,
+          "h": 2017,
+          "measure": 5,
+          "p": 8976,
+          "reset": 29,
+          "ry": 1560,
+          "rz": 850,
+          "s": 288,
+          "sdg": 288,
+          "t": 1024,
+          "tdg": 1104,
+          "x": 2896,
+          "z": 112
+        },
+        "random_time_bits": 16,
+        "random_time_words": 8,
+        "rejection_retries": 0,
+        "repetitions": 16955,
+        "single_trial_OAA_reflections": 16,
+        "single_trial_SELECT_calls": 144,
+        "single_trial_prepare_calls": 144,
+        "single_trial_unprepare_calls": 144,
+        "single_trial_walk_reflections": 144,
+        "system_qubits": 2
+      },
+      "prospective_readout_plan": {
+        "algorithmic_IID_sampling_failure": 0.01,
+        "channel_bias_projection": 0.007893979380957782,
+        "complete_trials": 16955,
+        "complete_trials_executed": 0,
+        "conditioning_or_acceptance_retries": 0,
+        "hardware_shots": 0,
+        "observable": "unconditional data Z0; all data/ancillary final bits retained",
+        "physical_failure_budget_allocated": false,
+        "prospective_representation_synthesis_bias": 0.005,
+        "representation_synthesis_reserve_realized": false,
+        "requested_absolute_error": 0.05,
+        "scope": "Conditional Hoeffding plan for independent ideal time bits and complete +/-1 readout, not executed hardware confidence.",
+        "statistical_error": 0.025
+      },
+      "source_workload": {
+        "all_outcome_reset_stages": 8,
+        "all_trials_unconditional": true,
+        "allocated_operations": 30925,
+        "allocated_readout_bits": 5,
+        "allocated_reset_operations": 29,
+        "ancillary_qubits": 3,
+        "ancillary_reset_operations": 24,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 8
+        },
+        "code_distance": null,
+        "complete_trial_operations": 30925,
+        "continuous_rotation_occurrences": 11386,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 2128,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 5,
+        "initial_resets": 5,
+        "logical_qubits": 5,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 11776,
+          "h": 2017,
+          "measure": 5,
+          "p": 8976,
+          "reset": 29,
+          "ry": 1560,
+          "rz": 850,
+          "s": 288,
+          "sdg": 288,
+          "t": 1024,
+          "tdg": 1104,
+          "x": 2896,
+          "z": 112
+        },
+        "random_time_bits": 16,
+        "random_time_words": 8,
+        "rejection_retries": 0,
+        "repetitions": 1,
+        "single_trial_OAA_reflections": 16,
+        "single_trial_SELECT_calls": 144,
+        "single_trial_prepare_calls": 144,
+        "single_trial_unprepare_calls": 144,
+        "single_trial_walk_reflections": 144,
+        "system_qubits": 2
+      },
+      "state_or_channel_simulation_executed": false
+    },
+    {
+      "channel_error_budget": {
+        "Trotter_cross_time_triangle_bound": "63/204800",
+        "all_OAA_and_phase_channel_error_projection": 0.0020066316130683713,
+        "all_ancillary_outcomes_included": true,
+        "allocation_met": true,
+        "continuous_qdrift_exact_bound": "277/204800",
+        "finite_time_sampler_exact_bound": "31/20480",
+        "norm": "complete data-channel diamond error projection",
+        "phase_interval_certificate": false,
+        "physical_failure_budget_included": false,
+        "represented_gate_backend_synthesis_error_included": false,
+        "requested_channel_error": 0.01,
+        "total_conditional_projection": 0.005180459738068371
+      },
+      "complete_source_generated": true,
+      "configuration": {
+        "a": "4",
+        "coefficients": [
+          "1/5",
+          "3/20",
+          "1/8",
+          "1/10"
+        ],
+        "convention": "little-endian basis; rightmost Pauli letter is qubit zero",
+        "grouping": {
+          "block1": [
+            0,
+            1
+          ],
+          "block2": [
+            2,
+            3
+          ]
+        },
+        "n": 2,
+        "pauli_words_qiskit_order": [
+          "XX",
+          "IY",
+          "XZ",
+          "YI"
+        ],
+        "segments": 8,
+        "time": "1/8",
+        "time_bits": 2
+      },
+      "mode": "trotter",
+      "physical_pricing_executed": false,
+      "prospective_full_repetition_workload": {
+        "all_outcome_reset_stages": 16,
+        "all_trials_unconditional": true,
+        "allocated_operations": 254918425,
+        "allocated_readout_bits": 67820,
+        "allocated_reset_operations": 610380,
+        "ancillary_qubits": 2,
+        "ancillary_reset_operations": 32,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 16
+        },
+        "code_distance": null,
+        "complete_trial_operations": 15035,
+        "continuous_rotation_occurrences": 2226,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 4032,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 4,
+        "initial_resets": 4,
+        "logical_qubits": 4,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 4160,
+          "h": 1505,
+          "measure": 4,
+          "p": 864,
+          "reset": 36,
+          "ry": 816,
+          "rz": 546,
+          "s": 288,
+          "sdg": 288,
+          "t": 2112,
+          "tdg": 1920,
+          "x": 2272,
+          "z": 224
+        },
+        "random_time_bits": 32,
+        "random_time_words": 16,
+        "rejection_retries": 0,
+        "repetitions": 16955,
+        "single_trial_OAA_reflections": 32,
+        "single_trial_SELECT_calls": 288,
+        "single_trial_prepare_calls": 288,
+        "single_trial_unprepare_calls": 288,
+        "single_trial_walk_reflections": 288,
+        "system_qubits": 2
+      },
+      "prospective_readout_plan": {
+        "algorithmic_IID_sampling_failure": 0.01,
+        "channel_bias_projection": 0.005180459738068371,
+        "complete_trials": 16955,
+        "complete_trials_executed": 0,
+        "conditioning_or_acceptance_retries": 0,
+        "hardware_shots": 0,
+        "observable": "unconditional data Z0; all data/ancillary final bits retained",
+        "physical_failure_budget_allocated": false,
+        "prospective_representation_synthesis_bias": 0.005,
+        "representation_synthesis_reserve_realized": false,
+        "requested_absolute_error": 0.05,
+        "scope": "Conditional Hoeffding plan for independent ideal time bits and complete +/-1 readout, not executed hardware confidence.",
+        "statistical_error": 0.025
+      },
+      "source_workload": {
+        "all_outcome_reset_stages": 16,
+        "all_trials_unconditional": true,
+        "allocated_operations": 15035,
+        "allocated_readout_bits": 4,
+        "allocated_reset_operations": 36,
+        "ancillary_qubits": 2,
+        "ancillary_reset_operations": 32,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 16
+        },
+        "code_distance": null,
+        "complete_trial_operations": 15035,
+        "continuous_rotation_occurrences": 2226,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 4032,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 4,
+        "initial_resets": 4,
+        "logical_qubits": 4,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 4160,
+          "h": 1505,
+          "measure": 4,
+          "p": 864,
+          "reset": 36,
+          "ry": 816,
+          "rz": 546,
+          "s": 288,
+          "sdg": 288,
+          "t": 2112,
+          "tdg": 1920,
+          "x": 2272,
+          "z": 224
+        },
+        "random_time_bits": 32,
+        "random_time_words": 16,
+        "rejection_retries": 0,
+        "repetitions": 1,
+        "single_trial_OAA_reflections": 32,
+        "single_trial_SELECT_calls": 288,
+        "single_trial_prepare_calls": 288,
+        "single_trial_unprepare_calls": 288,
+        "single_trial_walk_reflections": 288,
+        "system_qubits": 2
+      },
+      "state_or_channel_simulation_executed": false
+    },
+    {
+      "channel_error_budget": {
+        "Trotter_cross_time_triangle_bound": "0",
+        "all_OAA_and_phase_channel_error_projection": 0.0037972996934577813,
+        "all_ancillary_outcomes_included": true,
+        "allocation_met": true,
+        "continuous_qdrift_exact_bound": "529/204800",
+        "finite_time_sampler_exact_bound": "47/20480",
+        "norm": "complete data-channel diamond error projection",
+        "phase_interval_certificate": false,
+        "physical_failure_budget_included": false,
+        "represented_gate_backend_synthesis_error_included": false,
+        "requested_channel_error": 0.01,
+        "total_conditional_projection": 0.008675229380957782
+      },
+      "complete_source_generated": true,
+      "configuration": {
+        "a": "4",
+        "coefficients": [
+          "1/5",
+          "3/20",
+          "1/8",
+          "1/10"
+        ],
+        "convention": "little-endian basis; rightmost Pauli letter is qubit zero",
+        "grouping": {
+          "block1": [
+            0,
+            1
+          ],
+          "block2": [
+            2,
+            3
+          ]
+        },
+        "n": 4,
+        "pauli_words_qiskit_order": [
+          "XXXX",
+          "IIIY",
+          "IIXZ",
+          "IIYI"
+        ],
+        "segments": 8,
+        "time": "1/8",
+        "time_bits": 2
+      },
+      "mode": "continuous",
+      "physical_pricing_executed": false,
+      "prospective_full_repetition_workload": {
+        "all_outcome_reset_stages": 8,
+        "all_trials_unconditional": true,
+        "allocated_operations": 650309025,
+        "allocated_readout_bits": 118685,
+        "allocated_reset_operations": 525605,
+        "ancillary_qubits": 3,
+        "ancillary_reset_operations": 24,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 8
+        },
+        "code_distance": null,
+        "complete_trial_operations": 38355,
+        "continuous_rotation_occurrences": 14300,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 2800,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 7,
+        "initial_resets": 7,
+        "logical_qubits": 7,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 15040,
+          "h": 2593,
+          "measure": 7,
+          "p": 11856,
+          "reset": 31,
+          "ry": 1560,
+          "rz": 884,
+          "s": 288,
+          "sdg": 288,
+          "t": 1344,
+          "tdg": 1456,
+          "x": 2896,
+          "z": 112
+        },
+        "random_time_bits": 16,
+        "random_time_words": 8,
+        "rejection_retries": 0,
+        "repetitions": 16955,
+        "single_trial_OAA_reflections": 16,
+        "single_trial_SELECT_calls": 144,
+        "single_trial_prepare_calls": 144,
+        "single_trial_unprepare_calls": 144,
+        "single_trial_walk_reflections": 144,
+        "system_qubits": 4
+      },
+      "prospective_readout_plan": {
+        "algorithmic_IID_sampling_failure": 0.01,
+        "channel_bias_projection": 0.008675229380957782,
+        "complete_trials": 16955,
+        "complete_trials_executed": 0,
+        "conditioning_or_acceptance_retries": 0,
+        "hardware_shots": 0,
+        "observable": "unconditional data Z0; all data/ancillary final bits retained",
+        "physical_failure_budget_allocated": false,
+        "prospective_representation_synthesis_bias": 0.005,
+        "representation_synthesis_reserve_realized": false,
+        "requested_absolute_error": 0.05,
+        "scope": "Conditional Hoeffding plan for independent ideal time bits and complete +/-1 readout, not executed hardware confidence.",
+        "statistical_error": 0.025
+      },
+      "source_workload": {
+        "all_outcome_reset_stages": 8,
+        "all_trials_unconditional": true,
+        "allocated_operations": 38355,
+        "allocated_readout_bits": 7,
+        "allocated_reset_operations": 31,
+        "ancillary_qubits": 3,
+        "ancillary_reset_operations": 24,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 8
+        },
+        "code_distance": null,
+        "complete_trial_operations": 38355,
+        "continuous_rotation_occurrences": 14300,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 2800,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 7,
+        "initial_resets": 7,
+        "logical_qubits": 7,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 15040,
+          "h": 2593,
+          "measure": 7,
+          "p": 11856,
+          "reset": 31,
+          "ry": 1560,
+          "rz": 884,
+          "s": 288,
+          "sdg": 288,
+          "t": 1344,
+          "tdg": 1456,
+          "x": 2896,
+          "z": 112
+        },
+        "random_time_bits": 16,
+        "random_time_words": 8,
+        "rejection_retries": 0,
+        "repetitions": 1,
+        "single_trial_OAA_reflections": 16,
+        "single_trial_SELECT_calls": 144,
+        "single_trial_prepare_calls": 144,
+        "single_trial_unprepare_calls": 144,
+        "single_trial_walk_reflections": 144,
+        "system_qubits": 4
+      },
+      "state_or_channel_simulation_executed": false
+    },
+    {
+      "channel_error_budget": {
+        "Trotter_cross_time_triangle_bound": "63/204800",
+        "all_OAA_and_phase_channel_error_projection": 0.0020066316130683713,
+        "all_ancillary_outcomes_included": true,
+        "allocation_met": true,
+        "continuous_qdrift_exact_bound": "277/204800",
+        "finite_time_sampler_exact_bound": "47/20480",
+        "norm": "complete data-channel diamond error projection",
+        "phase_interval_certificate": false,
+        "physical_failure_budget_included": false,
+        "represented_gate_backend_synthesis_error_included": false,
+        "requested_channel_error": 0.01,
+        "total_conditional_projection": 0.005961709738068371
+      },
+      "complete_source_generated": true,
+      "configuration": {
+        "a": "4",
+        "coefficients": [
+          "1/5",
+          "3/20",
+          "1/8",
+          "1/10"
+        ],
+        "convention": "little-endian basis; rightmost Pauli letter is qubit zero",
+        "grouping": {
+          "block1": [
+            0,
+            1
+          ],
+          "block2": [
+            2,
+            3
+          ]
+        },
+        "n": 4,
+        "pauli_words_qiskit_order": [
+          "XXXX",
+          "IIIY",
+          "IIXZ",
+          "IIYI"
+        ],
+        "segments": 8,
+        "time": "1/8",
+        "time_bits": 2
+      },
+      "mode": "trotter",
+      "physical_pricing_executed": false,
+      "prospective_full_repetition_workload": {
+        "all_outcome_reset_stages": 16,
+        "all_trials_unconditional": true,
+        "allocated_operations": 306563355,
+        "allocated_readout_bits": 101730,
+        "allocated_reset_operations": 644290,
+        "ancillary_qubits": 2,
+        "ancillary_reset_operations": 32,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 16
+        },
+        "code_distance": null,
+        "complete_trial_operations": 18081,
+        "continuous_rotation_occurrences": 2292,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 5376,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 6,
+        "initial_resets": 6,
+        "logical_qubits": 6,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 5408,
+          "h": 1889,
+          "measure": 6,
+          "p": 864,
+          "reset": 38,
+          "ry": 816,
+          "rz": 612,
+          "s": 288,
+          "sdg": 288,
+          "t": 2816,
+          "tdg": 2560,
+          "x": 2272,
+          "z": 224
+        },
+        "random_time_bits": 32,
+        "random_time_words": 16,
+        "rejection_retries": 0,
+        "repetitions": 16955,
+        "single_trial_OAA_reflections": 32,
+        "single_trial_SELECT_calls": 288,
+        "single_trial_prepare_calls": 288,
+        "single_trial_unprepare_calls": 288,
+        "single_trial_walk_reflections": 288,
+        "system_qubits": 4
+      },
+      "prospective_readout_plan": {
+        "algorithmic_IID_sampling_failure": 0.01,
+        "channel_bias_projection": 0.005961709738068371,
+        "complete_trials": 16955,
+        "complete_trials_executed": 0,
+        "conditioning_or_acceptance_retries": 0,
+        "hardware_shots": 0,
+        "observable": "unconditional data Z0; all data/ancillary final bits retained",
+        "physical_failure_budget_allocated": false,
+        "prospective_representation_synthesis_bias": 0.005,
+        "representation_synthesis_reserve_realized": false,
+        "requested_absolute_error": 0.05,
+        "scope": "Conditional Hoeffding plan for independent ideal time bits and complete +/-1 readout, not executed hardware confidence.",
+        "statistical_error": 0.025
+      },
+      "source_workload": {
+        "all_outcome_reset_stages": 16,
+        "all_trials_unconditional": true,
+        "allocated_operations": 18081,
+        "allocated_readout_bits": 6,
+        "allocated_reset_operations": 38,
+        "ancillary_qubits": 2,
+        "ancillary_reset_operations": 32,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 16
+        },
+        "code_distance": null,
+        "complete_trial_operations": 18081,
+        "continuous_rotation_occurrences": 2292,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 5376,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 6,
+        "initial_resets": 6,
+        "logical_qubits": 6,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 5408,
+          "h": 1889,
+          "measure": 6,
+          "p": 864,
+          "reset": 38,
+          "ry": 816,
+          "rz": 612,
+          "s": 288,
+          "sdg": 288,
+          "t": 2816,
+          "tdg": 2560,
+          "x": 2272,
+          "z": 224
+        },
+        "random_time_bits": 32,
+        "random_time_words": 16,
+        "rejection_retries": 0,
+        "repetitions": 1,
+        "single_trial_OAA_reflections": 32,
+        "single_trial_SELECT_calls": 288,
+        "single_trial_prepare_calls": 288,
+        "single_trial_unprepare_calls": 288,
+        "single_trial_walk_reflections": 288,
+        "system_qubits": 4
+      },
+      "state_or_channel_simulation_executed": false
+    },
+    {
+      "channel_error_budget": {
+        "Trotter_cross_time_triangle_bound": "0",
+        "all_OAA_and_phase_channel_error_projection": 0.0037972996934577813,
+        "all_ancillary_outcomes_included": true,
+        "allocation_met": true,
+        "continuous_qdrift_exact_bound": "529/204800",
+        "finite_time_sampler_exact_bound": "79/40960",
+        "norm": "complete data-channel diamond error projection",
+        "phase_interval_certificate": false,
+        "physical_failure_budget_included": false,
+        "represented_gate_backend_synthesis_error_included": false,
+        "requested_channel_error": 0.01,
+        "total_conditional_projection": 0.008309018443457782
+      },
+      "complete_source_generated": true,
+      "configuration": {
+        "a": "4",
+        "coefficients": [
+          "1/5",
+          "3/20",
+          "1/8",
+          "1/10"
+        ],
+        "convention": "little-endian basis; rightmost Pauli letter is qubit zero",
+        "grouping": {
+          "block1": [
+            0,
+            1
+          ],
+          "block2": [
+            2,
+            3
+          ]
+        },
+        "n": 8,
+        "pauli_words_qiskit_order": [
+          "XXXXXXXX",
+          "IIIIIIIY",
+          "IIIIIIXZ",
+          "IIIIIIYI"
+        ],
+        "segments": 8,
+        "time": "1/8",
+        "time_bits": 3
+      },
+      "mode": "continuous",
+      "physical_pricing_executed": false,
+      "prospective_full_repetition_workload": {
+        "all_outcome_reset_stages": 8,
+        "all_trials_unconditional": true,
+        "allocated_operations": 902260325,
+        "allocated_readout_bits": 186505,
+        "allocated_reset_operations": 593425,
+        "ancillary_qubits": 3,
+        "ancillary_reset_operations": 24,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 8
+        },
+        "code_distance": null,
+        "complete_trial_operations": 53215,
+        "continuous_rotation_occurrences": 20128,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 4144,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 11,
+        "initial_resets": 11,
+        "logical_qubits": 11,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 21568,
+          "h": 3745,
+          "measure": 11,
+          "p": 17616,
+          "reset": 35,
+          "ry": 1560,
+          "rz": 952,
+          "s": 288,
+          "sdg": 288,
+          "t": 1984,
+          "tdg": 2160,
+          "x": 2896,
+          "z": 112
+        },
+        "random_time_bits": 24,
+        "random_time_words": 8,
+        "rejection_retries": 0,
+        "repetitions": 16955,
+        "single_trial_OAA_reflections": 16,
+        "single_trial_SELECT_calls": 144,
+        "single_trial_prepare_calls": 144,
+        "single_trial_unprepare_calls": 144,
+        "single_trial_walk_reflections": 144,
+        "system_qubits": 8
+      },
+      "prospective_readout_plan": {
+        "algorithmic_IID_sampling_failure": 0.01,
+        "channel_bias_projection": 0.008309018443457782,
+        "complete_trials": 16955,
+        "complete_trials_executed": 0,
+        "conditioning_or_acceptance_retries": 0,
+        "hardware_shots": 0,
+        "observable": "unconditional data Z0; all data/ancillary final bits retained",
+        "physical_failure_budget_allocated": false,
+        "prospective_representation_synthesis_bias": 0.005,
+        "representation_synthesis_reserve_realized": false,
+        "requested_absolute_error": 0.05,
+        "scope": "Conditional Hoeffding plan for independent ideal time bits and complete +/-1 readout, not executed hardware confidence.",
+        "statistical_error": 0.025
+      },
+      "source_workload": {
+        "all_outcome_reset_stages": 8,
+        "all_trials_unconditional": true,
+        "allocated_operations": 53215,
+        "allocated_readout_bits": 11,
+        "allocated_reset_operations": 35,
+        "ancillary_qubits": 3,
+        "ancillary_reset_operations": 24,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 8
+        },
+        "code_distance": null,
+        "complete_trial_operations": 53215,
+        "continuous_rotation_occurrences": 20128,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 4144,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 11,
+        "initial_resets": 11,
+        "logical_qubits": 11,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 21568,
+          "h": 3745,
+          "measure": 11,
+          "p": 17616,
+          "reset": 35,
+          "ry": 1560,
+          "rz": 952,
+          "s": 288,
+          "sdg": 288,
+          "t": 1984,
+          "tdg": 2160,
+          "x": 2896,
+          "z": 112
+        },
+        "random_time_bits": 24,
+        "random_time_words": 8,
+        "rejection_retries": 0,
+        "repetitions": 1,
+        "single_trial_OAA_reflections": 16,
+        "single_trial_SELECT_calls": 144,
+        "single_trial_prepare_calls": 144,
+        "single_trial_unprepare_calls": 144,
+        "single_trial_walk_reflections": 144,
+        "system_qubits": 8
+      },
+      "state_or_channel_simulation_executed": false
+    },
+    {
+      "channel_error_budget": {
+        "Trotter_cross_time_triangle_bound": "63/204800",
+        "all_OAA_and_phase_channel_error_projection": 0.0020066316130683713,
+        "all_ancillary_outcomes_included": true,
+        "allocation_met": true,
+        "continuous_qdrift_exact_bound": "277/204800",
+        "finite_time_sampler_exact_bound": "79/40960",
+        "norm": "complete data-channel diamond error projection",
+        "phase_interval_certificate": false,
+        "physical_failure_budget_included": false,
+        "represented_gate_backend_synthesis_error_included": false,
+        "requested_channel_error": 0.01,
+        "total_conditional_projection": 0.005595498800568371
+      },
+      "complete_source_generated": true,
+      "configuration": {
+        "a": "4",
+        "coefficients": [
+          "1/5",
+          "3/20",
+          "1/8",
+          "1/10"
+        ],
+        "convention": "little-endian basis; rightmost Pauli letter is qubit zero",
+        "grouping": {
+          "block1": [
+            0,
+            1
+          ],
+          "block2": [
+            2,
+            3
+          ]
+        },
+        "n": 8,
+        "pauli_words_qiskit_order": [
+          "XXXXXXXX",
+          "IIIIIIIY",
+          "IIIIIIXZ",
+          "IIIIIIYI"
+        ],
+        "segments": 8,
+        "time": "1/8",
+        "time_bits": 3
+      },
+      "mode": "trotter",
+      "physical_pricing_executed": false,
+      "prospective_full_repetition_workload": {
+        "all_outcome_reset_stages": 16,
+        "all_trials_unconditional": true,
+        "allocated_operations": 409853215,
+        "allocated_readout_bits": 169550,
+        "allocated_reset_operations": 712110,
+        "ancillary_qubits": 2,
+        "ancillary_reset_operations": 32,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 16
+        },
+        "code_distance": null,
+        "complete_trial_operations": 24173,
+        "continuous_rotation_occurrences": 2424,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 8064,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 10,
+        "initial_resets": 10,
+        "logical_qubits": 10,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 7904,
+          "h": 2657,
+          "measure": 10,
+          "p": 864,
+          "reset": 42,
+          "ry": 816,
+          "rz": 744,
+          "s": 288,
+          "sdg": 288,
+          "t": 4224,
+          "tdg": 3840,
+          "x": 2272,
+          "z": 224
+        },
+        "random_time_bits": 48,
+        "random_time_words": 16,
+        "rejection_retries": 0,
+        "repetitions": 16955,
+        "single_trial_OAA_reflections": 32,
+        "single_trial_SELECT_calls": 288,
+        "single_trial_prepare_calls": 288,
+        "single_trial_unprepare_calls": 288,
+        "single_trial_walk_reflections": 288,
+        "system_qubits": 8
+      },
+      "prospective_readout_plan": {
+        "algorithmic_IID_sampling_failure": 0.01,
+        "channel_bias_projection": 0.005595498800568371,
+        "complete_trials": 16955,
+        "complete_trials_executed": 0,
+        "conditioning_or_acceptance_retries": 0,
+        "hardware_shots": 0,
+        "observable": "unconditional data Z0; all data/ancillary final bits retained",
+        "physical_failure_budget_allocated": false,
+        "prospective_representation_synthesis_bias": 0.005,
+        "representation_synthesis_reserve_realized": false,
+        "requested_absolute_error": 0.05,
+        "scope": "Conditional Hoeffding plan for independent ideal time bits and complete +/-1 readout, not executed hardware confidence.",
+        "statistical_error": 0.025
+      },
+      "source_workload": {
+        "all_outcome_reset_stages": 16,
+        "all_trials_unconditional": true,
+        "allocated_operations": 24173,
+        "allocated_readout_bits": 10,
+        "allocated_reset_operations": 42,
+        "ancillary_qubits": 2,
+        "ancillary_reset_operations": 32,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 16
+        },
+        "code_distance": null,
+        "complete_trial_operations": 24173,
+        "continuous_rotation_occurrences": 2424,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 8064,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 10,
+        "initial_resets": 10,
+        "logical_qubits": 10,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 7904,
+          "h": 2657,
+          "measure": 10,
+          "p": 864,
+          "reset": 42,
+          "ry": 816,
+          "rz": 744,
+          "s": 288,
+          "sdg": 288,
+          "t": 4224,
+          "tdg": 3840,
+          "x": 2272,
+          "z": 224
+        },
+        "random_time_bits": 48,
+        "random_time_words": 16,
+        "rejection_retries": 0,
+        "repetitions": 1,
+        "single_trial_OAA_reflections": 32,
+        "single_trial_SELECT_calls": 288,
+        "single_trial_prepare_calls": 288,
+        "single_trial_unprepare_calls": 288,
+        "single_trial_walk_reflections": 288,
+        "system_qubits": 8
+      },
+      "state_or_channel_simulation_executed": false
+    },
+    {
+      "channel_error_budget": {
+        "Trotter_cross_time_triangle_bound": "0",
+        "all_OAA_and_phase_channel_error_projection": 0.0037972996934577813,
+        "all_ancillary_outcomes_included": true,
+        "allocation_met": true,
+        "continuous_qdrift_exact_bound": "529/204800",
+        "finite_time_sampler_exact_bound": "143/40960",
+        "norm": "complete data-channel diamond error projection",
+        "phase_interval_certificate": false,
+        "physical_failure_budget_included": false,
+        "represented_gate_backend_synthesis_error_included": false,
+        "requested_channel_error": 0.01,
+        "total_conditional_projection": 0.00987151844345778
+      },
+      "complete_source_generated": true,
+      "configuration": {
+        "a": "4",
+        "coefficients": [
+          "1/5",
+          "3/20",
+          "1/8",
+          "1/10"
+        ],
+        "convention": "little-endian basis; rightmost Pauli letter is qubit zero",
+        "grouping": {
+          "block1": [
+            0,
+            1
+          ],
+          "block2": [
+            2,
+            3
+          ]
+        },
+        "n": 16,
+        "pauli_words_qiskit_order": [
+          "XXXXXXXXXXXXXXXX",
+          "IIIIIIIIIIIIIIIY",
+          "IIIIIIIIIIIIIIXZ",
+          "IIIIIIIIIIIIIIYI"
+        ],
+        "segments": 8,
+        "time": "1/8",
+        "time_bits": 3
+      },
+      "mode": "continuous",
+      "physical_pricing_executed": false,
+      "prospective_full_repetition_workload": {
+        "all_outcome_reset_stages": 8,
+        "all_trials_unconditional": true,
+        "allocated_operations": 1406162925,
+        "allocated_readout_bits": 322145,
+        "allocated_reset_operations": 729065,
+        "ancillary_qubits": 3,
+        "ancillary_reset_operations": 24,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 8
+        },
+        "code_distance": null,
+        "complete_trial_operations": 82935,
+        "continuous_rotation_occurrences": 31784,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 6832,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 19,
+        "initial_resets": 19,
+        "logical_qubits": 19,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 34624,
+          "h": 6049,
+          "measure": 19,
+          "p": 29136,
+          "reset": 43,
+          "ry": 1560,
+          "rz": 1088,
+          "s": 288,
+          "sdg": 288,
+          "t": 3264,
+          "tdg": 3568,
+          "x": 2896,
+          "z": 112
+        },
+        "random_time_bits": 24,
+        "random_time_words": 8,
+        "rejection_retries": 0,
+        "repetitions": 16955,
+        "single_trial_OAA_reflections": 16,
+        "single_trial_SELECT_calls": 144,
+        "single_trial_prepare_calls": 144,
+        "single_trial_unprepare_calls": 144,
+        "single_trial_walk_reflections": 144,
+        "system_qubits": 16
+      },
+      "prospective_readout_plan": {
+        "algorithmic_IID_sampling_failure": 0.01,
+        "channel_bias_projection": 0.00987151844345778,
+        "complete_trials": 16955,
+        "complete_trials_executed": 0,
+        "conditioning_or_acceptance_retries": 0,
+        "hardware_shots": 0,
+        "observable": "unconditional data Z0; all data/ancillary final bits retained",
+        "physical_failure_budget_allocated": false,
+        "prospective_representation_synthesis_bias": 0.005,
+        "representation_synthesis_reserve_realized": false,
+        "requested_absolute_error": 0.05,
+        "scope": "Conditional Hoeffding plan for independent ideal time bits and complete +/-1 readout, not executed hardware confidence.",
+        "statistical_error": 0.025
+      },
+      "source_workload": {
+        "all_outcome_reset_stages": 8,
+        "all_trials_unconditional": true,
+        "allocated_operations": 82935,
+        "allocated_readout_bits": 19,
+        "allocated_reset_operations": 43,
+        "ancillary_qubits": 3,
+        "ancillary_reset_operations": 24,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 8
+        },
+        "code_distance": null,
+        "complete_trial_operations": 82935,
+        "continuous_rotation_occurrences": 31784,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 6832,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 19,
+        "initial_resets": 19,
+        "logical_qubits": 19,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 34624,
+          "h": 6049,
+          "measure": 19,
+          "p": 29136,
+          "reset": 43,
+          "ry": 1560,
+          "rz": 1088,
+          "s": 288,
+          "sdg": 288,
+          "t": 3264,
+          "tdg": 3568,
+          "x": 2896,
+          "z": 112
+        },
+        "random_time_bits": 24,
+        "random_time_words": 8,
+        "rejection_retries": 0,
+        "repetitions": 1,
+        "single_trial_OAA_reflections": 16,
+        "single_trial_SELECT_calls": 144,
+        "single_trial_prepare_calls": 144,
+        "single_trial_unprepare_calls": 144,
+        "single_trial_walk_reflections": 144,
+        "system_qubits": 16
+      },
+      "state_or_channel_simulation_executed": false
+    },
+    {
+      "channel_error_budget": {
+        "Trotter_cross_time_triangle_bound": "63/204800",
+        "all_OAA_and_phase_channel_error_projection": 0.0020066316130683713,
+        "all_ancillary_outcomes_included": true,
+        "allocation_met": true,
+        "continuous_qdrift_exact_bound": "277/204800",
+        "finite_time_sampler_exact_bound": "143/40960",
+        "norm": "complete data-channel diamond error projection",
+        "phase_interval_certificate": false,
+        "physical_failure_budget_included": false,
+        "represented_gate_backend_synthesis_error_included": false,
+        "requested_channel_error": 0.01,
+        "total_conditional_projection": 0.007157998800568372
+      },
+      "complete_source_generated": true,
+      "configuration": {
+        "a": "4",
+        "coefficients": [
+          "1/5",
+          "3/20",
+          "1/8",
+          "1/10"
+        ],
+        "convention": "little-endian basis; rightmost Pauli letter is qubit zero",
+        "grouping": {
+          "block1": [
+            0,
+            1
+          ],
+          "block2": [
+            2,
+            3
+          ]
+        },
+        "n": 16,
+        "pauli_words_qiskit_order": [
+          "XXXXXXXXXXXXXXXX",
+          "IIIIIIIIIIIIIIIY",
+          "IIIIIIIIIIIIIIXZ",
+          "IIIIIIIIIIIIIIYI"
+        ],
+        "segments": 8,
+        "time": "1/8",
+        "time_bits": 3
+      },
+      "mode": "trotter",
+      "physical_pricing_executed": false,
+      "prospective_full_repetition_workload": {
+        "all_outcome_reset_stages": 16,
+        "all_trials_unconditional": true,
+        "allocated_operations": 616432935,
+        "allocated_readout_bits": 305190,
+        "allocated_reset_operations": 847750,
+        "ancillary_qubits": 2,
+        "ancillary_reset_operations": 32,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 16
+        },
+        "code_distance": null,
+        "complete_trial_operations": 36357,
+        "continuous_rotation_occurrences": 2688,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 13440,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 18,
+        "initial_resets": 18,
+        "logical_qubits": 18,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 12896,
+          "h": 4193,
+          "measure": 18,
+          "p": 864,
+          "reset": 50,
+          "ry": 816,
+          "rz": 1008,
+          "s": 288,
+          "sdg": 288,
+          "t": 7040,
+          "tdg": 6400,
+          "x": 2272,
+          "z": 224
+        },
+        "random_time_bits": 48,
+        "random_time_words": 16,
+        "rejection_retries": 0,
+        "repetitions": 16955,
+        "single_trial_OAA_reflections": 32,
+        "single_trial_SELECT_calls": 288,
+        "single_trial_prepare_calls": 288,
+        "single_trial_unprepare_calls": 288,
+        "single_trial_walk_reflections": 288,
+        "system_qubits": 16
+      },
+      "prospective_readout_plan": {
+        "algorithmic_IID_sampling_failure": 0.01,
+        "channel_bias_projection": 0.007157998800568372,
+        "complete_trials": 16955,
+        "complete_trials_executed": 0,
+        "conditioning_or_acceptance_retries": 0,
+        "hardware_shots": 0,
+        "observable": "unconditional data Z0; all data/ancillary final bits retained",
+        "physical_failure_budget_allocated": false,
+        "prospective_representation_synthesis_bias": 0.005,
+        "representation_synthesis_reserve_realized": false,
+        "requested_absolute_error": 0.05,
+        "scope": "Conditional Hoeffding plan for independent ideal time bits and complete +/-1 readout, not executed hardware confidence.",
+        "statistical_error": 0.025
+      },
+      "source_workload": {
+        "all_outcome_reset_stages": 16,
+        "all_trials_unconditional": true,
+        "allocated_operations": 36357,
+        "allocated_readout_bits": 18,
+        "allocated_reset_operations": 50,
+        "ancillary_qubits": 2,
+        "ancillary_reset_operations": 32,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 16
+        },
+        "code_distance": null,
+        "complete_trial_operations": 36357,
+        "continuous_rotation_occurrences": 2688,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 13440,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 18,
+        "initial_resets": 18,
+        "logical_qubits": 18,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 12896,
+          "h": 4193,
+          "measure": 18,
+          "p": 864,
+          "reset": 50,
+          "ry": 816,
+          "rz": 1008,
+          "s": 288,
+          "sdg": 288,
+          "t": 7040,
+          "tdg": 6400,
+          "x": 2272,
+          "z": 224
+        },
+        "random_time_bits": 48,
+        "random_time_words": 16,
+        "rejection_retries": 0,
+        "repetitions": 1,
+        "single_trial_OAA_reflections": 32,
+        "single_trial_SELECT_calls": 288,
+        "single_trial_prepare_calls": 288,
+        "single_trial_unprepare_calls": 288,
+        "single_trial_walk_reflections": 288,
+        "system_qubits": 16
+      },
+      "state_or_channel_simulation_executed": false
+    },
+    {
+      "channel_error_budget": {
+        "Trotter_cross_time_triangle_bound": "0",
+        "all_OAA_and_phase_channel_error_projection": 0.0037972996934577813,
+        "all_ancillary_outcomes_included": true,
+        "allocation_met": true,
+        "continuous_qdrift_exact_bound": "529/204800",
+        "finite_time_sampler_exact_bound": "271/81920",
+        "norm": "complete data-channel diamond error projection",
+        "phase_interval_certificate": false,
+        "physical_failure_budget_included": false,
+        "represented_gate_backend_synthesis_error_included": false,
+        "requested_channel_error": 0.01,
+        "total_conditional_projection": 0.00968841297470778
+      },
+      "complete_source_generated": true,
+      "configuration": {
+        "a": "4",
+        "coefficients": [
+          "1/5",
+          "3/20",
+          "1/8",
+          "1/10"
+        ],
+        "convention": "little-endian basis; rightmost Pauli letter is qubit zero",
+        "grouping": {
+          "block1": [
+            0,
+            1
+          ],
+          "block2": [
+            2,
+            3
+          ]
+        },
+        "n": 32,
+        "pauli_words_qiskit_order": [
+          "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIY",
+          "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIXZ",
+          "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIYI"
+        ],
+        "segments": 8,
+        "time": "1/8",
+        "time_bits": 4
+      },
+      "full_qasm": "n32-continuous-complete-source.qasm",
+      "mode": "continuous",
+      "physical_pricing_executed": false,
+      "prospective_full_repetition_workload": {
+        "all_outcome_reset_stages": 8,
+        "all_trials_unconditional": true,
+        "allocated_operations": 2413968125,
+        "allocated_readout_bits": 593425,
+        "allocated_reset_operations": 1000345,
+        "ancillary_qubits": 3,
+        "ancillary_reset_operations": 24,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 8
+        },
+        "code_distance": null,
+        "complete_trial_operations": 142375,
+        "continuous_rotation_occurrences": 55096,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 12208,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 35,
+        "initial_resets": 35,
+        "logical_qubits": 35,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 60736,
+          "h": 10657,
+          "measure": 35,
+          "p": 52176,
+          "reset": 59,
+          "ry": 1560,
+          "rz": 1360,
+          "s": 288,
+          "sdg": 288,
+          "t": 5824,
+          "tdg": 6384,
+          "x": 2896,
+          "z": 112
+        },
+        "random_time_bits": 32,
+        "random_time_words": 8,
+        "rejection_retries": 0,
+        "repetitions": 16955,
+        "single_trial_OAA_reflections": 16,
+        "single_trial_SELECT_calls": 144,
+        "single_trial_prepare_calls": 144,
+        "single_trial_unprepare_calls": 144,
+        "single_trial_walk_reflections": 144,
+        "system_qubits": 32
+      },
+      "prospective_readout_plan": {
+        "algorithmic_IID_sampling_failure": 0.01,
+        "channel_bias_projection": 0.00968841297470778,
+        "complete_trials": 16955,
+        "complete_trials_executed": 0,
+        "conditioning_or_acceptance_retries": 0,
+        "hardware_shots": 0,
+        "observable": "unconditional data Z0; all data/ancillary final bits retained",
+        "physical_failure_budget_allocated": false,
+        "prospective_representation_synthesis_bias": 0.005,
+        "representation_synthesis_reserve_realized": false,
+        "requested_absolute_error": 0.05,
+        "scope": "Conditional Hoeffding plan for independent ideal time bits and complete +/-1 readout, not executed hardware confidence.",
+        "statistical_error": 0.025
+      },
+      "source_workload": {
+        "all_outcome_reset_stages": 8,
+        "all_trials_unconditional": true,
+        "allocated_operations": 142375,
+        "allocated_readout_bits": 35,
+        "allocated_reset_operations": 59,
+        "ancillary_qubits": 3,
+        "ancillary_reset_operations": 24,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 8
+        },
+        "code_distance": null,
+        "complete_trial_operations": 142375,
+        "continuous_rotation_occurrences": 55096,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 12208,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 35,
+        "initial_resets": 35,
+        "logical_qubits": 35,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 60736,
+          "h": 10657,
+          "measure": 35,
+          "p": 52176,
+          "reset": 59,
+          "ry": 1560,
+          "rz": 1360,
+          "s": 288,
+          "sdg": 288,
+          "t": 5824,
+          "tdg": 6384,
+          "x": 2896,
+          "z": 112
+        },
+        "random_time_bits": 32,
+        "random_time_words": 8,
+        "rejection_retries": 0,
+        "repetitions": 1,
+        "single_trial_OAA_reflections": 16,
+        "single_trial_SELECT_calls": 144,
+        "single_trial_prepare_calls": 144,
+        "single_trial_unprepare_calls": 144,
+        "single_trial_walk_reflections": 144,
+        "system_qubits": 32
+      },
+      "state_or_channel_simulation_executed": false
+    },
+    {
+      "channel_error_budget": {
+        "Trotter_cross_time_triangle_bound": "63/204800",
+        "all_OAA_and_phase_channel_error_projection": 0.0020066316130683713,
+        "all_ancillary_outcomes_included": true,
+        "allocation_met": true,
+        "continuous_qdrift_exact_bound": "277/204800",
+        "finite_time_sampler_exact_bound": "271/81920",
+        "norm": "complete data-channel diamond error projection",
+        "phase_interval_certificate": false,
+        "physical_failure_budget_included": false,
+        "represented_gate_backend_synthesis_error_included": false,
+        "requested_channel_error": 0.01,
+        "total_conditional_projection": 0.006974893331818372
+      },
+      "complete_source_generated": true,
+      "configuration": {
+        "a": "4",
+        "coefficients": [
+          "1/5",
+          "3/20",
+          "1/8",
+          "1/10"
+        ],
+        "convention": "little-endian basis; rightmost Pauli letter is qubit zero",
+        "grouping": {
+          "block1": [
+            0,
+            1
+          ],
+          "block2": [
+            2,
+            3
+          ]
+        },
+        "n": 32,
+        "pauli_words_qiskit_order": [
+          "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIY",
+          "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIXZ",
+          "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIYI"
+        ],
+        "segments": 8,
+        "time": "1/8",
+        "time_bits": 4
+      },
+      "full_qasm": "n32-trotter-complete-source.qasm",
+      "mode": "trotter",
+      "physical_pricing_executed": false,
+      "prospective_full_repetition_workload": {
+        "all_outcome_reset_stages": 16,
+        "all_trials_unconditional": true,
+        "allocated_operations": 1029592375,
+        "allocated_readout_bits": 576470,
+        "allocated_reset_operations": 1119030,
+        "ancillary_qubits": 2,
+        "ancillary_reset_operations": 32,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 16
+        },
+        "code_distance": null,
+        "complete_trial_operations": 60725,
+        "continuous_rotation_occurrences": 3216,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 24192,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 34,
+        "initial_resets": 34,
+        "logical_qubits": 34,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 22880,
+          "h": 7265,
+          "measure": 34,
+          "p": 864,
+          "reset": 66,
+          "ry": 816,
+          "rz": 1536,
+          "s": 288,
+          "sdg": 288,
+          "t": 12672,
+          "tdg": 11520,
+          "x": 2272,
+          "z": 224
+        },
+        "random_time_bits": 64,
+        "random_time_words": 16,
+        "rejection_retries": 0,
+        "repetitions": 16955,
+        "single_trial_OAA_reflections": 32,
+        "single_trial_SELECT_calls": 288,
+        "single_trial_prepare_calls": 288,
+        "single_trial_unprepare_calls": 288,
+        "single_trial_walk_reflections": 288,
+        "system_qubits": 32
+      },
+      "prospective_readout_plan": {
+        "algorithmic_IID_sampling_failure": 0.01,
+        "channel_bias_projection": 0.006974893331818372,
+        "complete_trials": 16955,
+        "complete_trials_executed": 0,
+        "conditioning_or_acceptance_retries": 0,
+        "hardware_shots": 0,
+        "observable": "unconditional data Z0; all data/ancillary final bits retained",
+        "physical_failure_budget_allocated": false,
+        "prospective_representation_synthesis_bias": 0.005,
+        "representation_synthesis_reserve_realized": false,
+        "requested_absolute_error": 0.05,
+        "scope": "Conditional Hoeffding plan for independent ideal time bits and complete +/-1 readout, not executed hardware confidence.",
+        "statistical_error": 0.025
+      },
+      "source_workload": {
+        "all_outcome_reset_stages": 16,
+        "all_trials_unconditional": true,
+        "allocated_operations": 60725,
+        "allocated_readout_bits": 34,
+        "allocated_reset_operations": 66,
+        "ancillary_qubits": 2,
+        "ancillary_reset_operations": 32,
+        "classical_controller": {
+          "latency_measured": false,
+          "midpoint_arithmetic": "bounded exact rational label arithmetic before float gate-angle formation",
+          "phase_compilation": "one bounded degree-four recipe per distinct block-normalization times segment duration",
+          "time_labels_formed": 16
+        },
+        "code_distance": null,
+        "complete_trial_operations": 60725,
+        "continuous_rotation_occurrences": 3216,
+        "exclusions": [
+          "certified represented-angle/backend/Clifford+T errors",
+          "physical reset/readout failure",
+          "factory scheduling, routing and transport",
+          "host/classical-controller latency and external input I/O"
+        ],
+        "explicit_partial_T_and_Tdag_count": 24192,
+        "factories": null,
+        "frozen_baseline_changed": false,
+        "full_final_readout_bits": 34,
+        "initial_resets": 34,
+        "logical_qubits": 34,
+        "physical_qubits": null,
+        "physical_seconds": null,
+        "primitive_counts": {
+          "cx": 22880,
+          "h": 7265,
+          "measure": 34,
+          "p": 864,
+          "reset": 66,
+          "ry": 816,
+          "rz": 1536,
+          "s": 288,
+          "sdg": 288,
+          "t": 12672,
+          "tdg": 11520,
+          "x": 2272,
+          "z": 224
+        },
+        "random_time_bits": 64,
+        "random_time_words": 16,
+        "rejection_retries": 0,
+        "repetitions": 1,
+        "single_trial_OAA_reflections": 32,
+        "single_trial_SELECT_calls": 288,
+        "single_trial_prepare_calls": 288,
+        "single_trial_unprepare_calls": 288,
+        "single_trial_walk_reflections": 288,
+        "system_qubits": 32
+      },
+      "state_or_channel_simulation_executed": false
+    }
+  ]
+}

@@ -1,0 +1,5718 @@
+{
+  "actual_phase_bits": 4,
+  "classical_record": {
+    "all_literal_iterations_completed": true,
+    "boost_bound": 4,
+    "boost_lcm": 12,
+    "classical_time_scope": "active public classical methods through their final arithmetic operation; external phase-bridge waits, constructor checks and snapshot copying excluded; no hardware timing",
+    "config": {
+      "c_exact": "1",
+      "k": 8,
+      "limits": {
+        "max_arithmetic_work": 1000000,
+        "max_boost_bound": 4096,
+        "max_draws_per_selection": 64,
+        "max_events": 100000,
+        "max_expanded_bits": 8192,
+        "max_gcd_calls": 200000,
+        "max_k": 64,
+        "max_modular_requests": 20000,
+        "max_n_bits": 128,
+        "max_period_bits": 256,
+        "max_prime_tests": 4096,
+        "max_refinement_steps": 4096,
+        "max_rng_words": 4096,
+        "max_root_comparisons": 65536,
+        "max_wall_seconds": 30.0,
+        "prime_certificate_bound": 16777216
+      },
+      "primality_rounds": 16
+    },
+    "counter_semantics": "admitted operation requests; completed/error fields separate returned results; arithmetic work is an explicit admission score, not a runtime or bit-complexity theorem",
+    "counters": {
+      "arithmetic_work_units": 334,
+      "boost_prime_power_comparison": 3,
+      "boost_product": 2,
+      "exact_division": 10,
+      "expanded_exponent_product": 1,
+      "gcd": 71,
+      "gcd_calls": 71,
+      "integer_sqrt": 2,
+      "modular_multiplications": 122,
+      "modular_pow": 26,
+      "modular_power_square_requests": 74,
+      "modular_square": 48,
+      "output_divisibility": 4,
+      "output_factorization_verified": 1,
+      "perfect_power_cache": 6,
+      "perfect_power_reduction": 3,
+      "preprocess_power_assignment": 1,
+      "preprocess_two_divisibility": 1,
+      "primality_result": 3,
+      "primality_screen": 3,
+      "prime_certificate_trial_division": 1,
+      "prime_sieve": 1,
+      "prime_tests": 3,
+      "range_rejections": 2,
+      "refinement_mutation": 1,
+      "refinement_mutations": 1,
+      "reported_divisor_check": 4,
+      "rng_word": 34,
+      "rng_word_requests": 34,
+      "rng_words_returned": 34,
+      "root_comparison": 9,
+      "root_comparisons": 11,
+      "sieve_marking_iterations": 1,
+      "unit_proposal": 15,
+      "unit_rejections": 6,
+      "weighted_product_multiply": 13,
+      "weighted_product_power": 13,
+      "weighted_product_verified": 7
+    },
+    "deterministic_certificate_general_polynomial_claim": false,
+    "early_success_stop": false,
+    "events": [
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "divisible": false,
+        "id": 0,
+        "operation": "preprocess_two_divisibility",
+        "parameters": {
+          "value": 15
+        }
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": 1,
+        "completed": true,
+        "id": 1,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 3,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "value": 15
+        },
+        "power": 27
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": -1,
+        "completed": true,
+        "id": 2,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 2,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "value": 15
+        },
+        "power": 8
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": -1,
+        "completed": true,
+        "id": 3,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 2,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "final": true,
+          "value": 15
+        },
+        "power": 8
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": -1,
+        "completed": true,
+        "id": 4,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 3,
+          "exponent": 2,
+          "exponent_bits": 2,
+          "value": 15
+        },
+        "power": 9
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": 1,
+        "completed": true,
+        "id": 5,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 4,
+          "exponent": 2,
+          "exponent_bits": 2,
+          "value": 15
+        },
+        "power": 16
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": -1,
+        "completed": true,
+        "id": 6,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 3,
+          "exponent": 2,
+          "exponent_bits": 2,
+          "final": true,
+          "value": 15
+        },
+        "power": 9
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 7,
+        "operation": "perfect_power_reduction",
+        "parameters": {
+          "value": 15
+        },
+        "result": {
+          "base": 15,
+          "exponent": 1
+        }
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 8,
+        "operation": "preprocess_power_assignment",
+        "original_N": 15,
+        "parameters": {
+          "exponent": 1,
+          "odd_input": 15,
+          "reduced_work_modulus": 15
+        }
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 9,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 15,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 10,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 1,
+          "right": 15
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 11,
+        "operation": "weighted_product_verified",
+        "parameters": {
+          "coprime_checked": true,
+          "original_N": 15
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 12,
+        "operation": "primality_screen",
+        "parameters": {
+          "rounds": 16,
+          "scope": "probabilistic_screen_only",
+          "value": 15
+        },
+        "result": null
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 13,
+        "operation": "exact_division",
+        "parameters": {
+          "denominator": 2,
+          "numerator": 14,
+          "purpose": "Miller_Rabin_exponent"
+        },
+        "quotient": 7,
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 14,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:15:0",
+          "start": 2,
+          "stop_exclusive": 14,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 13,
+        "word": 11
+      },
+      {
+        "arithmetic_work_units": 6,
+        "completed": true,
+        "id": 15,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 13,
+          "exponent": 7,
+          "exponent_bits": 3,
+          "modular_multiplies": 3,
+          "modular_squares": 3,
+          "modulus": 15,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 7
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 16,
+        "operation": "primality_result",
+        "parameters": {
+          "value": 15
+        },
+        "result": {
+          "candidate": 15,
+          "certificate_factor_used_for_recovery": false,
+          "certified": false,
+          "screening_bases": [
+            13
+          ],
+          "screening_witness": 13,
+          "status": "composite"
+        }
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 17,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "order_base",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 6,
+        "word": 5
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 18,
+        "operation": "gcd",
+        "parameters": {
+          "a": 6,
+          "b": 15,
+          "purpose": "order_base:unit_membership"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 19,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 3,
+          "modulus": 15,
+          "purpose": "order_base",
+          "value": 6
+        },
+        "result": false
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 20,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "order_base",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": false,
+        "value": null,
+        "word": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 21,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "order_base",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 3,
+        "word": 2
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 22,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 15,
+          "purpose": "order_base:unit_membership"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 23,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 3,
+          "modulus": 15,
+          "purpose": "order_base",
+          "value": 3
+        },
+        "result": false
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 24,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "order_base",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 7,
+        "word": 6
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 25,
+        "operation": "gcd",
+        "parameters": {
+          "a": 7,
+          "b": 15,
+          "purpose": "order_base:unit_membership"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 26,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 1,
+          "modulus": 15,
+          "purpose": "order_base",
+          "value": 7
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 4,
+        "completed": true,
+        "id": 27,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 7,
+          "exponent": 4,
+          "exponent_bits": 3,
+          "modular_multiplies": 1,
+          "modular_squares": 3,
+          "modulus": 15,
+          "purpose": "supplied_period_verification"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 4,
+        "completed": true,
+        "id": 28,
+        "marking_iterations": 1,
+        "operation": "prime_sieve",
+        "parameters": {
+          "bound": 4
+        },
+        "primes": [
+          2,
+          3
+        ]
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 29,
+        "operation": "integer_sqrt",
+        "parameters": {
+          "purpose": "boost_prime_sieve",
+          "value": 4
+        },
+        "result": 2
+      },
+      {
+        "arithmetic_work_units": 1,
+        "candidate": 4,
+        "completed": true,
+        "id": 30,
+        "operation": "boost_prime_power_comparison",
+        "parameters": {
+          "bound": 4,
+          "power": 2,
+          "prime": 2
+        },
+        "within_bound": true
+      },
+      {
+        "arithmetic_work_units": 1,
+        "candidate": 8,
+        "completed": true,
+        "id": 31,
+        "operation": "boost_prime_power_comparison",
+        "parameters": {
+          "bound": 4,
+          "power": 4,
+          "prime": 2
+        },
+        "within_bound": false
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 32,
+        "operation": "boost_product",
+        "parameters": {
+          "exponent": 2,
+          "left": 1,
+          "prime": 2,
+          "prime_power": 4
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "candidate": 9,
+        "completed": true,
+        "id": 33,
+        "operation": "boost_prime_power_comparison",
+        "parameters": {
+          "bound": 4,
+          "power": 3,
+          "prime": 3
+        },
+        "within_bound": false
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 34,
+        "operation": "boost_product",
+        "parameters": {
+          "exponent": 1,
+          "left": 4,
+          "prime": 3,
+          "prime_power": 3
+        },
+        "result": 12
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 35,
+        "operation": "expanded_exponent_product",
+        "parameters": {
+          "boost": 12,
+          "period": 4
+        },
+        "result": 48,
+        "result_bits": 6
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 36,
+        "operation": "exact_division",
+        "parameters": {
+          "denominator": 2,
+          "numerator": 48,
+          "purpose": "expanded_exponent_two_adic_split"
+        },
+        "quotient": 24,
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 37,
+        "operation": "exact_division",
+        "parameters": {
+          "denominator": 2,
+          "numerator": 24,
+          "purpose": "expanded_exponent_two_adic_split"
+        },
+        "quotient": 12,
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 38,
+        "operation": "exact_division",
+        "parameters": {
+          "denominator": 2,
+          "numerator": 12,
+          "purpose": "expanded_exponent_two_adic_split"
+        },
+        "quotient": 6,
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 39,
+        "operation": "exact_division",
+        "parameters": {
+          "denominator": 2,
+          "numerator": 6,
+          "purpose": "expanded_exponent_two_adic_split"
+        },
+        "quotient": 3,
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 40,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "classical_x:1",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 11,
+        "word": 10
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 41,
+        "operation": "gcd",
+        "parameters": {
+          "a": 11,
+          "b": 15,
+          "purpose": "classical_x:1:unit_membership"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 42,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 1,
+          "modulus": 15,
+          "purpose": "classical_x:1",
+          "value": 11
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 4,
+        "completed": true,
+        "id": 43,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 11,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "modular_multiplies": 2,
+          "modular_squares": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:1:0"
+        },
+        "result": 11
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 44,
+        "operation": "gcd",
+        "parameters": {
+          "a": 10,
+          "b": 15,
+          "purpose": "literal_loop:1:0"
+        },
+        "result": 5
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 45,
+        "operation": "reported_divisor_check",
+        "parameters": {
+          "divisor": 5,
+          "work_modulus": 15
+        },
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 46,
+        "operation": "gcd",
+        "parameters": {
+          "a": 15,
+          "b": 5,
+          "purpose": "reported_divisor_refinement"
+        },
+        "result": 5
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 47,
+        "operation": "exact_division",
+        "parameters": {
+          "denominator": 5,
+          "numerator": 15,
+          "purpose": "reported_divisor_refinement"
+        },
+        "quotient": 3,
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 48,
+        "operation": "refinement_mutation",
+        "parameters": {
+          "action": "split_by_reported_divisor",
+          "divisor": 5,
+          "old_base": 15
+        },
+        "result": {
+          "common": 5,
+          "quotient": 3,
+          "weight": 1
+        }
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 49,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 50,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 1,
+          "right": 3
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 51,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 5,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 5
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 52,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 3,
+          "right": 5
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 53,
+        "operation": "weighted_product_verified",
+        "parameters": {
+          "coprime_checked": false,
+          "original_N": 15
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 54,
+        "operation": "perfect_power_reduction",
+        "parameters": {
+          "value": 3
+        },
+        "result": {
+          "base": 3,
+          "exponent": 1
+        }
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": 1,
+        "completed": true,
+        "id": 55,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 3,
+          "exponent": 2,
+          "exponent_bits": 2,
+          "value": 5
+        },
+        "power": 9
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": -1,
+        "completed": true,
+        "id": 56,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 2,
+          "exponent": 2,
+          "exponent_bits": 2,
+          "value": 5
+        },
+        "power": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": -1,
+        "completed": true,
+        "id": 57,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 2,
+          "exponent": 2,
+          "exponent_bits": 2,
+          "final": true,
+          "value": 5
+        },
+        "power": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 58,
+        "operation": "perfect_power_reduction",
+        "parameters": {
+          "value": 5
+        },
+        "result": {
+          "base": 5,
+          "exponent": 1
+        }
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 59,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 5,
+          "purpose": "coprime_refinement_overlap"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 60,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 61,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 1,
+          "right": 3
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 62,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 5,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 5
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 63,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 3,
+          "right": 5
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 64,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 5,
+          "purpose": "weighted_product_coprime_check"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 65,
+        "operation": "weighted_product_verified",
+        "parameters": {
+          "coprime_checked": true,
+          "original_N": 15
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 66,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:1:1",
+          "value": 11
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 67,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:1:1"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 68,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:1:2",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 69,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:1:2"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 70,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:1:3",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 71,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:1:3"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 72,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:1:4",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 73,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:1:4"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 74,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "classical_x:2",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 1,
+        "word": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 75,
+        "operation": "gcd",
+        "parameters": {
+          "a": 1,
+          "b": 15,
+          "purpose": "classical_x:2:unit_membership"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 76,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 1,
+          "modulus": 15,
+          "purpose": "classical_x:2",
+          "value": 1
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 4,
+        "completed": true,
+        "id": 77,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 1,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "modular_multiplies": 2,
+          "modular_squares": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:2:0"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 78,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:2:0"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 79,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:2:1",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 80,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:2:1"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 81,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:2:2",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 82,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:2:2"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 83,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:2:3",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 84,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:2:3"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 85,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:2:4",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 86,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:2:4"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 87,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "classical_x:3",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 2,
+        "word": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 88,
+        "operation": "gcd",
+        "parameters": {
+          "a": 2,
+          "b": 15,
+          "purpose": "classical_x:3:unit_membership"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 89,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 1,
+          "modulus": 15,
+          "purpose": "classical_x:3",
+          "value": 2
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 4,
+        "completed": true,
+        "id": 90,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 2,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "modular_multiplies": 2,
+          "modular_squares": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:3:0"
+        },
+        "result": 8
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 91,
+        "operation": "gcd",
+        "parameters": {
+          "a": 7,
+          "b": 15,
+          "purpose": "literal_loop:3:0"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 92,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:3:1",
+          "value": 8
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 93,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 15,
+          "purpose": "literal_loop:3:1"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 94,
+        "operation": "reported_divisor_check",
+        "parameters": {
+          "divisor": 3,
+          "work_modulus": 15
+        },
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 95,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 3,
+          "purpose": "reported_divisor_refinement"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 96,
+        "operation": "gcd",
+        "parameters": {
+          "a": 5,
+          "b": 3,
+          "purpose": "reported_divisor_refinement"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 97,
+        "operation": "perfect_power_cache",
+        "parameters": {
+          "value": 3
+        },
+        "result": [
+          3,
+          1
+        ]
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 98,
+        "operation": "perfect_power_cache",
+        "parameters": {
+          "value": 5
+        },
+        "result": [
+          5,
+          1
+        ]
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 99,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 5,
+          "purpose": "coprime_refinement_overlap"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 100,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 101,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 1,
+          "right": 3
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 102,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 5,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 5
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 103,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 3,
+          "right": 5
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 104,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 5,
+          "purpose": "weighted_product_coprime_check"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 105,
+        "operation": "weighted_product_verified",
+        "parameters": {
+          "coprime_checked": true,
+          "original_N": 15
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 106,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:3:2",
+          "value": 4
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 107,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:3:2"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 108,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:3:3",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 109,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:3:3"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 110,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:3:4",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 111,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:3:4"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 112,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "classical_x:4",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 14,
+        "word": 13
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 113,
+        "operation": "gcd",
+        "parameters": {
+          "a": 14,
+          "b": 15,
+          "purpose": "classical_x:4:unit_membership"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 114,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 1,
+          "modulus": 15,
+          "purpose": "classical_x:4",
+          "value": 14
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 4,
+        "completed": true,
+        "id": 115,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 14,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "modular_multiplies": 2,
+          "modular_squares": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:4:0"
+        },
+        "result": 14
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 116,
+        "operation": "gcd",
+        "parameters": {
+          "a": 13,
+          "b": 15,
+          "purpose": "literal_loop:4:0"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 117,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:4:1",
+          "value": 14
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 118,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:4:1"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 119,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:4:2",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 120,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:4:2"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 121,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:4:3",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 122,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:4:3"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 123,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:4:4",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 124,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:4:4"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 125,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "classical_x:5",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 9,
+        "word": 8
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 126,
+        "operation": "gcd",
+        "parameters": {
+          "a": 9,
+          "b": 15,
+          "purpose": "classical_x:5:unit_membership"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 127,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 3,
+          "modulus": 15,
+          "purpose": "classical_x:5",
+          "value": 9
+        },
+        "result": false
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 128,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "classical_x:5",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 2,
+        "word": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 129,
+        "operation": "gcd",
+        "parameters": {
+          "a": 2,
+          "b": 15,
+          "purpose": "classical_x:5:unit_membership"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 130,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 1,
+          "modulus": 15,
+          "purpose": "classical_x:5",
+          "value": 2
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 4,
+        "completed": true,
+        "id": 131,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 2,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "modular_multiplies": 2,
+          "modular_squares": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:5:0"
+        },
+        "result": 8
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 132,
+        "operation": "gcd",
+        "parameters": {
+          "a": 7,
+          "b": 15,
+          "purpose": "literal_loop:5:0"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 133,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:5:1",
+          "value": 8
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 134,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 15,
+          "purpose": "literal_loop:5:1"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 135,
+        "operation": "reported_divisor_check",
+        "parameters": {
+          "divisor": 3,
+          "work_modulus": 15
+        },
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 136,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 3,
+          "purpose": "reported_divisor_refinement"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 137,
+        "operation": "gcd",
+        "parameters": {
+          "a": 5,
+          "b": 3,
+          "purpose": "reported_divisor_refinement"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 138,
+        "operation": "perfect_power_cache",
+        "parameters": {
+          "value": 3
+        },
+        "result": [
+          3,
+          1
+        ]
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 139,
+        "operation": "perfect_power_cache",
+        "parameters": {
+          "value": 5
+        },
+        "result": [
+          5,
+          1
+        ]
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 140,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 5,
+          "purpose": "coprime_refinement_overlap"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 141,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 142,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 1,
+          "right": 3
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 143,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 5,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 5
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 144,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 3,
+          "right": 5
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 145,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 5,
+          "purpose": "weighted_product_coprime_check"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 146,
+        "operation": "weighted_product_verified",
+        "parameters": {
+          "coprime_checked": true,
+          "original_N": 15
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 147,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:5:2",
+          "value": 4
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 148,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:5:2"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 149,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:5:3",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 150,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:5:3"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 151,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:5:4",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 152,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:5:4"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 153,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "classical_x:6",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 6,
+        "word": 5
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 154,
+        "operation": "gcd",
+        "parameters": {
+          "a": 6,
+          "b": 15,
+          "purpose": "classical_x:6:unit_membership"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 155,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 3,
+          "modulus": 15,
+          "purpose": "classical_x:6",
+          "value": 6
+        },
+        "result": false
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 156,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "classical_x:6",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 10,
+        "word": 9
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 157,
+        "operation": "gcd",
+        "parameters": {
+          "a": 10,
+          "b": 15,
+          "purpose": "classical_x:6:unit_membership"
+        },
+        "result": 5
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 158,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 5,
+          "modulus": 15,
+          "purpose": "classical_x:6",
+          "value": 10
+        },
+        "result": false
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 159,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "classical_x:6",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 1,
+        "word": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 160,
+        "operation": "gcd",
+        "parameters": {
+          "a": 1,
+          "b": 15,
+          "purpose": "classical_x:6:unit_membership"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 161,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 1,
+          "modulus": 15,
+          "purpose": "classical_x:6",
+          "value": 1
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 4,
+        "completed": true,
+        "id": 162,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 1,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "modular_multiplies": 2,
+          "modular_squares": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:6:0"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 163,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:6:0"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 164,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:6:1",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 165,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:6:1"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 166,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:6:2",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 167,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:6:2"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 168,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:6:3",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 169,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:6:3"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 170,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:6:4",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 171,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:6:4"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 172,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "classical_x:7",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": false,
+        "value": null,
+        "word": 14
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 173,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "classical_x:7",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 9,
+        "word": 8
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 174,
+        "operation": "gcd",
+        "parameters": {
+          "a": 9,
+          "b": 15,
+          "purpose": "classical_x:7:unit_membership"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 175,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 3,
+          "modulus": 15,
+          "purpose": "classical_x:7",
+          "value": 9
+        },
+        "result": false
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 176,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "classical_x:7",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 4,
+        "word": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 177,
+        "operation": "gcd",
+        "parameters": {
+          "a": 4,
+          "b": 15,
+          "purpose": "classical_x:7:unit_membership"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 178,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 1,
+          "modulus": 15,
+          "purpose": "classical_x:7",
+          "value": 4
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 4,
+        "completed": true,
+        "id": 179,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 4,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "modular_multiplies": 2,
+          "modular_squares": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:7:0"
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 180,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 15,
+          "purpose": "literal_loop:7:0"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 181,
+        "operation": "reported_divisor_check",
+        "parameters": {
+          "divisor": 3,
+          "work_modulus": 15
+        },
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 182,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 3,
+          "purpose": "reported_divisor_refinement"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 183,
+        "operation": "gcd",
+        "parameters": {
+          "a": 5,
+          "b": 3,
+          "purpose": "reported_divisor_refinement"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 184,
+        "operation": "perfect_power_cache",
+        "parameters": {
+          "value": 3
+        },
+        "result": [
+          3,
+          1
+        ]
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 185,
+        "operation": "perfect_power_cache",
+        "parameters": {
+          "value": 5
+        },
+        "result": [
+          5,
+          1
+        ]
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 186,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 5,
+          "purpose": "coprime_refinement_overlap"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 187,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 188,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 1,
+          "right": 3
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 189,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 5,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 5
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 190,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 3,
+          "right": 5
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 191,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 5,
+          "purpose": "weighted_product_coprime_check"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 192,
+        "operation": "weighted_product_verified",
+        "parameters": {
+          "coprime_checked": true,
+          "original_N": 15
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 193,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:7:1",
+          "value": 4
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 194,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:7:1"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 195,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:7:2",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 196,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:7:2"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 197,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:7:3",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 198,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:7:3"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 199,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:7:4",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 200,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:7:4"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 201,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "classical_x:8",
+          "start": 1,
+          "stop_exclusive": 15,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 1,
+        "word": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 202,
+        "operation": "gcd",
+        "parameters": {
+          "a": 1,
+          "b": 15,
+          "purpose": "classical_x:8:unit_membership"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 203,
+        "operation": "unit_proposal",
+        "parameters": {
+          "factor_used_for_recovery": false,
+          "gcd": 1,
+          "modulus": 15,
+          "purpose": "classical_x:8",
+          "value": 1
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 4,
+        "completed": true,
+        "id": 204,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 1,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "modular_multiplies": 2,
+          "modular_squares": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:8:0"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 205,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:8:0"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 206,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:8:1",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 207,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:8:1"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 208,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:8:2",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 209,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:8:2"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 210,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:8:3",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 211,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:8:3"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 212,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 15,
+          "purpose": "literal_loop:8:4",
+          "value": 1
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 213,
+        "operation": "gcd",
+        "parameters": {
+          "a": 0,
+          "b": 15,
+          "purpose": "literal_loop:8:4"
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 214,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 215,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 1,
+          "right": 3
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 216,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 5,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 5
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 217,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 3,
+          "right": 5
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 218,
+        "operation": "gcd",
+        "parameters": {
+          "a": 3,
+          "b": 5,
+          "purpose": "weighted_product_coprime_check"
+        },
+        "result": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 219,
+        "operation": "weighted_product_verified",
+        "parameters": {
+          "coprime_checked": true,
+          "original_N": 15
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 220,
+        "operation": "primality_screen",
+        "parameters": {
+          "rounds": 16,
+          "scope": "probabilistic_screen_only",
+          "value": 3
+        },
+        "result": null
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 221,
+        "operation": "primality_result",
+        "parameters": {
+          "value": 3
+        },
+        "result": {
+          "candidate": 3,
+          "certificate": {
+            "candidate": 3,
+            "kind": "literal_small_prime"
+          },
+          "certificate_factor_used_for_recovery": false,
+          "certified": true,
+          "screening_bases": [],
+          "status": "prime_certified_small"
+        }
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 222,
+        "operation": "primality_screen",
+        "parameters": {
+          "rounds": 16,
+          "scope": "probabilistic_screen_only",
+          "value": 5
+        },
+        "result": null
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 223,
+        "operation": "exact_division",
+        "parameters": {
+          "denominator": 2,
+          "numerator": 4,
+          "purpose": "Miller_Rabin_exponent"
+        },
+        "quotient": 2,
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 224,
+        "operation": "exact_division",
+        "parameters": {
+          "denominator": 2,
+          "numerator": 2,
+          "purpose": "Miller_Rabin_exponent"
+        },
+        "quotient": 1,
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 225,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:0",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 3,
+        "word": 1
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 226,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 227,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 3
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 228,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:1",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 3,
+        "word": 1
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 229,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 230,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 3
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 231,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:2",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 3,
+        "word": 1
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 232,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 233,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 3
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 234,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:3",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 2,
+        "word": 0
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 235,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 2,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 2
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 236,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 2
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 237,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:4",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 3,
+        "word": 1
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 238,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 239,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 3
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 240,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:5",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 3,
+        "word": 1
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 241,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 242,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 3
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 243,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:6",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 2,
+        "word": 0
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 244,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 2,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 2
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 245,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 2
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 246,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:7",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 3,
+        "word": 1
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 247,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 248,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 3
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 249,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:8",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 2,
+        "word": 0
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 250,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 2,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 2
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 251,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 2
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 252,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:9",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 2,
+        "word": 0
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 253,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 2,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 2
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 254,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 2
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 255,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:10",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 2,
+        "word": 0
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 256,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 2,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 2
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 257,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 2
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 258,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:11",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 3,
+        "word": 1
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 259,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 260,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 3
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 261,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:12",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 3,
+        "word": 1
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 262,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 263,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 3
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 264,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:13",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 3,
+        "word": 1
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 265,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 266,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 3
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 267,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:14",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 2,
+        "word": 0
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 268,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 2,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 2
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 269,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 2
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 270,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:5:15",
+          "start": 2,
+          "stop_exclusive": 4,
+          "width": 1
+        },
+        "range_accepted": true,
+        "value": 3,
+        "word": 1
+      },
+      {
+        "arithmetic_work_units": 2,
+        "completed": true,
+        "id": 271,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 3,
+          "exponent": 1,
+          "exponent_bits": 1,
+          "modular_multiplies": 1,
+          "modular_squares": 1,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 3
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 272,
+        "operation": "modular_square",
+        "parameters": {
+          "exponent": 2,
+          "exponent_bits": 2,
+          "modulus": 5,
+          "purpose": "Miller_Rabin_screen",
+          "value": 3
+        },
+        "result": 4
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 273,
+        "operation": "integer_sqrt",
+        "parameters": {
+          "purpose": "bounded_prime_certificate",
+          "value": 5
+        },
+        "result": 2
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 274,
+        "operation": "prime_certificate_trial_division",
+        "parameters": {
+          "candidate": 5,
+          "divisor": 2,
+          "factor_used_for_recovery": false
+        },
+        "remainder": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 275,
+        "operation": "primality_result",
+        "parameters": {
+          "value": 5
+        },
+        "result": {
+          "candidate": 5,
+          "certificate": {
+            "bound": 16777216,
+            "candidate": 5,
+            "event_end": 275,
+            "event_start": 274,
+            "general_polynomial_primality_claim": false,
+            "integer_sqrt": 2,
+            "kind": "bounded_deterministic_trial_division",
+            "tested": 1
+          },
+          "certificate_factor_used_for_recovery": false,
+          "certified": true,
+          "screening_bases": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            2,
+            3,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            2,
+            3
+          ],
+          "status": "prime_certified_trial_division"
+        }
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 276,
+        "operation": "output_divisibility",
+        "parameters": {
+          "candidate_prime": 3,
+          "residual": 15
+        },
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 277,
+        "operation": "exact_division",
+        "parameters": {
+          "denominator": 3,
+          "numerator": 15,
+          "purpose": "output_multiplicity"
+        },
+        "quotient": 5,
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 278,
+        "operation": "output_divisibility",
+        "parameters": {
+          "candidate_prime": 3,
+          "residual": 5
+        },
+        "remainder": 2
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 279,
+        "operation": "output_divisibility",
+        "parameters": {
+          "candidate_prime": 5,
+          "residual": 5
+        },
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 280,
+        "operation": "exact_division",
+        "parameters": {
+          "denominator": 5,
+          "numerator": 5,
+          "purpose": "output_multiplicity"
+        },
+        "quotient": 1,
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 281,
+        "operation": "output_divisibility",
+        "parameters": {
+          "candidate_prime": 5,
+          "residual": 1
+        },
+        "remainder": 1
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 282,
+        "operation": "output_factorization_verified",
+        "parameters": {
+          "original_N": 15,
+          "residual": 1
+        },
+        "result": {
+          "3": 1,
+          "5": 1
+        }
+      }
+    ],
+    "expanded_exponent": 48,
+    "factorization": {
+      "3": 1,
+      "5": 1
+    },
+    "identity_exclusion": false,
+    "literal_loop": [
+      {
+        "gcd_steps": [
+          {
+            "gcd": 5,
+            "i": 0,
+            "residue": 11
+          },
+          {
+            "gcd": 15,
+            "i": 1,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 2,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 3,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 4,
+            "residue": 1
+          }
+        ],
+        "j": 1,
+        "work_modulus": 15,
+        "x": 11
+      },
+      {
+        "gcd_steps": [
+          {
+            "gcd": 15,
+            "i": 0,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 1,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 2,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 3,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 4,
+            "residue": 1
+          }
+        ],
+        "j": 2,
+        "work_modulus": 15,
+        "x": 1
+      },
+      {
+        "gcd_steps": [
+          {
+            "gcd": 1,
+            "i": 0,
+            "residue": 8
+          },
+          {
+            "gcd": 3,
+            "i": 1,
+            "residue": 4
+          },
+          {
+            "gcd": 15,
+            "i": 2,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 3,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 4,
+            "residue": 1
+          }
+        ],
+        "j": 3,
+        "work_modulus": 15,
+        "x": 2
+      },
+      {
+        "gcd_steps": [
+          {
+            "gcd": 1,
+            "i": 0,
+            "residue": 14
+          },
+          {
+            "gcd": 15,
+            "i": 1,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 2,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 3,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 4,
+            "residue": 1
+          }
+        ],
+        "j": 4,
+        "work_modulus": 15,
+        "x": 14
+      },
+      {
+        "gcd_steps": [
+          {
+            "gcd": 1,
+            "i": 0,
+            "residue": 8
+          },
+          {
+            "gcd": 3,
+            "i": 1,
+            "residue": 4
+          },
+          {
+            "gcd": 15,
+            "i": 2,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 3,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 4,
+            "residue": 1
+          }
+        ],
+        "j": 5,
+        "work_modulus": 15,
+        "x": 2
+      },
+      {
+        "gcd_steps": [
+          {
+            "gcd": 15,
+            "i": 0,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 1,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 2,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 3,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 4,
+            "residue": 1
+          }
+        ],
+        "j": 6,
+        "work_modulus": 15,
+        "x": 1
+      },
+      {
+        "gcd_steps": [
+          {
+            "gcd": 3,
+            "i": 0,
+            "residue": 4
+          },
+          {
+            "gcd": 15,
+            "i": 1,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 2,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 3,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 4,
+            "residue": 1
+          }
+        ],
+        "j": 7,
+        "work_modulus": 15,
+        "x": 4
+      },
+      {
+        "gcd_steps": [
+          {
+            "gcd": 15,
+            "i": 0,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 1,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 2,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 3,
+            "residue": 1
+          },
+          {
+            "gcd": 15,
+            "i": 4,
+            "residue": 1
+          }
+        ],
+        "j": 8,
+        "work_modulus": 15,
+        "x": 1
+      }
+    ],
+    "odd_exponent": 3,
+    "order_base": 7,
+    "order_base_source": "seeded_stdlib_random_bits_model",
+    "original_N": 15,
+    "original_N_bits": 4,
+    "output_verified": true,
+    "pairwise_coprime_verified": true,
+    "period_scope": "supplied positive period/order multiple; minimal order not certified; quantum source unverified by core",
+    "preprocessing": {
+      "odd_power_exponent": 1,
+      "two_exponent": 0
+    },
+    "primality_records": [
+      {
+        "candidate": 3,
+        "certificate": {
+          "candidate": 3,
+          "kind": "literal_small_prime"
+        },
+        "certificate_factor_used_for_recovery": false,
+        "certified": true,
+        "screening_bases": [],
+        "status": "prime_certified_small"
+      },
+      {
+        "candidate": 5,
+        "certificate": {
+          "bound": 16777216,
+          "candidate": 5,
+          "event_end": 275,
+          "event_start": 274,
+          "general_polynomial_primality_claim": false,
+          "integer_sqrt": 2,
+          "kind": "bounded_deterministic_trial_division",
+          "tested": 1
+        },
+        "certificate_factor_used_for_recovery": false,
+        "certified": true,
+        "screening_bases": [
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3
+        ],
+        "status": "prime_certified_trial_division"
+      },
+      {
+        "candidate": 15,
+        "certificate_factor_used_for_recovery": false,
+        "certified": false,
+        "screening_bases": [
+          13
+        ],
+        "screening_witness": 13,
+        "status": "composite"
+      }
+    ],
+    "quantum_execution_performed": false,
+    "refusal": null,
+    "sampling": {
+      "iid_PRNG_or_device_proof": false,
+      "includes_identity": true,
+      "mode": "seeded_stdlib_random_bits_model",
+      "primality_seed": 5787769067281336659,
+      "range_rejections_explicit": true,
+      "rejected_gcd_factors_used": false,
+      "seed": 7,
+      "unit_rejections_explicit": true
+    },
+    "schema": "openquantum.single_order_factoring.classical.v1",
+    "status": "complete",
+    "supplied_period": 4,
+    "supplied_period_equation_verified": true,
+    "t": 4,
+    "theorem_failure_bound_computed": false,
+    "theorem_sampling_certified": false,
+    "unchanged_work_modulus": true,
+    "weighted_factors": [
+      {
+        "base": 3,
+        "exponent": 1
+      },
+      {
+        "base": 5,
+        "exponent": 1
+      }
+    ],
+    "weighted_product_verified": true,
+    "work_modulus": 15,
+    "work_modulus_bits": 4
+  },
+  "classical_theorem_reference": {
+    "B": 4,
+    "c_exact": "1",
+    "conditions": [
+      "one group base modeled uniform in units",
+      "positive period is a multiple of its order",
+      "independent uniform classical group elements",
+      "correct primality and arithmetic",
+      "complete uncapped classical procedure"
+    ],
+    "conservative_classical_failure_upper_exact": "19/128",
+    "distinct_prime_upper_bound_used": 4,
+    "excluded": [
+      "failed phase-to-period recovery",
+      "rejection/work/wall caps",
+      "PRNG or device proof",
+      "floating-point/source/synthesis faults",
+      "physical hardware faults"
+    ],
+    "floor_log2_B": 2,
+    "k": 8,
+    "local_total_failure_certified": false,
+    "m_work_bits": 4,
+    "pair_splitting_upper_exact": "3/128",
+    "source": "Eker\u00e52021 Theorem1; verified order-multiple extension Sec3.2.2",
+    "status": "external_ideal_uncapped_reference_only",
+    "two_unlucky_primes_upper_exact": "1/8"
+  },
+  "config": {
+    "bridge": {
+      "certificate_division_cap": 4096,
+      "certificate_period_cap": 1000000,
+      "max_modular_multiplications": 16384,
+      "max_modular_power_requests": 256,
+      "max_period_bits": 256
+    },
+    "classical": {
+      "c_exact": "1",
+      "k": 8,
+      "limits": {
+        "max_arithmetic_work": 1000000,
+        "max_boost_bound": 4096,
+        "max_draws_per_selection": 64,
+        "max_events": 100000,
+        "max_expanded_bits": 8192,
+        "max_gcd_calls": 200000,
+        "max_k": 64,
+        "max_modular_requests": 20000,
+        "max_n_bits": 128,
+        "max_period_bits": 256,
+        "max_prime_tests": 4096,
+        "max_refinement_steps": 4096,
+        "max_rng_words": 4096,
+        "max_root_comparisons": 65536,
+        "max_wall_seconds": 30.0,
+        "prime_certificate_bound": 16777216
+      },
+      "primality_rounds": 16
+    },
+    "classical_seed": 7,
+    "max_between_trial_seconds": 120.0,
+    "partial_trials": 1,
+    "phase_bits": 4,
+    "quantum_seed": 2,
+    "target_failure": "1/20"
+  },
+  "external_SDK_ABI_or_float_semantics_certified": false,
+  "factorization": {
+    "3": 1,
+    "5": 1
+  },
+  "host_timing_scope": "Classical preprocessing/recovery plus numeric source emulation; not an estimated quantum runtime.",
+  "ideal_order_failure_reference": {
+    "m_work_bits": 4,
+    "phase_bits": 4,
+    "source_pipeline_certificate": false,
+    "status": "not_available_for_demo_precision"
+  },
+  "local_total_failure_certificate": null,
+  "one_uniform_group_base": 7,
+  "order_finding_call_count": 1,
+  "original_N": 15,
+  "output_verified": true,
+  "partial_trial_requests": 1,
+  "perfect_order_or_input_factorization_oracle_used": false,
+  "period_kind": "bounded_exact_order_certificate",
+  "period_supplied_to_classical_core": 4,
+  "phase_period_bridge": {
+    "LCM_policy": "all eligible convergent hypotheses from observed nonzero words",
+    "base": 7,
+    "certificate": {
+      "exact_order": 4,
+      "minimality_reductions": [
+        {
+          "candidate": 2,
+          "prime": 2,
+          "residue": 4
+        }
+      ],
+      "period_factorization_complete": true,
+      "period_prime_factors": [
+        2,
+        2
+      ],
+      "scope": "Factored the candidate period; never factored the input modulus.",
+      "status": "bounded_exact_order_certified"
+    },
+    "config": {
+      "certificate_division_cap": 4096,
+      "certificate_period_cap": 1000000,
+      "max_modular_multiplications": 16384,
+      "max_modular_power_requests": 256,
+      "max_period_bits": 256
+    },
+    "exact_order": 4,
+    "input_modulus_factorization_used": false,
+    "modulus": 15,
+    "one_fixed_base_for_all_words": true,
+    "order_enumeration_used": false,
+    "outcomes": [
+      4
+    ],
+    "period": 4,
+    "phase_bits": 4,
+    "phase_informed": true,
+    "quantum_origin_authenticated_here": false,
+    "schema": "openquantum.single_order.phase_bridge.v1",
+    "smooth_only_pretest_performed": false,
+    "status": "exact_order_certified",
+    "word_records": [
+      {
+        "LCM_hypothesis_denominators": [
+          4
+        ],
+        "candidate_denominators": [
+          1,
+          4
+        ],
+        "checks": [
+          {
+            "candidate": 4,
+            "residue": 1,
+            "source": "individual_convergent"
+          },
+          {
+            "candidate": 4,
+            "residue": 1,
+            "source": "same_base_word_LCM"
+          }
+        ],
+        "continued_fraction_steps": [
+          {
+            "denominator": 1,
+            "quotient": 0
+          },
+          {
+            "denominator": 4,
+            "quotient": 4
+          }
+        ],
+        "lcm_accumulator_after": 4,
+        "lcm_accumulator_before": 1,
+        "word": 4,
+        "zero_word_retained": false
+      }
+    ],
+    "work": {
+      "certificate_trial_divisions": 3,
+      "cf_euclidean_divisions": 2,
+      "euclidean_divisions": 5,
+      "exponent_bit_tests": 8,
+      "exponent_right_shifts": 8,
+      "gcd_calls": 2,
+      "integer_additions": 3,
+      "integer_divisions": 25,
+      "integer_products": 13,
+      "maximum_operand_bits": 254,
+      "modular_multiplications": 8,
+      "modular_power_exponent_bits": 8,
+      "modular_power_requests": 3,
+      "modular_squarings": 5,
+      "schoolbook_multiply_bit_proxy": 64
+    }
+  },
+  "phase_precision_policy": "explicit_bounded_demo_precision_without_general_order_success_theorem",
+  "predeclared_logical_trial": {
+    "base": 7,
+    "classical_construction": {
+      "annotation_recomputation_modular_pow_calls": 4,
+      "builder_validation_GCD_calls": 4,
+      "cache_delta_matches_nonidentity_calls": true,
+      "cache_scope": "classical gate definitions cached; quantum preparation/reset/circuit work is charged on every trial; concurrent cache access is uncertified",
+      "cached_multiplier_modular_inverse_calls": 2,
+      "cached_multiplier_modular_pow_calls": 18,
+      "copied_driver_round_modular_pow_calls": 4,
+      "counter_scope": "copied driver and multiplier source calls; each cache miss uses2n binary-weight modular powers and1 inverse; builder validation includes wrapper and copied driver",
+      "excluded_operation_counters": [
+        "Qiskit object construction/deepcopy/definition arithmetic and compiler internals are not instruction-counted",
+        "additional shifts/products/modular reductions/float angle arithmetic are not fully instruction-counted"
+      ],
+      "multiplier_cache_hits_during_serial_builder": 0,
+      "multiplier_cache_misses_during_serial_builder": 2,
+      "multiplier_constants_in_chronological_round_order": [
+        1,
+        1,
+        4,
+        7
+      ],
+      "physical_compilation_latency_uncomputed": true
+    },
+    "classical_phase_bits": 4,
+    "constructed_source_top_level_counts": {
+      "cM4": 1,
+      "cM7": 1,
+      "h": 8,
+      "if_else": 6,
+      "measure": 4,
+      "reset": 14,
+      "x": 1
+    },
+    "controller_predicate_checks": 6,
+    "data_bits": 4,
+    "enclosing_API_admission_validation_GCD_calls": 1,
+    "excluded_from_physical_time": [
+      "all physical timing is uncomputed",
+      "base rejection sampling and GCD work belong to the caller",
+      "classical order/factor recovery belongs to the caller"
+    ],
+    "hardware_confidence_or_formal_certificate": false,
+    "initial_all_wire_resets": 11,
+    "lowered_program_event_upper_bound": 9149,
+    "lowered_quantum_upper_counts": {
+      "cx": 3940,
+      "h": 504,
+      "measure": 4,
+      "reset": 14,
+      "rz": 4592,
+      "t": 32,
+      "tdg": 24,
+      "x": 33
+    },
+    "lowered_quantum_upper_operations": 9143,
+    "lowering": {
+      "basis": [
+        "h",
+        "x",
+        "z",
+        "s",
+        "sdg",
+        "t",
+        "tdg",
+        "rx",
+        "ry",
+        "rz",
+        "cx"
+      ],
+      "native_arbitrary_rotation_synthesis": false,
+      "numerical_SDK_ABI_certified": false,
+      "optimization_level": 0,
+      "qubits_initially_zero": false,
+      "seed_transpiler": 7
+    },
+    "modulus": 15,
+    "order_reference_used": false,
+    "ordinary_lowering_timing": {
+      "SDK_compiler_operation_counts_measured": false,
+      "scope": "bounded ordinary source lowering/provenance CPU work; not physical execution or native arbitrary-angle synthesis"
+    },
+    "phase_bits": 4,
+    "phase_readouts": 4,
+    "physical_estimation_performed": false,
+    "recursive_source_leaf_upper_counts": {
+      "cp": 1040,
+      "cswap": 8,
+      "cx": 1220,
+      "h": 488,
+      "if_else": 6,
+      "measure": 4,
+      "p": 284,
+      "reset": 14,
+      "rz": 1188,
+      "swap": 192,
+      "x": 33
+    },
+    "recycling_resets": 3,
+    "root_modular_one_preparations": 1,
+    "simulation_performed": false,
+    "source_qubits": 11,
+    "whole_program_envelope_scope": "componentwise all-branch counting envelope; not an executable trajectory or physical latency schedule"
+  },
+  "preprocessing_record": {
+    "all_literal_iterations_completed": false,
+    "boost_bound": 4,
+    "boost_lcm": null,
+    "classical_time_scope": "active public classical methods through their final arithmetic operation; external phase-bridge waits, constructor checks and snapshot copying excluded; no hardware timing",
+    "config": {
+      "c_exact": "1",
+      "k": 8,
+      "limits": {
+        "max_arithmetic_work": 1000000,
+        "max_boost_bound": 4096,
+        "max_draws_per_selection": 64,
+        "max_events": 100000,
+        "max_expanded_bits": 8192,
+        "max_gcd_calls": 200000,
+        "max_k": 64,
+        "max_modular_requests": 20000,
+        "max_n_bits": 128,
+        "max_period_bits": 256,
+        "max_prime_tests": 4096,
+        "max_refinement_steps": 4096,
+        "max_rng_words": 4096,
+        "max_root_comparisons": 65536,
+        "max_wall_seconds": 30.0,
+        "prime_certificate_bound": 16777216
+      },
+      "primality_rounds": 16
+    },
+    "counter_semantics": "admitted operation requests; completed/error fields separate returned results; arithmetic work is an explicit admission score, not a runtime or bit-complexity theorem",
+    "counters": {
+      "arithmetic_work_units": 22,
+      "exact_division": 1,
+      "modular_multiplications": 6,
+      "modular_pow": 1,
+      "modular_power_square_requests": 1,
+      "perfect_power_reduction": 1,
+      "preprocess_power_assignment": 1,
+      "preprocess_two_divisibility": 1,
+      "primality_result": 1,
+      "primality_screen": 1,
+      "prime_tests": 1,
+      "rng_word": 1,
+      "rng_word_requests": 1,
+      "rng_words_returned": 1,
+      "root_comparison": 6,
+      "root_comparisons": 6,
+      "weighted_product_multiply": 1,
+      "weighted_product_power": 1,
+      "weighted_product_verified": 1
+    },
+    "deterministic_certificate_general_polynomial_claim": false,
+    "early_success_stop": false,
+    "events": [
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "divisible": false,
+        "id": 0,
+        "operation": "preprocess_two_divisibility",
+        "parameters": {
+          "value": 15
+        }
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": 1,
+        "completed": true,
+        "id": 1,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 3,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "value": 15
+        },
+        "power": 27
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": -1,
+        "completed": true,
+        "id": 2,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 2,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "value": 15
+        },
+        "power": 8
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": -1,
+        "completed": true,
+        "id": 3,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 2,
+          "exponent": 3,
+          "exponent_bits": 2,
+          "final": true,
+          "value": 15
+        },
+        "power": 8
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": -1,
+        "completed": true,
+        "id": 4,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 3,
+          "exponent": 2,
+          "exponent_bits": 2,
+          "value": 15
+        },
+        "power": 9
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": 1,
+        "completed": true,
+        "id": 5,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 4,
+          "exponent": 2,
+          "exponent_bits": 2,
+          "value": 15
+        },
+        "power": 16
+      },
+      {
+        "arithmetic_work_units": 1,
+        "comparison": -1,
+        "completed": true,
+        "id": 6,
+        "operation": "root_comparison",
+        "parameters": {
+          "candidate": 3,
+          "exponent": 2,
+          "exponent_bits": 2,
+          "final": true,
+          "value": 15
+        },
+        "power": 9
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 7,
+        "operation": "perfect_power_reduction",
+        "parameters": {
+          "value": 15
+        },
+        "result": {
+          "base": 15,
+          "exponent": 1
+        }
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 8,
+        "operation": "preprocess_power_assignment",
+        "original_N": 15,
+        "parameters": {
+          "exponent": 1,
+          "odd_input": 15,
+          "reduced_work_modulus": 15
+        }
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 9,
+        "operation": "weighted_product_power",
+        "parameters": {
+          "base": 15,
+          "exponent": 1,
+          "exponent_bits": 1
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 10,
+        "operation": "weighted_product_multiply",
+        "parameters": {
+          "left": 1,
+          "right": 15
+        },
+        "result": 15
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 11,
+        "operation": "weighted_product_verified",
+        "parameters": {
+          "coprime_checked": true,
+          "original_N": 15
+        },
+        "result": true
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 12,
+        "operation": "primality_screen",
+        "parameters": {
+          "rounds": 16,
+          "scope": "probabilistic_screen_only",
+          "value": 15
+        },
+        "result": null
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 13,
+        "operation": "exact_division",
+        "parameters": {
+          "denominator": 2,
+          "numerator": 14,
+          "purpose": "Miller_Rabin_exponent"
+        },
+        "quotient": 7,
+        "remainder": 0
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 14,
+        "operation": "rng_word",
+        "parameters": {
+          "purpose": "primality:15:0",
+          "start": 2,
+          "stop_exclusive": 14,
+          "width": 4
+        },
+        "range_accepted": true,
+        "value": 13,
+        "word": 11
+      },
+      {
+        "arithmetic_work_units": 6,
+        "completed": true,
+        "id": 15,
+        "operation": "modular_pow",
+        "parameters": {
+          "algorithm": "left_to_right_binary",
+          "base": 13,
+          "exponent": 7,
+          "exponent_bits": 3,
+          "modular_multiplies": 3,
+          "modular_squares": 3,
+          "modulus": 15,
+          "purpose": "Miller_Rabin_screen"
+        },
+        "result": 7
+      },
+      {
+        "arithmetic_work_units": 1,
+        "completed": true,
+        "id": 16,
+        "operation": "primality_result",
+        "parameters": {
+          "value": 15
+        },
+        "result": {
+          "candidate": 15,
+          "certificate_factor_used_for_recovery": false,
+          "certified": false,
+          "screening_bases": [
+            13
+          ],
+          "screening_witness": 13,
+          "status": "composite"
+        }
+      }
+    ],
+    "expanded_exponent": null,
+    "factorization": null,
+    "identity_exclusion": false,
+    "literal_loop": [],
+    "odd_exponent": null,
+    "order_base": null,
+    "order_base_source": null,
+    "original_N": 15,
+    "original_N_bits": 4,
+    "output_verified": false,
+    "pairwise_coprime_verified": true,
+    "period_scope": "supplied positive period/order multiple; minimal order not certified; quantum source unverified by core",
+    "preprocessing": {
+      "odd_power_exponent": 1,
+      "two_exponent": 0
+    },
+    "primality_records": [
+      {
+        "candidate": 15,
+        "certificate_factor_used_for_recovery": false,
+        "certified": false,
+        "screening_bases": [
+          13
+        ],
+        "screening_witness": 13,
+        "status": "composite"
+      }
+    ],
+    "quantum_execution_performed": false,
+    "refusal": null,
+    "sampling": {
+      "iid_PRNG_or_device_proof": false,
+      "includes_identity": true,
+      "mode": "seeded_stdlib_random_bits_model",
+      "primality_seed": 5787769067281336659,
+      "range_rejections_explicit": true,
+      "rejected_gcd_factors_used": false,
+      "seed": 7,
+      "unit_rejections_explicit": true
+    },
+    "schema": "openquantum.single_order_factoring.classical.v1",
+    "status": "requires_order",
+    "supplied_period": null,
+    "supplied_period_equation_verified": false,
+    "t": null,
+    "theorem_failure_bound_computed": false,
+    "theorem_sampling_certified": false,
+    "unchanged_work_modulus": true,
+    "weighted_factors": [
+      {
+        "base": 15,
+        "exponent": 1
+      }
+    ],
+    "weighted_product_verified": true,
+    "work_modulus": 15,
+    "work_modulus_bits": 4
+  },
+  "quantum_device_execution_performed": false,
+  "quantum_to_period_join": {
+    "all_completed_outcomes_from_recorded_source_trials": true,
+    "all_partial_trials_use_one_base": true,
+    "complete_source_trial_records": 1,
+    "no_perfect_classical_order_provider": true,
+    "no_smooth_only_pretest_in_phase_bridge": true,
+    "period_recovery_record_available": true,
+    "scope": "Recorded bounded source emulation and integer verification; no quantum-device, SDK-ABI or hardware theorem."
+  },
+  "quantum_trials": [
+    {
+      "QDK_physical_estimator_calls": 0,
+      "all_uniform_draws": [
+        0.2616121342493164,
+        0.2984911434141233,
+        0.8142257405942803,
+        0.0919159421350969
+      ],
+      "all_uniform_draws_hex": [
+        "0x1.0be40d2359ad6p-2",
+        "0x1.31a7a98c6fedcp-2",
+        "0x1.a0e2323ed3df6p-1",
+        "0x1.787cd9d738668p-4"
+      ],
+      "angle_or_hardware_confidence_certificate": false,
+      "base": 7,
+      "base_selection_scope": "caller supplied a validated accepted group element; caller retains all rejection/GCD draws and cap failures",
+      "bits_lsb_first": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "controller_decisions": [
+        {
+          "classical_bit": 0,
+          "recorded_value": 0,
+          "true_branch_taken": false,
+          "wanted_value": 1
+        },
+        {
+          "classical_bit": 0,
+          "recorded_value": 0,
+          "true_branch_taken": false,
+          "wanted_value": 1
+        },
+        {
+          "classical_bit": 1,
+          "recorded_value": 0,
+          "true_branch_taken": false,
+          "wanted_value": 1
+        },
+        {
+          "classical_bit": 0,
+          "recorded_value": 0,
+          "true_branch_taken": false,
+          "wanted_value": 1
+        },
+        {
+          "classical_bit": 1,
+          "recorded_value": 0,
+          "true_branch_taken": false,
+          "wanted_value": 1
+        },
+        {
+          "classical_bit": 2,
+          "recorded_value": 1,
+          "true_branch_taken": true,
+          "wanted_value": 1
+        }
+      ],
+      "executed_source_leaf_counts": {
+        "cp": 1040,
+        "cswap": 8,
+        "cx": 1220,
+        "h": 488,
+        "if_else": 6,
+        "measure": 4,
+        "p": 279,
+        "reset": 14,
+        "rz": 1188,
+        "swap": 192,
+        "x": 33
+      },
+      "final_numeric_statevector_sha256": "0073ea89d56b4a041abde0c27c1ba42d75e3b91345ffb3b3560d4c65ecf427f8",
+      "final_state_norm": 1.0,
+      "final_statevector_stored": false,
+      "finite_sampler_law_assumption": "retained PCG64 float64 draws modeled as IID uniform53-bit grid; PRNG and SDK ABI are uncertified",
+      "finite_uniform_grid_size": 9007199254740992,
+      "hardware_shots": 0,
+      "independent_FFT_used": false,
+      "logical_ledger": {
+        "classical_construction": {
+          "annotation_recomputation_modular_pow_calls": 4,
+          "builder_validation_GCD_calls": 2,
+          "cache_delta_matches_nonidentity_calls": true,
+          "cache_scope": "classical gate definitions cached; quantum preparation/reset/circuit work is charged on every trial; concurrent cache access is uncertified",
+          "cached_multiplier_modular_inverse_calls": 0,
+          "cached_multiplier_modular_pow_calls": 0,
+          "copied_driver_round_modular_pow_calls": 4,
+          "counter_scope": "copied driver and multiplier source calls; each cache miss uses2n binary-weight modular powers and1 inverse; builder validation includes wrapper and copied driver",
+          "excluded_operation_counters": [
+            "Qiskit object construction/deepcopy/definition arithmetic and compiler internals are not instruction-counted",
+            "additional shifts/products/modular reductions/float angle arithmetic are not fully instruction-counted"
+          ],
+          "multiplier_cache_hits_during_serial_builder": 2,
+          "multiplier_cache_misses_during_serial_builder": 0,
+          "multiplier_constants_in_chronological_round_order": [
+            1,
+            1,
+            4,
+            7
+          ],
+          "physical_compilation_latency_uncomputed": true
+        },
+        "classical_phase_bits": 4,
+        "constructed_source_top_level_counts": {
+          "cM4": 1,
+          "cM7": 1,
+          "h": 8,
+          "if_else": 6,
+          "measure": 4,
+          "reset": 14,
+          "x": 1
+        },
+        "controller_predicate_checks": 6,
+        "data_bits": 4,
+        "enclosing_API_admission_validation_GCD_calls": 1,
+        "excluded_from_physical_time": [
+          "all physical timing is uncomputed",
+          "base rejection sampling and GCD work belong to the caller",
+          "classical order/factor recovery belongs to the caller"
+        ],
+        "hardware_confidence_or_formal_certificate": false,
+        "initial_all_wire_resets": 11,
+        "lowered_program_event_upper_bound": 9149,
+        "lowered_quantum_upper_counts": {
+          "cx": 3940,
+          "h": 504,
+          "measure": 4,
+          "reset": 14,
+          "rz": 4592,
+          "t": 32,
+          "tdg": 24,
+          "x": 33
+        },
+        "lowered_quantum_upper_operations": 9143,
+        "lowering": {
+          "basis": [
+            "h",
+            "x",
+            "z",
+            "s",
+            "sdg",
+            "t",
+            "tdg",
+            "rx",
+            "ry",
+            "rz",
+            "cx"
+          ],
+          "native_arbitrary_rotation_synthesis": false,
+          "numerical_SDK_ABI_certified": false,
+          "optimization_level": 0,
+          "qubits_initially_zero": false,
+          "seed_transpiler": 7
+        },
+        "observed_branch": {
+          "all_controller_decisions_still_charged": 6,
+          "bits_lsb_first": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "dependency_depth": 5477,
+          "executed_feedback_phases": 1,
+          "global_phase_radians": 5.497787143782148,
+          "ordinary_lowering_timing": {
+            "SDK_compiler_operation_counts_measured": false,
+            "scope": "bounded ordinary source lowering/provenance CPU work; not physical execution or native arbitrary-angle synthesis"
+          },
+          "primitive_counts": {
+            "cx": 3940,
+            "h": 504,
+            "measure": 4,
+            "reset": 14,
+            "rz": 4587,
+            "t": 32,
+            "tdg": 24,
+            "x": 33
+          },
+          "primitive_operations": 9138,
+          "scope": "literal complete bound observed source, resets/readouts included; not prospective adaptive physical provisioning"
+        },
+        "ordinary_lowering_timing": {
+          "SDK_compiler_operation_counts_measured": false,
+          "scope": "bounded ordinary source lowering/provenance CPU work; not physical execution or native arbitrary-angle synthesis"
+        },
+        "phase_readouts": 4,
+        "physical_estimation_performed": false,
+        "recursive_source_leaf_upper_counts": {
+          "cp": 1040,
+          "cswap": 8,
+          "cx": 1220,
+          "h": 488,
+          "if_else": 6,
+          "measure": 4,
+          "p": 284,
+          "reset": 14,
+          "rz": 1188,
+          "swap": 192,
+          "x": 33
+        },
+        "recycling_resets": 3,
+        "root_modular_one_preparations": 1,
+        "source_qubits": 11,
+        "whole_program_envelope_scope": "componentwise all-branch counting envelope; not an executable trajectory or physical latency schedule"
+      },
+      "modulus": 15,
+      "native_rotation_synthesis_calls": 0,
+      "numerical_SDK_ABI_certified": false,
+      "order_reference_used": false,
+      "outcome": 4,
+      "phase_bits": 4,
+      "phase_bitstring_msb_first": "0100",
+      "phase_fraction": "4/16",
+      "phase_uniform_draw_records": [
+        {
+          "finite_uniform_grid_probability_one_exact": "0",
+          "finite_uniform_grid_probability_zero_exact": "1",
+          "measurement_completed": true,
+          "normalized_probability_zero": 1.0,
+          "phase_bit_index": 0,
+          "raw_norm_before_probability_normalization": 0.9999999999999996,
+          "raw_probability_one": 0.0,
+          "raw_probability_zero": 0.9999999999999996,
+          "uniform": 0.2616121342493164,
+          "uniform_grid_index": 2356392620641643,
+          "uniform_hex": "0x1.0be40d2359ad6p-2"
+        },
+        {
+          "finite_uniform_grid_probability_one_exact": "0",
+          "finite_uniform_grid_probability_zero_exact": "1",
+          "measurement_completed": true,
+          "normalized_probability_zero": 1.0,
+          "phase_bit_index": 1,
+          "raw_norm_before_probability_normalization": 0.9999999999999996,
+          "raw_probability_one": 0.0,
+          "raw_probability_zero": 0.9999999999999996,
+          "uniform": 0.2984911434141233,
+          "uniform_grid_index": 2688569204506478,
+          "uniform_hex": "0x1.31a7a98c6fedcp-2"
+        },
+        {
+          "finite_uniform_grid_probability_one_exact": "1/2",
+          "finite_uniform_grid_probability_zero_exact": "1/2",
+          "measurement_completed": true,
+          "normalized_probability_zero": 0.5,
+          "phase_bit_index": 2,
+          "raw_norm_before_probability_normalization": 0.9999999999999565,
+          "raw_probability_one": 0.49999999999997824,
+          "raw_probability_zero": 0.49999999999997824,
+          "uniform": 0.8142257405942803,
+          "uniform_grid_index": 7333893483871734,
+          "uniform_hex": "0x1.a0e2323ed3df6p-1"
+        },
+        {
+          "finite_uniform_grid_probability_one_exact": "1/2",
+          "finite_uniform_grid_probability_zero_exact": "1/2",
+          "measurement_completed": true,
+          "normalized_probability_zero": 0.5,
+          "phase_bit_index": 3,
+          "raw_norm_before_probability_normalization": 0.999999999999952,
+          "raw_probability_one": 0.499999999999976,
+          "raw_probability_zero": 0.499999999999976,
+          "uniform": 0.0919159421350969,
+          "uniform_grid_index": 827905205498061,
+          "uniform_hex": "0x1.787cd9d738668p-4"
+        }
+      ],
+      "reset_records": [
+        {
+          "kind": "initial_source_reset",
+          "known_zero_probability": 1.0,
+          "wire": 0
+        },
+        {
+          "kind": "initial_source_reset",
+          "known_zero_probability": 1.0,
+          "wire": 1
+        },
+        {
+          "kind": "initial_source_reset",
+          "known_zero_probability": 1.0,
+          "wire": 2
+        },
+        {
+          "kind": "initial_source_reset",
+          "known_zero_probability": 1.0,
+          "wire": 3
+        },
+        {
+          "kind": "initial_source_reset",
+          "known_zero_probability": 1.0,
+          "wire": 4
+        },
+        {
+          "kind": "initial_source_reset",
+          "known_zero_probability": 1.0,
+          "wire": 5
+        },
+        {
+          "kind": "initial_source_reset",
+          "known_zero_probability": 1.0,
+          "wire": 6
+        },
+        {
+          "kind": "initial_source_reset",
+          "known_zero_probability": 1.0,
+          "wire": 7
+        },
+        {
+          "kind": "initial_source_reset",
+          "known_zero_probability": 1.0,
+          "wire": 8
+        },
+        {
+          "kind": "initial_source_reset",
+          "known_zero_probability": 1.0,
+          "wire": 9
+        },
+        {
+          "kind": "initial_source_reset",
+          "known_zero_probability": 1.0,
+          "wire": 10
+        },
+        {
+          "kind": "source_recycling_reset",
+          "known_bit_probability_before_reset": 1.0,
+          "numerical_X_used_only_to_represent_known_bit_reset": false,
+          "previous_projected_bit": 0,
+          "wire": 0
+        },
+        {
+          "kind": "source_recycling_reset",
+          "known_bit_probability_before_reset": 1.0,
+          "numerical_X_used_only_to_represent_known_bit_reset": false,
+          "previous_projected_bit": 0,
+          "wire": 0
+        },
+        {
+          "kind": "source_recycling_reset",
+          "known_bit_probability_before_reset": 1.0,
+          "numerical_X_used_only_to_represent_known_bit_reset": true,
+          "previous_projected_bit": 1,
+          "wire": 0
+        }
+      ],
+      "rng_bit_generator": "PCG64",
+      "rng_state_after_phase_draws": {
+        "bit_generator": "PCG64",
+        "has_uint32": 0,
+        "state": {
+          "inc": 121863417007658695389390353187995180015,
+          "state": 261427506694945571396832490468305351984
+        },
+        "uinteger": 0
+      },
+      "rng_state_before_phase_draws": {
+        "bit_generator": "PCG64",
+        "has_uint32": 0,
+        "state": {
+          "inc": 121863417007658695389390353187995180015,
+          "state": 139756322654377766727085075210351969228
+        },
+        "uinteger": 0
+      },
+      "same_base_partial_index": 0,
+      "sampling_admission_amplitude_work_cap": 2147483648,
+      "sampling_admission_leaf_amplitude_work": 18724864,
+      "sampling_admission_version": "bounded_cpu_v2_2pow31",
+      "sampling_time_bound_scope": "45-second checks between source segments; caller must enforce a separate outer process bound",
+      "schema": "openquantum.single_order.quantum_trial.v1",
+      "selected_CDF_joint_probability": 0.25,
+      "selected_CDF_joint_scope": "continuous-threshold proxy only; the finite-grid law is separately retained",
+      "selected_finite_grid_joint_probability_exact": "1/4",
+      "selected_joint_probability": 0.25,
+      "status": "one_complete_ideal_numeric_trial",
+      "steps": [
+        {
+          "CDF_probability_adjustment": 0.0,
+          "continuous_threshold_proxy_only": true,
+          "finite_uniform_grid_probability_one_exact": "0",
+          "finite_uniform_grid_probability_zero_exact": "1",
+          "finite_uniform_grid_zero_count": 9007199254740992,
+          "inverse_CDF_probability_one": 0.0,
+          "measured_bit": 0,
+          "normalized_probability_one_from_raw": 0.0,
+          "normalized_probability_zero": 1.0,
+          "phase_bit_index": 0,
+          "power_bit": 3,
+          "previous_bits_lsb_first": [],
+          "raw_norm_before_probability_normalization": 0.9999999999999996,
+          "raw_probability_one": 0.0,
+          "raw_probability_zero": 0.9999999999999996,
+          "selected_CDF_conditional_probability": 1.0,
+          "selected_quantum_conditional_probability": 1.0,
+          "state_norm_after_projection": 1.0,
+          "uniform": 0.2616121342493164,
+          "uniform_grid_index": 2356392620641643,
+          "uniform_hex": "0x1.0be40d2359ad6p-2",
+          "work_register_zero_probability": 1.0
+        },
+        {
+          "CDF_probability_adjustment": 0.0,
+          "continuous_threshold_proxy_only": true,
+          "finite_uniform_grid_probability_one_exact": "0",
+          "finite_uniform_grid_probability_zero_exact": "1",
+          "finite_uniform_grid_zero_count": 9007199254740992,
+          "inverse_CDF_probability_one": 0.0,
+          "measured_bit": 0,
+          "normalized_probability_one_from_raw": 0.0,
+          "normalized_probability_zero": 1.0,
+          "phase_bit_index": 1,
+          "power_bit": 2,
+          "previous_bits_lsb_first": [
+            0
+          ],
+          "raw_norm_before_probability_normalization": 0.9999999999999996,
+          "raw_probability_one": 0.0,
+          "raw_probability_zero": 0.9999999999999996,
+          "selected_CDF_conditional_probability": 1.0,
+          "selected_quantum_conditional_probability": 1.0,
+          "state_norm_after_projection": 1.0,
+          "uniform": 0.2984911434141233,
+          "uniform_grid_index": 2688569204506478,
+          "uniform_hex": "0x1.31a7a98c6fedcp-2",
+          "work_register_zero_probability": 1.0
+        },
+        {
+          "CDF_probability_adjustment": 0.0,
+          "continuous_threshold_proxy_only": true,
+          "finite_uniform_grid_probability_one_exact": "1/2",
+          "finite_uniform_grid_probability_zero_exact": "1/2",
+          "finite_uniform_grid_zero_count": 4503599627370496,
+          "inverse_CDF_probability_one": 0.5,
+          "measured_bit": 1,
+          "normalized_probability_one_from_raw": 0.5,
+          "normalized_probability_zero": 0.5,
+          "phase_bit_index": 2,
+          "power_bit": 1,
+          "previous_bits_lsb_first": [
+            0,
+            0
+          ],
+          "raw_norm_before_probability_normalization": 0.9999999999999565,
+          "raw_probability_one": 0.49999999999997824,
+          "raw_probability_zero": 0.49999999999997824,
+          "selected_CDF_conditional_probability": 0.5,
+          "selected_quantum_conditional_probability": 0.5,
+          "state_norm_after_projection": 1.0,
+          "uniform": 0.8142257405942803,
+          "uniform_grid_index": 7333893483871734,
+          "uniform_hex": "0x1.a0e2323ed3df6p-1",
+          "work_register_zero_probability": 1.0
+        },
+        {
+          "CDF_probability_adjustment": 0.0,
+          "continuous_threshold_proxy_only": true,
+          "finite_uniform_grid_probability_one_exact": "1/2",
+          "finite_uniform_grid_probability_zero_exact": "1/2",
+          "finite_uniform_grid_zero_count": 4503599627370496,
+          "inverse_CDF_probability_one": 0.5,
+          "measured_bit": 0,
+          "normalized_probability_one_from_raw": 0.5,
+          "normalized_probability_zero": 0.5,
+          "phase_bit_index": 3,
+          "power_bit": 0,
+          "previous_bits_lsb_first": [
+            0,
+            0,
+            1
+          ],
+          "raw_norm_before_probability_normalization": 0.999999999999952,
+          "raw_probability_one": 0.499999999999976,
+          "raw_probability_zero": 0.499999999999976,
+          "selected_CDF_conditional_probability": 0.5,
+          "selected_quantum_conditional_probability": 0.5,
+          "state_norm_after_projection": 1.0,
+          "uniform": 0.0919159421350969,
+          "uniform_grid_index": 827905205498061,
+          "uniform_hex": "0x1.787cd9d738668p-4",
+          "work_register_zero_probability": 1.0
+        }
+      ],
+      "timing_scope": "source construction/lowering plus bounded classical statevector emulation/trace work; never quantum hardware runtime",
+      "total_qubits": 11
+    }
+  ],
+  "recursive_quantum_calls_for_residual_factors": 0,
+  "resources": {
+    "QDK_physical_estimator_calls": 0,
+    "all_classical_preprocessing_selection_recovery_verification_counters": {
+      "arithmetic_work_units": 334,
+      "boost_prime_power_comparison": 3,
+      "boost_product": 2,
+      "exact_division": 10,
+      "expanded_exponent_product": 1,
+      "gcd": 71,
+      "gcd_calls": 71,
+      "integer_sqrt": 2,
+      "modular_multiplications": 122,
+      "modular_pow": 26,
+      "modular_power_square_requests": 74,
+      "modular_square": 48,
+      "output_divisibility": 4,
+      "output_factorization_verified": 1,
+      "perfect_power_cache": 6,
+      "perfect_power_reduction": 3,
+      "preprocess_power_assignment": 1,
+      "preprocess_two_divisibility": 1,
+      "primality_result": 3,
+      "primality_screen": 3,
+      "prime_certificate_trial_division": 1,
+      "prime_sieve": 1,
+      "prime_tests": 3,
+      "range_rejections": 2,
+      "refinement_mutation": 1,
+      "refinement_mutations": 1,
+      "reported_divisor_check": 4,
+      "rng_word": 34,
+      "rng_word_requests": 34,
+      "rng_words_returned": 34,
+      "root_comparison": 9,
+      "root_comparisons": 11,
+      "sieve_marking_iterations": 1,
+      "unit_proposal": 15,
+      "unit_rejections": 6,
+      "weighted_product_multiply": 13,
+      "weighted_product_power": 13,
+      "weighted_product_verified": 7
+    },
+    "classical_gate_construction_records": [
+      {
+        "annotation_recomputation_modular_pow_calls": 4,
+        "builder_validation_GCD_calls": 4,
+        "cache_delta_matches_nonidentity_calls": true,
+        "cache_scope": "classical gate definitions cached; quantum preparation/reset/circuit work is charged on every trial; concurrent cache access is uncertified",
+        "cached_multiplier_modular_inverse_calls": 2,
+        "cached_multiplier_modular_pow_calls": 18,
+        "copied_driver_round_modular_pow_calls": 4,
+        "counter_scope": "copied driver and multiplier source calls; each cache miss uses2n binary-weight modular powers and1 inverse; builder validation includes wrapper and copied driver",
+        "excluded_operation_counters": [
+          "Qiskit object construction/deepcopy/definition arithmetic and compiler internals are not instruction-counted",
+          "additional shifts/products/modular reductions/float angle arithmetic are not fully instruction-counted"
+        ],
+        "multiplier_cache_hits_during_serial_builder": 0,
+        "multiplier_cache_misses_during_serial_builder": 2,
+        "multiplier_constants_in_chronological_round_order": [
+          1,
+          1,
+          4,
+          7
+        ],
+        "physical_compilation_latency_uncomputed": true
+      },
+      {
+        "annotation_recomputation_modular_pow_calls": 4,
+        "builder_validation_GCD_calls": 2,
+        "cache_delta_matches_nonidentity_calls": true,
+        "cache_scope": "classical gate definitions cached; quantum preparation/reset/circuit work is charged on every trial; concurrent cache access is uncertified",
+        "cached_multiplier_modular_inverse_calls": 0,
+        "cached_multiplier_modular_pow_calls": 0,
+        "copied_driver_round_modular_pow_calls": 4,
+        "counter_scope": "copied driver and multiplier source calls; each cache miss uses2n binary-weight modular powers and1 inverse; builder validation includes wrapper and copied driver",
+        "excluded_operation_counters": [
+          "Qiskit object construction/deepcopy/definition arithmetic and compiler internals are not instruction-counted",
+          "additional shifts/products/modular reductions/float angle arithmetic are not fully instruction-counted"
+        ],
+        "multiplier_cache_hits_during_serial_builder": 2,
+        "multiplier_cache_misses_during_serial_builder": 0,
+        "multiplier_constants_in_chronological_round_order": [
+          1,
+          1,
+          4,
+          7
+        ],
+        "physical_compilation_latency_uncomputed": true
+      }
+    ],
+    "complete_observed_branch_primitive_counts": {
+      "cx": 3940,
+      "h": 504,
+      "measure": 4,
+      "reset": 14,
+      "rz": 4587,
+      "t": 32,
+      "tdg": 24,
+      "x": 33
+    },
+    "complete_observed_branch_primitive_operations": 9138,
+    "complete_observed_dependency_depth_sum": 5477,
+    "completed_partial_trials": 1,
+    "controller_predicate_checks": 6,
+    "exclusions": [
+      "SDK/compiler internal operation counts are disclosed in constructor records",
+      "numeric emulation and host diagnostics are not quantum hardware runtime",
+      "per-instance angle synthesis, factories, controller/idle/decoder timing and physical faults are unexecuted",
+      "serialized byte I/O cost and general primality certification beyond the bounded certificate domain remain separate"
+    ],
+    "incomplete_trial_completed_source_leaf_counts": [],
+    "incomplete_trial_pending_counts_not_claimed_executed": [],
+    "initial_all_wire_resets": 11,
+    "native_rotation_synthesis_calls": 0,
+    "no_complete_constructor_ledger_available": false,
+    "partial_trial_requests_recorded": 1,
+    "peak_logical_qubits": 11,
+    "phase_period_bridge_counters": {
+      "certificate_trial_divisions": 3,
+      "cf_euclidean_divisions": 2,
+      "euclidean_divisions": 5,
+      "exponent_bit_tests": 8,
+      "exponent_right_shifts": 8,
+      "gcd_calls": 2,
+      "integer_additions": 3,
+      "integer_divisions": 25,
+      "integer_products": 13,
+      "maximum_operand_bits": 254,
+      "modular_multiplications": 8,
+      "modular_power_exponent_bits": 8,
+      "modular_power_requests": 3,
+      "modular_squarings": 5,
+      "schoolbook_multiply_bit_proxy": 64
+    },
+    "phase_readouts": 4,
+    "physical_estimation_performed": false,
+    "physical_results": null,
+    "physical_time_uncomputed": true,
+    "predeclared_one_trial_ledger": {
+      "base": 7,
+      "classical_construction": {
+        "annotation_recomputation_modular_pow_calls": 4,
+        "builder_validation_GCD_calls": 4,
+        "cache_delta_matches_nonidentity_calls": true,
+        "cache_scope": "classical gate definitions cached; quantum preparation/reset/circuit work is charged on every trial; concurrent cache access is uncertified",
+        "cached_multiplier_modular_inverse_calls": 2,
+        "cached_multiplier_modular_pow_calls": 18,
+        "copied_driver_round_modular_pow_calls": 4,
+        "counter_scope": "copied driver and multiplier source calls; each cache miss uses2n binary-weight modular powers and1 inverse; builder validation includes wrapper and copied driver",
+        "excluded_operation_counters": [
+          "Qiskit object construction/deepcopy/definition arithmetic and compiler internals are not instruction-counted",
+          "additional shifts/products/modular reductions/float angle arithmetic are not fully instruction-counted"
+        ],
+        "multiplier_cache_hits_during_serial_builder": 0,
+        "multiplier_cache_misses_during_serial_builder": 2,
+        "multiplier_constants_in_chronological_round_order": [
+          1,
+          1,
+          4,
+          7
+        ],
+        "physical_compilation_latency_uncomputed": true
+      },
+      "classical_phase_bits": 4,
+      "constructed_source_top_level_counts": {
+        "cM4": 1,
+        "cM7": 1,
+        "h": 8,
+        "if_else": 6,
+        "measure": 4,
+        "reset": 14,
+        "x": 1
+      },
+      "controller_predicate_checks": 6,
+      "data_bits": 4,
+      "enclosing_API_admission_validation_GCD_calls": 1,
+      "excluded_from_physical_time": [
+        "all physical timing is uncomputed",
+        "base rejection sampling and GCD work belong to the caller",
+        "classical order/factor recovery belongs to the caller"
+      ],
+      "hardware_confidence_or_formal_certificate": false,
+      "initial_all_wire_resets": 11,
+      "lowered_program_event_upper_bound": 9149,
+      "lowered_quantum_upper_counts": {
+        "cx": 3940,
+        "h": 504,
+        "measure": 4,
+        "reset": 14,
+        "rz": 4592,
+        "t": 32,
+        "tdg": 24,
+        "x": 33
+      },
+      "lowered_quantum_upper_operations": 9143,
+      "lowering": {
+        "basis": [
+          "h",
+          "x",
+          "z",
+          "s",
+          "sdg",
+          "t",
+          "tdg",
+          "rx",
+          "ry",
+          "rz",
+          "cx"
+        ],
+        "native_arbitrary_rotation_synthesis": false,
+        "numerical_SDK_ABI_certified": false,
+        "optimization_level": 0,
+        "qubits_initially_zero": false,
+        "seed_transpiler": 7
+      },
+      "modulus": 15,
+      "order_reference_used": false,
+      "ordinary_lowering_timing": {
+        "SDK_compiler_operation_counts_measured": false,
+        "scope": "bounded ordinary source lowering/provenance CPU work; not physical execution or native arbitrary-angle synthesis"
+      },
+      "phase_bits": 4,
+      "phase_readouts": 4,
+      "physical_estimation_performed": false,
+      "recursive_source_leaf_upper_counts": {
+        "cp": 1040,
+        "cswap": 8,
+        "cx": 1220,
+        "h": 488,
+        "if_else": 6,
+        "measure": 4,
+        "p": 284,
+        "reset": 14,
+        "rz": 1188,
+        "swap": 192,
+        "x": 33
+      },
+      "recycling_resets": 3,
+      "root_modular_one_preparations": 1,
+      "simulation_performed": false,
+      "source_qubits": 11,
+      "whole_program_envelope_scope": "componentwise all-branch counting envelope; not an executable trajectory or physical latency schedule"
+    },
+    "recycling_resets": 3,
+    "root_modular_one_preparations": 1,
+    "schedule": "serial fresh partial trials of the same accepted base; classical recovery follows",
+    "source_emulation_partial_records": 1,
+    "source_order_calls_with_emulation": 1,
+    "whole_program_envelope_is_executable_trajectory": false,
+    "whole_program_quantum_upper_counts": {
+      "cx": 3940,
+      "h": 504,
+      "measure": 4,
+      "reset": 14,
+      "rz": 4592,
+      "t": 32,
+      "tdg": 24,
+      "x": 33
+    },
+    "whole_program_quantum_upper_operations": 9143
+  },
+  "schema": "openquantum.single_order.pipeline.v1",
+  "source_execution_binding": {
+    "openquantum": {
+      "execution": "compiled captured source bytes; no .pyc lookup",
+      "sha256": "af9ea652a9f24962c7808f9155735420b5444f530a0431951b87922ffd9f9663",
+      "source": "src/openquantum/__init__.py"
+    },
+    "openquantum.grover": {
+      "execution": "compiled captured source bytes; no .pyc lookup",
+      "sha256": "cd637cd2373c79bc2ad97566f83d70c2953034ff7ded2a37805818e7d942bf21",
+      "source": "src/openquantum/grover.py"
+    },
+    "openquantum.phase_period_bridge": {
+      "execution": "compiled captured source bytes; no .pyc lookup",
+      "sha256": "325b1b8ba8b96914239513d6fb439db9d2f93a2f0a4ef262d1d24f9ad81f8ba6",
+      "source": "src/openquantum/phase_period_bridge.py"
+    },
+    "openquantum.shor": {
+      "execution": "compiled captured source bytes; no .pyc lookup",
+      "sha256": "e4b80e2e9ef62e1c62ac80a4bb0f9bbde694cb659579c58b7563656aaadb4ce3",
+      "source": "src/openquantum/shor.py"
+    },
+    "openquantum.shor_driver": {
+      "execution": "compiled captured source bytes; no .pyc lookup",
+      "sha256": "a8affd1fff81b06917147dddd03f6efd18bf4824219da0fb575b7702ddd0e950",
+      "source": "src/openquantum/shor_driver.py"
+    },
+    "openquantum.single_order_factoring": {
+      "execution": "compiled captured source bytes; no .pyc lookup",
+      "sha256": "747a87ffdce9ab76093682c39c27c309723378bb70e97fe20b4cad9ef7afd880",
+      "source": "src/openquantum/single_order_factoring.py"
+    },
+    "openquantum.single_order_pipeline": {
+      "execution": "compiled captured source bytes; no .pyc lookup",
+      "sha256": "0a4a3ccfb857d9b07489ed8b39ca592dd993f437f40fac7fbc838dc9d8cc33d0",
+      "source": "src/openquantum/single_order_pipeline.py"
+    },
+    "openquantum.single_order_quantum": {
+      "execution": "compiled captured source bytes; no .pyc lookup",
+      "sha256": "75785cc28381facee9ae3c3bb5e44795ffd3cc1f4cc123a4ab1766e5eccd0861",
+      "source": "src/openquantum/single_order_quantum.py"
+    }
+  },
+  "source_sha256": {
+    "src/openquantum/__init__.py": "af9ea652a9f24962c7808f9155735420b5444f530a0431951b87922ffd9f9663",
+    "src/openquantum/grover.py": "cd637cd2373c79bc2ad97566f83d70c2953034ff7ded2a37805818e7d942bf21",
+    "src/openquantum/phase_period_bridge.py": "325b1b8ba8b96914239513d6fb439db9d2f93a2f0a4ef262d1d24f9ad81f8ba6",
+    "src/openquantum/phase_safe_qasm.py": "2c82a55b1053bfac9ca89c03724b3a1f9cebe04d4d540e6c6d8d0e72fb37343a",
+    "src/openquantum/shor.py": "e4b80e2e9ef62e1c62ac80a4bb0f9bbde694cb659579c58b7563656aaadb4ce3",
+    "src/openquantum/shor_driver.py": "a8affd1fff81b06917147dddd03f6efd18bf4824219da0fb575b7702ddd0e950",
+    "src/openquantum/shor_recovery.py": "af674c975ecec82fbecf79b80fc9ad3b6b8fc6e8d6b1ea693eabccf7451df7d0",
+    "src/openquantum/single_order_factoring.py": "747a87ffdce9ab76093682c39c27c309723378bb70e97fe20b4cad9ef7afd880",
+    "src/openquantum/single_order_pipeline.py": "0a4a3ccfb857d9b07489ed8b39ca592dd993f437f40fac7fbc838dc9d8cc33d0",
+    "src/openquantum/single_order_quantum.py": "75785cc28381facee9ae3c3bb5e44795ffd3cc1f4cc123a4ab1766e5eccd0861"
+  },
+  "status": "complete",
+  "timing_measurements_removed_from_science": true,
+  "uniform_sampling_or_hardware_confidence_certified": false
+}

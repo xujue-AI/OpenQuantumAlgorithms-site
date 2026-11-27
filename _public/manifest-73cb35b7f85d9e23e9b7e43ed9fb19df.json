@@ -1,0 +1,353 @@
+{
+  "algorithm": "quantum_dynamic_programming",
+  "archive_members": [
+    "quantum-dynamic-programming/README.md",
+    "quantum-dynamic-programming/case-grover-01-n2-L1-lowered.qasm",
+    "quantum-dynamic-programming/case-grover-01-n2-L1-source.qasm",
+    "quantum-dynamic-programming/case-grover-H2-L0-lowered.qasm",
+    "quantum-dynamic-programming/case-grover-H2-L0-source.qasm",
+    "quantum-dynamic-programming/case-grover-m2-L1-lowered.qasm",
+    "quantum-dynamic-programming/case-grover-m2-L1-source.qasm",
+    "quantum-dynamic-programming/case-grover-m8-L2-lowered.qasm",
+    "quantum-dynamic-programming/case-grover-m8-L2-source.qasm",
+    "quantum-dynamic-programming/case-rotation-m1-L1-lowered.qasm",
+    "quantum-dynamic-programming/case-rotation-m1-L1-source.qasm",
+    "quantum-dynamic-programming/case-rotation-m1-L2-parallel-lowered.qasm",
+    "quantum-dynamic-programming/case-rotation-m1-L2-parallel-source.qasm",
+    "quantum-dynamic-programming/case-rotation-m1-L2-sequential-lowered.qasm",
+    "quantum-dynamic-programming/case-rotation-m1-L2-sequential-source.qasm",
+    "quantum-dynamic-programming/case-rotation-m2-L1-lowered.qasm",
+    "quantum-dynamic-programming/case-rotation-m2-L1-source.qasm",
+    "quantum-dynamic-programming/case-rotation-m8-L2-lowered.qasm",
+    "quantum-dynamic-programming/case-rotation-m8-L2-source.qasm",
+    "quantum-dynamic-programming/case-rotation-wide-n4-L2-lowered.qasm",
+    "quantum-dynamic-programming/case-rotation-wide-n4-L2-source.qasm",
+    "quantum-dynamic-programming/circuit.svg",
+    "quantum-dynamic-programming/code/LICENSE",
+    "quantum-dynamic-programming/code/algorithms/simulation/quantum-dynamic-programming.md",
+    "quantum-dynamic-programming/code/notebooks/quantum_dynamic_programming.ipynb",
+    "quantum-dynamic-programming/code/pyproject.toml",
+    "quantum-dynamic-programming/code/references/quantum-dynamic-programming.bib",
+    "quantum-dynamic-programming/code/requirements-lock.txt",
+    "quantum-dynamic-programming/code/scripts/generate_quantum_dynamic_programming.py",
+    "quantum-dynamic-programming/code/scripts/verify_quantum_dynamic_programming_saved.py",
+    "quantum-dynamic-programming/code/src/openquantum/__init__.py",
+    "quantum-dynamic-programming/code/src/openquantum/grover.py",
+    "quantum-dynamic-programming/code/src/openquantum/phase_safe_qasm.py",
+    "quantum-dynamic-programming/code/src/openquantum/quantum_dynamic_programming.py",
+    "quantum-dynamic-programming/code/tests/test_quantum_dynamic_programming.py",
+    "quantum-dynamic-programming/code/tests/test_quantum_dynamic_programming_saved.py",
+    "quantum-dynamic-programming/component-n1-scalar-lowered.qasm",
+    "quantum-dynamic-programming/component-n1-scalar-source.qasm",
+    "quantum-dynamic-programming/component-n2-lowered.qasm",
+    "quantum-dynamic-programming/component-n2-source.qasm",
+    "quantum-dynamic-programming/components.json",
+    "quantum-dynamic-programming/config.json",
+    "quantum-dynamic-programming/lowering-dictionary.json",
+    "quantum-dynamic-programming/manifest.json",
+    "quantum-dynamic-programming/probabilities.svg",
+    "quantum-dynamic-programming/scaling-words.json.gz",
+    "quantum-dynamic-programming/scaling.json",
+    "quantum-dynamic-programming/scaling.svg",
+    "quantum-dynamic-programming/source-export-words.json",
+    "quantum-dynamic-programming/source-words.json",
+    "quantum-dynamic-programming/study.json",
+    "quantum-dynamic-programming/words.json"
+  ],
+  "declared_limits": {
+    "MAX_COPIES_PER_CALL": 16,
+    "MAX_DENSE_QUBITS": 8,
+    "MAX_DENSE_WORK": 8000000,
+    "MAX_LEVELS": 3,
+    "MAX_LOWERED_OPERATIONS": 100000,
+    "MAX_QUERIES_PER_LEVEL": 2,
+    "MAX_SHOTS": 100000,
+    "MAX_SOURCE_OPERATIONS": 100000,
+    "MAX_SOURCE_QUBITS": 16,
+    "MAX_SYSTEM_QUBITS": 4
+  },
+  "environment": {
+    "full_environment_ABI_certified": false,
+    "numpy": "2.5.4",
+    "python": "3.12.14",
+    "qiskit": "2.6.2",
+    "scipy": "1.18.1"
+  },
+  "files": {
+    "README.md": {
+      "bytes": 1466,
+      "sha256": "113e08c4c54de1c8e2cca0ae3eba5500becf0f7af0c98ea87d6f26d8177f0030"
+    },
+    "case-grover-01-n2-L1-lowered.qasm": {
+      "bytes": 2152,
+      "sha256": "4ea504d628236b92b9ee8adeb2fefb36741527a9af96e2f541e65b6308d0cc2c"
+    },
+    "case-grover-01-n2-L1-source.qasm": {
+      "bytes": 2152,
+      "sha256": "4ea504d628236b92b9ee8adeb2fefb36741527a9af96e2f541e65b6308d0cc2c"
+    },
+    "case-grover-H2-L0-lowered.qasm": {
+      "bytes": 166,
+      "sha256": "2fcbdba1e66f3c98f88a23955a7c2b6c0e043736ac8b81b416789990f9e9581a"
+    },
+    "case-grover-H2-L0-source.qasm": {
+      "bytes": 166,
+      "sha256": "d9d4603e8fcc7deeffa6e12b7b73b1e06c16f413d95443e39a7418bee47319d4"
+    },
+    "case-grover-m2-L1-lowered.qasm": {
+      "bytes": 1154,
+      "sha256": "9404a95934074f121d03d3703fd330da0279674a2ea8112672c1d1a6b392fcdc"
+    },
+    "case-grover-m2-L1-source.qasm": {
+      "bytes": 430,
+      "sha256": "e544a763950080bfd1515a8bef417bb9ece34966772b3727bd9d6c0a17dbdf20"
+    },
+    "case-grover-m8-L2-lowered.qasm": {
+      "bytes": 39377,
+      "sha256": "22e00bfd055c2b24a1ca51949a5be57fd848df68bf635a1cfd0e3e0de673149b"
+    },
+    "case-grover-m8-L2-source.qasm": {
+      "bytes": 11499,
+      "sha256": "8aed38c5e1351a49851ba62e7b58634db25f3f3e059ad71ec95ad3b408371c6e"
+    },
+    "case-rotation-m1-L1-lowered.qasm": {
+      "bytes": 655,
+      "sha256": "a249e3103147ed2e32a98b44ae66b043eafa394cc969c69697dd7624e3dbb544"
+    },
+    "case-rotation-m1-L1-source.qasm": {
+      "bytes": 273,
+      "sha256": "21088b3f7978c4a45eb491dcd2671f616f5f485b57f9c7109d7469db8dfeb156"
+    },
+    "case-rotation-m1-L2-parallel-lowered.qasm": {
+      "bytes": 1755,
+      "sha256": "c80edb109a14017976647082ffbe2a4f9acf233d6f26a3f3584f275bbf2b4078"
+    },
+    "case-rotation-m1-L2-parallel-source.qasm": {
+      "bytes": 609,
+      "sha256": "8441c5c4b4cd934d6b82f0564f8e385a8fda5534fb9b1359a63df894333c6b67"
+    },
+    "case-rotation-m1-L2-sequential-lowered.qasm": {
+      "bytes": 1719,
+      "sha256": "a62b07c695103d9b33049f15eaa65438cbea25b00e92c38333cfff37abffce28"
+    },
+    "case-rotation-m1-L2-sequential-source.qasm": {
+      "bytes": 573,
+      "sha256": "534e11015d24a7eb4350252164a9771cad12c8d9def18f490365925e3ddb868d"
+    },
+    "case-rotation-m2-L1-lowered.qasm": {
+      "bytes": 1133,
+      "sha256": "385c41c355447db43a97e8cb0819b9f3d343edf9da84bbbc7c2f40a2f84538a1"
+    },
+    "case-rotation-m2-L1-source.qasm": {
+      "bytes": 403,
+      "sha256": "5e1122926383b7ead78ece5e7129ef03953d5e9b0f39fd0dd5c005e4c8df5c63"
+    },
+    "case-rotation-m8-L2-lowered.qasm": {
+      "bytes": 38941,
+      "sha256": "b362bc990535c34f8e6de750571b8a7cd2eb45f7d42ab3aef8e805c041fbeb21"
+    },
+    "case-rotation-m8-L2-source.qasm": {
+      "bytes": 10761,
+      "sha256": "2eb242ff035a16be879cef91f90dc577f852a64ab044d4293f1a11b44a84ecf9"
+    },
+    "case-rotation-wide-n4-L2-lowered.qasm": {
+      "bytes": 148400,
+      "sha256": "c9d984cba66bbaf18182d77fdc27a6f69c8a9d37ce7684cdd5adfc3d1149e3f9"
+    },
+    "case-rotation-wide-n4-L2-source.qasm": {
+      "bytes": 30304,
+      "sha256": "54db68ed9d1c3649de4175337ab050f5a62b0380ab90ba1556cec479497f4c19"
+    },
+    "circuit.svg": {
+      "bytes": 35794,
+      "sha256": "8c837276a3ddaff6413fe0f0d2fa21c8c935bbe59298b733ce8bb3e4ff8f3412"
+    },
+    "code/LICENSE": {
+      "bytes": 1093,
+      "sha256": "5040a62bb2735a171968f6ed4f10ebdb1f066a05d5549e3b3181129cda4ef67c"
+    },
+    "code/algorithms/simulation/quantum-dynamic-programming.md": {
+      "bytes": 21172,
+      "sha256": "6c257eb69bc0d5dc802b3a8c44575a7c0c106ee9d7a974e90a09bbe4e02952d3"
+    },
+    "code/notebooks/quantum_dynamic_programming.ipynb": {
+      "bytes": 14944,
+      "sha256": "70999ab8d896c78d2a6d03362984fbbff2eb0b66a0ddc50e70ea83fe47a11e36"
+    },
+    "code/pyproject.toml": {
+      "bytes": 705,
+      "sha256": "fb96cdbcbb8c032581d62d8d04f261e988fced3e66a0f560ea79d7e9c2d72404"
+    },
+    "code/references/quantum-dynamic-programming.bib": {
+      "bytes": 1251,
+      "sha256": "7bbac0a7e327d946c402d17d36558a498434047554ec59f27f7bace009d72276"
+    },
+    "code/requirements-lock.txt": {
+      "bytes": 1974,
+      "sha256": "6a74e5959e5b64c95e820aad7032b4240747cb92541878ea72c9cc55b86a3088"
+    },
+    "code/scripts/generate_quantum_dynamic_programming.py": {
+      "bytes": 28026,
+      "sha256": "d00c313e26e2061f4faa53d5286ba696296492af568c1b3d9667ae83dc70a29b"
+    },
+    "code/scripts/verify_quantum_dynamic_programming_saved.py": {
+      "bytes": 84128,
+      "sha256": "341a1099808cb44a76c42734eafafcc48d9a4ff1a38e8a5ef93ff886ca9d3331"
+    },
+    "code/src/openquantum/__init__.py": {
+      "bytes": 401,
+      "sha256": "af9ea652a9f24962c7808f9155735420b5444f530a0431951b87922ffd9f9663"
+    },
+    "code/src/openquantum/grover.py": {
+      "bytes": 4377,
+      "sha256": "cd637cd2373c79bc2ad97566f83d70c2953034ff7ded2a37805818e7d942bf21"
+    },
+    "code/src/openquantum/phase_safe_qasm.py": {
+      "bytes": 11172,
+      "sha256": "2c82a55b1053bfac9ca89c03724b3a1f9cebe04d4d540e6c6d8d0e72fb37343a"
+    },
+    "code/src/openquantum/quantum_dynamic_programming.py": {
+      "bytes": 36356,
+      "sha256": "34664db3bb3a206fbe2a74931679c9e746d927592b4a5b7c8b53c2fa593fa14f"
+    },
+    "code/tests/test_quantum_dynamic_programming.py": {
+      "bytes": 12311,
+      "sha256": "b253dd49f5bf39b7f1308368787c108e60584a9b6aa6dbbbe97352f4e3165d34"
+    },
+    "code/tests/test_quantum_dynamic_programming_saved.py": {
+      "bytes": 23071,
+      "sha256": "ee4c6b60609719d5724c16db905ea5a42de54176cae6ffaaa39fb1aca6bcfdca"
+    },
+    "component-n1-scalar-lowered.qasm": {
+      "bytes": 508,
+      "sha256": "9157a375025fe599f7e4cc6363cac913d266b2358a35ea0f64716d48a840b1b4"
+    },
+    "component-n1-scalar-source.qasm": {
+      "bytes": 160,
+      "sha256": "1a7209ed33397c93cc9bfc743821453252b83635d7256559587ecb6c4f1a1266"
+    },
+    "component-n2-lowered.qasm": {
+      "bytes": 889,
+      "sha256": "4fe7c90220692f3a99e6862f03d0e405f4dd2a934bff4676190450e1bc766da4"
+    },
+    "component-n2-source.qasm": {
+      "bytes": 193,
+      "sha256": "56bd88fd3dab952c59ec53aeabee3a1af31f4a9e524cbcac966a12846d3491c9"
+    },
+    "components.json": {
+      "bytes": 8779,
+      "sha256": "fece231877a6c6e4691eeccc3ad52ab430ef5cbc893f48616f9ada0513bdffee"
+    },
+    "config.json": {
+      "bytes": 4511,
+      "sha256": "d5983ad2e0bc07e14b215fdf4eff71e5b0b8bf1d8a565c3ca21c02c89898d55c"
+    },
+    "lowering-dictionary.json": {
+      "bytes": 9942,
+      "sha256": "0e9bf9b0405b910afd14a2199427ccad6279e62ad7e5e2d74c9086205f1cff19"
+    },
+    "probabilities.svg": {
+      "bytes": 46307,
+      "sha256": "d88e820f31a60ce00acb61fcb08e8cc1550ed091e87be7f9d55e54aecc69b51b"
+    },
+    "scaling-words.json.gz": {
+      "bytes": 135746,
+      "sha256": "e589b757bee4a20636cac19177f10882b51e122d35665cff7e0aa0eb4ea1c0b1"
+    },
+    "scaling.json": {
+      "bytes": 107144,
+      "sha256": "d81a502745cd94ceb6d84282559af2b58c6e8bc35b23617983f2b8af8be03c99"
+    },
+    "scaling.svg": {
+      "bytes": 46069,
+      "sha256": "d249c620dee6975787439cfcc8044c7a74f83d9749f6928d5d97833a0d4686bf"
+    },
+    "source-export-words.json": {
+      "bytes": 247964,
+      "sha256": "73330eaeee3b9ab08904cfbdd419747c677f3c56755e46da456a555dd6108acb"
+    },
+    "source-words.json": {
+      "bytes": 240074,
+      "sha256": "47e897a43031b29d2356fb46a326ed5a0f46e15530fa6146b4338e4fc8639299"
+    },
+    "study.json": {
+      "bytes": 338115,
+      "sha256": "25d37686d511cab117e4339b4a353d60882b9aa9297d2a503f248552b1450df6"
+    },
+    "words.json": {
+      "bytes": 1199847,
+      "sha256": "beedcf19b873f38362fc80efd8475233680a51a0153675cf623f423cddab9de9"
+    }
+  },
+  "schema": "openquantum.qdp.packet.v1",
+  "source_provenance": {
+    "executed_retained_modules": [
+      "src/openquantum/__init__.py",
+      "src/openquantum/grover.py",
+      "src/openquantum/phase_safe_qasm.py",
+      "src/openquantum/quantum_dynamic_programming.py"
+    ],
+    "files": {
+      "LICENSE": {
+        "bytes": 1093,
+        "sha256": "5040a62bb2735a171968f6ed4f10ebdb1f066a05d5549e3b3181129cda4ef67c"
+      },
+      "algorithms/simulation/quantum-dynamic-programming.md": {
+        "bytes": 21172,
+        "sha256": "6c257eb69bc0d5dc802b3a8c44575a7c0c106ee9d7a974e90a09bbe4e02952d3"
+      },
+      "notebooks/quantum_dynamic_programming.ipynb": {
+        "bytes": 14944,
+        "sha256": "70999ab8d896c78d2a6d03362984fbbff2eb0b66a0ddc50e70ea83fe47a11e36"
+      },
+      "pyproject.toml": {
+        "bytes": 705,
+        "sha256": "fb96cdbcbb8c032581d62d8d04f261e988fced3e66a0f560ea79d7e9c2d72404"
+      },
+      "references/quantum-dynamic-programming.bib": {
+        "bytes": 1251,
+        "sha256": "7bbac0a7e327d946c402d17d36558a498434047554ec59f27f7bace009d72276"
+      },
+      "requirements-lock.txt": {
+        "bytes": 1974,
+        "sha256": "6a74e5959e5b64c95e820aad7032b4240747cb92541878ea72c9cc55b86a3088"
+      },
+      "scripts/generate_quantum_dynamic_programming.py": {
+        "bytes": 28026,
+        "sha256": "d00c313e26e2061f4faa53d5286ba696296492af568c1b3d9667ae83dc70a29b"
+      },
+      "scripts/verify_quantum_dynamic_programming_saved.py": {
+        "bytes": 84128,
+        "sha256": "341a1099808cb44a76c42734eafafcc48d9a4ff1a38e8a5ef93ff886ca9d3331"
+      },
+      "src/openquantum/__init__.py": {
+        "bytes": 401,
+        "sha256": "af9ea652a9f24962c7808f9155735420b5444f530a0431951b87922ffd9f9663"
+      },
+      "src/openquantum/grover.py": {
+        "bytes": 4377,
+        "sha256": "cd637cd2373c79bc2ad97566f83d70c2953034ff7ded2a37805818e7d942bf21"
+      },
+      "src/openquantum/phase_safe_qasm.py": {
+        "bytes": 11172,
+        "sha256": "2c82a55b1053bfac9ca89c03724b3a1f9cebe04d4d540e6c6d8d0e72fb37343a"
+      },
+      "src/openquantum/quantum_dynamic_programming.py": {
+        "bytes": 36356,
+        "sha256": "34664db3bb3a206fbe2a74931679c9e746d927592b4a5b7c8b53c2fa593fa14f"
+      },
+      "tests/test_quantum_dynamic_programming.py": {
+        "bytes": 12311,
+        "sha256": "b253dd49f5bf39b7f1308368787c108e60584a9b6aa6dbbbe97352f4e3165d34"
+      },
+      "tests/test_quantum_dynamic_programming_saved.py": {
+        "bytes": 23071,
+        "sha256": "ee4c6b60609719d5724c16db905ea5a42de54176cae6ffaaa39fb1aca6bcfdca"
+      }
+    },
+    "producer_entrypoint_binding": "source_snapshot_only",
+    "reference_commit": "12d04e9c80cca7749655ce1d55eef72252e2bad5",
+    "staged_source_commit_membership_claimed": false
+  },
+  "status": "bounded_saved_packet"
+}

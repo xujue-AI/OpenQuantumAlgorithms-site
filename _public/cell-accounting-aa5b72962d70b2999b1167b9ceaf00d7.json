@@ -1,0 +1,127 @@
+{
+  "cap_scope": {
+    "meaning": "Classically sampled shared-word cell cap; quantum workload is accounted independently in the complete primitive ledger",
+    "study.new_revision_limits.max_cells": 100000000
+  },
+  "complete_primitive_source_counts": {
+    "cx": 1443907778,
+    "h": 492173396,
+    "measure": 6522482,
+    "reset": 19567446,
+    "ry": 6522482,
+    "rz": 1197821080,
+    "sdg": 3261241,
+    "z": 14766
+  },
+  "counts": {
+    "all_XY_CX_source_occurrences": 1443907778,
+    "all_XY_RZ_source_occurrences": 1197821080,
+    "all_XY_primitive_source_records": 3169790671,
+    "cached_CPU_XY_cell_evaluations": 14008,
+    "cached_CPU_complete_XY_circuit_evaluations": 320,
+    "distinct_cached_word_classes": 160,
+    "distinct_class_word_cells": 7004,
+    "fresh_XY_quantum_experiments": 6522482,
+    "pairs": 3261241,
+    "quantum_XY_workload_cell_occurrences": 119782108,
+    "shared_classically_sampled_word_cells": 59891054
+  },
+  "execution_scope": "The 119,782,108 figure is charged logical quantum workload for both X/Y circuits, not observed physical hardware execution. Cached CPU evaluations are a separate count.",
+  "immutable_input_anchors": {
+    "cached_source_sha256": "0bbde1312fba9dcd7df15f201e13debd42b801954b11aac4a6cc17139bb9c064",
+    "generic_source_sha256": "c6ddd12105c89652fcb81b565fa92c01bea0baa61da464664113c81cff6c3bd6",
+    "study_sha256": "6195536a600bc9f101edb74152a21f5524021aefe1f7103e275d74a98b09d905",
+    "v4d_archive_sha256": "6c50f1512bf19f4ca0df9a2f44d9a8d35c1dabe2e0c37998312ce7752a2a18e0",
+    "v4d_manifest_sha256": "476e969087b6e80276499175c0cdca8f3cbd197687da5ea785d9c07fa2712328"
+  },
+  "new_simulation_sampling_native_kernel_GPU_publication_calls": 0,
+  "per_level": [
+    {
+      "cached_CPU_XY_cell_evaluations": 4,
+      "distinct_class_word_cells": 2,
+      "level": 0,
+      "pairs": 461984,
+      "power": 1,
+      "quantum_XY_workload_cell_occurrences": 923968,
+      "shared_classically_sampled_word_cells": 461984,
+      "tail_subdivisions_per_outer_step": 1
+    },
+    {
+      "cached_CPU_XY_cell_evaluations": 12,
+      "distinct_class_word_cells": 6,
+      "level": 1,
+      "pairs": 462209,
+      "power": 2,
+      "quantum_XY_workload_cell_occurrences": 1848836,
+      "shared_classically_sampled_word_cells": 924418,
+      "tail_subdivisions_per_outer_step": 1
+    },
+    {
+      "cached_CPU_XY_cell_evaluations": 40,
+      "distinct_class_word_cells": 20,
+      "level": 2,
+      "pairs": 462661,
+      "power": 4,
+      "quantum_XY_workload_cell_occurrences": 3701288,
+      "shared_classically_sampled_word_cells": 1850644,
+      "tail_subdivisions_per_outer_step": 1
+    },
+    {
+      "cached_CPU_XY_cell_evaluations": 160,
+      "distinct_class_word_cells": 80,
+      "level": 3,
+      "pairs": 463565,
+      "power": 8,
+      "quantum_XY_workload_cell_occurrences": 7417040,
+      "shared_classically_sampled_word_cells": 3708520,
+      "tail_subdivisions_per_outer_step": 1
+    },
+    {
+      "cached_CPU_XY_cell_evaluations": 544,
+      "distinct_class_word_cells": 272,
+      "level": 4,
+      "pairs": 465379,
+      "power": 16,
+      "quantum_XY_workload_cell_occurrences": 14892128,
+      "shared_classically_sampled_word_cells": 7446064,
+      "tail_subdivisions_per_outer_step": 1
+    },
+    {
+      "cached_CPU_XY_cell_evaluations": 2496,
+      "distinct_class_word_cells": 1248,
+      "level": 5,
+      "pairs": 469029,
+      "power": 32,
+      "quantum_XY_workload_cell_occurrences": 30017856,
+      "shared_classically_sampled_word_cells": 15008928,
+      "tail_subdivisions_per_outer_step": 1
+    },
+    {
+      "cached_CPU_XY_cell_evaluations": 10752,
+      "distinct_class_word_cells": 5376,
+      "level": 6,
+      "pairs": 476414,
+      "power": 64,
+      "quantum_XY_workload_cell_occurrences": 60980992,
+      "shared_classically_sampled_word_cells": 30490496,
+      "tail_subdivisions_per_outer_step": 1
+    }
+  ],
+  "producer_source_tapes_results_and_complete_gate_counts_changed": false,
+  "raw_study_key_meanings": {
+    "fresh_logical_quantum_experiments": "Two complete reset/preparation/evolution/readout circuits per X/Y pair",
+    "logical_source_counts": "Both quadratures already counted separately, each class gate count weighted by its complete retained multiplicity",
+    "plan.sampled_RTE_cells": "sum_m N_m*s_m*r_m; one sampled RTE word reused within each fresh X/Y pair",
+    "sampler_counts.accepted_RTE_cells": "Accepted classical RTE cell samples; incremented once per sampled shared-word cell"
+  },
+  "relationships": {
+    "CPU_class_cells": "C_CPU = 2*sum_(distinct retained classes) len(complete class word)",
+    "CX_instance_check": "8*(2*sum_m N_m*s_m) + 4*C_quantum + 6,522,482 preparation CX = 1,443,907,778",
+    "RZ_instance_check": "8*(2*sum_m N_m*s_m) + 2*C_quantum = 1,197,821,080",
+    "quantum_cells": "C_quantum = 2*C_sample",
+    "sampled_word_cells": "C_sample = sum_m N_m*s_m*r_m"
+  },
+  "role": "Saved metadata/narrative clarification; no new numerical run or repin",
+  "sampler_refusal_bound_scope": "Accepted-order/proposal failures apply to shared-word sampling once per pair, as in unchanged code; no factor-two sampler rerun",
+  "schema": "openquantum.partial_rte.cell_accounting_clarification.v5"
+}

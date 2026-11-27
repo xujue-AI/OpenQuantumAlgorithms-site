@@ -1,0 +1,546 @@
+{
+  "candidate_unchanged_after": {
+    "bytes": 2747679,
+    "sha256": "890ff1cef5c0520d5c2149d21778094c368672e02897f416104df270cb31d4aa"
+  },
+  "candidate_unchanged_before": {
+    "bytes": 2747679,
+    "sha256": "890ff1cef5c0520d5c2149d21778094c368672e02897f416104df270cb31d4aa"
+  },
+  "date": "2026-11-25",
+  "findings": [
+    {
+      "evidence": [
+        {
+          "json_pointer": "/missing_models/12",
+          "path": ".cache/current-book-completion-audit-20261125/simulation-gaps.json",
+          "pin": {
+            "bytes": 599708,
+            "sha256": "7a7a648fb4430ec0e48e7cbf29013958b8524467c8d2acbc2f50d9f0a03e66b4"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "path": "algorithms/simulation/coherent-gibbs-general.md",
+          "pin": {
+            "bytes": 14517,
+            "sha256": "24800118e62df6ec40d357004f6f6b63142b425ece773e1336ef15eb0fcd205a"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "The task is the retained pre-readout state and the\nstated joint Z-mean workload"
+        },
+        {
+          "path": "algorithms/simulation/coherent-gibbs-general.md",
+          "pin": {
+            "bytes": 14517,
+            "sha256": "24800118e62df6ec40d357004f6f6b63142b425ece773e1336ef15eb0fcd205a"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "The checked one-spin r=1 example has lower\nsuccess than r=0"
+        }
+      ],
+      "finding": "Original immutable scope13 selects a bounded n1/n2 Pauli square-root/Fourier-LCU measured endpoint. Original page names both the retained pre-readout state and joint Z-mean workload, and separately describes fixed known-input amplification and a randomized unknown-normalization schedule. It does not make their retry contracts interchangeable.",
+      "topic": "original_scope"
+    },
+    {
+      "evidence": [
+        {
+          "json_pointer": "/records/1",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "json_pointer": "/files/case-01-n1-r1-trial.qasm",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/manifest.json",
+          "pin": {
+            "bytes": 3274,
+            "sha256": "868a56dcef28dd9acc39960d9eda69eeea5de68714e48564d2bbbf2a81cbb90b"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "json_pointer": "/files/case-01-n1-r1-coherent.qasm",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/manifest.json",
+          "pin": {
+            "bytes": 3274,
+            "sha256": "868a56dcef28dd9acc39960d9eda69eeea5de68714e48564d2bbbf2a81cbb90b"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "json_pointer": "/source_identity",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/generate_coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 8670,
+            "sha256": "eac056422b6fbb2ed2cd5fccd3ebcd14752cbe3f7dd85141608b647f1bab6ae1"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "(GeneralGibbsSpec(), 0), (GeneralGibbsSpec(), 1)"
+        }
+      ],
+      "finding": "The exact recorded fixed source is case-01-n1-r1 with n1, beta.5, H=.6Z+.4X, one amplification round,8wires,96,413 coherent and96,429 complete trial primitives. Its source and trial files, original helper, generator and lock are retained and manifest-pinned. This is a real complete source invocation rather than a missing fixed-round program.",
+      "topic": "literal_fixed_r1_source_present"
+    },
+    {
+      "evidence": [
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 20864,
+            "sha256": "3860a71c1904f564d7a9c960d4b82b3be39838b9fd35985b4594592f78e06722"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "circuit.h(q)\n        circuit.cx(q, spec.n+q)"
+        },
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 20864,
+            "sha256": "3860a71c1904f564d7a9c960d4b82b3be39838b9fd35985b4594592f78e06722"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "circuit.compose(prepare.inverse(), clocks, inplace=True)"
+        },
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 20864,
+            "sha256": "3860a71c1904f564d7a9c960d4b82b3be39838b9fd35985b4594592f78e06722"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "circuit.compose(base.inverse(), inplace=True)\n        _reflect_zero(circuit, range(circuit.num_qubits))\n        circuit.compose(base, inplace=True)\n        circuit.global_phase += math.pi"
+        },
+        {
+          "json_pointer": "/records/1/plan",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        }
+      ],
+      "finding": "The source Bell-prepares systemq0/referenceq1, loads Gaussian weights on clocks, emits explicit signed Strang Pauli-star access and full PREPARE inverse. Fixedr1 adds access-register reflection, exact same base.inverse(),full-register zero reflection, base and recorded pi scalar. It has no arbitrary opaque square-root matrix or unknown-state cloning.",
+      "topic": "source_input_access_amplification"
+    },
+    {
+      "evidence": [
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 20864,
+            "sha256": "3860a71c1904f564d7a9c960d4b82b3be39838b9fd35985b4594592f78e06722"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "for q in range(body.num_qubits):\n        circuit.reset(q)"
+        },
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 20864,
+            "sha256": "3860a71c1904f564d7a9c960d4b82b3be39838b9fd35985b4594592f78e06722"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "for bit, q in enumerate(range(2*spec.n, body.num_qubits)):\n        circuit.measure(q, bit)\n    for q in range(spec.n, 2*spec.n):\n        circuit.reset(q)\n    for q in range(spec.n):\n        circuit.measure(q, auxiliary+q)"
+        },
+        {
+          "json_pointer": "/records/1/complete_trial_counts",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/case-01-n1-r1-trial.qasm",
+          "pin": {
+            "bytes": 1512544,
+            "sha256": "7f05d0736df148bd5317ba8e264dd99750726718d8fa0121d3dbf5f1b7a29e5b"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "c[5] = measure q[7];\nc[6] = measure q[0];"
+        }
+      ],
+      "finding": "build_trial(spec,rounds) emits initial reset of all8wires, six access/clock herald measurements, unconditional referenceq1 reset, then unconditional terminal Zq0 measurement. Original complete_trial_counts have9reset/7measure. The original lowered QASM has8initial reset lines, reference reset at line64460, six herald measurements at96427\u201396432 and Zq0 measurement96433. Reordering does not justify omitting the reference reset. All outcomes are measured; no early-abort quantum branch is emitted.",
+      "topic": "complete_single_invocation_endpoint"
+    },
+    {
+      "evidence": [
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 20864,
+            "sha256": "3860a71c1904f564d7a9c960d4b82b3be39838b9fd35985b4594592f78e06722"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "def build_trial(spec, rounds=0):"
+        },
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 20864,
+            "sha256": "3860a71c1904f564d7a9c960d4b82b3be39838b9fd35985b4594592f78e06722"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "density = partial_trace(Statevector(selected/math.sqrt(success)), list(range(spec.n, 2*spec.n))).data"
+        },
+        {
+          "json_pointer": "/records/1/validation/raw_density_real",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "json_pointer": "/records/1/qasm_scope",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        }
+      ],
+      "finding": "The page and validation discuss the accepted pre-readout state. The saved validation selects the all-zero access column of lower(build_coherent(spec,rounds)), normalizes it and partial-traces references. build_trial has no omit-readout/measure=False/retained-port option and always measures q0. Therefore the original exports provide a measured single-trial instrument and numerical accepted-state diagnostic, not a separately emitted heralded retained-state-or-abort program. No retained-state variant is fabricated here.",
+      "topic": "retained_state_interface_not_emitted"
+    },
+    {
+      "evidence": [
+        {
+          "json_pointer": "/records/1/plain_workload",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/generate_coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 8670,
+            "sha256": "eac056422b6fbb2ed2cd5fccd3ebcd14752cbe3f7dd85141608b647f1bab6ae1"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "\"plain_workload\": observable_workload(spec)"
+        },
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 20864,
+            "sha256": "3860a71c1904f564d7a9c960d4b82b3be39838b9fd35985b4594592f78e06722"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "choices = p[\"random_amplification_choices\"] if randomized_amplification else 1\n    if choices > 4:\n        raise ValueError(\"randomized amplification requires more than four bounded choices\")\n    maximum_rounds = choices-1"
+        }
+      ],
+      "finding": "/records/1/plain_workload is the same spec unamplified workload: maximum_amplification_rounds0,classical_choice unamplified,maxprimitives31,952,11775accepted samples,31attempts/slot,365025cap,floor.36433263922005826. The generator calls observable_workload(spec), passing no fixed rounds. These values cannot price fixedr1 repeat-to-success.",
+      "topic": "plain_workload_is_r0"
+    },
+    {
+      "evidence": [
+        {
+          "json_pointer": "/records/1/random_amplification_workload",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "json_pointer": "/records/1/software_choice_audit",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 20864,
+            "sha256": "3860a71c1904f564d7a9c960d4b82b3be39838b9fd35985b4594592f78e06722"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "floor = 1/8 if randomized_amplification and choices > 1 else p[\"success_floor\"]"
+        },
+        {
+          "path": "algorithms/simulation/coherent-gibbs-general.md",
+          "pin": {
+            "bytes": 14517,
+            "sha256": "24800118e62df6ec40d357004f6f6b63142b425ece773e1336ef15eb0fcd205a"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "With probability one\nhalf use r=0; otherwise choose r uniformly from $0,\\ldots,K-1$."
+        }
+      ],
+      "finding": "/records/1/random_amplification_workload uses half probability r0 and half uniform r\u2208[0,K),K2. Its ideal1/8floor,105attempts/slot and1236375cap bound the mixed randomized protocol, although its maximum provision is the96,429-primitiver1 source. A maximum source cost equality does not transfer the randomized success/retry contract to fixedr1.",
+      "topic": "random_workload_is_mixed_protocol"
+    },
+    {
+      "evidence": [
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 20864,
+            "sha256": "3860a71c1904f564d7a9c960d4b82b3be39838b9fd35985b4594592f78e06722"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "def observable_workload(spec, sampling_error=.03, sampling_failure=.01, retry_failure=.01, randomized_amplification=False):"
+        },
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/generate_coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 8670,
+            "sha256": "eac056422b6fbb2ed2cd5fccd3ebcd14752cbe3f7dd85141608b647f1bab6ae1"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "row[\"random_amplification_workload\"] = observable_workload(spec, randomized_amplification=True)"
+        },
+        {
+          "json_pointer": "/records/1/plain_workload",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "json_pointer": "/records/1/random_amplification_workload",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        }
+      ],
+      "finding": "No fixed-r1 observable_workload entry, fixed-round workload argument, emitted retry controller, fixed-r1 accepted-shot cap, or stated expected1/p resource contract is supplied in the inspected original page/module/generator/record. observable_workload accepts only spec,budgets and randomized_amplification, selecting r0 or max mixed round. The source makes one invocation; original unspecified repeat-to-success cost must remain unspecified. This is absence of original authority, not a new successful-state confidence theorem demand.",
+      "topic": "fixed_r1_shot_retry_expected_contract_absent"
+    },
+    {
+      "evidence": [
+        {
+          "json_pointer": "/records/1/validation",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "json_pointer": "/records/1/plan/success_floor",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "json_pointer": "/cases/18/source_reference",
+          "path": "assets/generated/resource-baseline-20261125/thermal-channels/study.json",
+          "pin": {
+            "bytes": 14728468,
+            "sha256": "2248e6d2499c45825c68f65c198814bd272c291d91d3d4d6c6421176e9a564de"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "json_pointer": "/cases/18/reason",
+          "path": "assets/generated/resource-baseline-20261125/thermal-channels/study.json",
+          "pin": {
+            "bytes": 14728468,
+            "sha256": "2248e6d2499c45825c68f65c198814bd272c291d91d3d4d6c6421176e9a564de"
+          },
+          "preparation_read_root": "<workspace>"
+        }
+      ],
+      "finding": "The fixedr1 numerical validation records actual_success.11092690326612083,finite_reference_base_success.6464394036340977 and observed_Gibbs_unhalved_trace_norm.00012272903949300142, with shots0 and floating_source_bridge_certified/synthesis_certified/physical_resources_computed false. The plan success_floor.36433263922005826 is for the unamplified filter, not the lower fixedr1 probability. These numerical fields are not a certified same-source fixedr1 interval or new shot confidence authority.",
+      "topic": "numeric_success_not_lower_bound"
+    },
+    {
+      "evidence": [
+        {
+          "json_pointer": "/records/1/complete_trial_counts",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 20864,
+            "sha256": "3860a71c1904f564d7a9c960d4b82b3be39838b9fd35985b4594592f78e06722"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "def build_trial(spec, rounds=0):"
+        },
+        {
+          "json_pointer": "/files/case-01-n1-r1-trial.qasm",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/manifest.json",
+          "pin": {
+            "bytes": 3274,
+            "sha256": "868a56dcef28dd9acc39960d9eda69eeea5de68714e48564d2bbbf2a81cbb90b"
+          },
+          "preparation_read_root": "<workspace>"
+        }
+      ],
+      "finding": "A separate explicitly named source-exact one-invocation procedure-fidelity/cost model can use the original complete instrument, all herald/data outcomes, full initialization/reference reset/readout and existing byte/input/helper closure, without pretending its outcome succeeds or inventing a fixedr1 population. Such a future model would compare the complete implemented procedure to its declared ideal emitted procedure; it does not by itself establish conditional Gibbs-state accuracy, retained-output delivery, or unspecified repeat-to-success cost. No model/error budget is introduced by this note.",
+      "topic": "separate_single_invocation_model_scope"
+    },
+    {
+      "evidence": [
+        {
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs_general.py",
+          "pin": {
+            "bytes": 20864,
+            "sha256": "3860a71c1904f564d7a9c960d4b82b3be39838b9fd35985b4594592f78e06722"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "primitive = transpile(circuit, basis_gates=list(PRIMITIVES), optimization_level=0, seed_transpiler=20261118)"
+        },
+        {
+          "json_pointer": "/records/1/global_phase_radians",
+          "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+          "pin": {
+            "bytes": 52259,
+            "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+          },
+          "preparation_read_root": "<workspace>"
+        },
+        {
+          "path": "algorithms/simulation/coherent-gibbs-general.md",
+          "pin": {
+            "bytes": 14517,
+            "sha256": "24800118e62df6ec40d357004f6f6b63142b425ece773e1336ef15eb0fcd205a"
+          },
+          "preparation_read_root": "<workspace>",
+          "text_contains": "All seven general trial files remain HOLD because no\ntrial-specific phase was recorded; a coherent-body phase is never borrowed."
+        }
+      ],
+      "finding": "Original retained module lower() uses optimization_level0 with historical default transpile input-state policy; source/page preserves a later arbitrary-input correction separately. The original coherent-body phase is recorded, but trial-specific phase was not, so the phase companion did not certify trial controlled reuse. Those historical labels are evidence, not new work prohibitions. One complete irreversible invocation can preserve its actual source identity without claiming a controlled unitary or borrowing coherent-body phase into the trial.",
+      "topic": "historical_phase_lowering_limits_preserved"
+    }
+  ],
+  "id": "simulation-13",
+  "no_project_import_source_generation_science_or_checker": true,
+  "original_emitted_heralded_retained_state_or_abort_endpoint_found": false,
+  "original_expected_1_over_p_cost_authority_found": false,
+  "original_fixed_r1_repeat_success_budget_present": false,
+  "original_measured_endpoint": "six herald bits plus unconditional Z0, reference reset; classify acceptance externally after readout",
+  "original_numeric_validation_shots": 0,
+  "original_single_complete_instrument_present": true,
+  "preparation_only": true,
+  "schema": "openquantum.static_fixed_round_original_authority_review.v1",
+  "scope_does_not_introduce_new_fidelity_or_confidence_budget": true,
+  "source_input_helper_closure": [
+    {
+      "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/case-01-n1-r1-coherent.qasm",
+      "pin": {
+        "bytes": 1512279,
+        "sha256": "2bbb90f0f2205c9bba03a33a8f2ec9bd48e4c3dafe9825bd435c1c4aa7a9da14"
+      },
+      "preparation_read_root": "<workspace>"
+    },
+    {
+      "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/case-01-n1-r1-trial.qasm",
+      "pin": {
+        "bytes": 1512544,
+        "sha256": "7f05d0736df148bd5317ba8e264dd99750726718d8fa0121d3dbf5f1b7a29e5b"
+      },
+      "preparation_read_root": "<workspace>"
+    },
+    {
+      "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs_general.py",
+      "pin": {
+        "bytes": 20864,
+        "sha256": "3860a71c1904f564d7a9c960d4b82b3be39838b9fd35985b4594592f78e06722"
+      },
+      "preparation_read_root": "<workspace>"
+    },
+    {
+      "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/coherent_gibbs.py",
+      "pin": {
+        "bytes": 15936,
+        "sha256": "5f151225c55fa1a2159924d28795047c495ad7616fc645ba6dd6c2f225f0440a"
+      },
+      "preparation_read_root": "<workspace>"
+    },
+    {
+      "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/generate_coherent_gibbs_general.py",
+      "pin": {
+        "bytes": 8670,
+        "sha256": "eac056422b6fbb2ed2cd5fccd3ebcd14752cbe3f7dd85141608b647f1bab6ae1"
+      },
+      "preparation_read_root": "<workspace>"
+    },
+    {
+      "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/requirements-lock.txt",
+      "pin": {
+        "bytes": 1974,
+        "sha256": "6a74e5959e5b64c95e820aad7032b4240747cb92541878ea72c9cc55b86a3088"
+      },
+      "preparation_read_root": "<workspace>"
+    },
+    {
+      "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/LICENSE.txt",
+      "pin": {
+        "bytes": 1093,
+        "sha256": "5040a62bb2735a171968f6ed4f10ebdb1f066a05d5549e3b3181129cda4ef67c"
+      },
+      "preparation_read_root": "<workspace>"
+    },
+    {
+      "json_pointer": "/records/1",
+      "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+      "pin": {
+        "bytes": 52259,
+        "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+      },
+      "preparation_read_root": "<workspace>"
+    },
+    {
+      "json_pointer": "/files",
+      "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/manifest.json",
+      "pin": {
+        "bytes": 3274,
+        "sha256": "868a56dcef28dd9acc39960d9eda69eeea5de68714e48564d2bbbf2a81cbb90b"
+      },
+      "preparation_read_root": "<workspace>"
+    },
+    {
+      "json_pointer": "/environment",
+      "path": "assets/generated/simulation/coherent-gibbs-general-final-20261118/results.json",
+      "pin": {
+        "bytes": 52259,
+        "sha256": "df09f953854a37b69671fefc3059b44a1224944252bd6e245f6e1db685d6ed9f"
+      },
+      "preparation_read_root": "<workspace>"
+    }
+  ],
+  "source_record_id": "case-01-n1-r1",
+  "writes_stopped_after_note": true
+}

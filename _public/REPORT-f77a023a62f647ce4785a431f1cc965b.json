@@ -1,0 +1,83 @@
+{
+  "schema": "openquantum.qram_current_public_fixture_verification.v1",
+  "date": "2026-11-25",
+  "suite": "QRAM36",
+  "status": "CURRENT_PUBLIC_SOURCE_FIXTURES_PASSED",
+  "public_source_version": "2026-11-20.public1",
+  "observed_repository_commit": "af439659fc5eabcb2c4339ec46e7071dec555d99",
+  "public_source_directory": "assets/generated/optimization/qram-public-20261120/source",
+  "public_source_pins": {
+    "qram_source.py": {
+      "bytes": 33093,
+      "sha256": "b2cacb846ff40b1be5c50ba9b0c33cc3862052b5a52a33e05bfdb3e03dc6b5f4"
+    },
+    "check_qram_source.py": {
+      "bytes": 37987,
+      "sha256": "5a018339220648e506205b13f24e9ad9f280f3700f68ad7fa34e1e48b428ae5a"
+    }
+  },
+  "tests_passed": 36,
+  "actual_external_exit": 0,
+  "public_source_unchanged": true,
+  "runtime": {
+    "implementation": "CPython standard library",
+    "python_version": [
+      3,
+      12,
+      14
+    ],
+    "command": [
+      "python",
+      "-I",
+      "-S",
+      "-B",
+      "check_qram_source.py",
+      "-v"
+    ],
+    "working_directory": "assets/generated/optimization/qram-public-20261120/source",
+    "external_timeout_seconds": 30,
+    "observed_process_wall_seconds": 0.8593008330208249,
+    "unittest_reported_wall_seconds": 0.77,
+    "bytecode_suppressed": true,
+    "blas_omp_mkl_veclib_numexpr_threads": 1,
+    "peak_rss_measured": false,
+    "timing_scope": "CPU fixture process; not quantum or hardware runtime"
+  },
+  "fixture_limits": {
+    "maximum_total_wires": 12,
+    "maximum_amplitudes": 4096,
+    "maximum_records": 100000,
+    "maximum_record_amplitude_visits_per_replay": 32000000,
+    "maximum_record_amplitude_visits_suite_reservation": 160000000,
+    "absolute_complex_tolerance": 2e-11,
+    "global_phase_fitted": false
+  },
+  "coverage": [
+    "Exact current public adjacent-source loading and the 36 named checker fixtures",
+    "Classical-bit query, coherent addresses, quantum-cell transfer and entangled data",
+    "Line routing and unquery, dynamic classical loading, padding and initialized readout",
+    "Primitive semantic mutations and generation/replay boundary refusals"
+  ],
+  "not_validated": [
+    "Every possible source input or size",
+    "Larger or full F5 query pipeline",
+    "Newly generated public figure actions beyond the named fixtures",
+    "General optimization, decoder or quantum-ADMM behavior",
+    "Notebook execution",
+    "Physical synthesis or hardware",
+    "Formal or uniform operator-norm proof"
+  ],
+  "historical_original_scope": {
+    "path": "assets/generated/optimization/qram-public-20261120/CHECKSCOPE.json",
+    "sha256": "436da8d6b32c17325309fd47eb4427a302b6b2bfd4e081525acae08a7ebcee90",
+    "preserved_unchanged": true
+  },
+  "execution_evidence": {
+    "actor_receipt_sha256": "f2b0aa51f7b934c944aa42d782f6dc1a1d2f55ca79c6b5c33ec8d06a8dbeab39",
+    "verbose_stderr_file": "fixture-stderr.txt",
+    "verbose_stderr_bytes": 4645,
+    "verbose_stderr_sha256": "3c13ca3cad8ea88d1d15cf3dc66beffc4aea9fb87de7f180064bf03d471166f9",
+    "stdout_bytes": 0,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

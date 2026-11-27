@@ -1,0 +1,39 @@
+{
+  "schema": "openquantum.qdp.legacy_state_output.software_credit.v1",
+  "original_adapter_and_reference_license": "MIT",
+  "reused_existing_handbook_source": {
+    "path": "src/openquantum/quantum_dynamic_programming.py",
+    "sha256": "34664db3bb3a206fbe2a74931679c9e746d927592b4a5b7c8b53c2fa593fa14f",
+    "license": "MIT"
+  },
+  "packages": {
+    "qiskit": {
+      "version": "2.6.2",
+      "installed_license_expression": "Apache-2.0",
+      "role": "Existing circuit construction, universal CPU lowering and full-state density operations"
+    },
+    "numpy": {
+      "version": "2.5.4",
+      "installed_license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "role": "New independent matrix recurrence and bounded numerical comparisons"
+    },
+    "scipy": {
+      "version": "1.18.1",
+      "installed_license_expression": null,
+      "upstream_main_license": "BSD-3-Clause; installed metadata contains its full license notice",
+      "role": "Imported through the exact existing algorithm source; not called by the new independent reference"
+    }
+  },
+  "environment_lock": {
+    "path": "requirements-lock.txt",
+    "sha256": "6a74e5959e5b64c95e820aad7032b4240747cb92541878ea72c9cc55b86a3088"
+  },
+  "primary_method_reference": {
+    "title": "Quantum Dynamic Programming",
+    "doi": "10.1103/PhysRevLett.134.180602",
+    "arxiv": "2403.09187",
+    "existing_book_bibliography": "references/quantum-dynamic-programming.bib"
+  },
+  "upstream_qibo_qdp_source_adopted": false,
+  "scientific_native_physical_formal_kernel_or_publication_acceptance_transferred": false
+}

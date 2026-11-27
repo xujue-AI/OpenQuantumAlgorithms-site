@@ -1,0 +1,1095 @@
+{
+  "schema": "openquantum.thermal_fixed_point.v1",
+  "status": "bounded_numerical_components_checked",
+  "environment": {
+    "python": "3.12.14",
+    "interpreter": "python",
+    "packages": {
+      "qiskit": "2.6.2",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1"
+    },
+    "device": "CPU",
+    "seed": null,
+    "transpiler_seed": 7,
+    "source_base_commit": "90216bf4152798aaab276688857aece43fd53fc0",
+    "source_sha256": {
+      "src/openquantum/simulation/thermal_fixed_point.py": "fb8638c11507ee6843d0155bca700f7b221f40e21aa6ed621906f98d8a400d90",
+      "scripts/generate_thermal_fixed_point.py": "0edd60b2c40a3ac51f57207f049a663e442a0ec247de615e650e6d582f363c1b",
+      "src/openquantum/simulation/thermal_filter.py": "2d58a96bb1bfe37f804bd8f60f54110d9ba617424b95f0bd37a0745eef92848b",
+      "src/openquantum/simulation/lcu.py": "aceb7c03b49e9b65ed71313ad6b283f2d143ac1d2fceceea1ddfa94dc44fffe6",
+      "src/openquantum/fixed_point_amplification.py": "fbe8fa0d74f6c34c30abe6488da297493daaeaf7338d72cb2d7350358e6224a7",
+      "requirements-lock.txt": "6a74e5959e5b64c95e820aad7032b4240747cb92541878ea72c9cc55b86a3088",
+      "LICENSE": "5040a62bb2735a171968f6ed4f10ebdb1f066a05d5549e3b3181129cda4ef67c"
+    },
+    "source_commit_is_full_source_certificate": false,
+    "exact_source_hashes_bind_new_uncommitted_authoring": true,
+    "threads_declared": 1,
+    "hardware_execution": false,
+    "scientific_scope": "fresh thermal fixed-point checks only; no pass2/helper/monitor protocol"
+  },
+  "cases": [
+    {
+      "case": "n1-default",
+      "parameters": {
+        "terms": [
+          [
+            0.6,
+            "Z"
+          ],
+          [
+            0.4,
+            "X"
+          ]
+        ],
+        "beta": 1.25,
+        "degree": 6,
+        "delta": 0.1
+      },
+      "schedule": {
+        "success_lower_bound_promised": 0.004974120895692893,
+        "failure_amplitude_delta": 0.1,
+        "ideal_failure_probability_bound": 0.010000000000000002,
+        "length_L": 43,
+        "rounds": 21,
+        "gamma": 0.9975821174008149,
+        "numerical_threshold_width": 0.004829919042106897,
+        "alpha_phases_radians": [
+          3.121137507326136,
+          3.0997813087192108,
+          3.076457400818527,
+          3.0496989939663934,
+          3.017212970321099,
+          2.9749591369064543,
+          2.9148172181531042,
+          2.8173796905341844,
+          2.621946504756969,
+          2.0149059039389403,
+          5.314934695013742,
+          3.8613317020862756,
+          3.5435212620546017,
+          3.410311391655521,
+          3.3352647494074197,
+          3.2855115332801224,
+          3.2488184334142973,
+          3.2195610398627377,
+          3.194741312574709,
+          3.1725526902245047,
+          3.1517657060355826
+        ],
+        "beta_phases_radians": [
+          -3.1517657060355826,
+          -3.1725526902245047,
+          -3.194741312574709,
+          -3.2195610398627377,
+          -3.2488184334142973,
+          -3.2855115332801224,
+          -3.3352647494074197,
+          -3.410311391655521,
+          -3.5435212620546017,
+          -3.8613317020862756,
+          -5.314934695013742,
+          -2.0149059039389403,
+          -2.621946504756969,
+          -2.8173796905341844,
+          -2.9148172181531042,
+          -2.9749591369064543,
+          -3.017212970321099,
+          -3.0496989939663934,
+          -3.076457400818527,
+          -3.0997813087192108,
+          -3.121137507326136
+        ],
+        "phase_convention": "G=-A S0(-alpha) A\u2020 Sgood(beta); chronological beta,A\u2020,-alpha,A,global pi",
+        "phase_construction": "binary64 analytic angles; not an interval or synthesis certificate",
+        "ideal_theorem_scope": "exact phase functions and unitary preparation, promised input success p>=lower_bound",
+        "hardware_success_certified": false,
+        "good_qubits": [
+          2,
+          3
+        ],
+        "good_state": 0,
+        "good_state_bit_order": "good_qubits[0] is the least significant selected bit",
+        "source_preparation_operations": 66,
+        "preparation_calls": 22,
+        "inverse_preparation_calls": 21,
+        "good_projector_phases": 21,
+        "initial_zero_projector_phases": 21,
+        "logical_initialization_qubits_assumed": 4,
+        "physical_initialization_cost_included": false,
+        "source_preflight_proxy": 6198,
+        "thermal_success_contract": {
+          "system_qubits": 1,
+          "beta": 1.25,
+          "degree": 6,
+          "Hamiltonian_terms": [
+            [
+              0.6,
+              "Z"
+            ],
+            [
+              0.4,
+              "X"
+            ]
+          ],
+          "h_upper_exact": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "b_exact": {
+            "numerator": "5",
+            "denominator": "8"
+          },
+          "polynomial_norm_upper_exact": {
+            "numerator": "70523621",
+            "denominator": "37748736"
+          },
+          "polynomial_min_singular_lower_exact": {
+            "numerator": "4973851",
+            "denominator": "37748736"
+          },
+          "ideal_success_lower_exact": {
+            "numerator": "24739193770201",
+            "denominator": "4973581118951641"
+          },
+          "schedule_success_lower_bound": 0.004974120895692893,
+          "filter_tail_upper_exact": {
+            "numerator": "15625",
+            "denominator": "1948778496"
+          },
+          "exponential_min_singular_lower_exact": {
+            "numerator": "25022981517944228900232358696829",
+            "denominator": "46749084063800521883881354297344"
+          },
+          "ideal_unit_Pauli_filter_bias_upper_exact": {
+            "numerator": "88459128545958885851136000000",
+            "denominator": "1476355909558709505113709163112911"
+          },
+          "promise_scope": "exact intended rational Taylor coefficients and ideal LCU coefficient loading",
+          "input_numeric_semantics": "external real values are canonicalized to binary64; bounds use their exact rational values",
+          "emitted_float_success_certified": false,
+          "synthesis_certified": false,
+          "physical_success_certified": false
+        },
+        "n_system": 1,
+        "n_reference": 1,
+        "n_index": 2,
+        "beta": 1.25,
+        "degree": 6,
+        "Hamiltonian_terms": [
+          [
+            0.6,
+            "Z"
+          ],
+          [
+            0.4,
+            "X"
+          ]
+        ],
+        "accepted_output": "same Taylor thermal purification direction as the actual unamplified preparation",
+        "input_reflection": "all system, reference and label wires at zero",
+        "coefficient_preprocessing": "bounded potentially exponential Pauli aggregation",
+        "preparation_representation": "actual Bell/PREPARE/SELECT/inverse expanded to the primitive rotation/Clifford basis",
+        "rotations_synthesized": false
+      },
+      "numerical_checks": {
+        "n_system": 1,
+        "total_qubits": 4,
+        "beta": 1.25,
+        "degree": 6,
+        "failure_amplitude": 0.1,
+        "source_success": 0.4685902387371416,
+        "amplified_success": 0.9960730508665266,
+        "independent_recurrence_success": 0.9960730508667014,
+        "raw_branch_max_abs_error": 7.767221448265358e-14,
+        "success_abs_error": 1.7474910407599964e-13,
+        "conditional_direction_overlap_error": 4.440892098500626e-16,
+        "reduced_polynomial_state_max_abs_error": 8.604228440844963e-16,
+        "amplified_Gibbs_trace_distance": 3.933637622394917e-07,
+        "unamplified_Gibbs_trace_distance": 3.93363761789158e-07,
+        "Gibbs_bias_change_abs": 4.503336955558989e-16,
+        "numerical_guard": 2e-10,
+        "reference": "independent matrix Taylor/eigh and 2x2 source-projector phase recurrence",
+        "circuit_used_dense_gate": false,
+        "floating_realization_certified": false,
+        "literal_shots_drawn": 0,
+        "hardware_execution": false
+      },
+      "workload": {
+        "observable_terms": [
+          [
+            0.6,
+            "Z"
+          ],
+          [
+            0.4,
+            "X"
+          ]
+        ],
+        "constant_offset": 0.0,
+        "Pauli_mean_groups": 2,
+        "accepted_samples_per_group": 22223,
+        "max_complete_attempts_per_accepted_sample": 4,
+        "max_complete_attempts": 177784,
+        "mean_sampling_error_allowance": 0.03,
+        "sampling_error_allowance": 0.03,
+        "ideal_filter_bias_upper_exact": {
+          "numerator": "88459128545958885851136000000",
+          "denominator": "1476355909558709505113709163112911"
+        },
+        "reserved_synthesis_bias": 0.01,
+        "absolute_error_target": 0.05,
+        "ideal_group_sampling_failure_upper_exact": {
+          "numerator": "1",
+          "denominator": "256"
+        },
+        "ideal_capped_herald_failure_upper_exact": {
+          "numerator": "630958475391456214915820432553426442386905998913234451653896548176917992177011249268470444906447811228787010878474233269596553903",
+          "denominator": "1419606883389857208104148062281258856159455782592418086487285545274686109596480318996466895925319463985864300012238628776434768805888"
+        },
+        "ideal_total_sampling_retry_failure_upper_exact": {
+          "numerator": "6176297863633085934072648800839593849259780149664867601994855709406160607788262495348419257114726967423569432801281376927544869551",
+          "denominator": "1419606883389857208104148062281258856159455782592418086487285545274686109596480318996466895925319463985864300012238628776434768805888"
+        },
+        "fixed_point_schedule": {
+          "success_lower_bound_promised": 0.004974120895692893,
+          "failure_amplitude_delta": 0.1,
+          "ideal_failure_probability_bound": 0.010000000000000002,
+          "length_L": 43,
+          "rounds": 21,
+          "gamma": 0.9975821174008149,
+          "numerical_threshold_width": 0.004829919042106897,
+          "alpha_phases_radians": [
+            3.121137507326136,
+            3.0997813087192108,
+            3.076457400818527,
+            3.0496989939663934,
+            3.017212970321099,
+            2.9749591369064543,
+            2.9148172181531042,
+            2.8173796905341844,
+            2.621946504756969,
+            2.0149059039389403,
+            5.314934695013742,
+            3.8613317020862756,
+            3.5435212620546017,
+            3.410311391655521,
+            3.3352647494074197,
+            3.2855115332801224,
+            3.2488184334142973,
+            3.2195610398627377,
+            3.194741312574709,
+            3.1725526902245047,
+            3.1517657060355826
+          ],
+          "beta_phases_radians": [
+            -3.1517657060355826,
+            -3.1725526902245047,
+            -3.194741312574709,
+            -3.2195610398627377,
+            -3.2488184334142973,
+            -3.2855115332801224,
+            -3.3352647494074197,
+            -3.410311391655521,
+            -3.5435212620546017,
+            -3.8613317020862756,
+            -5.314934695013742,
+            -2.0149059039389403,
+            -2.621946504756969,
+            -2.8173796905341844,
+            -2.9148172181531042,
+            -2.9749591369064543,
+            -3.017212970321099,
+            -3.0496989939663934,
+            -3.076457400818527,
+            -3.0997813087192108,
+            -3.121137507326136
+          ],
+          "phase_convention": "G=-A S0(-alpha) A\u2020 Sgood(beta); chronological beta,A\u2020,-alpha,A,global pi",
+          "phase_construction": "binary64 analytic angles; not an interval or synthesis certificate",
+          "ideal_theorem_scope": "exact phase functions and unitary preparation, promised input success p>=lower_bound",
+          "hardware_success_certified": false
+        },
+        "literal_shots_drawn": 0,
+        "status": "evaluated_exact_intended_model_workload_unexecuted_population",
+        "synthesis_bias_assumption_verified": false,
+        "physical_faults_costed": false,
+        "whole_hardware_confidence_certified": false,
+        "exclusions": [
+          "actual Clifford+T synthesis",
+          "physical reset/readout/controller/idle faults and timing",
+          "routing and factories",
+          "classical coefficient loading and sample averaging latency"
+        ],
+        "complete_population_primitive_operations": 752470780
+      },
+      "measured_trials": [
+        {
+          "Pauli_label": "Z",
+          "observable_coefficient": 0.6,
+          "logical_qubits": 4,
+          "classical_bits": 3,
+          "primitive_counts": {
+            "cx": 1365,
+            "x": 768,
+            "rz": 552,
+            "t": 470,
+            "tdg": 426,
+            "h": 385,
+            "ry": 258,
+            "reset": 5,
+            "measure": 3
+          },
+          "primitive_operations": 4232,
+          "dependency_depth": 2820,
+          "source_operations": 3140,
+          "qasm_sha256": "110704b4230ba24eed47b2a63b05d3113594014f3b4cc19db368455f8c5129f1",
+          "qasm_scope": "complete measured trial; global phase omitted by QASM is not a controlled oracle specification",
+          "max_total_group_operations": 376190944
+        },
+        {
+          "Pauli_label": "X",
+          "observable_coefficient": 0.4,
+          "logical_qubits": 4,
+          "classical_bits": 3,
+          "primitive_counts": {
+            "cx": 1365,
+            "x": 768,
+            "rz": 552,
+            "t": 470,
+            "tdg": 426,
+            "h": 386,
+            "ry": 258,
+            "reset": 5,
+            "measure": 3
+          },
+          "primitive_operations": 4233,
+          "dependency_depth": 2820,
+          "source_operations": 3141,
+          "qasm_sha256": "949a6f5a1af4a3b663ac462732e1014d587fdc35f23b6c72f906bafea6d2d06b",
+          "qasm_scope": "complete measured trial; global phase omitted by QASM is not a controlled oracle specification",
+          "max_total_group_operations": 376279836
+        }
+      ]
+    },
+    {
+      "case": "n1-imaginary",
+      "parameters": {
+        "terms": [
+          [
+            0.3,
+            "Y"
+          ],
+          [
+            0.2,
+            "Z"
+          ]
+        ],
+        "beta": 1.0,
+        "degree": 4,
+        "delta": 0.1
+      },
+      "schedule": {
+        "success_lower_bound_promised": 0.3109309915668055,
+        "failure_amplitude_delta": 0.1,
+        "ideal_failure_probability_bound": 0.010000000000000002,
+        "length_L": 5,
+        "rounds": 2,
+        "gamma": 0.844164407924586,
+        "numerical_threshold_width": 0.287386452393333,
+        "alpha_phases_radians": [
+          1.0897826127427759,
+          3.8844159984854225
+        ],
+        "beta_phases_radians": [
+          -3.8844159984854225,
+          -1.0897826127427759
+        ],
+        "phase_convention": "G=-A S0(-alpha) A\u2020 Sgood(beta); chronological beta,A\u2020,-alpha,A,global pi",
+        "phase_construction": "binary64 analytic angles; not an interval or synthesis certificate",
+        "ideal_theorem_scope": "exact phase functions and unitary preparation, promised input success p>=lower_bound",
+        "hardware_success_certified": false,
+        "good_qubits": [
+          2,
+          3
+        ],
+        "good_state": 0,
+        "good_state_bit_order": "good_qubits[0] is the least significant selected bit",
+        "source_preparation_operations": 68,
+        "preparation_calls": 3,
+        "inverse_preparation_calls": 2,
+        "good_projector_phases": 2,
+        "initial_zero_projector_phases": 2,
+        "logical_initialization_qubits_assumed": 4,
+        "physical_initialization_cost_included": false,
+        "source_preflight_proxy": 660,
+        "thermal_success_contract": {
+          "system_qubits": 1,
+          "beta": 1.0,
+          "degree": 4,
+          "Hamiltonian_terms": [
+            [
+              0.3,
+              "Y"
+            ],
+            [
+              0.2,
+              "Z"
+            ]
+          ],
+          "h_upper_exact": {
+            "numerator": "1",
+            "denominator": "2"
+          },
+          "b_exact": {
+            "numerator": "1",
+            "denominator": "4"
+          },
+          "polynomial_norm_upper_exact": {
+            "numerator": "7889",
+            "denominator": "6144"
+          },
+          "polynomial_min_singular_lower_exact": {
+            "numerator": "4399",
+            "denominator": "6144"
+          },
+          "ideal_success_lower_exact": {
+            "numerator": "19351201",
+            "denominator": "62236321"
+          },
+          "schedule_success_lower_bound": 0.3109309915668055,
+          "filter_tail_upper_exact": {
+            "numerator": "1",
+            "denominator": "117760"
+          },
+          "exponential_min_singular_lower_exact": {
+            "numerator": "1736079372251452473980593637",
+            "denominator": "2229170039358163923448627200"
+          },
+          "ideal_unit_Pauli_filter_bias_upper_exact": {
+            "numerator": "1741539093248565565194240",
+            "denominator": "39929825561783406901553653651"
+          },
+          "promise_scope": "exact intended rational Taylor coefficients and ideal LCU coefficient loading",
+          "input_numeric_semantics": "external real values are canonicalized to binary64; bounds use their exact rational values",
+          "emitted_float_success_certified": false,
+          "synthesis_certified": false,
+          "physical_success_certified": false
+        },
+        "n_system": 1,
+        "n_reference": 1,
+        "n_index": 2,
+        "beta": 1.0,
+        "degree": 4,
+        "Hamiltonian_terms": [
+          [
+            0.3,
+            "Y"
+          ],
+          [
+            0.2,
+            "Z"
+          ]
+        ],
+        "accepted_output": "same Taylor thermal purification direction as the actual unamplified preparation",
+        "input_reflection": "all system, reference and label wires at zero",
+        "coefficient_preprocessing": "bounded potentially exponential Pauli aggregation",
+        "preparation_representation": "actual Bell/PREPARE/SELECT/inverse expanded to the primitive rotation/Clifford basis",
+        "rotations_synthesized": false
+      },
+      "numerical_checks": {
+        "n_system": 1,
+        "total_qubits": 4,
+        "beta": 1.0,
+        "degree": 4,
+        "failure_amplitude": 0.1,
+        "source_success": 0.6631933512110982,
+        "amplified_success": 0.996351858756917,
+        "independent_recurrence_success": 0.9963518587569329,
+        "raw_branch_max_abs_error": 6.30876357606852e-15,
+        "success_abs_error": 1.587618925213974e-14,
+        "conditional_direction_overlap_error": 2.220446049250313e-16,
+        "reduced_polynomial_state_max_abs_error": 5.551115123125783e-16,
+        "amplified_Gibbs_trace_distance": 1.4134293568767116e-06,
+        "unamplified_Gibbs_trace_distance": 1.4134293566226773e-06,
+        "Gibbs_bias_change_abs": 2.5403428648574766e-16,
+        "numerical_guard": 2e-10,
+        "reference": "independent matrix Taylor/eigh and 2x2 source-projector phase recurrence",
+        "circuit_used_dense_gate": false,
+        "floating_realization_certified": false,
+        "literal_shots_drawn": 0,
+        "hardware_execution": false
+      },
+      "workload": {
+        "observable_terms": [
+          [
+            0.3,
+            "Y"
+          ],
+          [
+            0.2,
+            "Z"
+          ]
+        ],
+        "constant_offset": 0.0,
+        "Pauli_mean_groups": 2,
+        "accepted_samples_per_group": 5556,
+        "max_complete_attempts_per_accepted_sample": 4,
+        "max_complete_attempts": 44448,
+        "mean_sampling_error_allowance": 0.06,
+        "sampling_error_allowance": 0.03,
+        "ideal_filter_bias_upper_exact": {
+          "numerator": "870769546624282782597120",
+          "denominator": "39929825561783406901553653651"
+        },
+        "reserved_synthesis_bias": 0.01,
+        "absolute_error_target": 0.05,
+        "ideal_group_sampling_failure_upper_exact": {
+          "numerator": "1",
+          "denominator": "256"
+        },
+        "ideal_capped_herald_failure_upper_exact": {
+          "numerator": "39436679220570250754536947343594893960104955788619117731506201026762322419739397256621763397158619889159211542555042524027791629",
+          "denominator": "354901720847464302026037015570314714039863945648104521621821386318671527399120079749116723981329865996466075003059657194108692201472"
+        },
+        "ideal_total_sampling_retry_failure_upper_exact": {
+          "numerator": "1425771526280977680543744039415136745678323493476527405316745991334072976322552208776608966449228408937854817023256828438514870541",
+          "denominator": "354901720847464302026037015570314714039863945648104521621821386318671527399120079749116723981329865996466075003059657194108692201472"
+        },
+        "fixed_point_schedule": {
+          "success_lower_bound_promised": 0.3109309915668055,
+          "failure_amplitude_delta": 0.1,
+          "ideal_failure_probability_bound": 0.010000000000000002,
+          "length_L": 5,
+          "rounds": 2,
+          "gamma": 0.844164407924586,
+          "numerical_threshold_width": 0.287386452393333,
+          "alpha_phases_radians": [
+            1.0897826127427759,
+            3.8844159984854225
+          ],
+          "beta_phases_radians": [
+            -3.8844159984854225,
+            -1.0897826127427759
+          ],
+          "phase_convention": "G=-A S0(-alpha) A\u2020 Sgood(beta); chronological beta,A\u2020,-alpha,A,global pi",
+          "phase_construction": "binary64 analytic angles; not an interval or synthesis certificate",
+          "ideal_theorem_scope": "exact phase functions and unitary preparation, promised input success p>=lower_bound",
+          "hardware_success_certified": false
+        },
+        "literal_shots_drawn": 0,
+        "status": "evaluated_exact_intended_model_workload_unexecuted_population",
+        "synthesis_bias_assumption_verified": false,
+        "physical_faults_costed": false,
+        "whole_hardware_confidence_certified": false,
+        "exclusions": [
+          "actual Clifford+T synthesis",
+          "physical reset/readout/controller/idle faults and timing",
+          "routing and factories",
+          "classical coefficient loading and sample averaging latency"
+        ],
+        "complete_population_primitive_operations": 21379488
+      },
+      "measured_trials": [
+        {
+          "Pauli_label": "Y",
+          "observable_coefficient": 0.3,
+          "logical_qubits": 4,
+          "classical_bits": 3,
+          "primitive_counts": {
+            "cx": 149,
+            "x": 84,
+            "rz": 58,
+            "t": 52,
+            "tdg": 46,
+            "h": 44,
+            "ry": 30,
+            "sdg": 6,
+            "reset": 5,
+            "s": 5,
+            "measure": 3
+          },
+          "primitive_operations": 482,
+          "dependency_depth": 312,
+          "source_operations": 378,
+          "qasm_sha256": "dbdaeaf6df37ce34366d2955f01f0c4db2a37ac77a105fa90fc7987d4325b0f9",
+          "qasm_scope": "complete measured trial; global phase omitted by QASM is not a controlled oracle specification",
+          "max_total_group_operations": 10711968
+        },
+        {
+          "Pauli_label": "Z",
+          "observable_coefficient": 0.2,
+          "logical_qubits": 4,
+          "classical_bits": 3,
+          "primitive_counts": {
+            "cx": 149,
+            "x": 84,
+            "rz": 58,
+            "t": 52,
+            "tdg": 46,
+            "h": 43,
+            "ry": 30,
+            "reset": 5,
+            "sdg": 5,
+            "s": 5,
+            "measure": 3
+          },
+          "primitive_operations": 480,
+          "dependency_depth": 312,
+          "source_operations": 376,
+          "qasm_sha256": "b7a21aba90851f5ae0be84608a46c9383274d86a61714c698ac62bff7c6ba815",
+          "qasm_scope": "complete measured trial; global phase omitted by QASM is not a controlled oracle specification",
+          "max_total_group_operations": 10667520
+        }
+      ]
+    },
+    {
+      "case": "n2-noncommuting",
+      "parameters": {
+        "terms": [
+          [
+            0.2,
+            "ZZ"
+          ],
+          [
+            0.15,
+            "XI"
+          ],
+          [
+            0.15,
+            "IX"
+          ],
+          [
+            0.1,
+            "ZI"
+          ],
+          [
+            0.1,
+            "IZ"
+          ]
+        ],
+        "beta": 0.75,
+        "degree": 4,
+        "delta": 0.1
+      },
+      "schedule": {
+        "success_lower_bound_promised": 0.28972982983965956,
+        "failure_amplitude_delta": 0.1,
+        "ideal_failure_probability_bound": 0.010000000000000002,
+        "length_L": 5,
+        "rounds": 2,
+        "gamma": 0.844164407924586,
+        "numerical_threshold_width": 0.287386452393333,
+        "alpha_phases_radians": [
+          1.0897826127427759,
+          3.8844159984854225
+        ],
+        "beta_phases_radians": [
+          -3.8844159984854225,
+          -1.0897826127427759
+        ],
+        "phase_convention": "G=-A S0(-alpha) A\u2020 Sgood(beta); chronological beta,A\u2020,-alpha,A,global pi",
+        "phase_construction": "binary64 analytic angles; not an interval or synthesis certificate",
+        "ideal_theorem_scope": "exact phase functions and unitary preparation, promised input success p>=lower_bound",
+        "hardware_success_certified": false,
+        "good_qubits": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "good_state": 0,
+        "good_state_bit_order": "good_qubits[0] is the least significant selected bit",
+        "source_preparation_operations": 2435,
+        "preparation_calls": 3,
+        "inverse_preparation_calls": 2,
+        "good_projector_phases": 2,
+        "initial_zero_projector_phases": 2,
+        "logical_initialization_qubits_assumed": 8,
+        "physical_initialization_cost_included": false,
+        "source_preflight_proxy": 16527,
+        "thermal_success_contract": {
+          "system_qubits": 2,
+          "beta": 0.75,
+          "degree": 4,
+          "Hamiltonian_terms": [
+            [
+              0.2,
+              "ZZ"
+            ],
+            [
+              0.15,
+              "XI"
+            ],
+            [
+              0.15,
+              "IX"
+            ],
+            [
+              0.1,
+              "ZI"
+            ],
+            [
+              0.1,
+              "IZ"
+            ]
+          ],
+          "h_upper_exact": {
+            "numerator": "12610078956637389",
+            "denominator": "18014398509481984"
+          },
+          "b_exact": {
+            "numerator": "37830236869912167",
+            "denominator": "144115188075855872"
+          },
+          "polynomial_norm_upper_exact": {
+            "numerator": "4486706623627064239794471302825211588414947312805853187566369254037835",
+            "denominator": "3450873173395281893717377931138512726225554486085193277581262111899648"
+          },
+          "polynomial_min_singular_lower_exact": {
+            "numerator": "2415039723163499547640284559451813864036161659364533367596154969761461",
+            "denominator": "3450873173395281893717377931138512726225554486085193277581262111899648"
+          },
+          "ideal_success_lower_exact": {
+            "numerator": "5832416864457632533514368354277948852351799618898753448630184798985440041143969969284183663822007892936939974164855878309662479279240854521",
+            "denominator": "20130536326498970684857838667167649097693432721543737780326771717311162087054165509919354487204207311899727465190218038579663677451611487225"
+          },
+          "schedule_success_lower_bound": 0.28972982983965956,
+          "filter_tail_upper_exact": {
+            "numerator": "25827005095729143728694439537808234690930647193225610091668757639881654310193581869",
+            "denominator": "2377826724084292381079984787254346194871617005430562410899441146477822206300544145817600"
+          },
+          "exponential_min_singular_lower_exact": {
+            "numerator": "1477772518970697723252585341203127602133055385343086448272414060799623625495305283050738001879185233912946910171469254914967122419030654356585714318838967648470256844768155029934945674646535247683316853436062985013450677771299610976119421766676256849127965182315954503203803198394622572031997032340411540350982374829334531469771650532131433",
+            "denominator": "1921365054471776291638317294437389055380576304687866938380240235142399992575036350485685180727026674605392033624449223935693726313231714427590467343617205860107743436464375399293826055361643717212255164923108774543595793784004163599931464876283123494104682921720671617200302016620841989115471975294364732752920852529686790949644529565696000"
+          },
+          "ideal_unit_Pauli_filter_bias_upper_exact": {
+            "numerator": "4601558161932657560177048420651694642326829956543806646085867472317326085385163986515426492144211141285308920151673693962542411999882470279668649234783245841840874552321100446132353614875352389027463058877913147397610347022316518087806201783408547405705958219476957039660005403680154990011242844310783361140718717835980629810134839854840725706542940160",
+            "denominator": "81460820173083472351007100004743790909293119958902667448919388590110071670130035441274341553268548055934349391556984323394850466247275731592988622070889436281307950022496775234039316905901726885831413903148285976956669068610090828754320811543398243942453050642710529682852383998580627796026189852873138859897033612150173652450995529507836066267309413540143"
+          },
+          "promise_scope": "exact intended rational Taylor coefficients and ideal LCU coefficient loading",
+          "input_numeric_semantics": "external real values are canonicalized to binary64; bounds use their exact rational values",
+          "emitted_float_success_certified": false,
+          "synthesis_certified": false,
+          "physical_success_certified": false
+        },
+        "n_system": 2,
+        "n_reference": 2,
+        "n_index": 4,
+        "beta": 0.75,
+        "degree": 4,
+        "Hamiltonian_terms": [
+          [
+            0.2,
+            "ZZ"
+          ],
+          [
+            0.15,
+            "XI"
+          ],
+          [
+            0.15,
+            "IX"
+          ],
+          [
+            0.1,
+            "ZI"
+          ],
+          [
+            0.1,
+            "IZ"
+          ]
+        ],
+        "accepted_output": "same Taylor thermal purification direction as the actual unamplified preparation",
+        "input_reflection": "all system, reference and label wires at zero",
+        "coefficient_preprocessing": "bounded potentially exponential Pauli aggregation",
+        "preparation_representation": "actual Bell/PREPARE/SELECT/inverse expanded to the primitive rotation/Clifford basis",
+        "rotations_synthesized": false
+      },
+      "numerical_checks": {
+        "n_system": 2,
+        "total_qubits": 8,
+        "beta": 0.75,
+        "degree": 4,
+        "failure_amplitude": 0.1,
+        "source_success": 0.636678053793936,
+        "amplified_success": 0.9945085486123637,
+        "independent_recurrence_success": 0.9945085486127158,
+        "raw_branch_max_abs_error": 1.0209074219991461e-13,
+        "success_abs_error": 3.5205172110863714e-13,
+        "conditional_direction_overlap_error": 0.0,
+        "reduced_polynomial_state_max_abs_error": 1.304512053934559e-15,
+        "amplified_Gibbs_trace_distance": 5.484991214330721e-07,
+        "unamplified_Gibbs_trace_distance": 5.484991201623691e-07,
+        "Gibbs_bias_change_abs": 1.2707029456031404e-15,
+        "numerical_guard": 2e-10,
+        "reference": "independent matrix Taylor/eigh and 2x2 source-projector phase recurrence",
+        "circuit_used_dense_gate": false,
+        "floating_realization_certified": false,
+        "literal_shots_drawn": 0,
+        "hardware_execution": false
+      },
+      "workload": {
+        "observable_terms": [
+          [
+            0.2,
+            "ZZ"
+          ],
+          [
+            0.15,
+            "XI"
+          ],
+          [
+            0.15,
+            "IX"
+          ],
+          [
+            0.1,
+            "ZI"
+          ],
+          [
+            0.1,
+            "IZ"
+          ]
+        ],
+        "constant_offset": 0.0,
+        "Pauli_mean_groups": 5,
+        "accepted_samples_per_group": 13067,
+        "max_complete_attempts_per_accepted_sample": 4,
+        "max_complete_attempts": 261340,
+        "mean_sampling_error_allowance": 0.04285714285714286,
+        "sampling_error_allowance": 0.03,
+        "ideal_filter_bias_upper_exact": {
+          "numerator": "3221090713352860343211492099750695668510484432100010959660432028118551351137842858452221087914507513879853928323382747029990117778502398592729192084858826487996440167501951572535401224881005636368554068611124563671880648695366247601848155771726484083425150955460720697336834389764862384064905914869817985051621620177948621812367451091030876886516367360",
+          "denominator": "81460820173083472351007100004743790909293119958902667448919388590110071670130035441274341553268548055934349391556984323394850466247275731592988622070889436281307950022496775234039316905901726885831413903148285976956669068610090828754320811543398243942453050642710529682852383998580627796026189852873138859897033612150173652450995529507836066267309413540143"
+        },
+        "reserved_synthesis_bias": 0.01,
+        "absolute_error_target": 0.05,
+        "ideal_group_sampling_failure_upper_exact": {
+          "numerator": "5",
+          "denominator": "2048"
+        },
+        "ideal_capped_herald_failure_upper_exact": {
+          "numerator": "1855000314525527237615314222241736786813144194708012999991330197324345813746345226610066890967140698674022380225222248601408038935",
+          "denominator": "2839213766779714416208296124562517712318911565184836172974571090549372219192960637992933791850638927971728600024477257552869537611776"
+        },
+        "ideal_total_sampling_retry_failure_upper_exact": {
+          "numerator": "8786674549827564386561349682599446045404236883147554437917529148860899083260409284210002906227489643917500407628731178173843433495",
+          "denominator": "2839213766779714416208296124562517712318911565184836172974571090549372219192960637992933791850638927971728600024477257552869537611776"
+        },
+        "fixed_point_schedule": {
+          "success_lower_bound_promised": 0.28972982983965956,
+          "failure_amplitude_delta": 0.1,
+          "ideal_failure_probability_bound": 0.010000000000000002,
+          "length_L": 5,
+          "rounds": 2,
+          "gamma": 0.844164407924586,
+          "numerical_threshold_width": 0.287386452393333,
+          "alpha_phases_radians": [
+            1.0897826127427759,
+            3.8844159984854225
+          ],
+          "beta_phases_radians": [
+            -3.8844159984854225,
+            -1.0897826127427759
+          ],
+          "phase_convention": "G=-A S0(-alpha) A\u2020 Sgood(beta); chronological beta,A\u2020,-alpha,A,global pi",
+          "phase_construction": "binary64 analytic angles; not an interval or synthesis certificate",
+          "ideal_theorem_scope": "exact phase functions and unitary preparation, promised input success p>=lower_bound",
+          "hardware_success_certified": false
+        },
+        "literal_shots_drawn": 0,
+        "status": "evaluated_exact_intended_model_workload_unexecuted_population",
+        "synthesis_bias_assumption_verified": false,
+        "physical_faults_costed": false,
+        "whole_hardware_confidence_certified": false,
+        "exclusions": [
+          "actual Clifford+T synthesis",
+          "physical reset/readout/controller/idle faults and timing",
+          "routing and factories",
+          "classical coefficient loading and sample averaging latency"
+        ],
+        "complete_population_primitive_operations": 3484028076
+      },
+      "measured_trials": [
+        {
+          "Pauli_label": "ZZ",
+          "observable_coefficient": 0.2,
+          "logical_qubits": 8,
+          "classical_bits": 6,
+          "primitive_counts": {
+            "rz": 4065,
+            "cx": 3470,
+            "rx": 1640,
+            "t": 1036,
+            "tdg": 1022,
+            "h": 878,
+            "x": 578,
+            "ry": 318,
+            "sdg": 154,
+            "s": 154,
+            "reset": 10,
+            "measure": 6
+          },
+          "primitive_operations": 13331,
+          "dependency_depth": 9908,
+          "source_operations": 12243,
+          "qasm_sha256": "8efae84ddb84e80e7e3c28f1cd78bfc4278f3b0650de3b4a4acfd4df278ba6e7",
+          "qasm_scope": "complete measured trial; global phase omitted by QASM is not a controlled oracle specification",
+          "max_total_group_operations": 696784708
+        },
+        {
+          "Pauli_label": "XI",
+          "observable_coefficient": 0.15,
+          "logical_qubits": 8,
+          "classical_bits": 6,
+          "primitive_counts": {
+            "rz": 4065,
+            "cx": 3470,
+            "rx": 1640,
+            "t": 1036,
+            "tdg": 1022,
+            "h": 879,
+            "x": 578,
+            "ry": 318,
+            "sdg": 154,
+            "s": 154,
+            "reset": 10,
+            "measure": 6
+          },
+          "primitive_operations": 13332,
+          "dependency_depth": 9908,
+          "source_operations": 12244,
+          "qasm_sha256": "b4f9a6dfda0b4c789898b4058acd257e9d4a288f2dcadea67dba8524323f2c02",
+          "qasm_scope": "complete measured trial; global phase omitted by QASM is not a controlled oracle specification",
+          "max_total_group_operations": 696836976
+        },
+        {
+          "Pauli_label": "IX",
+          "observable_coefficient": 0.15,
+          "logical_qubits": 8,
+          "classical_bits": 6,
+          "primitive_counts": {
+            "rz": 4065,
+            "cx": 3470,
+            "rx": 1640,
+            "t": 1036,
+            "tdg": 1022,
+            "h": 879,
+            "x": 578,
+            "ry": 318,
+            "sdg": 154,
+            "s": 154,
+            "reset": 10,
+            "measure": 6
+          },
+          "primitive_operations": 13332,
+          "dependency_depth": 9908,
+          "source_operations": 12244,
+          "qasm_sha256": "53cd4b5aaa1471a5bdbf98a1a99dd26a0d92f19708273ae16a4130a0df7543b0",
+          "qasm_scope": "complete measured trial; global phase omitted by QASM is not a controlled oracle specification",
+          "max_total_group_operations": 696836976
+        },
+        {
+          "Pauli_label": "ZI",
+          "observable_coefficient": 0.1,
+          "logical_qubits": 8,
+          "classical_bits": 6,
+          "primitive_counts": {
+            "rz": 4065,
+            "cx": 3470,
+            "rx": 1640,
+            "t": 1036,
+            "tdg": 1022,
+            "h": 878,
+            "x": 578,
+            "ry": 318,
+            "sdg": 154,
+            "s": 154,
+            "reset": 10,
+            "measure": 6
+          },
+          "primitive_operations": 13331,
+          "dependency_depth": 9908,
+          "source_operations": 12243,
+          "qasm_sha256": "8efae84ddb84e80e7e3c28f1cd78bfc4278f3b0650de3b4a4acfd4df278ba6e7",
+          "qasm_scope": "complete measured trial; global phase omitted by QASM is not a controlled oracle specification",
+          "max_total_group_operations": 696784708
+        },
+        {
+          "Pauli_label": "IZ",
+          "observable_coefficient": 0.1,
+          "logical_qubits": 8,
+          "classical_bits": 6,
+          "primitive_counts": {
+            "rz": 4065,
+            "cx": 3470,
+            "rx": 1640,
+            "t": 1036,
+            "tdg": 1022,
+            "h": 878,
+            "x": 578,
+            "ry": 318,
+            "sdg": 154,
+            "s": 154,
+            "reset": 10,
+            "measure": 6
+          },
+          "primitive_operations": 13331,
+          "dependency_depth": 9908,
+          "source_operations": 12243,
+          "qasm_sha256": "8efae84ddb84e80e7e3c28f1cd78bfc4278f3b0650de3b4a4acfd4df278ba6e7",
+          "qasm_scope": "complete measured trial; global phase omitted by QASM is not a controlled oracle specification",
+          "max_total_group_operations": 696784708
+        }
+      ]
+    }
+  ],
+  "source_only": {
+    "n_system": 3,
+    "logical_qubits": 9,
+    "primitive_counts": {
+      "rz": 1006,
+      "cx": 841,
+      "ry": 226,
+      "rx": 216,
+      "x": 156,
+      "h": 117,
+      "s": 98,
+      "sdg": 98,
+      "reset": 12,
+      "measure": 6
+    },
+    "primitive_operations": 2776,
+    "source_operations": 2102,
+    "numerical_check_performed": false,
+    "source_generation_only": true,
+    "parameters": {
+      "terms": [
+        [
+          0.1,
+          "ZII"
+        ],
+        [
+          0.1,
+          "IZI"
+        ],
+        [
+          0.1,
+          "IIZ"
+        ]
+      ],
+      "beta": 0.5,
+      "degree": 2,
+      "delta": 0.2
+    }
+  },
+  "runtime_wall_seconds": 1.0704426249722019,
+  "max_wall_seconds": 120,
+  "literal_shots_drawn": 0,
+  "synthesis_executed": false,
+  "physical_estimator_executed": false,
+  "floating_realization_certified": false,
+  "whole_hardware_confidence_certified": false,
+  "full_general_Gibbs_algorithm": false
+}

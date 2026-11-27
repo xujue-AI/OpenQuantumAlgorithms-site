@@ -1,0 +1,1786 @@
+{
+  "cases": [
+    {
+      "complete_measured_ledger": {
+        "actual_Clifford_T_sequences_supplied": true,
+        "arbitrary_rotation_synthesis_excluded": false,
+        "baseline": "frozen surface-code baseline unchanged",
+        "classical_bits": 1,
+        "complete_primitive_work": 2066770,
+        "complete_readout_work": 13334,
+        "complete_reset_work": 133340,
+        "dependency_depth_per_execution": 105,
+        "exact_T_Tdag_per_execution": 16,
+        "excluded": [
+          "physical initialization/reset/readout faults and timing",
+          "routing and idle exposure",
+          "factory distillation/transport/injection and availability",
+          "controller timing/noise",
+          "classical preprocessing and statistical reporting wall time",
+          "general Fourier/filter queries"
+        ],
+        "executions": 13334,
+        "instructions_per_execution": 155,
+        "logical_qubits": 2,
+        "physical_estimate_status": "not computed: reset-aware routed instrument model required",
+        "primitive_counts_per_execution": {
+          "cx": 32,
+          "h": 64,
+          "measure": 1,
+          "reset": 10,
+          "s": 16,
+          "sdg": 16,
+          "t": 8,
+          "tdg": 8
+        }
+      },
+      "independent_reference": {
+        "actual_final_joint_density": {
+          "imag": [
+            [
+              5.876375774871433e-17,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -6.310056643865635e-17,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.0039062499999999514,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.9960937499999872,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "actual_system_density": {
+          "imag": [
+            [
+              5.876375774871433e-17,
+              0.0
+            ],
+            [
+              0.0,
+              -6.310056643865635e-17
+            ]
+          ],
+          "real": [
+            [
+              0.0039062499999999514,
+              0.0
+            ],
+            [
+              0.0,
+              0.9960937499999872
+            ]
+          ]
+        },
+        "actual_trace_real": 0.9999999999999872,
+        "analytic_max_mean_bias": "1/128",
+        "energy_axis_means": [
+          -0.9921874999999999
+        ],
+        "final_joint_reset_entry_error": 1.2656699777111197e-14,
+        "finite_reference_passed": true,
+        "full_reset_source_entry_error": 1.2656699777111197e-14,
+        "general_mixing_claim": false,
+        "ground_energy_axis_means": [
+          -1.0
+        ],
+        "ground_infidelity": 0.0039062500000127676,
+        "ground_projector": {
+          "imag": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "input_energy_frame": "excited",
+        "max_dilation_operator_entry_error": 7.771688628757427e-16,
+        "max_kraus_completeness_entry_error": 0.0,
+        "n_system": 1,
+        "reference_system_density": {
+          "imag": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.003906250000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.9960937499999999
+            ]
+          ]
+        },
+        "rounds": 8,
+        "sampling_performed": false,
+        "tolerance": 1e-10,
+        "unhalved_trace_norm_target_error": 0.007812500000012719
+      },
+      "name": "n1-flat-excited",
+      "observable_contract": {
+        "absolute_error_allowance": "1/20",
+        "assumptions": [
+          "ideal exact Clifford+T primitives",
+          "independent ideal Born readouts",
+          "fresh complete preparation/reset for every trial"
+        ],
+        "dyadic_log_upper_exponent": 6,
+        "ideal_joint_success_lower_bound": "19/20",
+        "independent_complete_executions": 13334,
+        "physical_success_certified": false,
+        "preparation_allowance": "1/50",
+        "preparation_bias_exact": "1/128",
+        "proof": "2n exp(-N eps^2/2) <= 2n exp(-k) < 2n/2^k <= delta",
+        "retry_count": 0,
+        "sampling_error": "3/100",
+        "sampling_failure_allowance": "1/20",
+        "sampling_performed": false,
+        "single_step_population_survival": "1/2",
+        "task": "simultaneous energy-axis Z_j means; all targets -1"
+      },
+      "parameters": {
+        "arbitrary_H_ground_preparation_claim": false,
+        "coherent_H_step_implemented": false,
+        "environment": "unconditioned reset after every local dilation; no herald/retry",
+        "general_fourier_filter_implemented": false,
+        "global_jump_sum_used": false,
+        "global_phase_radians_display": 0.0,
+        "input_energy_frame": "excited",
+        "method": "Ding-Chen-Lin purely dissipative exact spectral specialization",
+        "n_jump_operators": 1,
+        "n_reusable_ancilla": 1,
+        "n_system": 1,
+        "output": "retained system; bath reset to zero",
+        "physical_resource_estimate": false,
+        "rounds": 8,
+        "single_step_excited_survival_exact": "1/2",
+        "source_parameters": "discrete H/S/T/Tdag/CX words; no arbitrary rotation parameters",
+        "spins": [
+          {
+            "energy_scale": 1.0,
+            "frame_eighths": 0,
+            "gap": 2.0,
+            "lowering_strength_display": 1.0,
+            "model_step_time_display": 0.6168502750680849,
+            "physical_coupling": "X"
+          }
+        ]
+      },
+      "scientific_check_performed": true,
+      "source_export_scope": "unconditional state/channel/readout; not a coherently controlled oracle",
+      "source_only": false,
+      "state_source_ledger": {
+        "actual_Clifford_T_sequences_supplied": true,
+        "arbitrary_rotation_synthesis_excluded": false,
+        "baseline": "frozen surface-code baseline unchanged",
+        "classical_bits": 0,
+        "complete_primitive_work": 154,
+        "complete_readout_work": 0,
+        "complete_reset_work": 10,
+        "dependency_depth_per_execution": 105,
+        "exact_T_Tdag_per_execution": 16,
+        "excluded": [
+          "physical initialization/reset/readout faults and timing",
+          "routing and idle exposure",
+          "factory distillation/transport/injection and availability",
+          "controller timing/noise",
+          "classical preprocessing and statistical reporting wall time",
+          "general Fourier/filter queries"
+        ],
+        "executions": 1,
+        "instructions_per_execution": 154,
+        "logical_qubits": 2,
+        "physical_estimate_status": "not computed: reset-aware routed instrument model required",
+        "primitive_counts_per_execution": {
+          "cx": 32,
+          "h": 64,
+          "reset": 10,
+          "s": 16,
+          "sdg": 16,
+          "t": 8,
+          "tdg": 8
+        }
+      }
+    },
+    {
+      "complete_measured_ledger": {
+        "actual_Clifford_T_sequences_supplied": true,
+        "arbitrary_rotation_synthesis_excluded": false,
+        "baseline": "frozen surface-code baseline unchanged",
+        "classical_bits": 1,
+        "complete_primitive_work": 3266830,
+        "complete_readout_work": 13334,
+        "complete_reset_work": 133340,
+        "dependency_depth_per_execution": 188,
+        "exact_T_Tdag_per_execution": 34,
+        "excluded": [
+          "physical initialization/reset/readout faults and timing",
+          "routing and idle exposure",
+          "factory distillation/transport/injection and availability",
+          "controller timing/noise",
+          "classical preprocessing and statistical reporting wall time",
+          "general Fourier/filter queries"
+        ],
+        "executions": 13334,
+        "instructions_per_execution": 245,
+        "logical_qubits": 2,
+        "physical_estimate_status": "not computed: reset-aware routed instrument model required",
+        "primitive_counts_per_execution": {
+          "cx": 32,
+          "h": 100,
+          "measure": 1,
+          "reset": 10,
+          "s": 34,
+          "sdg": 34,
+          "t": 17,
+          "tdg": 17
+        }
+      },
+      "independent_reference": {
+        "actual_final_joint_density": {
+          "imag": [
+            [
+              9.64939933512099e-17,
+              -2.030168567979107e-16,
+              0.0,
+              0.0
+            ],
+            [
+              2.411265631607762e-16,
+              1.929879867024198e-17,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.14920874527073316,
+              -0.3507912547292566,
+              0.0,
+              0.0
+            ],
+            [
+              -0.35079125472925665,
+              0.8507912547292463,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "actual_system_density": {
+          "imag": [
+            [
+              9.64939933512099e-17,
+              -2.030168567979107e-16
+            ],
+            [
+              2.411265631607762e-16,
+              1.929879867024198e-17
+            ]
+          ],
+          "real": [
+            [
+              0.14920874527073316,
+              -0.3507912547292566
+            ],
+            [
+              -0.35079125472925665,
+              0.8507912547292463
+            ]
+          ]
+        },
+        "actual_trace_real": 0.9999999999999795,
+        "analytic_max_mean_bias": "1/128",
+        "energy_axis_means": [
+          -0.9921875000000001
+        ],
+        "final_joint_reset_entry_error": 1.7652556640826107e-14,
+        "finite_reference_passed": true,
+        "full_reset_source_entry_error": 1.7652556640826107e-14,
+        "general_mixing_claim": false,
+        "ground_energy_axis_means": [
+          -1.0
+        ],
+        "ground_infidelity": 0.003906250000020428,
+        "ground_projector": {
+          "imag": [
+            [
+              0.0,
+              -0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.1464466094067262,
+              -0.35355339059327373
+            ],
+            [
+              -0.35355339059327373,
+              0.8535533905932737
+            ]
+          ]
+        },
+        "input_energy_frame": "excited",
+        "max_dilation_operator_entry_error": 1.444357059649813e-15,
+        "max_kraus_completeness_entry_error": 2.7755575615628914e-17,
+        "n_system": 1,
+        "reference_system_density": {
+          "imag": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.1492087452707361,
+              -0.35079125472926376
+            ],
+            [
+              -0.3507912547292637,
+              0.850791254729264
+            ]
+          ]
+        },
+        "rounds": 8,
+        "sampling_performed": false,
+        "tolerance": 1e-10,
+        "unhalved_trace_norm_target_error": 0.007812500000020338
+      },
+      "name": "n1-tilted-excited",
+      "observable_contract": {
+        "absolute_error_allowance": "1/20",
+        "assumptions": [
+          "ideal exact Clifford+T primitives",
+          "independent ideal Born readouts",
+          "fresh complete preparation/reset for every trial"
+        ],
+        "dyadic_log_upper_exponent": 6,
+        "ideal_joint_success_lower_bound": "19/20",
+        "independent_complete_executions": 13334,
+        "physical_success_certified": false,
+        "preparation_allowance": "1/50",
+        "preparation_bias_exact": "1/128",
+        "proof": "2n exp(-N eps^2/2) <= 2n exp(-k) < 2n/2^k <= delta",
+        "retry_count": 0,
+        "sampling_error": "3/100",
+        "sampling_failure_allowance": "1/20",
+        "sampling_performed": false,
+        "single_step_population_survival": "1/2",
+        "task": "simultaneous energy-axis Z_j means; all targets -1"
+      },
+      "parameters": {
+        "arbitrary_H_ground_preparation_claim": false,
+        "coherent_H_step_implemented": false,
+        "environment": "unconditioned reset after every local dilation; no herald/retry",
+        "general_fourier_filter_implemented": false,
+        "global_jump_sum_used": false,
+        "global_phase_radians_display": 5.890486225480862,
+        "input_energy_frame": "excited",
+        "method": "Ding-Chen-Lin purely dissipative exact spectral specialization",
+        "n_jump_operators": 1,
+        "n_reusable_ancilla": 1,
+        "n_system": 1,
+        "output": "retained system; bath reset to zero",
+        "physical_resource_estimate": false,
+        "rounds": 8,
+        "single_step_excited_survival_exact": "1/2",
+        "source_parameters": "discrete H/S/T/Tdag/CX words; no arbitrary rotation parameters",
+        "spins": [
+          {
+            "energy_scale": 1.0,
+            "frame_eighths": 1,
+            "gap": 2.0,
+            "lowering_strength_display": 0.7071067811865476,
+            "model_step_time_display": 1.2337005501361697,
+            "physical_coupling": "X"
+          }
+        ]
+      },
+      "scientific_check_performed": true,
+      "source_export_scope": "unconditional state/channel/readout; not a coherently controlled oracle",
+      "source_only": false,
+      "state_source_ledger": {
+        "actual_Clifford_T_sequences_supplied": true,
+        "arbitrary_rotation_synthesis_excluded": false,
+        "baseline": "frozen surface-code baseline unchanged",
+        "classical_bits": 0,
+        "complete_primitive_work": 239,
+        "complete_readout_work": 0,
+        "complete_reset_work": 10,
+        "dependency_depth_per_execution": 182,
+        "exact_T_Tdag_per_execution": 33,
+        "excluded": [
+          "physical initialization/reset/readout faults and timing",
+          "routing and idle exposure",
+          "factory distillation/transport/injection and availability",
+          "controller timing/noise",
+          "classical preprocessing and statistical reporting wall time",
+          "general Fourier/filter queries"
+        ],
+        "executions": 1,
+        "instructions_per_execution": 239,
+        "logical_qubits": 2,
+        "physical_estimate_status": "not computed: reset-aware routed instrument model required",
+        "primitive_counts_per_execution": {
+          "cx": 32,
+          "h": 98,
+          "reset": 10,
+          "s": 33,
+          "sdg": 33,
+          "t": 17,
+          "tdg": 16
+        }
+      }
+    },
+    {
+      "complete_measured_ledger": {
+        "actual_Clifford_T_sequences_supplied": true,
+        "arbitrary_rotation_synthesis_excluded": false,
+        "baseline": "frozen surface-code baseline unchanged",
+        "classical_bits": 1,
+        "complete_primitive_work": 3293498,
+        "complete_readout_work": 13334,
+        "complete_reset_work": 133340,
+        "dependency_depth_per_execution": 190,
+        "exact_T_Tdag_per_execution": 34,
+        "excluded": [
+          "physical initialization/reset/readout faults and timing",
+          "routing and idle exposure",
+          "factory distillation/transport/injection and availability",
+          "controller timing/noise",
+          "classical preprocessing and statistical reporting wall time",
+          "general Fourier/filter queries"
+        ],
+        "executions": 13334,
+        "instructions_per_execution": 247,
+        "logical_qubits": 2,
+        "physical_estimate_status": "not computed: reset-aware routed instrument model required",
+        "primitive_counts_per_execution": {
+          "cx": 32,
+          "h": 101,
+          "measure": 1,
+          "reset": 10,
+          "s": 35,
+          "sdg": 34,
+          "t": 17,
+          "tdg": 17
+        }
+      },
+      "independent_reference": {
+        "actual_final_joint_density": {
+          "imag": [
+            [
+              1.0733601507606494e-17,
+              -0.03124999999999967,
+              0.0,
+              0.0
+            ],
+            [
+              0.031249999999999733,
+              1.0657707355532509e-16,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.14782767733872818,
+              0.35217232266126175,
+              0.0,
+              0.0
+            ],
+            [
+              0.3521723226612618,
+              0.8521723226612516,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "actual_system_density": {
+          "imag": [
+            [
+              1.0733601507606494e-17,
+              -0.03124999999999967
+            ],
+            [
+              0.031249999999999733,
+              1.0657707355532509e-16
+            ]
+          ],
+          "real": [
+            [
+              0.14782767733872818,
+              0.35217232266126175
+            ],
+            [
+              0.3521723226612618,
+              0.8521723226612516
+            ]
+          ]
+        },
+        "actual_trace_real": 0.9999999999999798,
+        "analytic_max_mean_bias": "1/128",
+        "energy_axis_means": [
+          -0.99609375
+        ],
+        "final_joint_reset_entry_error": 1.7208718945185653e-14,
+        "finite_reference_passed": true,
+        "full_reset_source_entry_error": 1.7208718945185653e-14,
+        "general_mixing_claim": false,
+        "ground_energy_axis_means": [
+          -1.0
+        ],
+        "ground_infidelity": 0.001953125000020095,
+        "ground_projector": {
+          "imag": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.1464466094067262,
+              0.35355339059327373
+            ],
+            [
+              0.35355339059327373,
+              0.8535533905932737
+            ]
+          ]
+        },
+        "input_energy_frame": "plus_i",
+        "max_dilation_operator_entry_error": 1.2256726744407143e-15,
+        "max_kraus_completeness_entry_error": 2.7755575615628914e-17,
+        "n_system": 1,
+        "reference_system_density": {
+          "imag": [
+            [
+              4.309328636439276e-18,
+              -0.031249999999999993
+            ],
+            [
+              0.03125000000000001,
+              1.1606102146660478e-17
+            ]
+          ],
+          "real": [
+            [
+              0.14782767733873112,
+              0.35217232266126874
+            ],
+            [
+              0.3521723226612687,
+              0.8521723226612689
+            ]
+          ]
+        },
+        "rounds": 8,
+        "sampling_performed": false,
+        "tolerance": 1e-10,
+        "unhalved_trace_norm_target_error": 0.06262195133547485
+      },
+      "name": "n1-negative-plus-i",
+      "observable_contract": {
+        "absolute_error_allowance": "1/20",
+        "assumptions": [
+          "ideal exact Clifford+T primitives",
+          "independent ideal Born readouts",
+          "fresh complete preparation/reset for every trial"
+        ],
+        "dyadic_log_upper_exponent": 6,
+        "ideal_joint_success_lower_bound": "19/20",
+        "independent_complete_executions": 13334,
+        "physical_success_certified": false,
+        "preparation_allowance": "1/50",
+        "preparation_bias_exact": "1/128",
+        "proof": "2n exp(-N eps^2/2) <= 2n exp(-k) < 2n/2^k <= delta",
+        "retry_count": 0,
+        "sampling_error": "3/100",
+        "sampling_failure_allowance": "1/20",
+        "sampling_performed": false,
+        "single_step_population_survival": "1/2",
+        "task": "simultaneous energy-axis Z_j means; all targets -1"
+      },
+      "parameters": {
+        "arbitrary_H_ground_preparation_claim": false,
+        "coherent_H_step_implemented": false,
+        "environment": "unconditioned reset after every local dilation; no herald/retry",
+        "general_fourier_filter_implemented": false,
+        "global_jump_sum_used": false,
+        "global_phase_radians_display": 0.39269908169872414,
+        "input_energy_frame": "plus_i",
+        "method": "Ding-Chen-Lin purely dissipative exact spectral specialization",
+        "n_jump_operators": 1,
+        "n_reusable_ancilla": 1,
+        "n_system": 1,
+        "output": "retained system; bath reset to zero",
+        "physical_resource_estimate": false,
+        "rounds": 8,
+        "single_step_excited_survival_exact": "1/2",
+        "source_parameters": "discrete H/S/T/Tdag/CX words; no arbitrary rotation parameters",
+        "spins": [
+          {
+            "energy_scale": 1.0,
+            "frame_eighths": -1,
+            "gap": 2.0,
+            "lowering_strength_display": 0.7071067811865476,
+            "model_step_time_display": 1.2337005501361697,
+            "physical_coupling": "X"
+          }
+        ]
+      },
+      "scientific_check_performed": true,
+      "source_export_scope": "unconditional state/channel/readout; not a coherently controlled oracle",
+      "source_only": false,
+      "state_source_ledger": {
+        "actual_Clifford_T_sequences_supplied": true,
+        "arbitrary_rotation_synthesis_excluded": false,
+        "baseline": "frozen surface-code baseline unchanged",
+        "classical_bits": 0,
+        "complete_primitive_work": 241,
+        "complete_readout_work": 0,
+        "complete_reset_work": 10,
+        "dependency_depth_per_execution": 184,
+        "exact_T_Tdag_per_execution": 33,
+        "excluded": [
+          "physical initialization/reset/readout faults and timing",
+          "routing and idle exposure",
+          "factory distillation/transport/injection and availability",
+          "controller timing/noise",
+          "classical preprocessing and statistical reporting wall time",
+          "general Fourier/filter queries"
+        ],
+        "executions": 1,
+        "instructions_per_execution": 241,
+        "logical_qubits": 2,
+        "physical_estimate_status": "not computed: reset-aware routed instrument model required",
+        "primitive_counts_per_execution": {
+          "cx": 32,
+          "h": 99,
+          "reset": 10,
+          "s": 34,
+          "sdg": 33,
+          "t": 16,
+          "tdg": 17
+        }
+      }
+    },
+    {
+      "complete_measured_ledger": {
+        "actual_Clifford_T_sequences_supplied": true,
+        "arbitrary_rotation_synthesis_excluded": false,
+        "baseline": "frozen surface-code baseline unchanged",
+        "classical_bits": 2,
+        "complete_primitive_work": 6206844,
+        "complete_readout_work": 31112,
+        "complete_reset_work": 295564,
+        "dependency_depth_per_execution": 219,
+        "exact_T_Tdag_per_execution": 50,
+        "excluded": [
+          "physical initialization/reset/readout faults and timing",
+          "routing and idle exposure",
+          "factory distillation/transport/injection and availability",
+          "controller timing/noise",
+          "classical preprocessing and statistical reporting wall time",
+          "general Fourier/filter queries"
+        ],
+        "executions": 15556,
+        "instructions_per_execution": 399,
+        "logical_qubits": 3,
+        "physical_estimate_status": "not computed: reset-aware routed instrument model required",
+        "primitive_counts_per_execution": {
+          "cx": 64,
+          "h": 164,
+          "measure": 2,
+          "reset": 19,
+          "s": 50,
+          "sdg": 50,
+          "t": 25,
+          "tdg": 25
+        }
+      },
+      "independent_reference": {
+        "actual_final_joint_density": {
+          "imag": [
+            [
+              -3.84891771232354e-18,
+              5.637851296924622e-18,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              2.352718714293544e-17,
+              3.512815038853034e-17,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.196568423990414e-17,
+              -1.5785983631388942e-16,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.088148206741862e-17,
+              7.372574772901429e-17,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.0005828466612137897,
+              -0.0013702783387861276,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              -0.0013702783387861568,
+              0.003323403338786123,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.14862589860951744,
+              -0.3494209763904661,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.34942097639046593,
+              0.8474678513904497,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "actual_system_density": {
+          "imag": [
+            [
+              -3.84891771232354e-18,
+              5.637851296924622e-18,
+              0.0,
+              0.0
+            ],
+            [
+              2.352718714293544e-17,
+              3.512815038853034e-17,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.196568423990414e-17,
+              -1.5785983631388942e-16
+            ],
+            [
+              0.0,
+              0.0,
+              8.088148206741862e-17,
+              7.372574772901429e-17
+            ]
+          ],
+          "real": [
+            [
+              0.0005828466612137897,
+              -0.0013702783387861276,
+              0.0,
+              0.0
+            ],
+            [
+              -0.0013702783387861568,
+              0.003323403338786123,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.14862589860951744,
+              -0.3494209763904661
+            ],
+            [
+              0.0,
+              0.0,
+              -0.34942097639046593,
+              0.8474678513904497
+            ]
+          ]
+        },
+        "actual_trace_real": 0.999999999999967,
+        "analytic_max_mean_bias": "1/128",
+        "energy_axis_means": [
+          -0.9921875000000001,
+          -0.9921874999999999
+        ],
+        "final_joint_reset_entry_error": 2.7977717360274895e-14,
+        "finite_reference_passed": true,
+        "full_reset_source_entry_error": 2.7977717360274895e-14,
+        "general_mixing_claim": false,
+        "ground_energy_axis_means": [
+          -1.0,
+          -1.0
+        ],
+        "ground_infidelity": 0.007797241210970363,
+        "ground_projector": {
+          "imag": [
+            [
+              0.0,
+              -0.0,
+              0.0,
+              -0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -0.0,
+              0.0,
+              -0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              -0.0,
+              0.0,
+              -0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.1464466094067262,
+              -0.35355339059327373
+            ],
+            [
+              -0.0,
+              0.0,
+              -0.35355339059327373,
+              0.8535533905932737
+            ]
+          ]
+        },
+        "input_energy_frame": "excited",
+        "max_dilation_operator_entry_error": 1.444357059649813e-15,
+        "max_kraus_completeness_entry_error": 2.7755575615628914e-17,
+        "n_system": 2,
+        "reference_system_density": {
+          "imag": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.000582846661213813,
+              -0.0013702783387861868,
+              0.0,
+              -0.0
+            ],
+            [
+              -0.0013702783387861866,
+              0.0033234033387861883,
+              -0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -0.0,
+              0.14862589860952227,
+              -0.34942097639047753
+            ],
+            [
+              -0.0,
+              0.0,
+              -0.3494209763904775,
+              0.8474678513904776
+            ]
+          ]
+        },
+        "rounds": 8,
+        "sampling_performed": false,
+        "tolerance": 1e-10,
+        "unhalved_trace_norm_target_error": 0.015594482421907562
+      },
+      "name": "n2-excited",
+      "observable_contract": {
+        "absolute_error_allowance": "1/20",
+        "assumptions": [
+          "ideal exact Clifford+T primitives",
+          "independent ideal Born readouts",
+          "fresh complete preparation/reset for every trial"
+        ],
+        "dyadic_log_upper_exponent": 7,
+        "ideal_joint_success_lower_bound": "19/20",
+        "independent_complete_executions": 15556,
+        "physical_success_certified": false,
+        "preparation_allowance": "1/50",
+        "preparation_bias_exact": "1/128",
+        "proof": "2n exp(-N eps^2/2) <= 2n exp(-k) < 2n/2^k <= delta",
+        "retry_count": 0,
+        "sampling_error": "3/100",
+        "sampling_failure_allowance": "1/20",
+        "sampling_performed": false,
+        "single_step_population_survival": "1/2",
+        "task": "simultaneous energy-axis Z_j means; all targets -1"
+      },
+      "parameters": {
+        "arbitrary_H_ground_preparation_claim": false,
+        "coherent_H_step_implemented": false,
+        "environment": "unconditioned reset after every local dilation; no herald/retry",
+        "general_fourier_filter_implemented": false,
+        "global_jump_sum_used": false,
+        "global_phase_radians_display": 5.890486225480862,
+        "input_energy_frame": "excited",
+        "method": "Ding-Chen-Lin purely dissipative exact spectral specialization",
+        "n_jump_operators": 2,
+        "n_reusable_ancilla": 1,
+        "n_system": 2,
+        "output": "retained system; bath reset to zero",
+        "physical_resource_estimate": false,
+        "rounds": 8,
+        "single_step_excited_survival_exact": "1/2",
+        "source_parameters": "discrete H/S/T/Tdag/CX words; no arbitrary rotation parameters",
+        "spins": [
+          {
+            "energy_scale": 1.0,
+            "frame_eighths": 1,
+            "gap": 2.0,
+            "lowering_strength_display": 0.7071067811865476,
+            "model_step_time_display": 1.2337005501361697,
+            "physical_coupling": "X"
+          },
+          {
+            "energy_scale": 1.0,
+            "frame_eighths": 0,
+            "gap": 2.0,
+            "lowering_strength_display": 1.0,
+            "model_step_time_display": 0.6168502750680849,
+            "physical_coupling": "X"
+          }
+        ]
+      },
+      "scientific_check_performed": true,
+      "source_export_scope": "unconditional state/channel/readout; not a coherently controlled oracle",
+      "source_only": false,
+      "state_source_ledger": {
+        "actual_Clifford_T_sequences_supplied": true,
+        "arbitrary_rotation_synthesis_excluded": false,
+        "baseline": "frozen surface-code baseline unchanged",
+        "classical_bits": 0,
+        "complete_primitive_work": 392,
+        "complete_readout_work": 0,
+        "complete_reset_work": 19,
+        "dependency_depth_per_execution": 219,
+        "exact_T_Tdag_per_execution": 49,
+        "excluded": [
+          "physical initialization/reset/readout faults and timing",
+          "routing and idle exposure",
+          "factory distillation/transport/injection and availability",
+          "controller timing/noise",
+          "classical preprocessing and statistical reporting wall time",
+          "general Fourier/filter queries"
+        ],
+        "executions": 1,
+        "instructions_per_execution": 392,
+        "logical_qubits": 3,
+        "physical_estimate_status": "not computed: reset-aware routed instrument model required",
+        "primitive_counts_per_execution": {
+          "cx": 64,
+          "h": 162,
+          "reset": 19,
+          "s": 49,
+          "sdg": 49,
+          "t": 25,
+          "tdg": 24
+        }
+      }
+    },
+    {
+      "complete_measured_ledger": {
+        "actual_Clifford_T_sequences_supplied": true,
+        "arbitrary_rotation_synthesis_excluded": false,
+        "baseline": "frozen surface-code baseline unchanged",
+        "classical_bits": 2,
+        "complete_primitive_work": 7637996,
+        "complete_readout_work": 31112,
+        "complete_reset_work": 295564,
+        "dependency_depth_per_execution": 230,
+        "exact_T_Tdag_per_execution": 68,
+        "excluded": [
+          "physical initialization/reset/readout faults and timing",
+          "routing and idle exposure",
+          "factory distillation/transport/injection and availability",
+          "controller timing/noise",
+          "classical preprocessing and statistical reporting wall time",
+          "general Fourier/filter queries"
+        ],
+        "executions": 15556,
+        "instructions_per_execution": 491,
+        "logical_qubits": 3,
+        "physical_estimate_status": "not computed: reset-aware routed instrument model required",
+        "primitive_counts_per_execution": {
+          "cx": 64,
+          "h": 202,
+          "measure": 2,
+          "reset": 19,
+          "s": 68,
+          "sdg": 68,
+          "t": 34,
+          "tdg": 34
+        }
+      },
+      "independent_reference": {
+        "actual_final_joint_density": {
+          "imag": [
+            [
+              -4.953448675543148e-18,
+              -1.5260145577733475e-17,
+              -6.075259110886744e-17,
+              -6.730184985703769e-17,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              6.998525023393931e-17,
+              -2.970713952610282e-17,
+              -2.4801802321963717e-16,
+              -1.9866649558081262e-16,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              6.423897871976614e-18,
+              1.22514845490862e-16,
+              4.7027269231558755e-17,
+              -7.800834631033204e-17,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              -3.539920093165172e-17,
+              2.507759624958972e-16,
+              1.3319423688984422e-16,
+              1.1346175735060804e-16,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.021364740937363142,
+              0.04705711384428953,
+              -0.05608795661970951,
+              -0.123537063598628,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0470571138442895,
+              0.10436584948928349,
+              -0.12353706359862791,
+              -0.2739872791294665,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              -0.05608795661970949,
+              -0.12353706359862786,
+              0.14856002331344073,
+              0.327212295729044,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              -0.12353706359862787,
+              -0.2739872791294666,
+              0.327212295729044,
+              0.7257093862598729,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "actual_system_density": {
+          "imag": [
+            [
+              -4.953448675543148e-18,
+              -1.5260145577733475e-17,
+              -6.075259110886744e-17,
+              -6.730184985703769e-17
+            ],
+            [
+              6.998525023393931e-17,
+              -2.970713952610282e-17,
+              -2.4801802321963717e-16,
+              -1.9866649558081262e-16
+            ],
+            [
+              6.423897871976614e-18,
+              1.22514845490862e-16,
+              4.7027269231558755e-17,
+              -7.800834631033204e-17
+            ],
+            [
+              -3.539920093165172e-17,
+              2.507759624958972e-16,
+              1.3319423688984422e-16,
+              1.1346175735060804e-16
+            ]
+          ],
+          "real": [
+            [
+              0.021364740937363142,
+              0.04705711384428953,
+              -0.05608795661970951,
+              -0.123537063598628
+            ],
+            [
+              0.0470571138442895,
+              0.10436584948928349,
+              -0.12353706359862791,
+              -0.2739872791294665
+            ],
+            [
+              -0.05608795661970949,
+              -0.12353706359862786,
+              0.14856002331344073,
+              0.327212295729044
+            ],
+            [
+              -0.12353706359862787,
+              -0.2739872791294666,
+              0.327212295729044,
+              0.7257093862598729
+            ]
+          ]
+        },
+        "actual_trace_real": 0.9999999999999603,
+        "analytic_max_mean_bias": "1/128",
+        "energy_axis_means": [
+          -0.9960937499999999,
+          -0.9960937500000002
+        ],
+        "final_joint_reset_entry_error": 2.875500018791164e-14,
+        "finite_reference_passed": true,
+        "full_reset_source_entry_error": 2.875500018791164e-14,
+        "general_mixing_claim": false,
+        "ground_energy_axis_means": [
+          -1.0,
+          -1.0
+        ],
+        "ground_infidelity": 0.003902435302773899,
+        "ground_projector": {
+          "imag": [
+            [
+              0.0,
+              0.0,
+              -0.0,
+              -0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.0,
+              -0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.02144660940672623,
+              0.051776695296636865,
+              -0.051776695296636865,
+              -0.12499999999999997
+            ],
+            [
+              0.051776695296636865,
+              0.12499999999999997,
+              -0.12499999999999997,
+              -0.30177669529663687
+            ],
+            [
+              -0.051776695296636865,
+              -0.12499999999999997,
+              0.12499999999999997,
+              0.30177669529663687
+            ],
+            [
+              -0.12499999999999997,
+              -0.30177669529663687,
+              0.30177669529663687,
+              0.7285533905932737
+            ]
+          ]
+        },
+        "input_energy_frame": "plus",
+        "max_dilation_operator_entry_error": 1.444357059649813e-15,
+        "max_kraus_completeness_entry_error": 2.7755575615628914e-17,
+        "n_system": 2,
+        "reference_system_density": {
+          "imag": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "real": [
+            [
+              0.021364740937363996,
+              0.047057113844291336,
+              -0.05608795661971172,
+              -0.12353706359863274
+            ],
+            [
+              0.04705711384429133,
+              0.1043658494892875,
+              -0.12353706359863273,
+              -0.27398727912947735
+            ],
+            [
+              -0.05608795661971173,
+              -0.12353706359863277,
+              0.14856002331344673,
+              0.32721229572905697
+            ],
+            [
+              -0.12353706359863274,
+              -0.27398727912947735,
+              0.3272122957290569,
+              0.7257093862599017
+            ]
+          ]
+        },
+        "rounds": 8,
+        "sampling_performed": false,
+        "tolerance": 1e-10,
+        "unhalved_trace_norm_target_error": 0.08947551306970958
+      },
+      "name": "n2-plus",
+      "observable_contract": {
+        "absolute_error_allowance": "1/20",
+        "assumptions": [
+          "ideal exact Clifford+T primitives",
+          "independent ideal Born readouts",
+          "fresh complete preparation/reset for every trial"
+        ],
+        "dyadic_log_upper_exponent": 7,
+        "ideal_joint_success_lower_bound": "19/20",
+        "independent_complete_executions": 15556,
+        "physical_success_certified": false,
+        "preparation_allowance": "1/50",
+        "preparation_bias_exact": "1/128",
+        "proof": "2n exp(-N eps^2/2) <= 2n exp(-k) < 2n/2^k <= delta",
+        "retry_count": 0,
+        "sampling_error": "3/100",
+        "sampling_failure_allowance": "1/20",
+        "sampling_performed": false,
+        "single_step_population_survival": "1/2",
+        "task": "simultaneous energy-axis Z_j means; all targets -1"
+      },
+      "parameters": {
+        "arbitrary_H_ground_preparation_claim": false,
+        "coherent_H_step_implemented": false,
+        "environment": "unconditioned reset after every local dilation; no herald/retry",
+        "general_fourier_filter_implemented": false,
+        "global_jump_sum_used": false,
+        "global_phase_radians_display": 0.0,
+        "input_energy_frame": "plus",
+        "method": "Ding-Chen-Lin purely dissipative exact spectral specialization",
+        "n_jump_operators": 2,
+        "n_reusable_ancilla": 1,
+        "n_system": 2,
+        "output": "retained system; bath reset to zero",
+        "physical_resource_estimate": false,
+        "rounds": 8,
+        "single_step_excited_survival_exact": "1/2",
+        "source_parameters": "discrete H/S/T/Tdag/CX words; no arbitrary rotation parameters",
+        "spins": [
+          {
+            "energy_scale": 1.0,
+            "frame_eighths": -1,
+            "gap": 2.0,
+            "lowering_strength_display": 0.7071067811865476,
+            "model_step_time_display": 1.2337005501361697,
+            "physical_coupling": "X"
+          },
+          {
+            "energy_scale": 1.0,
+            "frame_eighths": 1,
+            "gap": 2.0,
+            "lowering_strength_display": 0.7071067811865476,
+            "model_step_time_display": 1.2337005501361697,
+            "physical_coupling": "X"
+          }
+        ]
+      },
+      "scientific_check_performed": true,
+      "source_export_scope": "unconditional state/channel/readout; not a coherently controlled oracle",
+      "source_only": false,
+      "state_source_ledger": {
+        "actual_Clifford_T_sequences_supplied": true,
+        "arbitrary_rotation_synthesis_excluded": false,
+        "baseline": "frozen surface-code baseline unchanged",
+        "classical_bits": 0,
+        "complete_primitive_work": 479,
+        "complete_readout_work": 0,
+        "complete_reset_work": 19,
+        "dependency_depth_per_execution": 224,
+        "exact_T_Tdag_per_execution": 66,
+        "excluded": [
+          "physical initialization/reset/readout faults and timing",
+          "routing and idle exposure",
+          "factory distillation/transport/injection and availability",
+          "controller timing/noise",
+          "classical preprocessing and statistical reporting wall time",
+          "general Fourier/filter queries"
+        ],
+        "executions": 1,
+        "instructions_per_execution": 479,
+        "logical_qubits": 3,
+        "physical_estimate_status": "not computed: reset-aware routed instrument model required",
+        "primitive_counts_per_execution": {
+          "cx": 64,
+          "h": 198,
+          "reset": 19,
+          "s": 66,
+          "sdg": 66,
+          "t": 33,
+          "tdg": 33
+        }
+      }
+    }
+  ],
+  "elapsed_wall_seconds": 0.6079645410063677,
+  "environment": {
+    "backend": "CPU",
+    "original_circuit_sources": true,
+    "owned_source_status_at_execution": [],
+    "packages": {
+      "numpy": "2.5.4",
+      "pytest": "9.2.0",
+      "qiskit": "2.6.2",
+      "scipy": "1.18.1"
+    },
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.12.14",
+    "requirements_lock_sha256": "6a74e5959e5b64c95e820aad7032b4240747cb92541878ea72c9cc55b86a3088",
+    "sampling_performed": false,
+    "seed": null,
+    "source_base_commit_at_execution": "90216bf4152798aaab276688857aece43fd53fc0",
+    "source_commit_scope": "base commit plus separately bound actual source hashes; not a clean-HEAD assertion",
+    "source_sha256": {
+      "scripts/generate_ground_single_ancilla.py": "4bead9e08b7a49ef0b47a09908147be88420dae3c284e137bc0d3f3cd9a11999",
+      "src/openquantum/simulation/ground_single_ancilla.py": "063216ed1e678548f7e378cfafbfb9904d5891340edb293542ed1a2b4cb8acb9",
+      "tests/test_ground_single_ancilla.py": "c72b4c319709ed856d171ecad4bcf51c1719a66a36474e82ea7685383cb0cb7c"
+    }
+  },
+  "full_H_plus_K_transient_simulated": false,
+  "general_H_mixing_proved": false,
+  "general_fourier_quadrature_implemented": false,
+  "original_general_algorithm_complete": false,
+  "physical_resource_result": false,
+  "schema": "openquantum.ground_single_ancilla.v1",
+  "scope": "purely dissipative exact reflection-spectrum/local-jump specialization"
+}

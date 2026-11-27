@@ -1,0 +1,219 @@
+{
+  "ledger": {
+    "classical_record_bits": 492,
+    "controlled_base_access_calls": 5166,
+    "controlled_product_step_calls": 170478,
+    "counts_method": "recursively expand exact primitive definitions and charge every shell instruction",
+    "depth_status": "serial instruction upper bound; no routed scheduling/factory timing",
+    "full_output_simulated_here": false,
+    "outer_source_statements": 1078,
+    "peak_logical_qubits": 10,
+    "primitive_definition_counts": {
+      "hamiltonian_base": {
+        "cx": 4092,
+        "h": 2112,
+        "p": 2,
+        "rz": 1782,
+        "s": 528,
+        "sdg": 528
+      },
+      "hamiltonian_step": {
+        "cx": 124,
+        "h": 64,
+        "rz": 54,
+        "s": 16,
+        "sdg": 16
+      },
+      "retained_qpe_round": {
+        "cx": 257835,
+        "h": 133068,
+        "p": 171,
+        "rz": 112266,
+        "s": 33264,
+        "sdg": 33264
+      }
+    },
+    "primitive_definition_lengths": {
+      "hamiltonian_base": 9044,
+      "hamiltonian_step": 274,
+      "retained_qpe_round": 569868
+    },
+    "primitive_expansion_materialized": false,
+    "qft_calls": 82,
+    "serial_primitive_depth_upper": 46730172,
+    "surface_code_baseline_changed": false,
+    "target_preparations": 2,
+    "unique_definition_statements": 468,
+    "whole_output_primitive_counts": {
+      "cx": 21142470,
+      "h": 10911576,
+      "measure": 492,
+      "p": 14022,
+      "reset": 500,
+      "rz": 9205812,
+      "s": 2727648,
+      "sdg": 2727648,
+      "x": 4
+    },
+    "whole_output_primitive_operations": 46730172
+  },
+  "metadata": {
+    "basis_control_strategy": "unconditional basis/parity, conditional central rotation, full uncomputation",
+    "classical_record_bits": 492,
+    "classical_recovery": "median of each group; minimum energy across groups, respecting phase orientation",
+    "clock_strategy": "recycled",
+    "data_qubits": 4,
+    "encoding": {
+      "center": -0.09057898608834869,
+      "encoding_arithmetic_certified_here": false,
+      "normalization_arithmetic": "fixed binary64 normalized input; beta rounded upward",
+      "pauli_norm_bound": 1.894493149217654,
+      "phase_interval_status": "nominal exact-arithmetic true-H normalization; actual-source phase/window needs full roundoff/access certificate",
+      "phase_map": "phi=(E-shift)/span",
+      "phase_orientation": "increasing energy",
+      "shift": -3.8795652845236566,
+      "span": 7.577972596870616,
+      "true_phase_interval": [
+        0.25,
+        0.75
+      ]
+    },
+    "energy_grid_error": 0.11840582182610337,
+    "energy_shift_phase_included": true,
+    "evolution_time": -0.829138034858331,
+    "exclusions": [
+      "upstream SCF/integrals/mapping and incoming Hamiltonian errors",
+      "certification of supplied overlap/preparation/analytic-angle approximation promises",
+      "actual-source normalization/window and gate arithmetic, including ill-conditioned center/norm ratios",
+      "rotation synthesis, physical faults, routing, factories and controller latency"
+    ],
+    "fixture": {
+      "basis": "STO-3G",
+      "bond_length_angstrom": 0.735,
+      "commit": "d86d4a0306f8f4af8918c9eb9e3eae4622192f45",
+      "electronic_notebook": "docs/tutorials/06_qubit_mappers.ipynb",
+      "electronic_notebook_sha256": "560c1b4c4863cabef7b2cf8b2d5975695bfc0782fd1cbed2156aed6b778374bd",
+      "electronic_stdout_cell": 6,
+      "fresh_integrals_mapping_scf": false,
+      "full_four_wire_hilbert_space": true,
+      "hf_basis_integer": 5,
+      "hf_qubit_occupation_q0_first": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "mapper": "Jordan-Wigner",
+      "molecule": "H2",
+      "nuclear_notebook": "docs/tutorials/01_electronic_structure.ipynb",
+      "nuclear_notebook_sha256": "d22a8646af6af5d83218c9351832e2b0f3e8dd21f6ae15896b205ab35d0bb33f",
+      "nuclear_stdout_cell": 12,
+      "pauli_label_order": "q[n-1] ... q[0]",
+      "repository": "qiskit-community/qiskit-nature",
+      "tag": "0.7.2",
+      "upstream_license": "Apache-2.0"
+    },
+    "formal_proof_reproduced": false,
+    "ground_energy_output_certified_here": false,
+    "groups": 2,
+    "identity_phase_included": true,
+    "independent_groups": true,
+    "model": "stored four-spin-orbital H2 JW Hamiltonian including nuclear shift",
+    "nonidentity_terms": 14,
+    "order": 2,
+    "pauli_terms": [
+      [
+        -0.09057898608834869,
+        "IIII"
+      ],
+      [
+        0.17218393261915543,
+        "IIIZ"
+      ],
+      [
+        -0.2257534922240237,
+        "IIZI"
+      ],
+      [
+        0.12091263261776633,
+        "IIZZ"
+      ],
+      [
+        0.17218393261915543,
+        "IZII"
+      ],
+      [
+        0.16892753870087907,
+        "IZIZ"
+      ],
+      [
+        0.045232799946057826,
+        "YYYY"
+      ],
+      [
+        0.045232799946057826,
+        "XXYY"
+      ],
+      [
+        0.045232799946057826,
+        "YYXX"
+      ],
+      [
+        0.045232799946057826,
+        "XXXX"
+      ],
+      [
+        -0.22575349222402363,
+        "ZIII"
+      ],
+      [
+        0.1661454325638241,
+        "ZIIZ"
+      ],
+      [
+        0.16614543256382408,
+        "IZZI"
+      ],
+      [
+        0.1746434306830045,
+        "ZIZI"
+      ],
+      [
+        0.12091263261776633,
+        "ZZII"
+      ]
+    ],
+    "peak_logical_qubits": 10,
+    "phase_bits": 6,
+    "power_strategy": "literal base calls; no analytic longer-time shortcut",
+    "preparation": "HF|0101>, X on data q0 andq2",
+    "preparation_operations": [
+      {
+        "gate": "x",
+        "wires": [
+          0
+        ]
+      },
+      {
+        "gate": "x",
+        "wires": [
+          2
+        ]
+      }
+    ],
+    "promises_proved_here": false,
+    "readout_word": "sum(clock_bit[j]*2**j), with group-major then round-major records",
+    "rounds": 41,
+    "steps": 33,
+    "supplied_promises": {
+      "controlled_base_operator_error_upper": 1.4703237549480672e-05,
+      "requested_energy_error": 0.11840582182610393,
+      "true_H_ground_overlap_lower": 0.98
+    },
+    "synthesis_or_physical_execution": false,
+    "target_preparations": 2,
+    "target_retained_within_group": true,
+    "term_exponentials_per_step": 27,
+    "two_neighbor_median_alias_window_applies": true
+  }
+}

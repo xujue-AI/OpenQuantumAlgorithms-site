@@ -1,0 +1,1406 @@
+{
+  "Jupyter_kernel_executed": false,
+  "cases": [
+    {
+      "QASM": {
+        "B": {
+          "bytes": 2478,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "4b8ac1a9e5a4ebe10e5dafdd2357d195ab447116cce5b3ab2315ad2170ca7bdd",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "OAA": {
+          "bytes": 8112,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "72cce11990338aa8fc902a15dcb1071d4b90c66eb6c15465db67eddacc084805",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "complete-trial": {
+          "bytes": 8245,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "8357d04665a473e0418e108b87b641a006185ffd253cfaa48a2ed4cf4d16bf91",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "heralded-trial": {
+          "bytes": 2641,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "0454c2dd809ece28a8d49504452754b69879c10a598770a37e5fcd3367b6edbf",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        }
+      },
+      "checks": {
+        "B_complete_clean_domain_residual": 2.887413745249874e-15,
+        "G_complete_clean_domain_residual": 1.427187946667812e-14,
+        "Kraus_completeness_residual": 2.8754776337791554e-14,
+        "all_Kraus_outcome_count": 8,
+        "classical_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "5/3",
+          "eligible": true,
+          "estimator_absolute_range": "5/3",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "371293/1014525000",
+          "lambda_l1": "13/15",
+          "local_signed_channel_bound": "371293/1014525000",
+          "order": 4,
+          "segments": 1
+        },
+        "complete_channel_reference_residual": 2.8088642523199003e-14,
+        "direct_reset_density_residual": 1.3911054626160788e-15,
+        "direct_reset_replay_executed": true,
+        "good_block_formula_residual": 1.4161335595280146e-14,
+        "ideal_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "5/3",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "2534322514384027812448890757/19184797677061152000000000000000",
+          "lambda_l1": "13/15",
+          "local_M_minus_U_bound": "371293/33728400000",
+          "local_OAA_good_block_bound": "2534322514384027812448890757/76739190708244608000000000000000",
+          "order": 4,
+          "segments": 1
+        },
+        "local_M_operator_error": 2.003734488690125e-07,
+        "prepared_Z_error": 2.562435834074783e-07,
+        "prepared_state_trace_distance": 1.976980300533032e-07,
+        "signed_classical_Z_error": 2.629794293440568e-07,
+        "signed_density_not_a_prepared_quantum_state": true,
+        "simulation_executed": true,
+        "source_work_reserved": 78592
+      },
+      "conditional_channel_error_target": "1/100",
+      "conditional_source_model_target_met": true,
+      "configuration": {
+        "J": "1",
+        "g": "1/5",
+        "h": "2/3",
+        "input_kind": "plus-i",
+        "n": 1,
+        "order_terms": 2,
+        "recipe": "published",
+        "segments": 1,
+        "support_max": 0,
+        "time": "1/4"
+      },
+      "counts": {
+        "classical_bits": 1,
+        "dependency_depth": 465,
+        "gate_counts": {
+          "cx": 228,
+          "h": 81,
+          "measure": 1,
+          "reset": 7,
+          "ry": 30,
+          "rz": 72,
+          "s": 1,
+          "t": 82,
+          "tdg": 72,
+          "x": 40,
+          "z": 10
+        },
+        "known_T_Tdagger": 154,
+        "logical_qubits": 4,
+        "physical_qubits_runtime_or_routing": null,
+        "primitive_actions": 624,
+        "readout_bits": 1,
+        "resets": 7,
+        "unsynthesized_rotation_occurrences": 102
+      },
+      "name": "n1-order4",
+      "prepared_input_numerical_target_met": true,
+      "resource_plan": {
+        "all_trials_fresh": true,
+        "allocated_trials_executed": false,
+        "classical_full_trials": 37038,
+        "classical_signed_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "5/3",
+          "eligible": true,
+          "estimator_absolute_range": "5/3",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "371293/1014525000",
+          "lambda_l1": "13/15",
+          "local_signed_channel_bound": "371293/1014525000",
+          "order": 4,
+          "segments": 1
+        },
+        "missing": [
+          "IEEE/rotation-loader error certification",
+          "native rotation synthesis",
+          "physical faults/factories/routing",
+          "reset/controller/readout durations"
+        ],
+        "rational_log_upper": "6",
+        "statistical_error": "3/100",
+        "statistical_failure": "1/200",
+        "unconditional_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "5/3",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "2534322514384027812448890757/19184797677061152000000000000000",
+          "lambda_l1": "13/15",
+          "local_M_minus_U_bound": "371293/33728400000",
+          "local_OAA_good_block_bound": "2534322514384027812448890757/76739190708244608000000000000000",
+          "order": 4,
+          "segments": 1
+        },
+        "unconditional_full_trials": 13334
+      },
+      "uniform_backend_or_physical_target_certified": false
+    },
+    {
+      "QASM": {
+        "B": {
+          "bytes": 4076,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "5c9fa845d357bc3fe8ce261c79cd09bf14afebc8930e0b6c665c50367acc0039",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "OAA": {
+          "bytes": 12906,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "a9177342bb1ffa41add83e703da6ec97b8f289b620bc15286aa51bc2bba28ca3",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "complete-trial": {
+          "bytes": 25968,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "877c832dc2f3dcd72738573a7983dd944118db35d5990611b85565b6337a5c6b",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        }
+      },
+      "checks": {
+        "B_complete_clean_domain_residual": 4.002587138044516e-15,
+        "G_complete_clean_domain_residual": 1.9031178710463443e-14,
+        "Kraus_completeness_residual": 3.930189507173054e-14,
+        "all_Kraus_outcome_count": 8,
+        "classical_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "5/3",
+          "eligible": true,
+          "estimator_absolute_range": "25/9",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "3605752712476952401/480710823120000000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "115856201/31006800000",
+          "order": 4,
+          "segments": 2
+        },
+        "complete_channel_reference_residual": 7.28306320650359e-14,
+        "direct_reset_density_residual": 5.497688238956911e-15,
+        "direct_reset_replay_executed": true,
+        "good_block_formula_residual": 1.9485916462815714e-14,
+        "ideal_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "5/3",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "775186859281160898752967613288601/294379846333561110528000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "115856201/1055980800000",
+          "local_OAA_good_block_bound": "775186859281160898752967613288601/2355038770668488884224000000000000000",
+          "order": 4,
+          "segments": 2
+        },
+        "local_M_operator_error": 1.298265458711187e-06,
+        "prepared_Z_error": 3.704950552428643e-07,
+        "prepared_state_trace_distance": 1.6123500811945066e-06,
+        "signed_classical_Z_error": 4.879673295449943e-07,
+        "signed_density_not_a_prepared_quantum_state": true,
+        "simulation_executed": true,
+        "source_work_reserved": 461824
+      },
+      "conditional_channel_error_target": "1/100",
+      "conditional_source_model_target_met": true,
+      "configuration": {
+        "J": "1",
+        "g": "1/5",
+        "h": "2/3",
+        "input_kind": "plus-i",
+        "n": 2,
+        "order_terms": 2,
+        "recipe": "published",
+        "segments": 2,
+        "support_max": 0,
+        "time": "1/4"
+      },
+      "counts": {
+        "classical_bits": 2,
+        "dependency_depth": 1288,
+        "gate_counts": {
+          "cx": 744,
+          "h": 233,
+          "measure": 2,
+          "reset": 11,
+          "ry": 60,
+          "rz": 360,
+          "s": 1,
+          "t": 164,
+          "tdg": 144,
+          "x": 80,
+          "z": 20
+        },
+        "known_T_Tdagger": 308,
+        "logical_qubits": 5,
+        "physical_qubits_runtime_or_routing": null,
+        "primitive_actions": 1819,
+        "readout_bits": 2,
+        "resets": 11,
+        "unsynthesized_rotation_occurrences": 420
+      },
+      "name": "n2-order4-two-segments",
+      "prepared_input_numerical_target_met": true,
+      "resource_plan": {
+        "all_trials_fresh": true,
+        "allocated_trials_executed": false,
+        "classical_full_trials": 102881,
+        "classical_signed_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "5/3",
+          "eligible": true,
+          "estimator_absolute_range": "25/9",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "3605752712476952401/480710823120000000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "115856201/31006800000",
+          "order": 4,
+          "segments": 2
+        },
+        "missing": [
+          "IEEE/rotation-loader error certification",
+          "native rotation synthesis",
+          "physical faults/factories/routing",
+          "reset/controller/readout durations"
+        ],
+        "rational_log_upper": "6",
+        "statistical_error": "3/100",
+        "statistical_failure": "1/200",
+        "unconditional_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "5/3",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "775186859281160898752967613288601/294379846333561110528000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "115856201/1055980800000",
+          "local_OAA_good_block_bound": "775186859281160898752967613288601/2355038770668488884224000000000000000",
+          "order": 4,
+          "segments": 2
+        },
+        "unconditional_full_trials": 13334
+      },
+      "uniform_backend_or_physical_target_certified": false
+    },
+    {
+      "QASM": {
+        "B": {
+          "bytes": 10880,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "36c3414a21782862efd8e5003685f29c038f6287929adfc8556263508bf8f8a4",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "OAA": {
+          "bytes": 34018,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "aec312c56253f8c35daf7e19e531b4e334ff994b7c4180c576f2d2c2b74a1213",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "complete-trial": {
+          "bytes": 34233,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "7a9f0ac5e2fd8dfdc9aa64f1107aff9d76e22b05c475b514ecb98f47c0ead125",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "heralded-trial": {
+          "bytes": 11145,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "cedd853e9966f137bf838b3d981126851e6417caa4bdc1dca0203f1e68df6ff4",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        }
+      },
+      "checks": {
+        "B_complete_clean_domain_residual": 1.718803658357357e-14,
+        "G_complete_clean_domain_residual": 6.01085684539803e-14,
+        "Kraus_completeness_residual": 1.1945999744966684e-13,
+        "all_Kraus_outcome_count": 32,
+        "classical_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "17/9",
+          "eligible": true,
+          "estimator_absolute_range": "17/9",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "2531805560453/411276285000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "2531805560453/411276285000000",
+          "order": 6,
+          "segments": 1
+        },
+        "complete_channel_reference_residual": 1.1024514645647672e-13,
+        "direct_reset_replay_executed": false,
+        "good_block_formula_residual": 5.816212493379178e-14,
+        "ideal_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "17/9",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "51220196392054655730680618586477672493259079677/97891562744234011914387996672000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "2531805560453/58066424640000000",
+          "local_OAA_good_block_bound": "51220196392054655730680618586477672493259079677/391566250976936047657551986688000000000000000000000",
+          "order": 6,
+          "segments": 1
+        },
+        "local_M_operator_error": 5.1943976981295436e-08,
+        "prepared_Z_error": 3.592319838471858e-08,
+        "prepared_state_trace_distance": 3.005229922648876e-08,
+        "signed_classical_Z_error": 4.136105970740933e-08,
+        "signed_density_not_a_prepared_quantum_state": true,
+        "simulation_executed": true,
+        "source_work_reserved": 10223616
+      },
+      "conditional_channel_error_target": "1/100",
+      "conditional_source_model_target_met": true,
+      "configuration": {
+        "J": "1",
+        "g": "1/5",
+        "h": "2/3",
+        "input_kind": "plus-i",
+        "n": 2,
+        "order_terms": 3,
+        "recipe": "published",
+        "segments": 1,
+        "support_max": 0,
+        "time": "1/4"
+      },
+      "counts": {
+        "classical_bits": 2,
+        "dependency_depth": 1691,
+        "gate_counts": {
+          "cx": 1020,
+          "h": 329,
+          "measure": 2,
+          "reset": 12,
+          "ry": 42,
+          "rz": 420,
+          "s": 1,
+          "t": 292,
+          "tdg": 268,
+          "x": 116,
+          "z": 10
+        },
+        "known_T_Tdagger": 560,
+        "logical_qubits": 7,
+        "physical_qubits_runtime_or_routing": null,
+        "primitive_actions": 2512,
+        "readout_bits": 2,
+        "resets": 12,
+        "unsynthesized_rotation_occurrences": 462
+      },
+      "name": "n2-order6",
+      "prepared_input_numerical_target_met": true,
+      "resource_plan": {
+        "all_trials_fresh": true,
+        "allocated_trials_executed": false,
+        "classical_full_trials": 47573,
+        "classical_signed_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "17/9",
+          "eligible": true,
+          "estimator_absolute_range": "17/9",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "2531805560453/411276285000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "2531805560453/411276285000000",
+          "order": 6,
+          "segments": 1
+        },
+        "missing": [
+          "IEEE/rotation-loader error certification",
+          "native rotation synthesis",
+          "physical faults/factories/routing",
+          "reset/controller/readout durations"
+        ],
+        "rational_log_upper": "6",
+        "statistical_error": "3/100",
+        "statistical_failure": "1/200",
+        "unconditional_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "17/9",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "51220196392054655730680618586477672493259079677/97891562744234011914387996672000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "2531805560453/58066424640000000",
+          "local_OAA_good_block_bound": "51220196392054655730680618586477672493259079677/391566250976936047657551986688000000000000000000000",
+          "order": 6,
+          "segments": 1
+        },
+        "unconditional_full_trials": 13334
+      },
+      "uniform_backend_or_physical_target_certified": false
+    },
+    {
+      "QASM": {
+        "B": {
+          "bytes": 19188,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "1dfb2287ddc6c2448137058b11eebd969bf956f6e64dc3e79a2c7d1f59819fc5",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "OAA": {
+          "bytes": 58950,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "d60b4b5ebf30d83c195e038e5240c0b2ad788d25a23acf572263f944ca75500e",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "complete-trial": {
+          "bytes": 59165,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "b3a1ee9c4bda29a1cdcd0a4487b5d2c64cd0d8775b1d38b0158ee6cd22c10e6b",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "heralded-trial": {
+          "bytes": 19453,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "af24e14dc98dabefb33a4a51f93b7ae7cbb0706c046cca38d6a227ca89cdb38e",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        }
+      },
+      "checks": {
+        "B_complete_clean_domain_residual": 2.6868002908661863e-14,
+        "G_complete_clean_domain_residual": 7.400850275593872e-14,
+        "Kraus_completeness_residual": 1.5620837956475953e-13,
+        "all_Kraus_outcome_count": 32,
+        "classical_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "27547/14400",
+          "eligible": true,
+          "estimator_absolute_range": "27547/14400",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "13732690002023482067/88796393441280000000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "13732690002023482067/88796393441280000000000",
+          "order": 8,
+          "segments": 1
+        },
+        "complete_channel_reference_residual": 1.3711254488376093e-13,
+        "direct_reset_replay_executed": false,
+        "good_block_formula_residual": 7.59579642606214e-14,
+        "ideal_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "27547/14400",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "198336022523493639117377354374009730925082106831483120909772247356394763/59048927248011657216262219603091936062017110016000000000000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "13732690002023482067/49062235857223680000000000",
+          "local_OAA_good_block_bound": "198336022523493639117377354374009730925082106831483120909772247356394763/236195708992046628865048878412367744248068440064000000000000000000000000000000",
+          "order": 8,
+          "segments": 1
+        },
+        "local_M_operator_error": 4.465590464982383e-11,
+        "prepared_Z_error": 2.6859342874830086e-11,
+        "prepared_state_trace_distance": 2.8713118531249472e-11,
+        "signed_classical_Z_error": 2.7669358124149423e-11,
+        "signed_density_not_a_prepared_quantum_state": true,
+        "simulation_executed": true,
+        "source_work_reserved": 15691776
+      },
+      "conditional_channel_error_target": "1/100",
+      "conditional_source_model_target_met": true,
+      "configuration": {
+        "J": "1",
+        "g": "1/5",
+        "h": "2/3",
+        "input_kind": "plus-i",
+        "n": 2,
+        "order_terms": 4,
+        "recipe": "published",
+        "segments": 1,
+        "support_max": 0,
+        "time": "1/4"
+      },
+      "counts": {
+        "classical_bits": 2,
+        "dependency_depth": 2669,
+        "gate_counts": {
+          "cx": 1608,
+          "h": 521,
+          "measure": 2,
+          "reset": 12,
+          "ry": 54,
+          "rz": 780,
+          "s": 1,
+          "t": 378,
+          "tdg": 350,
+          "x": 128,
+          "z": 13
+        },
+        "known_T_Tdagger": 728,
+        "logical_qubits": 7,
+        "physical_qubits_runtime_or_routing": null,
+        "primitive_actions": 3847,
+        "readout_bits": 2,
+        "resets": 12,
+        "unsynthesized_rotation_occurrences": 834
+      },
+      "name": "n2-order8",
+      "prepared_input_numerical_target_met": true,
+      "resource_plan": {
+        "all_trials_fresh": true,
+        "allocated_trials_executed": false,
+        "classical_full_trials": 48794,
+        "classical_signed_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "27547/14400",
+          "eligible": true,
+          "estimator_absolute_range": "27547/14400",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "13732690002023482067/88796393441280000000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "13732690002023482067/88796393441280000000000",
+          "order": 8,
+          "segments": 1
+        },
+        "missing": [
+          "IEEE/rotation-loader error certification",
+          "native rotation synthesis",
+          "physical faults/factories/routing",
+          "reset/controller/readout durations"
+        ],
+        "rational_log_upper": "6",
+        "statistical_error": "3/100",
+        "statistical_failure": "1/200",
+        "unconditional_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "27547/14400",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "198336022523493639117377354374009730925082106831483120909772247356394763/59048927248011657216262219603091936062017110016000000000000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "13732690002023482067/49062235857223680000000000",
+          "local_OAA_good_block_bound": "198336022523493639117377354374009730925082106831483120909772247356394763/236195708992046628865048878412367744248068440064000000000000000000000000000000",
+          "order": 8,
+          "segments": 1
+        },
+        "unconditional_full_trials": 13334
+      },
+      "uniform_backend_or_physical_target_certified": false
+    },
+    {
+      "QASM": {
+        "B": {
+          "bytes": 13554,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "22e0115323baa7c42222dfef1e5aeadf079543a1ba06c3faedb0baa7e3a02601",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "OAA": {
+          "bytes": 42040,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "22e41a18b7719e3eb4a1e8087f7973eb2bb5f4941a2a62265b1bc6a0af28b03b",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "complete-trial": {
+          "bytes": 42255,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "1af8f348dea3f1902ef9751c19f24815db656ab2e318de5ad62dbef7b1edb796",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "heralded-trial": {
+          "bytes": 13819,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "dc7f490a458e00c0b036239984f8317b81ee4f65890892e2c78eac57990d7260",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        }
+      },
+      "checks": {
+        "B_complete_clean_domain_residual": 1.7228927034405705e-14,
+        "G_complete_clean_domain_residual": 5.6290633951227815e-14,
+        "Kraus_completeness_residual": 1.1657341758564144e-13,
+        "all_Kraus_outcome_count": 32,
+        "classical_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "4/3",
+          "eligible": true,
+          "estimator_absolute_range": "4/3",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "194754273881/39169170000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "194754273881/39169170000000",
+          "order": 6,
+          "segments": 1
+        },
+        "complete_channel_reference_residual": 1.0946799034204043e-13,
+        "direct_reset_replay_executed": false,
+        "good_block_formula_residual": 5.675067101468923e-14,
+        "ideal_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "4/3",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "35736948648866702622953130061845837128656841/84562412477472421478793216000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "194754273881/5530135680000000",
+          "local_OAA_good_block_bound": "35736948648866702622953130061845837128656841/338249649909889685915172864000000000000000000000",
+          "order": 6,
+          "segments": 1
+        },
+        "local_M_operator_error": 2.307588507620681e-08,
+        "prepared_Z_error": 1.5954434844436816e-08,
+        "prepared_state_trace_distance": 1.334926511015192e-08,
+        "signed_classical_Z_error": 1.8370920481028397e-08,
+        "signed_density_not_a_prepared_quantum_state": true,
+        "simulation_executed": true,
+        "source_work_reserved": 11501568
+      },
+      "conditional_channel_error_target": "1/100",
+      "conditional_source_model_target_met": true,
+      "configuration": {
+        "J": "1",
+        "g": "1/5",
+        "h": "2/3",
+        "input_kind": "plus-i",
+        "n": 2,
+        "order_terms": 3,
+        "recipe": "l1",
+        "segments": 1,
+        "support_max": 6,
+        "time": "1/4"
+      },
+      "counts": {
+        "classical_bits": 2,
+        "dependency_depth": 1931,
+        "gate_counts": {
+          "cx": 1164,
+          "h": 377,
+          "measure": 2,
+          "reset": 12,
+          "ry": 42,
+          "rz": 540,
+          "s": 1,
+          "t": 292,
+          "tdg": 268,
+          "x": 116,
+          "z": 10
+        },
+        "known_T_Tdagger": 560,
+        "logical_qubits": 7,
+        "physical_qubits_runtime_or_routing": null,
+        "primitive_actions": 2824,
+        "readout_bits": 2,
+        "resets": 12,
+        "unsynthesized_rotation_occurrences": 582
+      },
+      "name": "n2-order6-fixed-grid-L1",
+      "prepared_input_numerical_target_met": true,
+      "resource_plan": {
+        "all_trials_fresh": true,
+        "allocated_trials_executed": false,
+        "classical_full_trials": 23704,
+        "classical_signed_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "4/3",
+          "eligible": true,
+          "estimator_absolute_range": "4/3",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "194754273881/39169170000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "194754273881/39169170000000",
+          "order": 6,
+          "segments": 1
+        },
+        "missing": [
+          "IEEE/rotation-loader error certification",
+          "native rotation synthesis",
+          "physical faults/factories/routing",
+          "reset/controller/readout durations"
+        ],
+        "rational_log_upper": "6",
+        "statistical_error": "3/100",
+        "statistical_failure": "1/200",
+        "unconditional_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "4/3",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "35736948648866702622953130061845837128656841/84562412477472421478793216000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "194754273881/5530135680000000",
+          "local_OAA_good_block_bound": "35736948648866702622953130061845837128656841/338249649909889685915172864000000000000000000000",
+          "order": 6,
+          "segments": 1
+        },
+        "unconditional_full_trials": 13334
+      },
+      "uniform_backend_or_physical_target_certified": false
+    },
+    {
+      "QASM": {
+        "B": {
+          "bytes": 37952,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "c11510aa0f973b0a252884d5a7d08de94473339ce04043fdcde157c46e17c3aa",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "OAA": {
+          "bytes": 115234,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "37e3563a6c773a240aae5856027e17a11057b61fa0c723b0710f4d4809398efd",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "complete-trial": {
+          "bytes": 115449,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "4ce8fd41e5cba29cc0675ad8a0edd45e862a3163c09a47f59ba303836538fcd2",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "heralded-trial": {
+          "bytes": 38217,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "8f7bd4a6191aad47979853b3aaba7bdc1dde01638edf0efb620b9727528e3bea",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        }
+      },
+      "checks": {
+        "B_complete_clean_domain_residual": 2.630263680247465e-14,
+        "G_complete_clean_domain_residual": 8.109234956409662e-14,
+        "Kraus_completeness_residual": 1.4954704141700859e-13,
+        "all_Kraus_outcome_count": 32,
+        "classical_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "22895/14703",
+          "eligible": true,
+          "estimator_absolute_range": "22895/14703",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "3661185594688919/671888357595000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "3661185594688919/671888357595000000",
+          "order": 6,
+          "segments": 1
+        },
+        "complete_channel_reference_residual": 1.578737143451614e-13,
+        "direct_reset_replay_executed": false,
+        "good_block_formula_residual": 7.316127551397805e-14,
+        "ideal_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "22895/14703",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "197678047720733394718652392400142438739343589635100055559/426811001246841420243638368195642638336000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "3661185594688919/94861182386880000000",
+          "local_OAA_good_block_bound": "197678047720733394718652392400142438739343589635100055559/1707244004987365680974553472782570553344000000000000000000000",
+          "order": 6,
+          "segments": 1
+        },
+        "local_M_operator_error": 4.6343852955935904e-12,
+        "prepared_Z_error": 3.2146681150672247e-12,
+        "prepared_state_trace_distance": 2.671690089281606e-12,
+        "signed_classical_Z_error": 3.6595414199001145e-12,
+        "signed_density_not_a_prepared_quantum_state": true,
+        "simulation_executed": true,
+        "source_work_reserved": 27475968
+      },
+      "conditional_channel_error_target": "1/100",
+      "conditional_source_model_target_met": true,
+      "configuration": {
+        "J": "1",
+        "g": "1/5",
+        "h": "2/3",
+        "input_kind": "plus-i",
+        "n": 2,
+        "order_terms": 3,
+        "recipe": "chebyshev",
+        "segments": 1,
+        "support_max": 0,
+        "time": "1/4"
+      },
+      "counts": {
+        "classical_bits": 2,
+        "dependency_depth": 4931,
+        "gate_counts": {
+          "cx": 2964,
+          "h": 977,
+          "measure": 2,
+          "reset": 12,
+          "ry": 42,
+          "rz": 2040,
+          "s": 1,
+          "t": 292,
+          "tdg": 268,
+          "x": 116,
+          "z": 10
+        },
+        "known_T_Tdagger": 560,
+        "logical_qubits": 7,
+        "physical_qubits_runtime_or_routing": null,
+        "primitive_actions": 6724,
+        "readout_bits": 2,
+        "resets": 12,
+        "unsynthesized_rotation_occurrences": 2082
+      },
+      "name": "n2-order6-Chebyshev",
+      "prepared_input_numerical_target_met": true,
+      "resource_plan": {
+        "all_trials_fresh": true,
+        "allocated_trials_executed": false,
+        "classical_full_trials": 32331,
+        "classical_signed_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "22895/14703",
+          "eligible": true,
+          "estimator_absolute_range": "22895/14703",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "3661185594688919/671888357595000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "3661185594688919/671888357595000000",
+          "order": 6,
+          "segments": 1
+        },
+        "missing": [
+          "IEEE/rotation-loader error certification",
+          "native rotation synthesis",
+          "physical faults/factories/routing",
+          "reset/controller/readout durations"
+        ],
+        "rational_log_upper": "6",
+        "statistical_error": "3/100",
+        "statistical_failure": "1/200",
+        "unconditional_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "22895/14703",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "197678047720733394718652392400142438739343589635100055559/426811001246841420243638368195642638336000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "3661185594688919/94861182386880000000",
+          "local_OAA_good_block_bound": "197678047720733394718652392400142438739343589635100055559/1707244004987365680974553472782570553344000000000000000000000",
+          "order": 6,
+          "segments": 1
+        },
+        "unconditional_full_trials": 13334
+      },
+      "uniform_backend_or_physical_target_certified": false
+    },
+    {
+      "QASM": {
+        "B": {
+          "bytes": 29542,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "971291a919662b7ec86477d9bcd8e98c1c0e07bbedc18840652788d8fcf64022",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "OAA": {
+          "bytes": 90020,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "0090b8b7b7b93623109167df06cf0e3a5704a566dbb5d09538bb3ff52f1a8127",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "complete-trial": {
+          "bytes": 90235,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "5242b663e374ce6248dccdd814cb036c185fc0d7a411c215473b991c90f27799",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "heralded-trial": {
+          "bytes": 29807,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "765c29fe76f5848127dbc956dfc84d16f57f8be43771e65bda563877a0e51dbe",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        }
+      },
+      "checks": {
+        "B_complete_clean_domain_residual": 4.036183762064513e-14,
+        "G_complete_clean_domain_residual": 1.2563362573159383e-13,
+        "Kraus_completeness_residual": 2.2071233729548112e-13,
+        "all_Kraus_outcome_count": 32,
+        "classical_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "21900089/11995200",
+          "eligible": true,
+          "estimator_absolute_range": "21900089/11995200",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "18653561575112406903494449/7515972730878796800000000000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "18653561575112406903494449/7515972730878796800000000000000",
+          "order": 10,
+          "segments": 1
+        },
+        "complete_channel_reference_residual": 2.2037927042929842e-13,
+        "direct_reset_replay_executed": false,
+        "good_block_formula_residual": 1.0803899432753636e-13,
+        "ideal_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "21900089/11995200",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "30035959006778244987086005080484654566098055711102949911782490081196823423138664122862464200849/2198177383241681636443267543210947318332379538546704110321664000000000000000000000000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "18653561575112406903494449/16381898983978382131200000000000000",
+          "local_OAA_good_block_bound": "30035959006778244987086005080484654566098055711102949911782490081196823423138664122862464200849/8792709532966726545773070172843789273329518154186816441286656000000000000000000000000000000000000000000",
+          "order": 10,
+          "segments": 1
+        },
+        "local_M_operator_error": 1.4340553826740056e-14,
+        "prepared_Z_error": 7.146887291030175e-14,
+        "prepared_state_trace_distance": 1.0421514449453396e-13,
+        "signed_classical_Z_error": 5.223252389831474e-15,
+        "signed_density_not_a_prepared_quantum_state": true,
+        "simulation_executed": true,
+        "source_work_reserved": 22966272
+      },
+      "conditional_channel_error_target": "1/1000000",
+      "conditional_source_model_target_met": true,
+      "configuration": {
+        "J": "1",
+        "g": "1/5",
+        "h": "2/3",
+        "input_kind": "plus-i",
+        "n": 2,
+        "order_terms": 5,
+        "recipe": "published",
+        "segments": 1,
+        "support_max": 0,
+        "time": "1/4"
+      },
+      "counts": {
+        "classical_bits": 2,
+        "dependency_depth": 3998,
+        "gate_counts": {
+          "cx": 2412,
+          "h": 785,
+          "measure": 2,
+          "reset": 12,
+          "ry": 66,
+          "rz": 1380,
+          "s": 1,
+          "t": 422,
+          "tdg": 390,
+          "x": 140,
+          "z": 13
+        },
+        "known_T_Tdagger": 812,
+        "logical_qubits": 7,
+        "physical_qubits_runtime_or_routing": null,
+        "primitive_actions": 5623,
+        "readout_bits": 2,
+        "resets": 12,
+        "unsynthesized_rotation_occurrences": 1446
+      },
+      "name": "n2-order10-published",
+      "prepared_input_numerical_target_met": true,
+      "resource_plan": {
+        "all_trials_fresh": true,
+        "allocated_trials_executed": false,
+        "classical_full_trials": 44445,
+        "classical_signed_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "21900089/11995200",
+          "eligible": true,
+          "estimator_absolute_range": "21900089/11995200",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "18653561575112406903494449/7515972730878796800000000000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "18653561575112406903494449/7515972730878796800000000000000",
+          "order": 10,
+          "segments": 1
+        },
+        "missing": [
+          "IEEE/rotation-loader error certification",
+          "native rotation synthesis",
+          "physical faults/factories/routing",
+          "reset/controller/readout durations"
+        ],
+        "rational_log_upper": "6",
+        "statistical_error": "3/100",
+        "statistical_failure": "1/200",
+        "unconditional_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "21900089/11995200",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "30035959006778244987086005080484654566098055711102949911782490081196823423138664122862464200849/2198177383241681636443267543210947318332379538546704110321664000000000000000000000000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "18653561575112406903494449/16381898983978382131200000000000000",
+          "local_OAA_good_block_bound": "30035959006778244987086005080484654566098055711102949911782490081196823423138664122862464200849/8792709532966726545773070172843789273329518154186816441286656000000000000000000000000000000000000000000",
+          "order": 10,
+          "segments": 1
+        },
+        "unconditional_full_trials": 13334
+      },
+      "uniform_backend_or_physical_target_certified": false
+    },
+    {
+      "QASM": {
+        "B": {
+          "bytes": 28788,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "01695efd5a59986b9c12088873bc99802af470eaf35854f77b9f940be5dd7e29",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "OAA": {
+          "bytes": 87758,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "c2cbd0e3e03f1cdf9196bf05f92890d2cc44d6b06acce5bbded9e112b94f66f0",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "complete-trial": {
+          "bytes": 87973,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "faef0607b694886ed33a83fd914f299aa17df7bca2846082bd725c85b7b704dd",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "heralded-trial": {
+          "bytes": 29053,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "1356a664c62691fe63544769f61f4fcdbe3a9785ecba58bb6ef4db6a6384f81f",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        }
+      },
+      "checks": {
+        "B_complete_clean_domain_residual": 5.0846040395598426e-14,
+        "G_complete_clean_domain_residual": 1.3546073348455027e-13,
+        "Kraus_completeness_residual": 2.4802382370125997e-13,
+        "all_Kraus_outcome_count": 32,
+        "classical_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "2887/1575",
+          "eligible": true,
+          "estimator_absolute_range": "2887/1575",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "1227784069758950271871/493433083697400000000000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "1227784069758950271871/493433083697400000000000000",
+          "order": 10,
+          "segments": 1
+        },
+        "complete_channel_reference_residual": 2.4302782014955555e-13,
+        "direct_reset_replay_executed": false,
+        "good_block_formula_residual": 1.2098502273477529e-13,
+        "ideal_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "2887/1575",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "9336254185972237757445919549529216438819851653144485000526077491546419682207/681517071769569322075409588456956442443776000000000000000000000000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "12657567729473714143/11087549667532800000000000000",
+          "local_OAA_good_block_bound": "9336254185972237757445919549529216438819851653144485000526077491546419682207/2726068287078277288301638353827825769775104000000000000000000000000000000000000000000",
+          "order": 10,
+          "segments": 1
+        },
+        "local_M_operator_error": 2.1553044813457627e-14,
+        "prepared_Z_error": 8.255722505313797e-14,
+        "prepared_state_trace_distance": 1.2072109573306241e-13,
+        "signed_classical_Z_error": 4.931819192067802e-15,
+        "signed_density_not_a_prepared_quantum_state": true,
+        "simulation_executed": true,
+        "source_work_reserved": 22327296
+      },
+      "conditional_channel_error_target": "1/1000000",
+      "conditional_source_model_target_met": true,
+      "configuration": {
+        "J": "1",
+        "g": "1/5",
+        "h": "2/3",
+        "input_kind": "plus-i",
+        "n": 2,
+        "order_terms": 5,
+        "recipe": "step-sum",
+        "segments": 1,
+        "support_max": 0,
+        "time": "1/4"
+      },
+      "counts": {
+        "classical_bits": 2,
+        "dependency_depth": 3878,
+        "gate_counts": {
+          "cx": 2340,
+          "h": 761,
+          "measure": 2,
+          "reset": 12,
+          "ry": 66,
+          "rz": 1320,
+          "s": 1,
+          "t": 422,
+          "tdg": 390,
+          "x": 140,
+          "z": 13
+        },
+        "known_T_Tdagger": 812,
+        "logical_qubits": 7,
+        "physical_qubits_runtime_or_routing": null,
+        "primitive_actions": 5467,
+        "readout_bits": 2,
+        "resets": 12,
+        "unsynthesized_rotation_occurrences": 1386
+      },
+      "name": "n2-order10-exact-step-sum",
+      "prepared_input_numerical_target_met": true,
+      "resource_plan": {
+        "all_trials_fresh": true,
+        "allocated_trials_executed": false,
+        "classical_full_trials": 44800,
+        "classical_signed_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "2887/1575",
+          "eligible": true,
+          "estimator_absolute_range": "2887/1575",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "1227784069758950271871/493433083697400000000000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "1227784069758950271871/493433083697400000000000000",
+          "order": 10,
+          "segments": 1
+        },
+        "missing": [
+          "IEEE/rotation-loader error certification",
+          "native rotation synthesis",
+          "physical faults/factories/routing",
+          "reset/controller/readout durations"
+        ],
+        "rational_log_upper": "6",
+        "statistical_error": "3/100",
+        "statistical_failure": "1/200",
+        "unconditional_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "2887/1575",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "9336254185972237757445919549529216438819851653144485000526077491546419682207/681517071769569322075409588456956442443776000000000000000000000000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "12657567729473714143/11087549667532800000000000000",
+          "local_OAA_good_block_bound": "9336254185972237757445919549529216438819851653144485000526077491546419682207/2726068287078277288301638353827825769775104000000000000000000000000000000000000000000",
+          "order": 10,
+          "segments": 1
+        },
+        "unconditional_full_trials": 13334
+      },
+      "uniform_backend_or_physical_target_certified": false
+    },
+    {
+      "QASM": {
+        "B": {
+          "bytes": 38310,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "5fc906eb98640d2b7c15ab350b4e7e852eea2afa54c7bbab0b3fb75a779d339e",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "OAA": {
+          "bytes": 116332,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "f288b780734d5f97c8d91f6c06a826e23753c18129d7de40ade50b7bade1377c",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "complete-trial": {
+          "bytes": 116547,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "e3953eda5bbede1c983e54cf2ba7d7a822749c3760b1cdc42afa2bce3aa8185c",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        },
+        "heralded-trial": {
+          "bytes": 38575,
+          "external_controlled_oracle_verified": false,
+          "primitive_count_roundtrip": true,
+          "sha256": "dfbf78e9e92a0dc6fb4558edd4c004cba5e5c8d59d4ffe18352d0ec54b8edb16",
+          "source_global_phase": "0; leading OAA minus is literal XZXZ"
+        }
+      },
+      "checks": {
+        "B_complete_clean_domain_residual": 4.898427411104204e-14,
+        "G_complete_clean_domain_residual": 1.4366287531647414e-13,
+        "Kraus_completeness_residual": 2.893241202173158e-13,
+        "all_Kraus_outcome_count": 32,
+        "classical_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "2152016327/1091215125",
+          "eligible": true,
+          "estimator_absolute_range": "2152016327/1091215125",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "750080869442706553605634151023/24439759784624997212400000000000000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "750080869442706553605634151023/24439759784624997212400000000000000000",
+          "order": 12,
+          "segments": 1
+        },
+        "complete_channel_reference_residual": 2.6489921371992733e-13,
+        "direct_reset_replay_executed": false,
+        "good_block_formula_residual": 1.4100763395800277e-13,
+        "ideal_error_contract": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "2152016327/1091215125",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "200441775025960304273751801423707132397191001538236247018651528873697917079813564169477718362665783683957666649167/4699626620743163648453728558364551177042432254304231686349954674811994112000000000000000000000000000000000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "750080869442706553605634151023/211039840649555057722982400000000000000000",
+          "local_OAA_good_block_bound": "200441775025960304273751801423707132397191001538236247018651528873697917079813564169477718362665783683957666649167/18798506482972654593814914233458204708169729017216926745399818699247976448000000000000000000000000000000000000000000000000000",
+          "order": 12,
+          "segments": 1
+        },
+        "local_M_operator_error": 7.88167554539775e-15,
+        "prepared_Z_error": 8.448623796739582e-14,
+        "prepared_state_trace_distance": 1.4107701335463962e-13,
+        "signed_classical_Z_error": 2.0106306917084147e-15,
+        "signed_density_not_a_prepared_quantum_state": true,
+        "simulation_executed": true,
+        "source_work_reserved": 30302208
+      },
+      "conditional_channel_error_target": "1/100000000",
+      "conditional_source_model_target_met": true,
+      "configuration": {
+        "J": "1",
+        "g": "1/5",
+        "h": "2/3",
+        "input_kind": "plus-i",
+        "n": 2,
+        "order_terms": 6,
+        "recipe": "published",
+        "segments": 1,
+        "support_max": 0,
+        "time": "1/4"
+      },
+      "counts": {
+        "classical_bits": 2,
+        "dependency_depth": 5330,
+        "gate_counts": {
+          "cx": 3216,
+          "h": 1049,
+          "measure": 2,
+          "reset": 12,
+          "ry": 78,
+          "rz": 1920,
+          "s": 1,
+          "t": 508,
+          "tdg": 472,
+          "x": 140,
+          "z": 16
+        },
+        "known_T_Tdagger": 980,
+        "logical_qubits": 7,
+        "physical_qubits_runtime_or_routing": null,
+        "primitive_actions": 7414,
+        "readout_bits": 2,
+        "resets": 12,
+        "unsynthesized_rotation_occurrences": 1998
+      },
+      "name": "n2-order12",
+      "prepared_input_numerical_target_met": true,
+      "resource_plan": {
+        "all_trials_fresh": true,
+        "allocated_trials_executed": false,
+        "classical_full_trials": 51858,
+        "classical_signed_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "2152016327/1091215125",
+          "eligible": true,
+          "estimator_absolute_range": "2152016327/1091215125",
+          "exact_ideal_gate_premises": true,
+          "full_signed_channel_bound": "750080869442706553605634151023/24439759784624997212400000000000000000",
+          "lambda_l1": "41/15",
+          "local_signed_channel_bound": "750080869442706553605634151023/24439759784624997212400000000000000000",
+          "order": 12,
+          "segments": 1
+        },
+        "missing": [
+          "IEEE/rotation-loader error certification",
+          "native rotation synthesis",
+          "physical faults/factories/routing",
+          "reset/controller/readout durations"
+        ],
+        "rational_log_upper": "6",
+        "statistical_error": "3/100",
+        "statistical_failure": "1/200",
+        "unconditional_channel": {
+          "angle_loading_backend_native_or_physical_certificate": false,
+          "coefficient_l1": "2152016327/1091215125",
+          "eligible": true,
+          "exact_ideal_gate_premises": true,
+          "full_reset_channel_diamond_bound": "200441775025960304273751801423707132397191001538236247018651528873697917079813564169477718362665783683957666649167/4699626620743163648453728558364551177042432254304231686349954674811994112000000000000000000000000000000000000000000000000000",
+          "lambda_l1": "41/15",
+          "local_M_minus_U_bound": "750080869442706553605634151023/211039840649555057722982400000000000000000",
+          "local_OAA_good_block_bound": "200441775025960304273751801423707132397191001538236247018651528873697917079813564169477718362665783683957666649167/18798506482972654593814914233458204708169729017216926745399818699247976448000000000000000000000000000000000000000000000000000",
+          "order": 12,
+          "segments": 1
+        },
+        "unconditional_full_trials": 13334
+      },
+      "uniform_backend_or_physical_target_certified": false
+    }
+  ],
+  "environment": {
+    "device": "CPU",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.4",
+      "qiskit": "2.6.2",
+      "scipy": "1.18.1"
+    },
+    "physical_or_backend_interval_certificate": false,
+    "python": "3.12.14"
+  },
+  "native_or_backend_interval_certificate": false,
+  "numerical_case_count": 9,
+  "physical_resources": null,
+  "publication_executed": false,
+  "size_row_count": 18,
+  "source_identity": {
+    "__init__.py": {
+      "bytes": 453,
+      "sha256": "ad8814aecd4e750a030d156677049e3b085bc2c6ab2d610b38d899f71d975cc8"
+    },
+    "__main__.py": {
+      "bytes": 29,
+      "sha256": "cf7390a2508a0fcad4777a4a629fc5212ab655cb45845975995f835676a834e3"
+    },
+    "cli.py": {
+      "bytes": 19097,
+      "sha256": "4695c2f917935cc9b50ce2d7f02e29682e5f37762d9c90fee459aa8de931d66e"
+    },
+    "core.py": {
+      "bytes": 34669,
+      "sha256": "4db7e5e2c6c58c0e4bdba69077bbf6fd3c0f198aa0503985c28bf5073ba35d33"
+    },
+    "reference.py": {
+      "bytes": 15022,
+      "sha256": "a62d13403353fce9ade301aea22168083c30999e3155b5d337619dd3e06039e5"
+    }
+  }
+}

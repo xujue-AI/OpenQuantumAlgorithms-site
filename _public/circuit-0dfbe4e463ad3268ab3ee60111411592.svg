@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="390" viewBox="0 0 1160 390">
+<rect width="1160" height="390" fill="#fff"/>
+<g font-family="sans-serif" fill="#17324d"><text x="28" y="32" font-size="20">Fixed two-round conditional instrument</text>
+<text x="28" y="56" font-size="13">Boxes group actual primitive source; q0 is retained across auxiliary discard and accepted continuation.</text>
+<text x="22" y="96" font-size="14">q0</text><line x1="58" y1="91" x2="1060" y2="91" stroke="#536b7e" stroke-width="1.5"/>
+<text x="22" y="126" font-size="14">q1</text><line x1="58" y1="121" x2="1060" y2="121" stroke="#536b7e" stroke-width="1.5"/>
+<text x="22" y="156" font-size="14">q2</text><line x1="58" y1="151" x2="1060" y2="151" stroke="#536b7e" stroke-width="1.5"/>
+<text x="22" y="186" font-size="14">q3</text><line x1="58" y1="181" x2="1060" y2="181" stroke="#536b7e" stroke-width="1.5"/>
+<text x="22" y="216" font-size="14">q4</text><line x1="58" y1="211" x2="1060" y2="211" stroke="#536b7e" stroke-width="1.5"/>
+<text x="22" y="246" font-size="14">q5</text><line x1="58" y1="241" x2="1060" y2="241" stroke="#536b7e" stroke-width="1.5"/>
+<rect x="62" y="77" width="96" height="28" rx="4" fill="#e6eff8" stroke="#7590a7"/><text x="73" y="96" font-size="13">reset; H</text>
+<rect x="175" y="108" width="155" height="146" rx="5" fill="#f0f6fb" stroke="#7494af"/>
+<text x="183" y="177.0" font-size="13">Reset auxiliaries</text><text x="183" y="196.0" font-size="11">q1..q5</text>
+<rect x="349" y="78" width="155" height="116" rx="5" fill="#f0f6fb" stroke="#7494af"/>
+<text x="357" y="132.0" font-size="13">Weak dilation</text><text x="357" y="151.0" font-size="11">989 primitives</text>
+<rect x="523" y="108" width="155" height="86" rx="5" fill="#f0f6fb" stroke="#7494af"/>
+<text x="531" y="147.0" font-size="13">Weak discard/reset</text><text x="531" y="166.0" font-size="11">q1..q3; all outcomes</text>
+<rect x="697" y="78" width="155" height="176" rx="5" fill="#f0f6fb" stroke="#7494af"/>
+<text x="705" y="162.0" font-size="13">Correction LCU</text><text x="705" y="181.0" font-size="11">2016 primitives</text>
+<rect x="871" y="108" width="155" height="146" rx="5" fill="#f0f6fb" stroke="#7494af"/>
+<text x="879" y="177.0" font-size="13">Herald + reset</text><text x="879" y="196.0" font-size="11">q1..q5</text>
+<path d="M997 257V284H1093V313" fill="none" stroke="#3d759a" stroke-width="2"/>
+<rect x="638" y="280" width="473" height="84" rx="6" fill="#f5f9fc" stroke="#7590a7"/>
+<text x="652" y="302" font-size="13">c1 != 0: reset q0; no Z sample.</text>
+<text x="652" y="325" font-size="13">c1 == 0: execute round two on the held mixed state.</text>
+<text x="652" y="348" font-size="13">Reached c2 == 0: Z readout. Otherwise reset q0 and abort.</text>
+<text x="28" y="295" font-size="13">31 early aborts + 31 late aborts + 2 accepted Z records.</text>
+<text x="28" y="321" font-size="13">All 8 weak labels are unobserved and summed by reset.</text>
+<text x="28" y="347" font-size="13">A retry reprepares the whole known-plus trajectory.</text>
+</g></svg>

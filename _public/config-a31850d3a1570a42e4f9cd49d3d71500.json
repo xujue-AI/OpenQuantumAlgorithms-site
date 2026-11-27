@@ -1,0 +1,200 @@
+{
+  "cases": [
+    {
+      "config": {
+        "copies": 1,
+        "duration": "1/5",
+        "initial_rotation": "0",
+        "kind": "rotation",
+        "levels": 1,
+        "marked": null,
+        "n": 1,
+        "queries": 1,
+        "rotation": "2/5",
+        "sampling_failure": "1/1000",
+        "schedule": "sequential",
+        "seed": 314159,
+        "shots": 512,
+        "target_error": "1/20"
+      },
+      "id": "rotation-m1-L1"
+    },
+    {
+      "config": {
+        "copies": 2,
+        "duration": "1/5",
+        "initial_rotation": "0",
+        "kind": "rotation",
+        "levels": 1,
+        "marked": null,
+        "n": 1,
+        "queries": 1,
+        "rotation": "2/5",
+        "sampling_failure": "1/1000",
+        "schedule": "sequential",
+        "seed": 314159,
+        "shots": 512,
+        "target_error": "1/20"
+      },
+      "id": "rotation-m2-L1"
+    },
+    {
+      "config": {
+        "copies": 8,
+        "duration": "1/5",
+        "initial_rotation": "0",
+        "kind": "rotation",
+        "levels": 2,
+        "marked": null,
+        "n": 1,
+        "queries": 1,
+        "rotation": "2/5",
+        "sampling_failure": "1/1000",
+        "schedule": "sequential",
+        "seed": 314159,
+        "shots": 512,
+        "target_error": "1/20"
+      },
+      "id": "rotation-m8-L2"
+    },
+    {
+      "config": {
+        "copies": 1,
+        "duration": "1/5",
+        "initial_rotation": "0",
+        "kind": "rotation",
+        "levels": 2,
+        "marked": null,
+        "n": 1,
+        "queries": 1,
+        "rotation": "2/5",
+        "sampling_failure": "1/1000",
+        "schedule": "sequential",
+        "seed": 314159,
+        "shots": 512,
+        "target_error": "1/20"
+      },
+      "id": "rotation-m1-L2-sequential"
+    },
+    {
+      "config": {
+        "copies": 1,
+        "duration": "1/5",
+        "initial_rotation": "0",
+        "kind": "rotation",
+        "levels": 2,
+        "marked": null,
+        "n": 1,
+        "queries": 1,
+        "rotation": "2/5",
+        "sampling_failure": "1/1000",
+        "schedule": "parallel",
+        "seed": 314159,
+        "shots": 512,
+        "target_error": "1/20"
+      },
+      "id": "rotation-m1-L2-parallel"
+    },
+    {
+      "config": {
+        "copies": 2,
+        "duration": "pi/3",
+        "initial_rotation": "0",
+        "kind": "grover",
+        "levels": 1,
+        "marked": null,
+        "n": 1,
+        "queries": 1,
+        "rotation": "0",
+        "sampling_failure": "1/1000",
+        "schedule": "sequential",
+        "seed": 314159,
+        "shots": 512,
+        "target_error": "1/20"
+      },
+      "id": "grover-m2-L1"
+    },
+    {
+      "config": {
+        "copies": 8,
+        "duration": "pi/3",
+        "initial_rotation": "0",
+        "kind": "grover",
+        "levels": 2,
+        "marked": null,
+        "n": 1,
+        "queries": 1,
+        "rotation": "0",
+        "sampling_failure": "1/1000",
+        "schedule": "sequential",
+        "seed": 314159,
+        "shots": 512,
+        "target_error": "1/20"
+      },
+      "id": "grover-m8-L2"
+    },
+    {
+      "config": {
+        "copies": 2,
+        "duration": "pi/3",
+        "initial_rotation": "0",
+        "kind": "grover",
+        "levels": 1,
+        "marked": "01",
+        "n": 2,
+        "queries": 1,
+        "rotation": "0",
+        "sampling_failure": "1/1000",
+        "schedule": "sequential",
+        "seed": 314159,
+        "shots": 512,
+        "target_error": "1/20"
+      },
+      "id": "grover-01-n2-L1"
+    },
+    {
+      "config": {
+        "copies": 2,
+        "duration": "pi/3",
+        "initial_rotation": "0",
+        "kind": "grover",
+        "levels": 0,
+        "marked": null,
+        "n": 2,
+        "queries": 1,
+        "rotation": "0",
+        "sampling_failure": "1/1000",
+        "schedule": "sequential",
+        "seed": 314159,
+        "shots": 512,
+        "target_error": "1/20"
+      },
+      "id": "grover-H2-L0"
+    },
+    {
+      "config": {
+        "copies": 8,
+        "duration": "1/5",
+        "initial_rotation": "0",
+        "kind": "rotation",
+        "levels": 2,
+        "marked": null,
+        "n": 4,
+        "queries": 1,
+        "rotation": "2/5",
+        "sampling_failure": "1/1000",
+        "schedule": "sequential",
+        "seed": 314159,
+        "shots": 512,
+        "target_error": "1/20"
+      },
+      "id": "rotation-wide-n4-L2"
+    }
+  ],
+  "mode": "demonstration_suite",
+  "policy": {
+    "figures": true,
+    "scaling": true,
+    "simulate": true
+  }
+}

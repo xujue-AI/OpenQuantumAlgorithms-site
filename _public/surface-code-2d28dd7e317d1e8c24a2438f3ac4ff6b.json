@@ -1,0 +1,1175 @@
+{
+  "schema_version": 1,
+  "status": "computed_conditional_model",
+  "benchmark": {
+    "model": "2-site spinful Fermi-Hubbard dimer (M=4 qubits)",
+    "t_hop": 1.0,
+    "u_int": 4.0,
+    "evolution_time": 1.5,
+    "trotter_steps": 4,
+    "initial_state": "Neel |up_0, down_1>"
+  },
+  "synthesis_tolerance_per_execution": 0.0001,
+  "physical_failure_budget": 0.01,
+  "excluded": [
+    "classical fermion-to-qubit mapping and circuit compilation time",
+    "classical observable post-processing and shot repetition overhead beyond 1 execution",
+    "state-preparation cost beyond initial computational-basis X gates",
+    "hardware control, routing, and concrete Clifford+T synthesis sequences"
+  ],
+  "estimates": [
+    {
+      "schema_version": 1,
+      "status": "computed_conditional_model",
+      "resource_estimate_kind": "conditional_mean_fit_resource_projection",
+      "qdk_version": "1.34.0",
+      "audited_source_commit": "81de0d2e5347e1e9f10e05066320fffdb3b7058c",
+      "source_commit_is_package_release_commit": false,
+      "qiskit_version": "2.6.2",
+      "transpiler": {
+        "optimization_level": 1,
+        "seed_transpiler": 7,
+        "basis_gates": [
+          "h",
+          "x",
+          "z",
+          "s",
+          "sdg",
+          "t",
+          "tdg",
+          "rx",
+          "ry",
+          "rz",
+          "cx"
+        ]
+      },
+      "qasm_sha256": "b94fd04dd524a45edfed8d74dc9b36f5b14b58ecc25695e9b5fcaa4e979fc36a",
+      "source_gate_counts": {
+        "cx": 84,
+        "h": 64,
+        "rz": 46,
+        "sdg": 16,
+        "s": 16,
+        "measure": 4,
+        "x": 2
+      },
+      "decomposed_gate_counts": {
+        "cx": 84,
+        "rz": 46,
+        "h": 20,
+        "rx": 16,
+        "ry": 12,
+        "s": 4,
+        "measure": 4,
+        "x": 2
+      },
+      "canonical_gate_counts": {
+        "RZ": 46,
+        "MEAS_Z": 4
+      },
+      "canonical_application_trace": "@compute_qubits(4)\n{\n  repeat 20 {\n    RZ(0)\n    RZ(1)\n  }\n  repeat 6 {\n    RZ(0)\n  }\n  repeat 4 {\n    MEAS_Z(0)\n  }\n}\n",
+      "synthesized_application_trace": "@compute_qubits(15)\n@base_error(0.00008006251627901243)\n@resource_state(T, 690)\n{\n  repeat 440 {\n    MULTI_PAULI_MEAS(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14)\n  }\n}\n",
+      "synthesis": {
+        "model": "QDK PSSPC mixed-fallback Clifford+T approximation",
+        "cost_semantics": "mean linear fit for random angles; not worst-case or certified per angle",
+        "fit_domain": "per-rotation modeled diamond-distance accuracy epsilon < 1e-4",
+        "num_arbitrary_rotations": 46,
+        "fixed_num_ts_per_rotation": 15,
+        "model_error_per_rotation": 1.740489484326357e-06,
+        "model_error_per_execution": 8.006251627901243e-05,
+        "actual_synthesis_sequence_generated": false,
+        "instance_approximation_certificate_verified": false
+      },
+      "budget": {
+        "synthesis_model_error_per_execution": 0.0001,
+        "physical_failure_probability": 0.01,
+        "executions": 1
+      },
+      "observable_contract": null,
+      "physical_profile": {
+        "name": "illustrative-p-1e-3",
+        "physical_error_rate": 0.001,
+        "gate_time_ns": 100,
+        "measurement_time_ns": 500
+      },
+      "error_composition": "UnionBound; approximation base and physical contribution explicitly separated",
+      "isa_graph_pruning": false,
+      "pareto_completeness": "enumerated ISA combinations; limited to declared models/domains",
+      "included": [
+        "all operations in supplied bound circuit",
+        "explicit input preparation and output basis changes if supplied",
+        "final measurements",
+        "serial executions",
+        "PSSPC logical layout",
+        "surface-code data qubits",
+        "round-based magic-state factories"
+      ],
+      "limitations": [
+        "The synthesis formula is a mean linear fit for random angles, not a worst-case bound or certified concrete Clifford+T implementation",
+        "The fit models expected fallback-protocol work; no synthesis runtime-tail or budget-overrun confidence is certified",
+        "The QDK trace abstracts Clifford work and scheduling into PSSPC rather than preserving an exact gate schedule",
+        "Physical reliability is conditional on the declared hardware/QEC/factory models",
+        "No algorithm approximation, optimizer convergence, or observable precision is inferred from the circuit",
+        "Classical optimizer/preprocessing/compilation/verification costs and external data loading are excluded",
+        "A bounded-observable contract covers one fixed scalar mean only when its declared assumptions hold"
+      ],
+      "sources": [
+        "https://github.com/microsoft/qdk/blob/81de0d2e5347e1e9f10e05066320fffdb3b7058c/source/qre/src/trace/transforms/psspc.rs",
+        "https://github.com/microsoft/qdk/blob/81de0d2e5347e1e9f10e05066320fffdb3b7058c/source/qre/src/trace.rs",
+        "https://github.com/microsoft/qdk/blob/81de0d2e5347e1e9f10e05066320fffdb3b7058c/source/qre/src/result.rs",
+        "https://learn.microsoft.com/en-us/azure/quantum/qre-estimation-results",
+        "https://arxiv.org/abs/2203.10064"
+      ],
+      "pareto_points": [
+        {
+          "peak_physical_qubits": 70255,
+          "data_code_distance": 25,
+          "runtime_per_execution_ns": 11000000.0,
+          "serial_runtime_all_executions_ns": 11000000.0,
+          "qdk_combined_error_score_per_execution": 0.0015739125360790128,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0014938500198000003,
+          "physical_failure_union_bound_all_executions": 0.0014938500198000003,
+          "factories": {
+            "T": {
+              "copies": 8,
+              "runs": 94,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 270000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 18735,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 51520
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=25)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 71175,
+          "data_code_distance": 21,
+          "runtime_per_execution_ns": 9240000.0,
+          "serial_runtime_all_executions_ns": 9240000.0,
+          "qdk_combined_error_score_per_execution": 0.0015739144962790127,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0014938519800000002,
+          "physical_failure_union_bound_all_executions": 0.0014938519800000002,
+          "factories": {
+            "T": {
+              "copies": 9,
+              "runs": 78,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 270000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 13215,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 57960
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=21)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 75215,
+          "data_code_distance": 19,
+          "runtime_per_execution_ns": 8360000.0,
+          "serial_runtime_all_executions_ns": 8360000.0,
+          "qdk_combined_error_score_per_execution": 0.0015739323162790129,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0014938698000000004,
+          "physical_failure_union_bound_all_executions": 0.0014938698000000004,
+          "factories": {
+            "T": {
+              "copies": 10,
+              "runs": 71,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 270000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 10815,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 64400
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=19)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 79495,
+          "data_code_distance": 17,
+          "runtime_per_execution_ns": 7480000.0,
+          "serial_runtime_all_executions_ns": 7480000.0,
+          "qdk_combined_error_score_per_execution": 0.001574110516279013,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0014940480000000004,
+          "physical_failure_union_bound_all_executions": 0.0014940480000000004,
+          "factories": {
+            "T": {
+              "copies": 11,
+              "runs": 63,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 270000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 8655,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 70840
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=17)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 90455,
+          "data_code_distance": 15,
+          "runtime_per_execution_ns": 6600000.0,
+          "serial_runtime_all_executions_ns": 6600000.0,
+          "qdk_combined_error_score_per_execution": 0.0015758925162790128,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0014958300000000003,
+          "physical_failure_union_bound_all_executions": 0.0014958300000000003,
+          "factories": {
+            "T": {
+              "copies": 13,
+              "runs": 56,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 270000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 6735,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 83720
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=15)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 101655,
+          "data_code_distance": 13,
+          "runtime_per_execution_ns": 5720000.0,
+          "serial_runtime_all_executions_ns": 5720000.0,
+          "qdk_combined_error_score_per_execution": 0.0015937125162790128,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0015136500000000003,
+          "physical_failure_union_bound_all_executions": 0.0015136500000000003,
+          "factories": {
+            "T": {
+              "copies": 15,
+              "runs": 48,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 270000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 5055,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 96600
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=13)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 113095,
+          "data_code_distance": 11,
+          "runtime_per_execution_ns": 4840000.0,
+          "serial_runtime_all_executions_ns": 4840000.0,
+          "qdk_combined_error_score_per_execution": 0.0017719125162790129,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0016918500000000004,
+          "physical_failure_union_bound_all_executions": 0.0016918500000000004,
+          "factories": {
+            "T": {
+              "copies": 17,
+              "runs": 41,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 270000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 3615,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 109480
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=11)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 137655,
+          "data_code_distance": 9,
+          "runtime_per_execution_ns": 3960000.0,
+          "serial_runtime_all_executions_ns": 3960000.0,
+          "qdk_combined_error_score_per_execution": 0.0035539125162790132,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.003473850000000001,
+          "physical_failure_union_bound_all_executions": 0.003473850000000001,
+          "factories": {
+            "T": {
+              "copies": 21,
+              "runs": 33,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 270000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 2415,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 135240
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=9)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        }
+      ],
+      "encoding": "JW",
+      "profile_name": "illustrative-p-1e-3"
+    },
+    {
+      "schema_version": 1,
+      "status": "computed_conditional_model",
+      "resource_estimate_kind": "conditional_mean_fit_resource_projection",
+      "qdk_version": "1.34.0",
+      "audited_source_commit": "81de0d2e5347e1e9f10e05066320fffdb3b7058c",
+      "source_commit_is_package_release_commit": false,
+      "qiskit_version": "2.6.2",
+      "transpiler": {
+        "optimization_level": 1,
+        "seed_transpiler": 7,
+        "basis_gates": [
+          "h",
+          "x",
+          "z",
+          "s",
+          "sdg",
+          "t",
+          "tdg",
+          "rx",
+          "ry",
+          "rz",
+          "cx"
+        ]
+      },
+      "qasm_sha256": "b94fd04dd524a45edfed8d74dc9b36f5b14b58ecc25695e9b5fcaa4e979fc36a",
+      "source_gate_counts": {
+        "cx": 84,
+        "h": 64,
+        "rz": 46,
+        "sdg": 16,
+        "s": 16,
+        "measure": 4,
+        "x": 2
+      },
+      "decomposed_gate_counts": {
+        "cx": 84,
+        "rz": 46,
+        "h": 20,
+        "rx": 16,
+        "ry": 12,
+        "s": 4,
+        "measure": 4,
+        "x": 2
+      },
+      "canonical_gate_counts": {
+        "RZ": 46,
+        "MEAS_Z": 4
+      },
+      "canonical_application_trace": "@compute_qubits(4)\n{\n  repeat 20 {\n    RZ(0)\n    RZ(1)\n  }\n  repeat 6 {\n    RZ(0)\n  }\n  repeat 4 {\n    MEAS_Z(0)\n  }\n}\n",
+      "synthesized_application_trace": "@compute_qubits(15)\n@base_error(0.00008006251627901243)\n@resource_state(T, 690)\n{\n  repeat 440 {\n    MULTI_PAULI_MEAS(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14)\n  }\n}\n",
+      "synthesis": {
+        "model": "QDK PSSPC mixed-fallback Clifford+T approximation",
+        "cost_semantics": "mean linear fit for random angles; not worst-case or certified per angle",
+        "fit_domain": "per-rotation modeled diamond-distance accuracy epsilon < 1e-4",
+        "num_arbitrary_rotations": 46,
+        "fixed_num_ts_per_rotation": 15,
+        "model_error_per_rotation": 1.740489484326357e-06,
+        "model_error_per_execution": 8.006251627901243e-05,
+        "actual_synthesis_sequence_generated": false,
+        "instance_approximation_certificate_verified": false
+      },
+      "budget": {
+        "synthesis_model_error_per_execution": 0.0001,
+        "physical_failure_probability": 0.01,
+        "executions": 1
+      },
+      "observable_contract": null,
+      "physical_profile": {
+        "name": "illustrative-p-1e-4",
+        "physical_error_rate": 0.0001,
+        "gate_time_ns": 100,
+        "measurement_time_ns": 500
+      },
+      "error_composition": "UnionBound; approximation base and physical contribution explicitly separated",
+      "isa_graph_pruning": false,
+      "pareto_completeness": "enumerated ISA combinations; limited to declared models/domains",
+      "included": [
+        "all operations in supplied bound circuit",
+        "explicit input preparation and output basis changes if supplied",
+        "final measurements",
+        "serial executions",
+        "PSSPC logical layout",
+        "surface-code data qubits",
+        "round-based magic-state factories"
+      ],
+      "limitations": [
+        "The synthesis formula is a mean linear fit for random angles, not a worst-case bound or certified concrete Clifford+T implementation",
+        "The fit models expected fallback-protocol work; no synthesis runtime-tail or budget-overrun confidence is certified",
+        "The QDK trace abstracts Clifford work and scheduling into PSSPC rather than preserving an exact gate schedule",
+        "Physical reliability is conditional on the declared hardware/QEC/factory models",
+        "No algorithm approximation, optimizer convergence, or observable precision is inferred from the circuit",
+        "Classical optimizer/preprocessing/compilation/verification costs and external data loading are excluded",
+        "A bounded-observable contract covers one fixed scalar mean only when its declared assumptions hold"
+      ],
+      "sources": [
+        "https://github.com/microsoft/qdk/blob/81de0d2e5347e1e9f10e05066320fffdb3b7058c/source/qre/src/trace/transforms/psspc.rs",
+        "https://github.com/microsoft/qdk/blob/81de0d2e5347e1e9f10e05066320fffdb3b7058c/source/qre/src/trace.rs",
+        "https://github.com/microsoft/qdk/blob/81de0d2e5347e1e9f10e05066320fffdb3b7058c/source/qre/src/result.rs",
+        "https://learn.microsoft.com/en-us/azure/quantum/qre-estimation-results",
+        "https://arxiv.org/abs/2203.10064"
+      ],
+      "pareto_points": [
+        {
+          "peak_physical_qubits": 12895,
+          "data_code_distance": 13,
+          "runtime_per_execution_ns": 5720000.0,
+          "serial_runtime_all_executions_ns": 5720000.0,
+          "qdk_combined_error_score_per_execution": 0.00022705666825901245,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.00014699415198000002,
+          "physical_failure_union_bound_all_executions": 0.00014699415198000002,
+          "factories": {
+            "T": {
+              "copies": 8,
+              "runs": 88,
+              "states": 690,
+              "error_rate": 2.1303500000000003e-07
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 263000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 5055,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 7840
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=13)\n  CNOT @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 13415,
+          "data_code_distance": 11,
+          "runtime_per_execution_ns": 4840000.0,
+          "serial_runtime_all_executions_ns": 4840000.0,
+          "qdk_combined_error_score_per_execution": 0.00022705686427901243,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.000146994348,
+          "physical_failure_union_bound_all_executions": 0.000146994348,
+          "factories": {
+            "T": {
+              "copies": 10,
+              "runs": 74,
+              "states": 690,
+              "error_rate": 2.1303500000000003e-07
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 263000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 3615,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 9800
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=11)\n  CNOT @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 14175,
+          "data_code_distance": 9,
+          "runtime_per_execution_ns": 3960000.0,
+          "serial_runtime_all_executions_ns": 3960000.0,
+          "qdk_combined_error_score_per_execution": 0.00022707646627901244,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.00014701395,
+          "physical_failure_union_bound_all_executions": 0.00014701395,
+          "factories": {
+            "T": {
+              "copies": 12,
+              "runs": 60,
+              "states": 690,
+              "error_rate": 2.1303500000000003e-07
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 263000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 2415,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 11760
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=9)\n  CNOT @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 16155,
+          "data_code_distance": 7,
+          "runtime_per_execution_ns": 3080000.0,
+          "serial_runtime_all_executions_ns": 3080000.0,
+          "qdk_combined_error_score_per_execution": 0.00022903666627901244,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.00014897415,
+          "physical_failure_union_bound_all_executions": 0.00014897415,
+          "factories": {
+            "T": {
+              "copies": 15,
+              "runs": 47,
+              "states": 690,
+              "error_rate": 2.1303500000000003e-07
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 263000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 1455,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 14700
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=7)\n  CNOT @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 21315,
+          "data_code_distance": 5,
+          "runtime_per_execution_ns": 2200000.0,
+          "serial_runtime_all_executions_ns": 2200000.0,
+          "qdk_combined_error_score_per_execution": 0.0004250566662790125,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.00034499415000000005,
+          "physical_failure_union_bound_all_executions": 0.00034499415000000005,
+          "factories": {
+            "T": {
+              "copies": 21,
+              "runs": 33,
+              "states": 690,
+              "error_rate": 2.1303500000000003e-07
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 263000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 735,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 20580
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=5)\n  CNOT @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        }
+      ],
+      "encoding": "JW",
+      "profile_name": "illustrative-p-1e-4"
+    },
+    {
+      "schema_version": 1,
+      "status": "computed_conditional_model",
+      "resource_estimate_kind": "conditional_mean_fit_resource_projection",
+      "qdk_version": "1.34.0",
+      "audited_source_commit": "81de0d2e5347e1e9f10e05066320fffdb3b7058c",
+      "source_commit_is_package_release_commit": false,
+      "qiskit_version": "2.6.2",
+      "transpiler": {
+        "optimization_level": 1,
+        "seed_transpiler": 7,
+        "basis_gates": [
+          "h",
+          "x",
+          "z",
+          "s",
+          "sdg",
+          "t",
+          "tdg",
+          "rx",
+          "ry",
+          "rz",
+          "cx"
+        ]
+      },
+      "qasm_sha256": "7b76b65e15f8f818c0131cebb74193204f82c95def511b2ef87e45802276cbb9",
+      "source_gate_counts": {
+        "cx": 96,
+        "h": 64,
+        "rz": 46,
+        "sdg": 16,
+        "s": 16,
+        "measure": 4,
+        "x": 2
+      },
+      "decomposed_gate_counts": {
+        "cx": 96,
+        "rz": 46,
+        "h": 24,
+        "rx": 16,
+        "sdg": 4,
+        "s": 4,
+        "measure": 4,
+        "x": 2
+      },
+      "canonical_gate_counts": {
+        "RZ": 46,
+        "MEAS_Z": 4
+      },
+      "canonical_application_trace": "@compute_qubits(4)\n{\n  repeat 10 {\n    RZ(0)\n    RZ(1)\n  }\n  repeat 26 {\n    RZ(0)\n  }\n  repeat 4 {\n    MEAS_Z(0)\n  }\n}\n",
+      "synthesized_application_trace": "@compute_qubits(15)\n@base_error(0.00008006251627901243)\n@resource_state(T, 690)\n{\n  repeat 590 {\n    MULTI_PAULI_MEAS(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14)\n  }\n}\n",
+      "synthesis": {
+        "model": "QDK PSSPC mixed-fallback Clifford+T approximation",
+        "cost_semantics": "mean linear fit for random angles; not worst-case or certified per angle",
+        "fit_domain": "per-rotation modeled diamond-distance accuracy epsilon < 1e-4",
+        "num_arbitrary_rotations": 46,
+        "fixed_num_ts_per_rotation": 15,
+        "model_error_per_rotation": 1.740489484326357e-06,
+        "model_error_per_execution": 8.006251627901243e-05,
+        "actual_synthesis_sequence_generated": false,
+        "instance_approximation_certificate_verified": false
+      },
+      "budget": {
+        "synthesis_model_error_per_execution": 0.0001,
+        "physical_failure_probability": 0.01,
+        "executions": 1
+      },
+      "observable_contract": null,
+      "physical_profile": {
+        "name": "illustrative-p-1e-3",
+        "physical_error_rate": 0.001,
+        "gate_time_ns": 100,
+        "measurement_time_ns": 500
+      },
+      "error_composition": "UnionBound; approximation base and physical contribution explicitly separated",
+      "isa_graph_pruning": false,
+      "pareto_completeness": "enumerated ISA combinations; limited to declared models/domains",
+      "included": [
+        "all operations in supplied bound circuit",
+        "explicit input preparation and output basis changes if supplied",
+        "final measurements",
+        "serial executions",
+        "PSSPC logical layout",
+        "surface-code data qubits",
+        "round-based magic-state factories"
+      ],
+      "limitations": [
+        "The synthesis formula is a mean linear fit for random angles, not a worst-case bound or certified concrete Clifford+T implementation",
+        "The fit models expected fallback-protocol work; no synthesis runtime-tail or budget-overrun confidence is certified",
+        "The QDK trace abstracts Clifford work and scheduling into PSSPC rather than preserving an exact gate schedule",
+        "Physical reliability is conditional on the declared hardware/QEC/factory models",
+        "No algorithm approximation, optimizer convergence, or observable precision is inferred from the circuit",
+        "Classical optimizer/preprocessing/compilation/verification costs and external data loading are excluded",
+        "A bounded-observable contract covers one fixed scalar mean only when its declared assumptions hold"
+      ],
+      "sources": [
+        "https://github.com/microsoft/qdk/blob/81de0d2e5347e1e9f10e05066320fffdb3b7058c/source/qre/src/trace/transforms/psspc.rs",
+        "https://github.com/microsoft/qdk/blob/81de0d2e5347e1e9f10e05066320fffdb3b7058c/source/qre/src/trace.rs",
+        "https://github.com/microsoft/qdk/blob/81de0d2e5347e1e9f10e05066320fffdb3b7058c/source/qre/src/result.rs",
+        "https://learn.microsoft.com/en-us/azure/quantum/qre-estimation-results",
+        "https://arxiv.org/abs/2203.10064"
+      ],
+      "pareto_points": [
+        {
+          "peak_physical_qubits": 54495,
+          "data_code_distance": 23,
+          "runtime_per_execution_ns": 13570000.0,
+          "serial_runtime_all_executions_ns": 13570000.0,
+          "qdk_combined_error_score_per_execution": 0.0015739127817790128,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0014938502655000004,
+          "physical_failure_union_bound_all_executions": 0.0014938502655000004,
+          "factories": {
+            "T": {
+              "copies": 6,
+              "runs": 115,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 227000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 15855,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 38640
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=23)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 58295,
+          "data_code_distance": 21,
+          "runtime_per_execution_ns": 12390000.0,
+          "serial_runtime_all_executions_ns": 12390000.0,
+          "qdk_combined_error_score_per_execution": 0.0015739151712790128,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0014938526550000004,
+          "physical_failure_union_bound_all_executions": 0.0014938526550000004,
+          "factories": {
+            "T": {
+              "copies": 7,
+              "runs": 105,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 227000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 13215,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 45080
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=21)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 62335,
+          "data_code_distance": 19,
+          "runtime_per_execution_ns": 11210000.0,
+          "serial_runtime_all_executions_ns": 11210000.0,
+          "qdk_combined_error_score_per_execution": 0.0015739390662790128,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0014938765500000003,
+          "physical_failure_union_bound_all_executions": 0.0014938765500000003,
+          "factories": {
+            "T": {
+              "copies": 8,
+              "runs": 95,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 227000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 10815,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 51520
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=19)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 66615,
+          "data_code_distance": 17,
+          "runtime_per_execution_ns": 10030000.0,
+          "serial_runtime_all_executions_ns": 10030000.0,
+          "qdk_combined_error_score_per_execution": 0.0015741780162790127,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0014941155000000002,
+          "physical_failure_union_bound_all_executions": 0.0014941155000000002,
+          "factories": {
+            "T": {
+              "copies": 9,
+              "runs": 85,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 227000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 8655,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 57960
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=17)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 71135,
+          "data_code_distance": 15,
+          "runtime_per_execution_ns": 8850000.0,
+          "serial_runtime_all_executions_ns": 8850000.0,
+          "qdk_combined_error_score_per_execution": 0.0015765675162790129,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0014965050000000004,
+          "physical_failure_union_bound_all_executions": 0.0014965050000000004,
+          "factories": {
+            "T": {
+              "copies": 10,
+              "runs": 75,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 227000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 6735,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 64400
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=15)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 75895,
+          "data_code_distance": 13,
+          "runtime_per_execution_ns": 7670000.0,
+          "serial_runtime_all_executions_ns": 7670000.0,
+          "qdk_combined_error_score_per_execution": 0.0016004625162790128,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0015204000000000003,
+          "physical_failure_union_bound_all_executions": 0.0015204000000000003,
+          "factories": {
+            "T": {
+              "copies": 11,
+              "runs": 65,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 227000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 5055,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 70840
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=13)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 87335,
+          "data_code_distance": 11,
+          "runtime_per_execution_ns": 6490000.0,
+          "serial_runtime_all_executions_ns": 6490000.0,
+          "qdk_combined_error_score_per_execution": 0.001839412516279013,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.0017593500000000005,
+          "physical_failure_union_bound_all_executions": 0.0017593500000000005,
+          "factories": {
+            "T": {
+              "copies": 13,
+              "runs": 55,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 227000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 3615,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 83720
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=11)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 105455,
+          "data_code_distance": 9,
+          "runtime_per_execution_ns": 5310000.0,
+          "serial_runtime_all_executions_ns": 5310000.0,
+          "qdk_combined_error_score_per_execution": 0.004228912516279014,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.004148850000000002,
+          "physical_failure_union_bound_all_executions": 0.004148850000000002,
+          "factories": {
+            "T": {
+              "copies": 16,
+              "runs": 45,
+              "states": 690,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 227000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 2415,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 103040
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=9)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        }
+      ],
+      "encoding": "BK",
+      "profile_name": "illustrative-p-1e-3"
+    },
+    {
+      "schema_version": 1,
+      "status": "computed_conditional_model",
+      "resource_estimate_kind": "conditional_mean_fit_resource_projection",
+      "qdk_version": "1.34.0",
+      "audited_source_commit": "81de0d2e5347e1e9f10e05066320fffdb3b7058c",
+      "source_commit_is_package_release_commit": false,
+      "qiskit_version": "2.6.2",
+      "transpiler": {
+        "optimization_level": 1,
+        "seed_transpiler": 7,
+        "basis_gates": [
+          "h",
+          "x",
+          "z",
+          "s",
+          "sdg",
+          "t",
+          "tdg",
+          "rx",
+          "ry",
+          "rz",
+          "cx"
+        ]
+      },
+      "qasm_sha256": "7b76b65e15f8f818c0131cebb74193204f82c95def511b2ef87e45802276cbb9",
+      "source_gate_counts": {
+        "cx": 96,
+        "h": 64,
+        "rz": 46,
+        "sdg": 16,
+        "s": 16,
+        "measure": 4,
+        "x": 2
+      },
+      "decomposed_gate_counts": {
+        "cx": 96,
+        "rz": 46,
+        "h": 24,
+        "rx": 16,
+        "sdg": 4,
+        "s": 4,
+        "measure": 4,
+        "x": 2
+      },
+      "canonical_gate_counts": {
+        "RZ": 46,
+        "MEAS_Z": 4
+      },
+      "canonical_application_trace": "@compute_qubits(4)\n{\n  repeat 10 {\n    RZ(0)\n    RZ(1)\n  }\n  repeat 26 {\n    RZ(0)\n  }\n  repeat 4 {\n    MEAS_Z(0)\n  }\n}\n",
+      "synthesized_application_trace": "@compute_qubits(15)\n@base_error(0.00008006251627901243)\n@resource_state(T, 690)\n{\n  repeat 590 {\n    MULTI_PAULI_MEAS(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14)\n  }\n}\n",
+      "synthesis": {
+        "model": "QDK PSSPC mixed-fallback Clifford+T approximation",
+        "cost_semantics": "mean linear fit for random angles; not worst-case or certified per angle",
+        "fit_domain": "per-rotation modeled diamond-distance accuracy epsilon < 1e-4",
+        "num_arbitrary_rotations": 46,
+        "fixed_num_ts_per_rotation": 15,
+        "model_error_per_rotation": 1.740489484326357e-06,
+        "model_error_per_execution": 8.006251627901243e-05,
+        "actual_synthesis_sequence_generated": false,
+        "instance_approximation_certificate_verified": false
+      },
+      "budget": {
+        "synthesis_model_error_per_execution": 0.0001,
+        "physical_failure_probability": 0.01,
+        "executions": 1
+      },
+      "observable_contract": null,
+      "physical_profile": {
+        "name": "illustrative-p-1e-4",
+        "physical_error_rate": 0.0001,
+        "gate_time_ns": 100,
+        "measurement_time_ns": 500
+      },
+      "error_composition": "UnionBound; approximation base and physical contribution explicitly separated",
+      "isa_graph_pruning": false,
+      "pareto_completeness": "enumerated ISA combinations; limited to declared models/domains",
+      "included": [
+        "all operations in supplied bound circuit",
+        "explicit input preparation and output basis changes if supplied",
+        "final measurements",
+        "serial executions",
+        "PSSPC logical layout",
+        "surface-code data qubits",
+        "round-based magic-state factories"
+      ],
+      "limitations": [
+        "The synthesis formula is a mean linear fit for random angles, not a worst-case bound or certified concrete Clifford+T implementation",
+        "The fit models expected fallback-protocol work; no synthesis runtime-tail or budget-overrun confidence is certified",
+        "The QDK trace abstracts Clifford work and scheduling into PSSPC rather than preserving an exact gate schedule",
+        "Physical reliability is conditional on the declared hardware/QEC/factory models",
+        "No algorithm approximation, optimizer convergence, or observable precision is inferred from the circuit",
+        "Classical optimizer/preprocessing/compilation/verification costs and external data loading are excluded",
+        "A bounded-observable contract covers one fixed scalar mean only when its declared assumptions hold"
+      ],
+      "sources": [
+        "https://github.com/microsoft/qdk/blob/81de0d2e5347e1e9f10e05066320fffdb3b7058c/source/qre/src/trace/transforms/psspc.rs",
+        "https://github.com/microsoft/qdk/blob/81de0d2e5347e1e9f10e05066320fffdb3b7058c/source/qre/src/trace.rs",
+        "https://github.com/microsoft/qdk/blob/81de0d2e5347e1e9f10e05066320fffdb3b7058c/source/qre/src/result.rs",
+        "https://learn.microsoft.com/en-us/azure/quantum/qre-estimation-results",
+        "https://arxiv.org/abs/2203.10064"
+      ],
+      "pareto_points": [
+        {
+          "peak_physical_qubits": 10475,
+          "data_code_distance": 11,
+          "runtime_per_execution_ns": 6490000.0,
+          "serial_runtime_all_executions_ns": 6490000.0,
+          "qdk_combined_error_score_per_execution": 0.00022705693177901246,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.00014699441550000003,
+          "physical_failure_union_bound_all_executions": 0.00014699441550000003,
+          "factories": {
+            "T": {
+              "copies": 7,
+              "runs": 99,
+              "states": 690,
+              "error_rate": 2.1303500000000005e-07
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 228000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 3615,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 6860
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=11)\n  CNOT @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 11235,
+          "data_code_distance": 9,
+          "runtime_per_execution_ns": 5310000.0,
+          "serial_runtime_all_executions_ns": 5310000.0,
+          "qdk_combined_error_score_per_execution": 0.00022708321627901246,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.00014702070000000003,
+          "physical_failure_union_bound_all_executions": 0.00014702070000000003,
+          "factories": {
+            "T": {
+              "copies": 9,
+              "runs": 81,
+              "states": 690,
+              "error_rate": 2.1303500000000005e-07
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 228000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 2415,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 8820
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=9)\n  CNOT @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 12235,
+          "data_code_distance": 7,
+          "runtime_per_execution_ns": 4130000.0,
+          "serial_runtime_all_executions_ns": 4130000.0,
+          "qdk_combined_error_score_per_execution": 0.00022971166627901247,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.00014964915000000004,
+          "physical_failure_union_bound_all_executions": 0.00014964915000000004,
+          "factories": {
+            "T": {
+              "copies": 11,
+              "runs": 63,
+              "states": 690,
+              "error_rate": 2.1303500000000005e-07
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 228000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 1455,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 10780
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=7)\n  CNOT @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        },
+        {
+          "peak_physical_qubits": 16415,
+          "data_code_distance": 5,
+          "runtime_per_execution_ns": 2950000.0,
+          "serial_runtime_all_executions_ns": 2950000.0,
+          "qdk_combined_error_score_per_execution": 0.0004925566662790124,
+          "synthesis_model_error_per_execution": 8.006251627901243e-05,
+          "physical_failure_model_per_execution": 0.00041249415,
+          "physical_failure_union_bound_all_executions": 0.00041249415,
+          "factories": {
+            "T": {
+              "copies": 16,
+              "runs": 45,
+              "states": 690,
+              "error_rate": 2.1303500000000005e-07
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 228000,
+            "NUM_TS_PER_ROTATION": 15,
+            "ALGORITHM_COMPUTE_QUBITS": 4,
+            "PHYSICAL_COMPUTE_QUBITS": 735,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 15,
+            "PHYSICAL_FACTORY_QUBITS": 15680
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=5)\n  CNOT @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)"
+        }
+      ],
+      "encoding": "BK",
+      "profile_name": "illustrative-p-1e-4"
+    }
+  ]
+}

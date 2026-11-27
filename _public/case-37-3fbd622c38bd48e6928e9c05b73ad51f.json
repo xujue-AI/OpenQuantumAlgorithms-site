@@ -1,0 +1,329 @@
+{
+  "Z0": 0.4259664194244147,
+  "absolute_Z0_bias": 4.108440347372344e-07,
+  "case_id": "case-37",
+  "circuit_word_residual": 1.1430445635548515e-15,
+  "constructed_corrector_to_exact_C4_error": 0.0,
+  "corrector_partition_access_error": 0.0,
+  "corrector_to_exact_C4_error": 0.0,
+  "elapsed_seconds": 0.036400334000063594,
+  "exact_Z0": 0.42596683026844945,
+  "exact_series_certificate": {
+    "c_exact": {
+      "basis": "1,s,s^2; s^3=4",
+      "coefficients": [
+        "-169/1350000",
+        "-2437/43200000",
+        "-1/56250"
+      ]
+    },
+    "c_interval": [
+      "-77380551741968737110982512663637821814760714106104455779957053000018865859/298155442181352355617181453250367499545887907597760699183021046468129587200000",
+      "-2579351724732291237032750422121260727074311353679692805417372960919995506681/9938514739378411853906048441678916651529596919925356639434034882270986240000000"
+    ],
+    "corrector_agrees_through_degree": 5,
+    "formal_proof": false,
+    "one_B_degree5_cancelled_by_C4": true,
+    "p_exact": {
+      "basis": "1,s,s^2; s^3=4",
+      "coefficients": [
+        "4/15",
+        "1/15",
+        "1/60"
+      ]
+    },
+    "root_interval": [
+      "21100179188145568739383036949801054389/13292279957849158729038070602803445760",
+      "2110017918814556873938303694980105439/1329227995784915872903807060280344576"
+    ],
+    "scope": "Exact rational quotient/free-word certificate for these supplied words.",
+    "suzuki_agrees_through_degree": 4
+  },
+  "floating_backend_roundoff_certificate": false,
+  "full_operator_error": 1.4205449344326138e-06,
+  "independent_partition_commutator_norm": 0.30000000000000004,
+  "ledger": {
+    "actions": 357,
+    "arbitrary_rotation_occurrences": 310,
+    "corrector_partition_calls_per_boundary": 0,
+    "delta_exact": "1/4",
+    "dependency_depth": 354,
+    "explicit_identity_phase_pairs": 0,
+    "finite_bound": {
+      "corrector_approximation_upper_exact": "0",
+      "eligible": true,
+      "emitted_one_boundary_corrector_upper_exact": "0",
+      "exact_access_corrector_approximation_scope": "Ideal algebraic44-factor word; constructed partition access and angle casts are additional",
+      "excluded": [
+        "floating simulator/reference arithmetic certification",
+        "native rotation synthesis",
+        "physical faults/routing/factories/controller latency",
+        "real-device sampling law"
+      ],
+      "one_boundary_cast_upper_exact": "0",
+      "one_boundary_partition_access_upper_exact": "0",
+      "operator_upper_exact": "5938292106604504331970052477131197599175813528981046501701771533509829471611229555973633135165297355370930375518252864711321414127610211684323655375059288362504051659602288304890665884027261987503822133216435973829419760273390735156274370574257722506274045853940867305993622045170155897410121699221535491320631805859316489577266743237166731225887954666573502656128062562109725779/136463726577215749588801400291720319783926345200442498584012144297923952399743064364773187778745902230150866847854538128420244947535622754699769686483588085608144463067842105318829993535293809053116693879896933619342136432691778875318015794404423697720241885751044360778198019297076873979065660979676369708505918921320364451089782934983627979674207792061724675636359092764672000000",
+      "partition_access_eligible": true,
+      "partition_access_upper_exact": "9690334297517214216289287789085664480063339811029563148297266475434363728604735995782213856018973770805000138790266709182831251637511958175189246403467381127499042944246685269873742164263508106805007472700958997031650190005971203656094944116549809011341212038253454922087816809191991511729408123156382030745473499973159208849394503366715246843304308879889541418166855157607/43668392504709039868416448093350502330856430464141599546883886175335664767917780596727420089198688713648277391313452201094478383211399281503926299674748187394606228181709473702025597931294018896997342041567018758189483658461369240101765054209415583270477403440334195449023366175064599673301011513496438306721894054822516624348730539194760953495746493459751896203634909684695040",
+      "premises": [
+        "supplied commuting partitions or explicitly constructed S4 access with charged approximation",
+        "named Clifford gates ideal",
+        "all emitted rotation occurrences interpreted as exact binary64 angles",
+        "cube-root rational isolation and exact free-word certificate"
+      ],
+      "proof_domain_exact": {
+        "exp_at_most_three_for_x_le_one": true,
+        "xg": "5469/625",
+        "xs": "203/240"
+      },
+      "single_angle_cast_upper_exact": "111237956329769794329973737065283640498490022984420490243233/552139707743245102994780468982162036196088717773630924413001937903943680000",
+      "splitting_upper_exact": "344730881243/7962624000000",
+      "two_boundary_upper_exact": "0"
+    },
+    "formal_proof": null,
+    "global_phase": 0.0,
+    "included": [
+      "all reset/H/S input preparation",
+      "both literal corrector words and inverse",
+      "all Suzuki partition evolutions",
+      "all data readout bits"
+    ],
+    "method": "s4",
+    "model": {
+      "A": [
+        [
+          "IX",
+          "1/2"
+        ],
+        [
+          "IZ",
+          "3/4"
+        ]
+      ],
+      "B": [
+        [
+          "ZX",
+          "1/5"
+        ]
+      ],
+      "access_backend": "s4-partitions",
+      "constructed_partition_modes": {
+        "A": "symmetric-s4",
+        "B": "exact-commuting-Paulis"
+      },
+      "cross_partition_anticommuting_support": true,
+      "identity_phases": "U1(-theta) then RZ(theta) on wire0; pair equals exp(-i theta/2) I",
+      "inner_steps": 1,
+      "internally_commuting_partitions": false,
+      "label_order": "Qiskit: rightmost letter is wire zero",
+      "n": 2,
+      "partition_norm_upper_exact": [
+        "5/4",
+        "1/5"
+      ]
+    },
+    "native_synthesis": null,
+    "partition_primitive_costs": {
+      "A": 15,
+      "B": 5
+    },
+    "physical_estimate": null,
+    "primitive_counts": {
+      "cx": 20,
+      "h": 22,
+      "measure": 2,
+      "reset": 2,
+      "rx": 200,
+      "rz": 110,
+      "s": 1
+    },
+    "repetitions": 2,
+    "splitting_partition_calls_per_step": 15,
+    "time_exact": "1/2"
+  },
+  "matrices": {
+    "exact_evolution": {
+      "imag": [
+        [
+          -0.35876969562316174,
+          -0.334851715914951,
+          0.0,
+          0.0
+        ],
+        [
+          -0.33485171591495094,
+          0.35876969562316174,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.36488752077813263,
+          -0.14595500831125308
+        ],
+        [
+          0.0,
+          0.0,
+          -0.14595500831125308,
+          0.36488752077813263
+        ]
+      ],
+      "real": [
+        [
+          0.8712970984981396,
+          -1.3877787807814457e-17,
+          0.0,
+          0.0
+        ],
+        [
+          -6.192522860217417e-20,
+          0.8712970984981396,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9195402289890583,
+          -3.469446951953614e-18
+        ],
+        [
+          0.0,
+          0.0,
+          -8.278932885003473e-18,
+          0.9195402289890584
+        ]
+      ]
+    },
+    "independent_word_operator": {
+      "imag": [
+        [
+          -0.35877072474539135,
+          -0.33485073787479297,
+          0.0,
+          0.0
+        ],
+        [
+          -0.33485073787479297,
+          0.3587707247453914,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.364887370654484,
+          -0.1459555088376417
+        ],
+        [
+          0.0,
+          0.0,
+          -0.14595550883764155,
+          0.36488737065448407
+        ]
+      ],
+      "real": [
+        [
+          0.8712970506149855,
+          1.249092937220318e-17,
+          0.0,
+          0.0
+        ],
+        [
+          4.940022077349154e-18,
+          0.8712970506149855,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9195402091136644,
+          1.0248185074801572e-17
+        ],
+        [
+          0.0,
+          0.0,
+          4.405916490813109e-18,
+          0.9195402091136644
+        ]
+      ]
+    },
+    "primitive_operator": {
+      "imag": [
+        [
+          -0.3587707247453915,
+          -0.3348507378747931,
+          0.0,
+          0.0
+        ],
+        [
+          -0.3348507378747931,
+          0.3587707247453915,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.3648873706544835,
+          -0.14595550883764133
+        ],
+        [
+          0.0,
+          0.0,
+          -0.14595550883764133,
+          0.3648873706544835
+        ]
+      ],
+      "real": [
+        [
+          0.8712970506149859,
+          1.951563910473908e-17,
+          0.0,
+          0.0
+        ],
+        [
+          -1.951563910473908e-17,
+          0.8712970506149859,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9195402091136634,
+          -2.47198095326695e-17
+        ],
+        [
+          0.0,
+          0.0,
+          2.47198095326695e-17,
+          0.9195402091136634
+        ]
+      ]
+    }
+  },
+  "physical_estimate": null,
+  "probabilities": [
+    0.39587723015327947,
+    0.10412276984672054,
+    0.3171059795589272,
+    0.18289402044107136
+  ],
+  "reset_preparation_output_residual": 1.0091737980110118e-15,
+  "simulation_executed": true,
+  "state_imag": [
+    -0.17938536237269576,
+    0.2682231563700964,
+    -0.18244368532724176,
+    0.38679235013801105
+  ],
+  "state_real": [
+    0.6030738942448894,
+    -0.17938536237269576,
+    0.5327478589756524,
+    -0.18244368532724176
+  ]
+}

@@ -1,0 +1,1313 @@
+[
+  {
+    "schema": "openquantum.gksl_uniform_workload.v1",
+    "model": {
+      "n_system": 1,
+      "hx": 0.4,
+      "hz": 0.3,
+      "coupling": 0.17,
+      "gamma_down": 0.7,
+      "gamma_up": 0.2,
+      "gamma_phi": 0.15,
+      "time": 0.5
+    },
+    "canonical_binary64_parameters": {
+      "hx": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x20000000000000"
+      },
+      "hz": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x40000000000000"
+      },
+      "coupling": {
+        "numerator_hex": "0x15c28f5c28f5c3",
+        "denominator_hex": "0x80000000000000"
+      },
+      "gamma_down": {
+        "numerator_hex": "0xb333333333333",
+        "denominator_hex": "0x10000000000000"
+      },
+      "gamma_up": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x40000000000000"
+      },
+      "gamma_phi": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x80000000000000"
+      },
+      "time": {
+        "numerator_hex": "0x1",
+        "denominator_hex": "0x2"
+      }
+    },
+    "target_parameter_semantics": "each supplied model parameter converted to binary64 then viewed as exact rational; other intended rationals need a separate correction",
+    "order": 2,
+    "steps": 11,
+    "generator_diamond_norm_sum_bound": {
+      "numerator_hex": "0xdfffffffffffff",
+      "denominator_hex": "0x40000000000000"
+    },
+    "exposure": {
+      "numerator_hex": "0xdfffffffffffff",
+      "denominator_hex": "0x80000000000000"
+    },
+    "global_ideal_channel_bound": {
+      "numerator_hex": "0x16ad7cd391fbc474e47ef130a941ef130a9419637",
+      "denominator_hex": "0x480000000000000000000000000000000000000000"
+    },
+    "ideal_per_mean_bias_bound": {
+      "numerator_hex": "0x16ad7cd391fbc474e47ef130a941ef130a9419637",
+      "denominator_hex": "0x480000000000000000000000000000000000000000"
+    },
+    "ideal_state_trace_distance_bound": {
+      "numerator_hex": "0x16ad7cd391fbc474e47ef130a941ef130a9419637",
+      "denominator_hex": "0x900000000000000000000000000000000000000000"
+    },
+    "epsilon_algorithm": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x32"
+    },
+    "epsilon_sampling": {
+      "numerator_hex": "0x3",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_realization_reserved": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_total": {
+      "numerator_hex": "0x3",
+      "denominator_hex": "0x32"
+    },
+    "sampling_failure": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "proof_domain_satisfied": true,
+    "ideal_algorithm_bound_exact": true,
+    "proof_recipe": "Strang coefficient match0/1/2 and factorial tail4/9, or Lie match0/1 and tail3/2; CPTP diamond telescoping",
+    "simultaneous_means": 1,
+    "independent_complete_preparations": 12346,
+    "dyadic_log_power": 8,
+    "ln2_upper_bound": {
+      "numerator_hex": "0x19",
+      "denominator_hex": "0x24"
+    },
+    "simultaneous_sampling_bound_exact": true,
+    "sampling_assumptions": "future independent complete ideal Born preparations; all nZ commuting outcomes per preparation, within-trial correlations allowed",
+    "logical_qubits": 3,
+    "classical_bits": 1,
+    "inputs": [
+      "plus_i"
+    ],
+    "output": "all system Z means simultaneously; bath/purifier outcomes discarded unconditionally",
+    "source_primitive_count": 666,
+    "source_operation_upper_bound": 668,
+    "primitive_counts_per_preparation": {
+      "cx": 121,
+      "h": 199,
+      "measure": 1,
+      "reset": 113,
+      "ry": 77,
+      "rz": 66,
+      "s": 45,
+      "sdg": 44
+    },
+    "primitive_counts_across_preparations": {
+      "cx": 1493866,
+      "h": 2456854,
+      "measure": 12346,
+      "reset": 1395098,
+      "ry": 950642,
+      "rz": 814836,
+      "s": 555570,
+      "sdg": 543224
+    },
+    "source_primitive_count_across_preparations": 8222436,
+    "dependency_depth": 444,
+    "algorithm_retries": 0,
+    "postselection": false,
+    "source_global_phase_radians": 0.0,
+    "controlled_unitary_export_supported": false,
+    "export_scope": "flat standard-primitive reset/readout instrument; not a coherent controlled oracle",
+    "construction_policy": "fresh primitive source; no generic transpile or cached lowered circuit",
+    "future_lowering_initial_state_policy": "qubits_initially_zero=False required",
+    "emitted_angle_realization_bound": null,
+    "emitted_gate_accuracy_certified": false,
+    "full_output_accuracy_certified": false,
+    "source_angle_realization_certified": false,
+    "synthesis_performed_for_chosen_steps": false,
+    "physical_resources_computed": false,
+    "included": [
+      "actual old-module source at accuracy-chosen steps",
+      "known input reset/H/S preparation",
+      "fields and ZZ access",
+      "bath purification and XX/YY exchange",
+      "dephasing control",
+      "all bath/purifier resets",
+      "all system Z readouts",
+      "all complete independent preparations"
+    ],
+    "excluded": [
+      "dt and canonical-input arithmetic rounding into emitted angles",
+      "hypot/exp/sqrt/atan/bath-ratio angle realization",
+      "new Clifford+T synthesis and certified accumulation",
+      "physical reset/readout/controller/idle faults and timing",
+      "routing/factories/code distance/physical resources",
+      "classical compilation/angle construction/averaging time"
+    ],
+    "arbitrary_liouvillian_access": false,
+    "gibbs_mixing_claim": false
+  },
+  {
+    "schema": "openquantum.gksl_uniform_workload.v1",
+    "model": {
+      "n_system": 1,
+      "hx": 0.4,
+      "hz": 0.3,
+      "coupling": 0.17,
+      "gamma_down": 0.7,
+      "gamma_up": 0.2,
+      "gamma_phi": 0.15,
+      "time": 1.0
+    },
+    "canonical_binary64_parameters": {
+      "hx": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x20000000000000"
+      },
+      "hz": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x40000000000000"
+      },
+      "coupling": {
+        "numerator_hex": "0x15c28f5c28f5c3",
+        "denominator_hex": "0x80000000000000"
+      },
+      "gamma_down": {
+        "numerator_hex": "0xb333333333333",
+        "denominator_hex": "0x10000000000000"
+      },
+      "gamma_up": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x40000000000000"
+      },
+      "gamma_phi": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x80000000000000"
+      },
+      "time": {
+        "numerator_hex": "0x1",
+        "denominator_hex": "0x1"
+      }
+    },
+    "target_parameter_semantics": "each supplied model parameter converted to binary64 then viewed as exact rational; other intended rationals need a separate correction",
+    "order": 2,
+    "steps": 31,
+    "generator_diamond_norm_sum_bound": {
+      "numerator_hex": "0xdfffffffffffff",
+      "denominator_hex": "0x40000000000000"
+    },
+    "exposure": {
+      "numerator_hex": "0xdfffffffffffff",
+      "denominator_hex": "0x40000000000000"
+    },
+    "global_ideal_channel_bound": {
+      "numerator_hex": "0xab7ffffffffffdb40000000000029fffffffffffff",
+      "denominator_hex": "0x21c90000000000000000000000000000000000000000"
+    },
+    "ideal_per_mean_bias_bound": {
+      "numerator_hex": "0xab7ffffffffffdb40000000000029fffffffffffff",
+      "denominator_hex": "0x21c90000000000000000000000000000000000000000"
+    },
+    "ideal_state_trace_distance_bound": {
+      "numerator_hex": "0xab7ffffffffffdb40000000000029fffffffffffff",
+      "denominator_hex": "0x43920000000000000000000000000000000000000000"
+    },
+    "epsilon_algorithm": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x32"
+    },
+    "epsilon_sampling": {
+      "numerator_hex": "0x3",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_realization_reserved": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_total": {
+      "numerator_hex": "0x3",
+      "denominator_hex": "0x32"
+    },
+    "sampling_failure": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "proof_domain_satisfied": true,
+    "ideal_algorithm_bound_exact": true,
+    "proof_recipe": "Strang coefficient match0/1/2 and factorial tail4/9, or Lie match0/1 and tail3/2; CPTP diamond telescoping",
+    "simultaneous_means": 1,
+    "independent_complete_preparations": 12346,
+    "dyadic_log_power": 8,
+    "ln2_upper_bound": {
+      "numerator_hex": "0x19",
+      "denominator_hex": "0x24"
+    },
+    "simultaneous_sampling_bound_exact": true,
+    "sampling_assumptions": "future independent complete ideal Born preparations; all nZ commuting outcomes per preparation, within-trial correlations allowed",
+    "logical_qubits": 3,
+    "classical_bits": 1,
+    "inputs": [
+      "plus_i"
+    ],
+    "output": "all system Z means simultaneously; bath/purifier outcomes discarded unconditionally",
+    "source_primitive_count": 1866,
+    "source_operation_upper_bound": 1868,
+    "primitive_counts_per_preparation": {
+      "cx": 341,
+      "h": 559,
+      "measure": 1,
+      "reset": 313,
+      "ry": 217,
+      "rz": 186,
+      "s": 125,
+      "sdg": 124
+    },
+    "primitive_counts_across_preparations": {
+      "cx": 4209986,
+      "h": 6901414,
+      "measure": 12346,
+      "reset": 3864298,
+      "ry": 2679082,
+      "rz": 2296356,
+      "s": 1543250,
+      "sdg": 1530904
+    },
+    "source_primitive_count_across_preparations": 23037636,
+    "dependency_depth": 1244,
+    "algorithm_retries": 0,
+    "postselection": false,
+    "source_global_phase_radians": 0.0,
+    "controlled_unitary_export_supported": false,
+    "export_scope": "flat standard-primitive reset/readout instrument; not a coherent controlled oracle",
+    "construction_policy": "fresh primitive source; no generic transpile or cached lowered circuit",
+    "future_lowering_initial_state_policy": "qubits_initially_zero=False required",
+    "emitted_angle_realization_bound": null,
+    "emitted_gate_accuracy_certified": false,
+    "full_output_accuracy_certified": false,
+    "source_angle_realization_certified": false,
+    "synthesis_performed_for_chosen_steps": false,
+    "physical_resources_computed": false,
+    "included": [
+      "actual old-module source at accuracy-chosen steps",
+      "known input reset/H/S preparation",
+      "fields and ZZ access",
+      "bath purification and XX/YY exchange",
+      "dephasing control",
+      "all bath/purifier resets",
+      "all system Z readouts",
+      "all complete independent preparations"
+    ],
+    "excluded": [
+      "dt and canonical-input arithmetic rounding into emitted angles",
+      "hypot/exp/sqrt/atan/bath-ratio angle realization",
+      "new Clifford+T synthesis and certified accumulation",
+      "physical reset/readout/controller/idle faults and timing",
+      "routing/factories/code distance/physical resources",
+      "classical compilation/angle construction/averaging time"
+    ],
+    "arbitrary_liouvillian_access": false,
+    "gibbs_mixing_claim": false
+  },
+  {
+    "schema": "openquantum.gksl_uniform_workload.v1",
+    "model": {
+      "n_system": 1,
+      "hx": 0.4,
+      "hz": 0.3,
+      "coupling": 0.17,
+      "gamma_down": 0.7,
+      "gamma_up": 0.2,
+      "gamma_phi": 0.15,
+      "time": 0.25
+    },
+    "canonical_binary64_parameters": {
+      "hx": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x20000000000000"
+      },
+      "hz": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x40000000000000"
+      },
+      "coupling": {
+        "numerator_hex": "0x15c28f5c28f5c3",
+        "denominator_hex": "0x80000000000000"
+      },
+      "gamma_down": {
+        "numerator_hex": "0xb333333333333",
+        "denominator_hex": "0x10000000000000"
+      },
+      "gamma_up": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x40000000000000"
+      },
+      "gamma_phi": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x80000000000000"
+      },
+      "time": {
+        "numerator_hex": "0x1",
+        "denominator_hex": "0x4"
+      }
+    },
+    "target_parameter_semantics": "each supplied model parameter converted to binary64 then viewed as exact rational; other intended rationals need a separate correction",
+    "order": 1,
+    "steps": 23,
+    "generator_diamond_norm_sum_bound": {
+      "numerator_hex": "0xdfffffffffffff",
+      "denominator_hex": "0x40000000000000"
+    },
+    "exposure": {
+      "numerator_hex": "0xdfffffffffffff",
+      "denominator_hex": "0x100000000000000"
+    },
+    "global_ideal_channel_bound": {
+      "numerator_hex": "0x24bfffffffffffac0000000000003",
+      "denominator_hex": "0x2e0000000000000000000000000000"
+    },
+    "ideal_per_mean_bias_bound": {
+      "numerator_hex": "0x24bfffffffffffac0000000000003",
+      "denominator_hex": "0x2e0000000000000000000000000000"
+    },
+    "ideal_state_trace_distance_bound": {
+      "numerator_hex": "0x24bfffffffffffac0000000000003",
+      "denominator_hex": "0x5c0000000000000000000000000000"
+    },
+    "epsilon_algorithm": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x14"
+    },
+    "epsilon_sampling": {
+      "numerator_hex": "0x3",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_realization_reserved": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_total": {
+      "numerator_hex": "0x9",
+      "denominator_hex": "0x64"
+    },
+    "sampling_failure": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "proof_domain_satisfied": true,
+    "ideal_algorithm_bound_exact": true,
+    "proof_recipe": "Strang coefficient match0/1/2 and factorial tail4/9, or Lie match0/1 and tail3/2; CPTP diamond telescoping",
+    "simultaneous_means": 1,
+    "independent_complete_preparations": 12346,
+    "dyadic_log_power": 8,
+    "ln2_upper_bound": {
+      "numerator_hex": "0x19",
+      "denominator_hex": "0x24"
+    },
+    "simultaneous_sampling_bound_exact": true,
+    "sampling_assumptions": "future independent complete ideal Born preparations; all nZ commuting outcomes per preparation, within-trial correlations allowed",
+    "logical_qubits": 3,
+    "classical_bits": 1,
+    "inputs": [
+      "plus_i"
+    ],
+    "output": "all system Z means simultaneously; bath/purifier outcomes discarded unconditionally",
+    "source_primitive_count": 765,
+    "source_operation_upper_bound": 1388,
+    "primitive_counts_per_preparation": {
+      "cx": 138,
+      "h": 231,
+      "measure": 1,
+      "reset": 141,
+      "ry": 92,
+      "rz": 69,
+      "s": 47,
+      "sdg": 46
+    },
+    "primitive_counts_across_preparations": {
+      "cx": 1703748,
+      "h": 2851926,
+      "measure": 12346,
+      "reset": 1740786,
+      "ry": 1135832,
+      "rz": 851874,
+      "s": 580262,
+      "sdg": 567916
+    },
+    "source_primitive_count_across_preparations": 9444690,
+    "dependency_depth": 509,
+    "algorithm_retries": 0,
+    "postselection": false,
+    "source_global_phase_radians": 0.0,
+    "controlled_unitary_export_supported": false,
+    "export_scope": "flat standard-primitive reset/readout instrument; not a coherent controlled oracle",
+    "construction_policy": "fresh primitive source; no generic transpile or cached lowered circuit",
+    "future_lowering_initial_state_policy": "qubits_initially_zero=False required",
+    "emitted_angle_realization_bound": null,
+    "emitted_gate_accuracy_certified": false,
+    "full_output_accuracy_certified": false,
+    "source_angle_realization_certified": false,
+    "synthesis_performed_for_chosen_steps": false,
+    "physical_resources_computed": false,
+    "included": [
+      "actual old-module source at accuracy-chosen steps",
+      "known input reset/H/S preparation",
+      "fields and ZZ access",
+      "bath purification and XX/YY exchange",
+      "dephasing control",
+      "all bath/purifier resets",
+      "all system Z readouts",
+      "all complete independent preparations"
+    ],
+    "excluded": [
+      "dt and canonical-input arithmetic rounding into emitted angles",
+      "hypot/exp/sqrt/atan/bath-ratio angle realization",
+      "new Clifford+T synthesis and certified accumulation",
+      "physical reset/readout/controller/idle faults and timing",
+      "routing/factories/code distance/physical resources",
+      "classical compilation/angle construction/averaging time"
+    ],
+    "arbitrary_liouvillian_access": false,
+    "gibbs_mixing_claim": false
+  },
+  {
+    "schema": "openquantum.gksl_uniform_workload.v1",
+    "model": {
+      "n_system": 2,
+      "hx": 0.4,
+      "hz": 0.3,
+      "coupling": 0.17,
+      "gamma_down": 0.7,
+      "gamma_up": 0.2,
+      "gamma_phi": 0.15,
+      "time": 0.5
+    },
+    "canonical_binary64_parameters": {
+      "hx": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x20000000000000"
+      },
+      "hz": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x40000000000000"
+      },
+      "coupling": {
+        "numerator_hex": "0x15c28f5c28f5c3",
+        "denominator_hex": "0x80000000000000"
+      },
+      "gamma_down": {
+        "numerator_hex": "0xb333333333333",
+        "denominator_hex": "0x10000000000000"
+      },
+      "gamma_up": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x40000000000000"
+      },
+      "gamma_phi": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x80000000000000"
+      },
+      "time": {
+        "numerator_hex": "0x1",
+        "denominator_hex": "0x2"
+      }
+    },
+    "target_parameter_semantics": "each supplied model parameter converted to binary64 then viewed as exact rational; other intended rationals need a separate correction",
+    "order": 2,
+    "steps": 34,
+    "generator_diamond_norm_sum_bound": {
+      "numerator_hex": "0x1d5c28f5c28f5c1",
+      "denominator_hex": "0x40000000000000"
+    },
+    "exposure": {
+      "numerator_hex": "0x1d5c28f5c28f5c1",
+      "denominator_hex": "0x80000000000000"
+    },
+    "global_ideal_channel_bound": {
+      "numerator_hex": "0x62dc9a133c1ce5c4709203a322b02dcafb3b7521141",
+      "denominator_hex": "0x145200000000000000000000000000000000000000000"
+    },
+    "ideal_per_mean_bias_bound": {
+      "numerator_hex": "0x62dc9a133c1ce5c4709203a322b02dcafb3b7521141",
+      "denominator_hex": "0x145200000000000000000000000000000000000000000"
+    },
+    "ideal_state_trace_distance_bound": {
+      "numerator_hex": "0x62dc9a133c1ce5c4709203a322b02dcafb3b7521141",
+      "denominator_hex": "0x28a400000000000000000000000000000000000000000"
+    },
+    "epsilon_algorithm": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x32"
+    },
+    "epsilon_sampling": {
+      "numerator_hex": "0x3",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_realization_reserved": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_total": {
+      "numerator_hex": "0x3",
+      "denominator_hex": "0x32"
+    },
+    "sampling_failure": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "proof_domain_satisfied": true,
+    "ideal_algorithm_bound_exact": true,
+    "proof_recipe": "Strang coefficient match0/1/2 and factorial tail4/9, or Lie match0/1 and tail3/2; CPTP diamond telescoping",
+    "simultaneous_means": 2,
+    "independent_complete_preparations": 13889,
+    "dyadic_log_power": 9,
+    "ln2_upper_bound": {
+      "numerator_hex": "0x19",
+      "denominator_hex": "0x24"
+    },
+    "simultaneous_sampling_bound_exact": true,
+    "sampling_assumptions": "future independent complete ideal Born preparations; all nZ commuting outcomes per preparation, within-trial correlations allowed",
+    "logical_qubits": 4,
+    "classical_bits": 2,
+    "inputs": [
+      "plus_i",
+      "plus_i"
+    ],
+    "output": "all system Z means simultaneously; bath/purifier outcomes discarded unconditionally",
+    "source_primitive_count": 4294,
+    "source_operation_upper_bound": 4298,
+    "primitive_counts_per_preparation": {
+      "cx": 884,
+      "h": 1226,
+      "measure": 2,
+      "reset": 684,
+      "ry": 476,
+      "rz": 476,
+      "s": 274,
+      "sdg": 272
+    },
+    "primitive_counts_across_preparations": {
+      "cx": 12277876,
+      "h": 17027914,
+      "measure": 27778,
+      "reset": 9500076,
+      "ry": 6611164,
+      "rz": 6611164,
+      "s": 3805586,
+      "sdg": 3777808
+    },
+    "source_primitive_count_across_preparations": 59639366,
+    "dependency_depth": 2860,
+    "algorithm_retries": 0,
+    "postselection": false,
+    "source_global_phase_radians": 0.0,
+    "controlled_unitary_export_supported": false,
+    "export_scope": "flat standard-primitive reset/readout instrument; not a coherent controlled oracle",
+    "construction_policy": "fresh primitive source; no generic transpile or cached lowered circuit",
+    "future_lowering_initial_state_policy": "qubits_initially_zero=False required",
+    "emitted_angle_realization_bound": null,
+    "emitted_gate_accuracy_certified": false,
+    "full_output_accuracy_certified": false,
+    "source_angle_realization_certified": false,
+    "synthesis_performed_for_chosen_steps": false,
+    "physical_resources_computed": false,
+    "included": [
+      "actual old-module source at accuracy-chosen steps",
+      "known input reset/H/S preparation",
+      "fields and ZZ access",
+      "bath purification and XX/YY exchange",
+      "dephasing control",
+      "all bath/purifier resets",
+      "all system Z readouts",
+      "all complete independent preparations"
+    ],
+    "excluded": [
+      "dt and canonical-input arithmetic rounding into emitted angles",
+      "hypot/exp/sqrt/atan/bath-ratio angle realization",
+      "new Clifford+T synthesis and certified accumulation",
+      "physical reset/readout/controller/idle faults and timing",
+      "routing/factories/code distance/physical resources",
+      "classical compilation/angle construction/averaging time"
+    ],
+    "arbitrary_liouvillian_access": false,
+    "gibbs_mixing_claim": false
+  },
+  {
+    "schema": "openquantum.gksl_uniform_workload.v1",
+    "model": {
+      "n_system": 2,
+      "hx": 0.4,
+      "hz": 0.3,
+      "coupling": 0.17,
+      "gamma_down": 0.7,
+      "gamma_up": 0.2,
+      "gamma_phi": 0.15,
+      "time": 1.0
+    },
+    "canonical_binary64_parameters": {
+      "hx": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x20000000000000"
+      },
+      "hz": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x40000000000000"
+      },
+      "coupling": {
+        "numerator_hex": "0x15c28f5c28f5c3",
+        "denominator_hex": "0x80000000000000"
+      },
+      "gamma_down": {
+        "numerator_hex": "0xb333333333333",
+        "denominator_hex": "0x10000000000000"
+      },
+      "gamma_up": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x40000000000000"
+      },
+      "gamma_phi": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x80000000000000"
+      },
+      "time": {
+        "numerator_hex": "0x1",
+        "denominator_hex": "0x1"
+      }
+    },
+    "target_parameter_semantics": "each supplied model parameter converted to binary64 then viewed as exact rational; other intended rationals need a separate correction",
+    "order": 2,
+    "steps": 60,
+    "generator_diamond_norm_sum_bound": {
+      "numerator_hex": "0x1d5c28f5c28f5c1",
+      "denominator_hex": "0x40000000000000"
+    },
+    "exposure": {
+      "numerator_hex": "0x1d5c28f5c28f5c1",
+      "denominator_hex": "0x40000000000000"
+    },
+    "global_ideal_channel_bound": {
+      "numerator_hex": "0x62dc9a133c1ce5c4709203a322b02dcafb3b7521141",
+      "denominator_hex": "0x7e900000000000000000000000000000000000000000"
+    },
+    "ideal_per_mean_bias_bound": {
+      "numerator_hex": "0x62dc9a133c1ce5c4709203a322b02dcafb3b7521141",
+      "denominator_hex": "0x7e900000000000000000000000000000000000000000"
+    },
+    "ideal_state_trace_distance_bound": {
+      "numerator_hex": "0x62dc9a133c1ce5c4709203a322b02dcafb3b7521141",
+      "denominator_hex": "0xfd200000000000000000000000000000000000000000"
+    },
+    "epsilon_algorithm": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x14"
+    },
+    "epsilon_sampling": {
+      "numerator_hex": "0x3",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_realization_reserved": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_total": {
+      "numerator_hex": "0x9",
+      "denominator_hex": "0x64"
+    },
+    "sampling_failure": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "proof_domain_satisfied": true,
+    "ideal_algorithm_bound_exact": true,
+    "proof_recipe": "Strang coefficient match0/1/2 and factorial tail4/9, or Lie match0/1 and tail3/2; CPTP diamond telescoping",
+    "simultaneous_means": 2,
+    "independent_complete_preparations": 13889,
+    "dyadic_log_power": 9,
+    "ln2_upper_bound": {
+      "numerator_hex": "0x19",
+      "denominator_hex": "0x24"
+    },
+    "simultaneous_sampling_bound_exact": true,
+    "sampling_assumptions": "future independent complete ideal Born preparations; all nZ commuting outcomes per preparation, within-trial correlations allowed",
+    "logical_qubits": 4,
+    "classical_bits": 2,
+    "inputs": [
+      "plus_i",
+      "plus_i"
+    ],
+    "output": "all system Z means simultaneously; bath/purifier outcomes discarded unconditionally",
+    "source_primitive_count": 7570,
+    "source_operation_upper_bound": 7574,
+    "primitive_counts_per_preparation": {
+      "cx": 1560,
+      "h": 2162,
+      "measure": 2,
+      "reset": 1204,
+      "ry": 840,
+      "rz": 840,
+      "s": 482,
+      "sdg": 480
+    },
+    "primitive_counts_across_preparations": {
+      "cx": 21666840,
+      "h": 30028018,
+      "measure": 27778,
+      "reset": 16722356,
+      "ry": 11666760,
+      "rz": 11666760,
+      "s": 6694498,
+      "sdg": 6666720
+    },
+    "source_primitive_count_across_preparations": 105139730,
+    "dependency_depth": 5044,
+    "algorithm_retries": 0,
+    "postselection": false,
+    "source_global_phase_radians": 0.0,
+    "controlled_unitary_export_supported": false,
+    "export_scope": "flat standard-primitive reset/readout instrument; not a coherent controlled oracle",
+    "construction_policy": "fresh primitive source; no generic transpile or cached lowered circuit",
+    "future_lowering_initial_state_policy": "qubits_initially_zero=False required",
+    "emitted_angle_realization_bound": null,
+    "emitted_gate_accuracy_certified": false,
+    "full_output_accuracy_certified": false,
+    "source_angle_realization_certified": false,
+    "synthesis_performed_for_chosen_steps": false,
+    "physical_resources_computed": false,
+    "included": [
+      "actual old-module source at accuracy-chosen steps",
+      "known input reset/H/S preparation",
+      "fields and ZZ access",
+      "bath purification and XX/YY exchange",
+      "dephasing control",
+      "all bath/purifier resets",
+      "all system Z readouts",
+      "all complete independent preparations"
+    ],
+    "excluded": [
+      "dt and canonical-input arithmetic rounding into emitted angles",
+      "hypot/exp/sqrt/atan/bath-ratio angle realization",
+      "new Clifford+T synthesis and certified accumulation",
+      "physical reset/readout/controller/idle faults and timing",
+      "routing/factories/code distance/physical resources",
+      "classical compilation/angle construction/averaging time"
+    ],
+    "arbitrary_liouvillian_access": false,
+    "gibbs_mixing_claim": false
+  },
+  {
+    "schema": "openquantum.gksl_uniform_workload.v1",
+    "model": {
+      "n_system": 4,
+      "hx": 0.4,
+      "hz": 0.3,
+      "coupling": 0.17,
+      "gamma_down": 0.7,
+      "gamma_up": 0.2,
+      "gamma_phi": 0.15,
+      "time": 0.5
+    },
+    "canonical_binary64_parameters": {
+      "hx": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x20000000000000"
+      },
+      "hz": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x40000000000000"
+      },
+      "coupling": {
+        "numerator_hex": "0x15c28f5c28f5c3",
+        "denominator_hex": "0x80000000000000"
+      },
+      "gamma_down": {
+        "numerator_hex": "0xb333333333333",
+        "denominator_hex": "0x10000000000000"
+      },
+      "gamma_up": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x40000000000000"
+      },
+      "gamma_phi": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x80000000000000"
+      },
+      "time": {
+        "numerator_hex": "0x1",
+        "denominator_hex": "0x2"
+      }
+    },
+    "target_parameter_semantics": "each supplied model parameter converted to binary64 then viewed as exact rational; other intended rationals need a separate correction",
+    "order": 2,
+    "steps": 62,
+    "generator_diamond_norm_sum_bound": {
+      "numerator_hex": "0x3c147ae147ae145",
+      "denominator_hex": "0x40000000000000"
+    },
+    "exposure": {
+      "numerator_hex": "0x3c147ae147ae145",
+      "denominator_hex": "0x80000000000000"
+    },
+    "global_ideal_channel_bound": {
+      "numerator_hex": "0x34f21270b06c43849bd9ba1b19614afebfa8f7db6e3d",
+      "denominator_hex": "0x439200000000000000000000000000000000000000000"
+    },
+    "ideal_per_mean_bias_bound": {
+      "numerator_hex": "0x34f21270b06c43849bd9ba1b19614afebfa8f7db6e3d",
+      "denominator_hex": "0x439200000000000000000000000000000000000000000"
+    },
+    "ideal_state_trace_distance_bound": {
+      "numerator_hex": "0x34f21270b06c43849bd9ba1b19614afebfa8f7db6e3d",
+      "denominator_hex": "0x872400000000000000000000000000000000000000000"
+    },
+    "epsilon_algorithm": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x14"
+    },
+    "epsilon_sampling": {
+      "numerator_hex": "0x3",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_realization_reserved": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_total": {
+      "numerator_hex": "0x9",
+      "denominator_hex": "0x64"
+    },
+    "sampling_failure": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "proof_domain_satisfied": true,
+    "ideal_algorithm_bound_exact": true,
+    "proof_recipe": "Strang coefficient match0/1/2 and factorial tail4/9, or Lie match0/1 and tail3/2; CPTP diamond telescoping",
+    "simultaneous_means": 4,
+    "independent_complete_preparations": 15433,
+    "dyadic_log_power": 10,
+    "ln2_upper_bound": {
+      "numerator_hex": "0x19",
+      "denominator_hex": "0x24"
+    },
+    "simultaneous_sampling_bound_exact": true,
+    "sampling_assumptions": "future independent complete ideal Born preparations; all nZ commuting outcomes per preparation, within-trial correlations allowed",
+    "logical_qubits": 6,
+    "classical_bits": 4,
+    "inputs": [
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i"
+    ],
+    "output": "all system Z means simultaneously; bath/purifier outcomes discarded unconditionally",
+    "source_primitive_count": 16014,
+    "source_operation_upper_bound": 16022,
+    "primitive_counts_per_preparation": {
+      "cx": 3472,
+      "h": 4468,
+      "measure": 4,
+      "reset": 2486,
+      "ry": 1736,
+      "rz": 1860,
+      "s": 996,
+      "sdg": 992
+    },
+    "primitive_counts_across_preparations": {
+      "cx": 53583376,
+      "h": 68954644,
+      "measure": 61732,
+      "reset": 38366438,
+      "ry": 26791688,
+      "rz": 28705380,
+      "s": 15371268,
+      "sdg": 15309536
+    },
+    "source_primitive_count_across_preparations": 247144062,
+    "dependency_depth": 9436,
+    "algorithm_retries": 0,
+    "postselection": false,
+    "source_global_phase_radians": 0.0,
+    "controlled_unitary_export_supported": false,
+    "export_scope": "flat standard-primitive reset/readout instrument; not a coherent controlled oracle",
+    "construction_policy": "fresh primitive source; no generic transpile or cached lowered circuit",
+    "future_lowering_initial_state_policy": "qubits_initially_zero=False required",
+    "emitted_angle_realization_bound": null,
+    "emitted_gate_accuracy_certified": false,
+    "full_output_accuracy_certified": false,
+    "source_angle_realization_certified": false,
+    "synthesis_performed_for_chosen_steps": false,
+    "physical_resources_computed": false,
+    "included": [
+      "actual old-module source at accuracy-chosen steps",
+      "known input reset/H/S preparation",
+      "fields and ZZ access",
+      "bath purification and XX/YY exchange",
+      "dephasing control",
+      "all bath/purifier resets",
+      "all system Z readouts",
+      "all complete independent preparations"
+    ],
+    "excluded": [
+      "dt and canonical-input arithmetic rounding into emitted angles",
+      "hypot/exp/sqrt/atan/bath-ratio angle realization",
+      "new Clifford+T synthesis and certified accumulation",
+      "physical reset/readout/controller/idle faults and timing",
+      "routing/factories/code distance/physical resources",
+      "classical compilation/angle construction/averaging time"
+    ],
+    "arbitrary_liouvillian_access": false,
+    "gibbs_mixing_claim": false
+  },
+  {
+    "schema": "openquantum.gksl_uniform_workload.v1",
+    "model": {
+      "n_system": 8,
+      "hx": 0.4,
+      "hz": 0.3,
+      "coupling": 0.17,
+      "gamma_down": 0.7,
+      "gamma_up": 0.2,
+      "gamma_phi": 0.15,
+      "time": 0.25
+    },
+    "canonical_binary64_parameters": {
+      "hx": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x20000000000000"
+      },
+      "hz": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x40000000000000"
+      },
+      "coupling": {
+        "numerator_hex": "0x15c28f5c28f5c3",
+        "denominator_hex": "0x80000000000000"
+      },
+      "gamma_down": {
+        "numerator_hex": "0xb333333333333",
+        "denominator_hex": "0x10000000000000"
+      },
+      "gamma_up": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x40000000000000"
+      },
+      "gamma_phi": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x80000000000000"
+      },
+      "time": {
+        "numerator_hex": "0x1",
+        "denominator_hex": "0x4"
+      }
+    },
+    "target_parameter_semantics": "each supplied model parameter converted to binary64 then viewed as exact rational; other intended rationals need a separate correction",
+    "order": 2,
+    "steps": 63,
+    "generator_diamond_norm_sum_bound": {
+      "numerator_hex": "0x79851eb851eb84d",
+      "denominator_hex": "0x40000000000000"
+    },
+    "exposure": {
+      "numerator_hex": "0x79851eb851eb84d",
+      "denominator_hex": "0x100000000000000"
+    },
+    "global_ideal_channel_bound": {
+      "numerator_hex": "0x1b61c3417ca211d8e8d4a90470a82b40d506573215f55",
+      "denominator_hex": "0x22e2400000000000000000000000000000000000000000"
+    },
+    "ideal_per_mean_bias_bound": {
+      "numerator_hex": "0x1b61c3417ca211d8e8d4a90470a82b40d506573215f55",
+      "denominator_hex": "0x22e2400000000000000000000000000000000000000000"
+    },
+    "ideal_state_trace_distance_bound": {
+      "numerator_hex": "0x1b61c3417ca211d8e8d4a90470a82b40d506573215f55",
+      "denominator_hex": "0x45c4800000000000000000000000000000000000000000"
+    },
+    "epsilon_algorithm": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x14"
+    },
+    "epsilon_sampling": {
+      "numerator_hex": "0x3",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_realization_reserved": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_total": {
+      "numerator_hex": "0x9",
+      "denominator_hex": "0x64"
+    },
+    "sampling_failure": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "proof_domain_satisfied": true,
+    "ideal_algorithm_bound_exact": true,
+    "proof_recipe": "Strang coefficient match0/1/2 and factorial tail4/9, or Lie match0/1 and tail3/2; CPTP diamond telescoping",
+    "simultaneous_means": 8,
+    "independent_complete_preparations": 16976,
+    "dyadic_log_power": 11,
+    "ln2_upper_bound": {
+      "numerator_hex": "0x19",
+      "denominator_hex": "0x24"
+    },
+    "simultaneous_sampling_bound_exact": true,
+    "sampling_assumptions": "future independent complete ideal Born preparations; all nZ commuting outcomes per preparation, within-trial correlations allowed",
+    "logical_qubits": 10,
+    "classical_bits": 8,
+    "inputs": [
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i"
+    ],
+    "output": "all system Z means simultaneously; bath/purifier outcomes discarded unconditionally",
+    "source_primitive_count": 32920,
+    "source_operation_upper_bound": 32936,
+    "primitive_counts_per_preparation": {
+      "cx": 7308,
+      "h": 9080,
+      "measure": 8,
+      "reset": 5050,
+      "ry": 3528,
+      "rz": 3906,
+      "s": 2024,
+      "sdg": 2016
+    },
+    "primitive_counts_across_preparations": {
+      "cx": 124060608,
+      "h": 154142080,
+      "measure": 135808,
+      "reset": 85728800,
+      "ry": 59891328,
+      "rz": 66308256,
+      "s": 34359424,
+      "sdg": 34223616
+    },
+    "source_primitive_count_across_preparations": 558849920,
+    "dependency_depth": 19164,
+    "algorithm_retries": 0,
+    "postselection": false,
+    "source_global_phase_radians": 0.0,
+    "controlled_unitary_export_supported": false,
+    "export_scope": "flat standard-primitive reset/readout instrument; not a coherent controlled oracle",
+    "construction_policy": "fresh primitive source; no generic transpile or cached lowered circuit",
+    "future_lowering_initial_state_policy": "qubits_initially_zero=False required",
+    "emitted_angle_realization_bound": null,
+    "emitted_gate_accuracy_certified": false,
+    "full_output_accuracy_certified": false,
+    "source_angle_realization_certified": false,
+    "synthesis_performed_for_chosen_steps": false,
+    "physical_resources_computed": false,
+    "included": [
+      "actual old-module source at accuracy-chosen steps",
+      "known input reset/H/S preparation",
+      "fields and ZZ access",
+      "bath purification and XX/YY exchange",
+      "dephasing control",
+      "all bath/purifier resets",
+      "all system Z readouts",
+      "all complete independent preparations"
+    ],
+    "excluded": [
+      "dt and canonical-input arithmetic rounding into emitted angles",
+      "hypot/exp/sqrt/atan/bath-ratio angle realization",
+      "new Clifford+T synthesis and certified accumulation",
+      "physical reset/readout/controller/idle faults and timing",
+      "routing/factories/code distance/physical resources",
+      "classical compilation/angle construction/averaging time"
+    ],
+    "arbitrary_liouvillian_access": false,
+    "gibbs_mixing_claim": false
+  },
+  {
+    "schema": "openquantum.gksl_uniform_workload.v1",
+    "model": {
+      "n_system": 12,
+      "hx": 0.4,
+      "hz": 0.3,
+      "coupling": 0.17,
+      "gamma_down": 0.7,
+      "gamma_up": 0.2,
+      "gamma_phi": 0.15,
+      "time": 0.25
+    },
+    "canonical_binary64_parameters": {
+      "hx": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x20000000000000"
+      },
+      "hz": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x40000000000000"
+      },
+      "coupling": {
+        "numerator_hex": "0x15c28f5c28f5c3",
+        "denominator_hex": "0x80000000000000"
+      },
+      "gamma_down": {
+        "numerator_hex": "0xb333333333333",
+        "denominator_hex": "0x10000000000000"
+      },
+      "gamma_up": {
+        "numerator_hex": "0xccccccccccccd",
+        "denominator_hex": "0x40000000000000"
+      },
+      "gamma_phi": {
+        "numerator_hex": "0x13333333333333",
+        "denominator_hex": "0x80000000000000"
+      },
+      "time": {
+        "numerator_hex": "0x1",
+        "denominator_hex": "0x4"
+      }
+    },
+    "target_parameter_semantics": "each supplied model parameter converted to binary64 then viewed as exact rational; other intended rationals need a separate correction",
+    "order": 2,
+    "steps": 82,
+    "generator_diamond_norm_sum_bound": {
+      "numerator_hex": "0xb6f5c28f5c28f55",
+      "denominator_hex": "0x40000000000000"
+    },
+    "exposure": {
+      "numerator_hex": "0xb6f5c28f5c28f55",
+      "denominator_hex": "0x100000000000000"
+    },
+    "global_ideal_channel_bound": {
+      "numerator_hex": "0xa623093dd20a81a8f4280903cc9d8fd42766d5c835c5",
+      "denominator_hex": "0x691000000000000000000000000000000000000000000"
+    },
+    "ideal_per_mean_bias_bound": {
+      "numerator_hex": "0xa623093dd20a81a8f4280903cc9d8fd42766d5c835c5",
+      "denominator_hex": "0x691000000000000000000000000000000000000000000"
+    },
+    "ideal_state_trace_distance_bound": {
+      "numerator_hex": "0xa623093dd20a81a8f4280903cc9d8fd42766d5c835c5",
+      "denominator_hex": "0xd22000000000000000000000000000000000000000000"
+    },
+    "epsilon_algorithm": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0xa"
+    },
+    "epsilon_sampling": {
+      "numerator_hex": "0x3",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_realization_reserved": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "epsilon_total": {
+      "numerator_hex": "0x7",
+      "denominator_hex": "0x32"
+    },
+    "sampling_failure": {
+      "numerator_hex": "0x1",
+      "denominator_hex": "0x64"
+    },
+    "proof_domain_satisfied": true,
+    "ideal_algorithm_bound_exact": true,
+    "proof_recipe": "Strang coefficient match0/1/2 and factorial tail4/9, or Lie match0/1 and tail3/2; CPTP diamond telescoping",
+    "simultaneous_means": 12,
+    "independent_complete_preparations": 18519,
+    "dyadic_log_power": 12,
+    "ln2_upper_bound": {
+      "numerator_hex": "0x19",
+      "denominator_hex": "0x24"
+    },
+    "simultaneous_sampling_bound_exact": true,
+    "sampling_assumptions": "future independent complete ideal Born preparations; all nZ commuting outcomes per preparation, within-trial correlations allowed",
+    "logical_qubits": 14,
+    "classical_bits": 12,
+    "inputs": [
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i",
+      "plus_i"
+    ],
+    "output": "all system Z means simultaneously; bath/purifier outcomes discarded unconditionally",
+    "source_primitive_count": 64502,
+    "source_operation_upper_bound": 64526,
+    "primitive_counts_per_preparation": {
+      "cx": 14432,
+      "h": 17724,
+      "measure": 12,
+      "reset": 9854,
+      "ry": 6888,
+      "rz": 7708,
+      "s": 3948,
+      "sdg": 3936
+    },
+    "primitive_counts_across_preparations": {
+      "cx": 267266208,
+      "h": 328230756,
+      "measure": 222228,
+      "reset": 182486226,
+      "ry": 127558872,
+      "rz": 142744452,
+      "s": 73113012,
+      "sdg": 72890784
+    },
+    "source_primitive_count_across_preparations": 1194512538,
+    "dependency_depth": 37404,
+    "algorithm_retries": 0,
+    "postselection": false,
+    "source_global_phase_radians": 0.0,
+    "controlled_unitary_export_supported": false,
+    "export_scope": "flat standard-primitive reset/readout instrument; not a coherent controlled oracle",
+    "construction_policy": "fresh primitive source; no generic transpile or cached lowered circuit",
+    "future_lowering_initial_state_policy": "qubits_initially_zero=False required",
+    "emitted_angle_realization_bound": null,
+    "emitted_gate_accuracy_certified": false,
+    "full_output_accuracy_certified": false,
+    "source_angle_realization_certified": false,
+    "synthesis_performed_for_chosen_steps": false,
+    "physical_resources_computed": false,
+    "included": [
+      "actual old-module source at accuracy-chosen steps",
+      "known input reset/H/S preparation",
+      "fields and ZZ access",
+      "bath purification and XX/YY exchange",
+      "dephasing control",
+      "all bath/purifier resets",
+      "all system Z readouts",
+      "all complete independent preparations"
+    ],
+    "excluded": [
+      "dt and canonical-input arithmetic rounding into emitted angles",
+      "hypot/exp/sqrt/atan/bath-ratio angle realization",
+      "new Clifford+T synthesis and certified accumulation",
+      "physical reset/readout/controller/idle faults and timing",
+      "routing/factories/code distance/physical resources",
+      "classical compilation/angle construction/averaging time"
+    ],
+    "arbitrary_liouvillian_access": false,
+    "gibbs_mixing_claim": false
+  }
+]

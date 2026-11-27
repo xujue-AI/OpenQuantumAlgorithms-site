@@ -1,0 +1,174 @@
+{
+  "schema": "openquantum.h2.surface_resources.v1",
+  "source_workload": {
+    "bytes": 1923753,
+    "sha256": "6beb6163e490a60e67c08efd3e2fde08b6acb6711c3986fc138f9e7492c02298"
+  },
+  "source_certificate": {
+    "bytes": 2182094,
+    "sha256": "06fed4d5a94aa387c9377bca5613331a078ea585a1174a4d7a5f94011e65ddfe"
+  },
+  "source_dimensions": {
+    "data": 4,
+    "labels": 4,
+    "clocks": 10,
+    "source_width": 18,
+    "fresh_trials": 45
+  },
+  "source_failure_upper": [
+    6277101735386680763835789423207666416102355444464034512896,
+    1343608582901730031089824385567791016952216092523939166895865
+  ],
+  "source_energy_error_upper": [
+    556701244350579776928261109025155203074748392127162886462626728851674489298642235561265667575684198230452278887075713108048740277441,
+    47890485652059026823698344598447161988085597568237568000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  ],
+  "profile": {
+    "physical_error_rate": 0.0001,
+    "physical_gate_time_ns": 100,
+    "physical_measurement_time_ns": 500,
+    "physical_initialization_time_ns": 100,
+    "code_cycle_time_ns": 1000,
+    "reaction_time_ns": 10000,
+    "controller_failure_per_decision": 1e-15,
+    "memory_prefactor": 0.1,
+    "initialization_residual_prefactor": 0.1,
+    "memory_threshold": 0.01,
+    "factory_pipeline_failure_bound": 0.01,
+    "factory_feedback_rounds_reserved": 3,
+    "maximum_code_distance": 49
+  },
+  "failure_allocation": {
+    "synthesis_output_tv": [
+      1,
+      4000
+    ],
+    "memory_initialization_readout": [
+      1,
+      4000
+    ],
+    "accepted_magic_state_quality": [
+      1,
+      4000
+    ],
+    "factory_unavailability": [
+      1,
+      4000
+    ],
+    "quantum_controller": [
+      21,
+      5000
+    ],
+    "classical_recovery": [
+      1,
+      20000
+    ]
+  },
+  "native_word_calls_this_generation": 0,
+  "native_word_catalogue_size": 19,
+  "native_macro_points_this_generation": 48,
+  "searched_code_distances": [
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21,
+    23,
+    25,
+    27,
+    29,
+    31,
+    33,
+    35,
+    37,
+    39,
+    41,
+    43,
+    45,
+    47,
+    49
+  ],
+  "synthesis_output_tv_upper": [
+    1617979645467807740678588848056656763942578438816312136273145162613940648424052886711,
+    100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  ],
+  "compiled_t_count": 13114245870,
+  "raw_source_operations": 531441450,
+  "source_rotations": 103813785,
+  "physical_model_feasible_points": 48,
+  "pareto_point_count": 3,
+  "classical_recovery_observation": {
+    "wall_seconds_observed": 0.07655945798614994,
+    "record_count": 45,
+    "all_wire_bits": 810,
+    "comparisons": 990,
+    "moves": 990,
+    "median_folded_word": 22,
+    "discarded_records": 0,
+    "scope": "Synthetic deterministic recovery fixture; no quantum samples or energy-confidence acceptance"
+  },
+  "software": {
+    "python": "3.12.14",
+    "python_executable": {
+      "bytes": 18058560,
+      "sha256": "fd6a9a25baeac2f807628268048be5473a498e781ab7a45941fdf35c8050f365"
+    },
+    "qiskit": "2.6.2",
+    "qdk": "1.34.0",
+    "qiskit_license": "Apache-2.0",
+    "qdk_license": "MIT",
+    "installed_source_and_backend_files": {
+      "qiskit/synthesis/discrete_basis/ross_selinger.py": {
+        "bytes": 2580,
+        "sha256": "69946403d2e3dcb9d2547873206f9fffdcfb0fe6d15ef118d08b32648dc9e494"
+      },
+      "qiskit/_accelerate.abi3.so": {
+        "bytes": 17163680,
+        "sha256": "623cc1cc517f2082ba0a074e17cf00d2d29e9353a3d49a03c3173ebe23cac884"
+      },
+      "qdk/qre/models/factories/_round_based.py": {
+        "bytes": 17243,
+        "sha256": "c5fcb478c86534cf9888bc8a9b9d3e5a733355bf92c41072228d99fdc0d19110"
+      },
+      "qdk/qre/models/qec/_surface_code.py": {
+        "bytes": 5913,
+        "sha256": "3530f92f328e325d6d0c3e245f8688c11956fa6f63b1e25455b5d14cd844ed35"
+      },
+      "qdk/_native.abi3.so": {
+        "bytes": 15156816,
+        "sha256": "98a99d5bb076a8e306a8ca7d241d9b96348a600e71e14c4f97fd70c6b1986848"
+      }
+    },
+    "qdk_release_git_commit_attested": false,
+    "compiler": "Qiskit builtin Ross-Selinger gridsynth_rz; captured words checked independently"
+  },
+  "source_files": {
+    "src/openquantum/h2_surface_resources.py": {
+      "bytes": 37814,
+      "sha256": "68299f0cbb560a7ae9881a54683e250e95f2d81e4dfbffdb1c029a87031c8fd6"
+    },
+    "scripts/generate_h2_resources.py": {
+      "bytes": 16628,
+      "sha256": "f081d790693d35eeedd135b813a7690e7734785403992a415fa300feba0f9018"
+    }
+  },
+  "assumptions": [
+    "Frozen de99 physical parameters; separate declared error allocation; one serialized just-in-time factory",
+    "Whole-device code exposure during every active, idle, reset and factory-wait macro",
+    "Local Clifford frames and the required parity/injection axes use the declared macro/controller costs",
+    "Two-logical-round factory geometry/time from QDK; internal Clifford, initialization and logical measurement schedule is represented by that unit model",
+    "Raw states use explicit parallel reset/H/physical-T preparation and encoded injection; reset bit-flip and H/T Pauli-depolarizing rates are 1e-4, yielding a derived exact T/ZT mixture",
+    "Raw preparation batches, factory patch-cycle/init/readout exposure, outer feedback and controller actions are charged; factory/QEC decoding is conditional on the stated model",
+    "Classical recovery failure is at most its declared 0.00005 allowance; CPU timing is a separate observation, not a physical bound",
+    "Synthetic reverse-sorted recovery records do not claim quantum sampling or accuracy acceptance"
+  ],
+  "modelled_hardware_not_experimental_validation": true,
+  "source_molecular_input_error_excluded_at_declared_boundary": true,
+  "old_equal_0_001_allocation_refusal_preserved": true,
+  "factory_catalogue_is_not_an_exhaustive_architecture_search": true
+}

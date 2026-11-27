@@ -1,0 +1,62 @@
+{
+  "phases": [
+    -0.7171835154812506,
+    1.7643810666778483,
+    1.7643810666778483,
+    2.4244091381085426
+  ],
+  "fitting": {
+    "degree": 3,
+    "parity": 1,
+    "method": "scipy.optimize.least_squares; palindromic phases; analytic prefix/suffix Jacobian",
+    "seed": 20261118,
+    "target_chebyshev_coefficients": [
+      0.0,
+      0.36902703411002724,
+      0.0,
+      0.1309729658899728
+    ],
+    "fit_nodes": 48,
+    "dense_grid_points": 513,
+    "fit_tolerance": 1e-11,
+    "successful_restart_zero_based": 0,
+    "function_evaluations": 4,
+    "total_function_evaluations": 4,
+    "maximum_restarts": 2,
+    "maximum_function_evaluations_per_restart": 800,
+    "elapsed_time_limit_seconds": 10.0,
+    "wall_seconds": 0.0015623749932274222,
+    "node_max_residual": 2.498001805406602e-16,
+    "grid_max_residual": 2.949029909160572e-16,
+    "numerically_reconstructed_coefficient_l1_discrepancy": 1.6460230135636077e-16,
+    "numerically_reconstructed_chebyshev_coefficients": [
+      1.3764982285084016e-17,
+      0.3690270341100272,
+      3.9815016608761105e-17,
+      0.13097296588997273
+    ],
+    "sampled_target_magnitude": 0.5,
+    "sampled_target_magnitude_guard": 0.75,
+    "phase_convention": "D(phi)=exp(i phi Z); V=D(phi0)B...BD(phid); B=[[x,sqrt(1-x^2)],[sqrt(1-x^2),-x]]; target real V00",
+    "initialization": "linear Chebyshev solution in reduced palindromic W phases, mapped to B convention",
+    "jacobian": "analytic ordered-product prefix/suffix derivatives with mirrored parameter columns summed",
+    "certified": false,
+    "validation_scope": "floating scalar phase fit and sampled residuals only; independent analytic/interval coefficient validation required",
+    "exclusions": [
+      "target truncation and coefficient certificates",
+      "phase/angle rounding certificates",
+      "Hamiltonian coefficient/access rounding",
+      "circuit compilation and rotation synthesis",
+      "physical faults"
+    ],
+    "q": 0.46211715726000974,
+    "coefficients": [
+      0.0,
+      0.36902703411002724,
+      0.0,
+      0.1309729658899728
+    ],
+    "proof_scope": "exact polynomial identity; fitted phases and libm access are numerical",
+    "phase_certificate": false
+  }
+}

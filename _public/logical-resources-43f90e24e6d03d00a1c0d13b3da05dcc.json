@@ -1,0 +1,401 @@
+{
+  "K": 16,
+  "accepted_output_sector": 1,
+  "algorithm": "complex-Pauli non-Hermitian inversion by actual Hermitian dilation and odd reciprocal QSVT",
+  "alpha": 1.25,
+  "alpha_exact": "5/4",
+  "amplitude_amplification": "not included; complete fresh-preparation retries counted",
+  "analytic_scope": "exact rational target polynomial and promised exact normalized Hermitian matrix; phase realization/access rounding/synthesis separate",
+  "block_coefficient_conversion_l1_error_bound": 0.0,
+  "block_coefficient_conversion_l1_error_exact": "0",
+  "block_encoding_calls": 33,
+  "capped_primitive_operations": 18517526391,
+  "capped_readouts": 27829165,
+  "capped_resets": 27829165,
+  "compiled_global_phase_radians": 0.3926990816985336,
+  "condition_upper_promised": 1.6666666666666667,
+  "conditional_Pauli_bias_bound": 0.0005071888277356734,
+  "conditional_state_trace_distance_bound": 0.0002535944138678367,
+  "construction": "controlled-rotation PREPARE; indexed Pauli SELECT; PREPARE inverse",
+  "continuous_rotations_per_attempt": 1722,
+  "conversion_scope": "exact input versus rationalized float coefficients normalized by their exact l1 sum; probability/libm/angle evaluation and synthesis not covered",
+  "degree": 33,
+  "delta": 0.6,
+  "delta_exact": "3/5",
+  "dependency_depth_per_attempt": 2422,
+  "dilation_alpha_exact": "5/4",
+  "dilation_convention": "H = X_sector tensor R - Y_sector tensor S = [[0,A],[A.dagger,0]]; sector is highest signal-data bit",
+  "dilation_implementation": "X/R and negative Y/S Pauli SELECT terms; no dense matrix or inverse constructs a gate",
+  "dilation_pauli_terms_exact": [
+    [
+      "1",
+      "XI"
+    ],
+    [
+      "1/8",
+      "XX"
+    ],
+    [
+      "-1/8",
+      "YY"
+    ]
+  ],
+  "encoded_function": "certified ideal-signal approximation of odd regularized reciprocal polynomial p_K(A/alpha); numeric access rounding separate",
+  "environment": {
+    "packages": {
+      "numpy": "2.5.4",
+      "qiskit": "2.6.2",
+      "scipy": "1.18.1"
+    },
+    "python": "3.12.14"
+  },
+  "excluded_or_unavailable": [
+    "concrete Clifford+T synthesis and access-angle error certificate",
+    "reset/readout physical error and time model",
+    "routing/factories/decoder realization",
+    "classical preprocessing/compilation/readout physical latency",
+    "arbitrary dense matrix/vector loading"
+  ],
+  "formal_implementation_correspondence": false,
+  "frozen_surface_code_baseline": "unchanged; no physical improvement comparison or reuse of another circuit's counts",
+  "generation_and_lowering_CPU_seconds": 0.14297854201868176,
+  "included": [
+    "all fresh logical resets",
+    "actual gate input preparation",
+    "one sector wire",
+    "every coefficient PREPARE and signed Pauli SELECT",
+    "all access inverses and projector phases",
+    "all original-data/sector/label/flag measurements",
+    "readout basis changes",
+    "every failed complete attempt"
+  ],
+  "initial_resets": 5,
+  "input_access": "explicit real/imaginary Pauli coefficients; no arbitrary dense matrix loader",
+  "input_sector": 0,
+  "input_terms_exact": [
+    [
+      "1",
+      "XI"
+    ],
+    [
+      "1/8",
+      "XX"
+    ],
+    [
+      "-1/8",
+      "YY"
+    ]
+  ],
+  "joint_success_bound_scope": "exact normalized dilation/access and certified ideal stored phases; numerical loading, synthesis, reset/readout noise excluded",
+  "logical_qubits": 5,
+  "lowering": {
+    "basis": [
+      "x",
+      "h",
+      "s",
+      "sdg",
+      "cx",
+      "rx",
+      "ry",
+      "rz",
+      "reset",
+      "measure"
+    ],
+    "optimization_level": 1,
+    "qubits_initially_zero": false,
+    "seed_transpiler": 7
+  },
+  "m": 17,
+  "minimum_accepted_amplitude_exact": "1/5",
+  "n_flag": 1,
+  "n_index": 2,
+  "n_original": 1,
+  "n_system": 2,
+  "nonhermitian_spectrum_tested": false,
+  "normalization": 1.25,
+  "observable": "Z(q0)",
+  "original_complex_pauli_terms_exact": [
+    [
+      "1",
+      "0",
+      "I"
+    ],
+    [
+      "1/8",
+      "0",
+      "X"
+    ],
+    [
+      "0",
+      "1/8",
+      "Y"
+    ]
+  ],
+  "original_matrix_dimension": 2,
+  "original_preparation_gate_counts": {
+    "h": 1,
+    "s": 1
+  },
+  "output_precision_contract": {
+    "absolute_Pauli_error_target": 0.05,
+    "algorithm_allocation_met": true,
+    "algorithm_allowance": 0.01,
+    "empty_slot_failure": 0.001,
+    "physical_failure": 0.005,
+    "sampling_allowance": 0.03,
+    "sampling_failure": 0.004,
+    "scope": "conditional proposal; full access/synthesis/reset/readout physical confidence not supplied",
+    "synthesis_allowance": 0.01
+  },
+  "phase_adjusted_Pauli_bias_bound": 0.0005071888277904444,
+  "phase_adjusted_success_lower_bound": 0.03999999999999781,
+  "phase_adjusted_trace_bound": 0.0002535944138952222,
+  "phase_convention": "D(phi)=exp(i phi(2Pi_0-I)); V=D(phi0)B...BD(phid)",
+  "phases": [
+    -1.6395619459694395,
+    1.6335626183777725,
+    1.5355031342762253,
+    1.596708228777976,
+    1.5985898926997628,
+    1.5065219841214326,
+    1.6304065445578757,
+    1.5165116460519055,
+    1.6001924938894185,
+    1.4997142688452587,
+    1.5917565973064514,
+    1.598102594173029,
+    1.5065299552207165,
+    1.7101855201980354,
+    1.4384868926695997,
+    1.6451588017010965,
+    1.3846320127937268,
+    1.401717840356853,
+    1.7539639881273055,
+    1.5354009626340417,
+    1.5312925160975923,
+    1.5815870986486347,
+    1.5688391836317805,
+    1.5391706853393634,
+    1.6458488706356553,
+    1.540105067349548,
+    1.6254431582937217,
+    1.5110999292306937,
+    1.6350877326623943,
+    1.5430000288516401,
+    1.5448847634710938,
+    1.6060894886996189,
+    1.5080300370075084,
+    -3.0728270344666173
+  ],
+  "physical_estimate": null,
+  "physical_estimate_computed": false,
+  "physical_estimate_status": "not computed; the static surface-code importer cannot price a reset instrument without a separately validated adapter",
+  "polynomial": "c*x*sum_(j=0..K)(1-x*x)^j",
+  "postselection": "all Pauli labels and real-part flag zero AND sector wire one; original data unrestricted",
+  "preparation": "explicit finite unitary gate circuit from fresh zeros",
+  "prepare_calls": 33,
+  "primitive_gate_counts_per_attempt": {
+    "barrier": 1,
+    "cx": 1324,
+    "h": 3,
+    "measure": 5,
+    "reset": 5,
+    "rx": 133,
+    "ry": 198,
+    "rz": 1391,
+    "x": 268
+  },
+  "primitive_operations_per_attempt": 3327,
+  "projector_phase_calls": 34,
+  "projector_phases": 34,
+  "qasm_scope": "complete measured trial; exporter may omit recorded global phase, so not a reusable phase-preserving controlled oracle",
+  "relative_inverse_tail_bound": 0.0005070602400912918,
+  "relative_inverse_tail_bound_exact": "295147905179352825856/582076609134674072265625",
+  "requested_output": "one conditional Pauli mean of A^-1 b / ||A^-1 b|| on original data wire zero",
+  "requirements_lock_sha256": "6a74e5959e5b64c95e820aad7032b4240747cb92541878ea72c9cc55b86a3088",
+  "retry_success_lower_bound_exact": "11258999068425/281474976710656",
+  "retry_success_rounding": "downwards to2^-48 dyadic; exact target plus certified ideal stored phases",
+  "rigorous_ideal_signal_certificate": {
+    "coefficient_l1_error_upper": {
+      "denominator": "182687704666362864775460604089535377456991567872",
+      "numerator": "1000344089002292193013895035617051",
+      "rounding": "upwards on a 2^-160 lattice"
+    },
+    "degree": 33,
+    "exact_binary_phase_hex": [
+      "-0x1.a3ba54e9b471dp+0",
+      "0x1.a23128e5e691cp+0",
+      "0x1.8916bbc09f33dp+0",
+      "0x1.98c1ded7db019p+0",
+      "0x1.993d2fecdc93dp+0",
+      "0x1.81ab6cbc81af8p+0",
+      "0x1.a16252c40f793p+0",
+      "0x1.843a1b73cbcabp+0",
+      "0x1.99a6371c8f4aap+0",
+      "0x1.7fed463a08f1bp+0",
+      "0x1.977d5c409f9a7p+0",
+      "0x1.991d4069a03c4p+0",
+      "0x1.81abf2781e08dp+0",
+      "0x1.b5ceb7df57e32p+0",
+      "0x1.7040ad4fbd978p+0",
+      "0x1.a52920920862ep+0",
+      "0x1.62773e5bf1970p+0",
+      "0x1.66d6fafa8d6c4p+0",
+      "0x1.c103c8af5e56ap+0",
+      "0x1.89100998c297bp+0",
+      "0x1.8802c94d3fabap+0",
+      "0x1.94e2e46078ae7p+0",
+      "0x1.919f71da61c00p+0",
+      "0x1.8a07170c7e95cp+0",
+      "0x1.a5565a0189e69p+0",
+      "0x1.8a445360ab915p+0",
+      "0x1.a01d0af660e47p+0",
+      "0x1.82d771e908a37p+0",
+      "0x1.a2951c11e032cp+0",
+      "0x1.8b020cc5a514fp+0",
+      "0x1.8b7d915f32717p+0",
+      "0x1.9b28ae446a0aap+0",
+      "0x1.820e41aa553a2p+0",
+      "-0x1.89526571a63eap+1"
+    ],
+    "excluded_errors": [
+      "matrix loading/access",
+      "gate decomposition or compiler",
+      "concrete angle synthesis",
+      "physical faults"
+    ],
+    "float_conversion": "math.nextafter towards +infinity; null means overflow",
+    "interval": [
+      -1,
+      1
+    ],
+    "maximum_phase_magnitude": 32,
+    "maximum_taylor_degree": 56,
+    "method": "exact rational Taylor enclosure and polynomial recurrence",
+    "phase_count": 34,
+    "phase_exponential_error_upper": {
+      "denominator": "730750818665451459101842416358141509827966271488",
+      "numerator": "21",
+      "rounding": "upwards on a 2^-160 lattice"
+    },
+    "signal_convention": "D(phi0) B(x) ... B(x) D(phid); real top-left entry",
+    "target_coefficient_count": 34,
+    "taylor_degree_cap": 256,
+    "trig_precision_bits": 160,
+    "uniform_realization_error_float_upper": 5.47570560826297e-15,
+    "uniform_realization_error_upper": {
+      "denominator": "730750818665451459101842416358141509827966271488",
+      "numerator": "4001376356009168772055580142468225",
+      "rounding": "upwards on a 2^-160 lattice"
+    },
+    "verification_scope": "rigorous rational bound for the ideal signal sequence with exact stored binary phases"
+  },
+  "rotations_synthesized": false,
+  "sampling_and_retry_proposal": {
+    "accepted_samples": 13811,
+    "assumptions": "independent fresh preparation, exact target acceptance lower bound; access/phase/synthesis changes require a revised lower bound",
+    "finite_cap_expected_attempts_upper": 345274.975255916,
+    "hoeffding_bound_certified": true,
+    "hoeffding_certificate": "exact positive Taylor lower sum at M*e\u00b2/2 >=2/f; at most256terms",
+    "no_acceptance_failure_allowance": 0.001,
+    "retry_cap_per_slot": 403,
+    "sampling_error": 0.03,
+    "sampling_failure": 0.004,
+    "status": "unexecuted ideal workload proposal; conditional cost projection, not output-confidence certificate",
+    "success_lower_bound_exact": "11258999068425/281474976710656",
+    "success_lower_bound_used": 0.039999999999995595,
+    "total_capped_attempts": 5565833,
+    "uncapped_expected_attempts_upper": 345275.00000003807,
+    "verified_minimal_retry_cap": true,
+    "verified_union_empty_slot_bound": 0.0009897648813940699
+  },
+  "scale": 0.2,
+  "scale_exact": "1/5",
+  "scaled_inverse_operator_error_bound": 0.0001690200800304306,
+  "scaled_inverse_operator_error_bound_exact": "295147905179352825856/1746229827404022216796875",
+  "scope": "promised exact matrix/access and exact binary phase gates; numerical access/loading, compiler and physical synthesis require separate certificates",
+  "sector_initialization": "fresh logical zero; explicit reset occurs in complete measured trial",
+  "sector_wire": 1,
+  "select_calls": 33,
+  "source_gate_counts_per_attempt": {
+    "barrier": 1,
+    "ccrz": 34,
+    "ccx": 165,
+    "cry": 66,
+    "h": 3,
+    "mcphase": 33,
+    "measure": 5,
+    "reset": 5,
+    "ry": 66,
+    "rz": 34,
+    "s": 67,
+    "sdg": 66,
+    "x": 532
+  },
+  "source_provenance": {
+    "base_git_head": "f271129d8bd268bee1dfcdc435f61075dcf2c008",
+    "source_commit": null,
+    "source_files_committed": false,
+    "source_sha256": {
+      "scripts/generate_linear_systems_nonhermitian.py": "c1bdfd64abd618a0baf543ea75000c0432a9aa1685619a4dcb14c49a4e583147",
+      "src/openquantum/linear_inverse_lcu.py": "1a201b4721bf6dd5a22405a324864366da528c92dccfb85eab18782ceb1592f0",
+      "src/openquantum/linear_systems_nonhermitian.py": "1606e1f5bb4bb1b93f2380aed10d4782db800324b6c5bd720f7fdc32462c8589",
+      "src/openquantum/linear_systems_qsvt.py": "c4735e188c9e80fb6fb60dc34c00558b17ab8f2c48c110a30b732aee9c105590",
+      "src/openquantum/linear_systems_qsvt_reciprocal.py": "f0e2485132a1a3541a18a0e103e169abcc2e5b87ab5c7a3a3bda336a3f5882ee",
+      "src/openquantum/reciprocal_phase_certificate.py": "1ecb5a104628ef468ae94d40a8e9df1b1529e6625f7f16fa7498bb4a45e2aacc",
+      "src/openquantum/simulation/lcu.py": "aceb7c03b49e9b65ed71313ad6b283f2d143ac1d2fceceea1ddfa94dc44fffe6",
+      "src/openquantum/simulation/qsp.py": "bbcf502c58847c52b9d7e7c2ba8d66516609cbf0307046373cb1eb25c0aebb9f"
+    }
+  },
+  "spectral_promise": "delta<=|lambda(A/alpha)|<=1; signed Hermitian spectrum",
+  "spectral_promise_verified": false,
+  "status": "implemented interval reciprocal with numerical phases; no complete access/synthesis certificate",
+  "success_predicate": "sector=1 and every measured bit above the sector wire=0",
+  "success_probability_lower_bound": 0.039999999999999994,
+  "success_probability_lower_bound_exact": "1/25",
+  "term_count": 3,
+  "trial_scope": "complete measured attempt; every failed attempt repeats all resets, preparation, access and readout",
+  "uniform_ideal_phase_error_bound": 5.47570560826297e-15,
+  "unprepare_calls": 33,
+  "validation": {
+    "accepted_branch_error_vs_independent_polynomial": 2.3885431887186865e-15,
+    "actual_condition_number": 1.2831955546343297,
+    "classical_solve_residual": 0.0,
+    "ideal_joint_success_lower_bound": 0.03999999999999781,
+    "joint_success_probability": 0.06445248670074925,
+    "logical_qubits": 5,
+    "n_original": 1,
+    "normalized_singular_values": [
+      0.906225774829855,
+      0.706225774829855
+    ],
+    "observables": {
+      "X": {
+        "absolute_bias": 7.426105929908555e-06,
+        "actual": -0.24241681631831255,
+        "classical_solution": -0.24242424242424246
+      },
+      "Y": {
+        "absolute_bias": 1.8855039959353448e-06,
+        "actual": 0.9696988552009658,
+        "classical_solution": 0.9696969696969698
+      },
+      "Z": {
+        "absolute_bias": 9.282632373874833e-07,
+        "actual": 0.03030210203979289,
+        "classical_solution": 0.030303030303030276
+      }
+    },
+    "performed": true,
+    "phase_adjusted_Pauli_bias_bound": 0.0005071888277904444,
+    "phase_adjusted_trace_bound": 0.0002535944138952222,
+    "solution_trace_distance": 3.858880901216978e-06,
+    "spectral_promise_numerically_met": true,
+    "target_polynomial_joint_success_probability": 0.06445248670075035,
+    "unwanted_sector_zero_probability_with_good_ancillas": 4.060540586151886e-64,
+    "validation_scope": "bounded ideal Qiskit gate check vs independently assembled dense dilation polynomial and original classical solve; not synthesis, hardware, all-input or formal proof"
+  },
+  "whole_interval_magnitude_bound": 1.0,
+  "whole_interval_squared_bound_exact": "17/25",
+  "workload_status": "unexecuted conditional ideal sampling/retry proposal; full reset/access/synthesis/physical output confidence not certified"
+}

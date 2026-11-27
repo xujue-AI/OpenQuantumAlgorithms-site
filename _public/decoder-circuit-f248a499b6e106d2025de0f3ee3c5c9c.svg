@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 1040" role="img" aria-labelledby="title desc">
+<title id="title">Five-term HDQI reversible decoder body</title>
+<desc id="desc">Two circuit panels show all 61 logical gates in chronological order on five address, four syndrome and three clean work wires. The 34 CCX blocks each expand to the exact fifteen primitive gates in the frozen source. The body has 537 primitives and restores syndrome and work. Initial resets are outside this supplied-input oracle body.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#193247}.small{font-size:13px}.wire{stroke-width:1.2}.control{stroke:#1d526b;fill:#1d526b}.gate{stroke:#1d526b;fill:#fff;stroke-width:1.5}.ccx{stroke:#23735e;fill:#23735e}</style>
+<rect width="1180" height="1040" rx="18" fill="#fbfdfe"/>
+<text x="40" y="44" font-size="25" font-weight="700">A reversible decoder for the five-term Pauli code</text>
+<text x="40" y="71" font-size="15">Gate records shown in order; CCX words are compressed for readability.</text>
+<text x="40" y="110" font-size="18" font-weight="700">1 · Compute the pivot address and correction flag</text>
+<rect x="138.4" y="128" width="261" height="345" rx="7" fill="#edf4f6"/>
+<text x="268.9" y="149" font-size="12" text-anchor="middle">Basis E</text>
+<rect x="399.4" y="128" width="116" height="345" rx="7" fill="#edf4f6"/>
+<text x="457.4" y="149" font-size="12" text-anchor="middle">Pivot XOR</text>
+<rect x="515.4" y="128" width="493" height="345" rx="7" fill="#edf4f6"/>
+<text x="761.9" y="149" font-size="12" text-anchor="middle">Compute flag</text>
+<text x="110" y="178" text-anchor="end" font-size="13">A0</text>
+<line x1="125" y1="174" x2="1012.75" y2="174" class="wire" stroke="#506b83"/>
+<text x="110" y="203" text-anchor="end" font-size="13">A1</text>
+<line x1="125" y1="199" x2="1012.75" y2="199" class="wire" stroke="#506b83"/>
+<text x="110" y="228" text-anchor="end" font-size="13">A2</text>
+<line x1="125" y1="224" x2="1012.75" y2="224" class="wire" stroke="#506b83"/>
+<text x="110" y="253" text-anchor="end" font-size="13">A3</text>
+<line x1="125" y1="249" x2="1012.75" y2="249" class="wire" stroke="#506b83"/>
+<text x="110" y="278" text-anchor="end" font-size="13">A4</text>
+<line x1="125" y1="274" x2="1012.75" y2="274" class="wire" stroke="#506b83"/>
+<text x="110" y="303" text-anchor="end" font-size="13">z0</text>
+<line x1="125" y1="299" x2="1012.75" y2="299" class="wire" stroke="#71828d"/>
+<text x="110" y="328" text-anchor="end" font-size="13">z1</text>
+<line x1="125" y1="324" x2="1012.75" y2="324" class="wire" stroke="#71828d"/>
+<text x="110" y="353" text-anchor="end" font-size="13">x0</text>
+<line x1="125" y1="349" x2="1012.75" y2="349" class="wire" stroke="#71828d"/>
+<text x="110" y="378" text-anchor="end" font-size="13">x1</text>
+<line x1="125" y1="374" x2="1012.75" y2="374" class="wire" stroke="#71828d"/>
+<text x="110" y="403" text-anchor="end" font-size="13">f</text>
+<line x1="125" y1="399" x2="1012.75" y2="399" class="wire" stroke="#307a66"/>
+<text x="110" y="428" text-anchor="end" font-size="13">u0</text>
+<line x1="125" y1="424" x2="1012.75" y2="424" class="wire" stroke="#307a66"/>
+<text x="110" y="453" text-anchor="end" font-size="13">u1</text>
+<line x1="125" y1="449" x2="1012.75" y2="449" class="wire" stroke="#307a66"/>
+<g><title>Gate 1: CX on wires [7, 5]</title><line x1="150" y1="299" x2="150" y2="349" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="150" cy="349" r="3.5" class="control"/>
+<circle cx="150" cy="299" r="7" class="gate"/><path d="M145,299H155 M150,294V304" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 2: CX on wires [5, 7]</title><line x1="179" y1="299" x2="179" y2="349" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="179" cy="299" r="3.5" class="control"/>
+<circle cx="179" cy="349" r="7" class="gate"/><path d="M174,349H184 M179,344V354" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 3: CX on wires [7, 5]</title><line x1="208" y1="299" x2="208" y2="349" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="208" cy="349" r="3.5" class="control"/>
+<circle cx="208" cy="299" r="7" class="gate"/><path d="M203,299H213 M208,294V304" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 4: CX on wires [7, 6]</title><line x1="237" y1="324" x2="237" y2="349" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="237" cy="349" r="3.5" class="control"/>
+<circle cx="237" cy="324" r="7" class="gate"/><path d="M232,324H242 M237,319V329" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 5: CX on wires [6, 7]</title><line x1="266" y1="324" x2="266" y2="349" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="266" cy="324" r="3.5" class="control"/>
+<circle cx="266" cy="349" r="7" class="gate"/><path d="M261,349H271 M266,344V354" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 6: CX on wires [7, 6]</title><line x1="295" y1="324" x2="295" y2="349" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="295" cy="349" r="3.5" class="control"/>
+<circle cx="295" cy="324" r="7" class="gate"/><path d="M290,324H300 M295,319V329" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 7: CX on wires [8, 7]</title><line x1="324" y1="349" x2="324" y2="374" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="324" cy="374" r="3.5" class="control"/>
+<circle cx="324" cy="349" r="7" class="gate"/><path d="M319,349H329 M324,344V354" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 8: CX on wires [7, 8]</title><line x1="353" y1="349" x2="353" y2="374" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="353" cy="349" r="3.5" class="control"/>
+<circle cx="353" cy="374" r="7" class="gate"/><path d="M348,374H358 M353,369V379" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 9: CX on wires [8, 7]</title><line x1="382" y1="349" x2="382" y2="374" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="382" cy="374" r="3.5" class="control"/>
+<circle cx="382" cy="349" r="7" class="gate"/><path d="M377,349H387 M382,344V354" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 10: CX on wires [5, 0]</title><line x1="411" y1="174" x2="411" y2="299" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="411" cy="299" r="3.5" class="control"/>
+<circle cx="411" cy="174" r="7" class="gate"/><path d="M406,174H416 M411,169V179" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 11: CX on wires [6, 1]</title><line x1="440" y1="199" x2="440" y2="324" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="440" cy="324" r="3.5" class="control"/>
+<circle cx="440" cy="199" r="7" class="gate"/><path d="M435,199H445 M440,194V204" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 12: CX on wires [7, 2]</title><line x1="469" y1="224" x2="469" y2="349" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="469" cy="349" r="3.5" class="control"/>
+<circle cx="469" cy="224" r="7" class="gate"/><path d="M464,224H474 M469,219V229" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 13: CX on wires [8, 3]</title><line x1="498" y1="249" x2="498" y2="374" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="498" cy="374" r="3.5" class="control"/>
+<circle cx="498" cy="249" r="7" class="gate"/><path d="M493,249H503 M498,244V254" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 14: CCX on wires [5, 6, 10]</title><line x1="527" y1="299" x2="527" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="527" cy="299" r="3.5" class="ccx"/>
+<circle cx="527" cy="324" r="3.5" class="ccx"/>
+<circle cx="527" cy="424" r="7" class="gate"/><path d="M522,424H532 M527,419V429" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 15: CCX on wires [10, 7, 9]</title><line x1="556" y1="349" x2="556" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="556" cy="424" r="3.5" class="ccx"/>
+<circle cx="556" cy="349" r="3.5" class="ccx"/>
+<circle cx="556" cy="399" r="7" class="gate"/><path d="M551,399H561 M556,394V404" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 16: CCX on wires [5, 6, 10]</title><line x1="585" y1="299" x2="585" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="585" cy="299" r="3.5" class="ccx"/>
+<circle cx="585" cy="324" r="3.5" class="ccx"/>
+<circle cx="585" cy="424" r="7" class="gate"/><path d="M580,424H590 M585,419V429" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 17: CCX on wires [5, 6, 10]</title><line x1="614" y1="299" x2="614" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="614" cy="299" r="3.5" class="ccx"/>
+<circle cx="614" cy="324" r="3.5" class="ccx"/>
+<circle cx="614" cy="424" r="7" class="gate"/><path d="M609,424H619 M614,419V429" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 18: CCX on wires [10, 8, 9]</title><line x1="643" y1="374" x2="643" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="643" cy="424" r="3.5" class="ccx"/>
+<circle cx="643" cy="374" r="3.5" class="ccx"/>
+<circle cx="643" cy="399" r="7" class="gate"/><path d="M638,399H648 M643,394V404" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 19: CCX on wires [5, 6, 10]</title><line x1="672" y1="299" x2="672" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="672" cy="299" r="3.5" class="ccx"/>
+<circle cx="672" cy="324" r="3.5" class="ccx"/>
+<circle cx="672" cy="424" r="7" class="gate"/><path d="M667,424H677 M672,419V429" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 20: CCX on wires [5, 7, 10]</title><line x1="701" y1="299" x2="701" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="701" cy="299" r="3.5" class="ccx"/>
+<circle cx="701" cy="349" r="3.5" class="ccx"/>
+<circle cx="701" cy="424" r="7" class="gate"/><path d="M696,424H706 M701,419V429" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 21: CCX on wires [10, 8, 9]</title><line x1="730" y1="374" x2="730" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="730" cy="424" r="3.5" class="ccx"/>
+<circle cx="730" cy="374" r="3.5" class="ccx"/>
+<circle cx="730" cy="399" r="7" class="gate"/><path d="M725,399H735 M730,394V404" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 22: CCX on wires [5, 7, 10]</title><line x1="759" y1="299" x2="759" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="759" cy="299" r="3.5" class="ccx"/>
+<circle cx="759" cy="349" r="3.5" class="ccx"/>
+<circle cx="759" cy="424" r="7" class="gate"/><path d="M754,424H764 M759,419V429" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 23: CCX on wires [6, 7, 10]</title><line x1="788" y1="324" x2="788" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="788" cy="324" r="3.5" class="ccx"/>
+<circle cx="788" cy="349" r="3.5" class="ccx"/>
+<circle cx="788" cy="424" r="7" class="gate"/><path d="M783,424H793 M788,419V429" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 24: CCX on wires [10, 8, 9]</title><line x1="817" y1="374" x2="817" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="817" cy="424" r="3.5" class="ccx"/>
+<circle cx="817" cy="374" r="3.5" class="ccx"/>
+<circle cx="817" cy="399" r="7" class="gate"/><path d="M812,399H822 M817,394V404" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 25: CCX on wires [6, 7, 10]</title><line x1="846" y1="324" x2="846" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="846" cy="324" r="3.5" class="ccx"/>
+<circle cx="846" cy="349" r="3.5" class="ccx"/>
+<circle cx="846" cy="424" r="7" class="gate"/><path d="M841,424H851 M846,419V429" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 26: CCX on wires [5, 6, 10]</title><line x1="875" y1="299" x2="875" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="875" cy="299" r="3.5" class="ccx"/>
+<circle cx="875" cy="324" r="3.5" class="ccx"/>
+<circle cx="875" cy="424" r="7" class="gate"/><path d="M870,424H880 M875,419V429" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 27: CCX on wires [10, 7, 11]</title><line x1="904" y1="349" x2="904" y2="449" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="904" cy="424" r="3.5" class="ccx"/>
+<circle cx="904" cy="349" r="3.5" class="ccx"/>
+<circle cx="904" cy="449" r="7" class="gate"/><path d="M899,449H909 M904,444V454" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 28: CCX on wires [11, 8, 9]</title><line x1="933" y1="374" x2="933" y2="449" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="933" cy="449" r="3.5" class="ccx"/>
+<circle cx="933" cy="374" r="3.5" class="ccx"/>
+<circle cx="933" cy="399" r="7" class="gate"/><path d="M928,399H938 M933,394V404" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 29: CCX on wires [10, 7, 11]</title><line x1="962" y1="349" x2="962" y2="449" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="962" cy="424" r="3.5" class="ccx"/>
+<circle cx="962" cy="349" r="3.5" class="ccx"/>
+<circle cx="962" cy="449" r="7" class="gate"/><path d="M957,449H967 M962,444V454" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 30: CCX on wires [5, 6, 10]</title><line x1="991" y1="299" x2="991" y2="424" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="991" cy="299" r="3.5" class="ccx"/>
+<circle cx="991" cy="324" r="3.5" class="ccx"/>
+<circle cx="991" cy="424" r="7" class="gate"/><path d="M986,424H996 M991,419V429" stroke="#1d526b" stroke-width="1.4"/></g>
+<text x="40" y="560" font-size="18" font-weight="700">2 · Correct the address and restore clean inputs</text>
+<rect x="138.4" y="578" width="145" height="345" rx="7" fill="#edf4f6"/>
+<text x="210.9" y="599" font-size="12" text-anchor="middle">Correction</text>
+<rect x="283.4" y="578" width="493" height="345" rx="7" fill="#edf4f6"/>
+<text x="529.9" y="599" font-size="12" text-anchor="middle">Clear flag</text>
+<rect x="776.4000000000001" y="578" width="261" height="345" rx="7" fill="#edf4f6"/>
+<text x="906.9000000000001" y="599" font-size="12" text-anchor="middle">Inverse E</text>
+<text x="110" y="628" text-anchor="end" font-size="13">A0</text>
+<line x1="125" y1="624" x2="1041.75" y2="624" class="wire" stroke="#506b83"/>
+<text x="110" y="653" text-anchor="end" font-size="13">A1</text>
+<line x1="125" y1="649" x2="1041.75" y2="649" class="wire" stroke="#506b83"/>
+<text x="110" y="678" text-anchor="end" font-size="13">A2</text>
+<line x1="125" y1="674" x2="1041.75" y2="674" class="wire" stroke="#506b83"/>
+<text x="110" y="703" text-anchor="end" font-size="13">A3</text>
+<line x1="125" y1="699" x2="1041.75" y2="699" class="wire" stroke="#506b83"/>
+<text x="110" y="728" text-anchor="end" font-size="13">A4</text>
+<line x1="125" y1="724" x2="1041.75" y2="724" class="wire" stroke="#506b83"/>
+<text x="110" y="753" text-anchor="end" font-size="13">z0</text>
+<line x1="125" y1="749" x2="1041.75" y2="749" class="wire" stroke="#71828d"/>
+<text x="110" y="778" text-anchor="end" font-size="13">z1</text>
+<line x1="125" y1="774" x2="1041.75" y2="774" class="wire" stroke="#71828d"/>
+<text x="110" y="803" text-anchor="end" font-size="13">x0</text>
+<line x1="125" y1="799" x2="1041.75" y2="799" class="wire" stroke="#71828d"/>
+<text x="110" y="828" text-anchor="end" font-size="13">x1</text>
+<line x1="125" y1="824" x2="1041.75" y2="824" class="wire" stroke="#71828d"/>
+<text x="110" y="853" text-anchor="end" font-size="13">f</text>
+<line x1="125" y1="849" x2="1041.75" y2="849" class="wire" stroke="#307a66"/>
+<text x="110" y="878" text-anchor="end" font-size="13">u0</text>
+<line x1="125" y1="874" x2="1041.75" y2="874" class="wire" stroke="#307a66"/>
+<text x="110" y="903" text-anchor="end" font-size="13">u1</text>
+<line x1="125" y1="899" x2="1041.75" y2="899" class="wire" stroke="#307a66"/>
+<g><title>Gate 31: CX on wires [9, 0]</title><line x1="150" y1="624" x2="150" y2="849" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="150" cy="849" r="3.5" class="control"/>
+<circle cx="150" cy="624" r="7" class="gate"/><path d="M145,624H155 M150,619V629" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 32: CX on wires [9, 1]</title><line x1="179" y1="649" x2="179" y2="849" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="179" cy="849" r="3.5" class="control"/>
+<circle cx="179" cy="649" r="7" class="gate"/><path d="M174,649H184 M179,644V654" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 33: CX on wires [9, 2]</title><line x1="208" y1="674" x2="208" y2="849" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="208" cy="849" r="3.5" class="control"/>
+<circle cx="208" cy="674" r="7" class="gate"/><path d="M203,674H213 M208,669V679" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 34: CX on wires [9, 3]</title><line x1="237" y1="699" x2="237" y2="849" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="237" cy="849" r="3.5" class="control"/>
+<circle cx="237" cy="699" r="7" class="gate"/><path d="M232,699H242 M237,694V704" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 35: CX on wires [9, 4]</title><line x1="266" y1="724" x2="266" y2="849" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="266" cy="849" r="3.5" class="control"/>
+<circle cx="266" cy="724" r="7" class="gate"/><path d="M261,724H271 M266,719V729" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 36: CCX on wires [5, 6, 10]</title><line x1="295" y1="749" x2="295" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="295" cy="749" r="3.5" class="ccx"/>
+<circle cx="295" cy="774" r="3.5" class="ccx"/>
+<circle cx="295" cy="874" r="7" class="gate"/><path d="M290,874H300 M295,869V879" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 37: CCX on wires [10, 7, 9]</title><line x1="324" y1="799" x2="324" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="324" cy="874" r="3.5" class="ccx"/>
+<circle cx="324" cy="799" r="3.5" class="ccx"/>
+<circle cx="324" cy="849" r="7" class="gate"/><path d="M319,849H329 M324,844V854" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 38: CCX on wires [5, 6, 10]</title><line x1="353" y1="749" x2="353" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="353" cy="749" r="3.5" class="ccx"/>
+<circle cx="353" cy="774" r="3.5" class="ccx"/>
+<circle cx="353" cy="874" r="7" class="gate"/><path d="M348,874H358 M353,869V879" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 39: CCX on wires [5, 6, 10]</title><line x1="382" y1="749" x2="382" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="382" cy="749" r="3.5" class="ccx"/>
+<circle cx="382" cy="774" r="3.5" class="ccx"/>
+<circle cx="382" cy="874" r="7" class="gate"/><path d="M377,874H387 M382,869V879" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 40: CCX on wires [10, 8, 9]</title><line x1="411" y1="824" x2="411" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="411" cy="874" r="3.5" class="ccx"/>
+<circle cx="411" cy="824" r="3.5" class="ccx"/>
+<circle cx="411" cy="849" r="7" class="gate"/><path d="M406,849H416 M411,844V854" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 41: CCX on wires [5, 6, 10]</title><line x1="440" y1="749" x2="440" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="440" cy="749" r="3.5" class="ccx"/>
+<circle cx="440" cy="774" r="3.5" class="ccx"/>
+<circle cx="440" cy="874" r="7" class="gate"/><path d="M435,874H445 M440,869V879" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 42: CCX on wires [5, 7, 10]</title><line x1="469" y1="749" x2="469" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="469" cy="749" r="3.5" class="ccx"/>
+<circle cx="469" cy="799" r="3.5" class="ccx"/>
+<circle cx="469" cy="874" r="7" class="gate"/><path d="M464,874H474 M469,869V879" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 43: CCX on wires [10, 8, 9]</title><line x1="498" y1="824" x2="498" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="498" cy="874" r="3.5" class="ccx"/>
+<circle cx="498" cy="824" r="3.5" class="ccx"/>
+<circle cx="498" cy="849" r="7" class="gate"/><path d="M493,849H503 M498,844V854" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 44: CCX on wires [5, 7, 10]</title><line x1="527" y1="749" x2="527" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="527" cy="749" r="3.5" class="ccx"/>
+<circle cx="527" cy="799" r="3.5" class="ccx"/>
+<circle cx="527" cy="874" r="7" class="gate"/><path d="M522,874H532 M527,869V879" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 45: CCX on wires [6, 7, 10]</title><line x1="556" y1="774" x2="556" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="556" cy="774" r="3.5" class="ccx"/>
+<circle cx="556" cy="799" r="3.5" class="ccx"/>
+<circle cx="556" cy="874" r="7" class="gate"/><path d="M551,874H561 M556,869V879" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 46: CCX on wires [10, 8, 9]</title><line x1="585" y1="824" x2="585" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="585" cy="874" r="3.5" class="ccx"/>
+<circle cx="585" cy="824" r="3.5" class="ccx"/>
+<circle cx="585" cy="849" r="7" class="gate"/><path d="M580,849H590 M585,844V854" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 47: CCX on wires [6, 7, 10]</title><line x1="614" y1="774" x2="614" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="614" cy="774" r="3.5" class="ccx"/>
+<circle cx="614" cy="799" r="3.5" class="ccx"/>
+<circle cx="614" cy="874" r="7" class="gate"/><path d="M609,874H619 M614,869V879" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 48: CCX on wires [5, 6, 10]</title><line x1="643" y1="749" x2="643" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="643" cy="749" r="3.5" class="ccx"/>
+<circle cx="643" cy="774" r="3.5" class="ccx"/>
+<circle cx="643" cy="874" r="7" class="gate"/><path d="M638,874H648 M643,869V879" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 49: CCX on wires [10, 7, 11]</title><line x1="672" y1="799" x2="672" y2="899" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="672" cy="874" r="3.5" class="ccx"/>
+<circle cx="672" cy="799" r="3.5" class="ccx"/>
+<circle cx="672" cy="899" r="7" class="gate"/><path d="M667,899H677 M672,894V904" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 50: CCX on wires [11, 8, 9]</title><line x1="701" y1="824" x2="701" y2="899" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="701" cy="899" r="3.5" class="ccx"/>
+<circle cx="701" cy="824" r="3.5" class="ccx"/>
+<circle cx="701" cy="849" r="7" class="gate"/><path d="M696,849H706 M701,844V854" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 51: CCX on wires [10, 7, 11]</title><line x1="730" y1="799" x2="730" y2="899" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="730" cy="874" r="3.5" class="ccx"/>
+<circle cx="730" cy="799" r="3.5" class="ccx"/>
+<circle cx="730" cy="899" r="7" class="gate"/><path d="M725,899H735 M730,894V904" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 52: CCX on wires [5, 6, 10]</title><line x1="759" y1="749" x2="759" y2="874" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="759" cy="749" r="3.5" class="ccx"/>
+<circle cx="759" cy="774" r="3.5" class="ccx"/>
+<circle cx="759" cy="874" r="7" class="gate"/><path d="M754,874H764 M759,869V879" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 53: CX on wires [8, 7]</title><line x1="788" y1="799" x2="788" y2="824" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="788" cy="824" r="3.5" class="control"/>
+<circle cx="788" cy="799" r="7" class="gate"/><path d="M783,799H793 M788,794V804" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 54: CX on wires [7, 8]</title><line x1="817" y1="799" x2="817" y2="824" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="817" cy="799" r="3.5" class="control"/>
+<circle cx="817" cy="824" r="7" class="gate"/><path d="M812,824H822 M817,819V829" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 55: CX on wires [8, 7]</title><line x1="846" y1="799" x2="846" y2="824" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="846" cy="824" r="3.5" class="control"/>
+<circle cx="846" cy="799" r="7" class="gate"/><path d="M841,799H851 M846,794V804" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 56: CX on wires [7, 6]</title><line x1="875" y1="774" x2="875" y2="799" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="875" cy="799" r="3.5" class="control"/>
+<circle cx="875" cy="774" r="7" class="gate"/><path d="M870,774H880 M875,769V779" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 57: CX on wires [6, 7]</title><line x1="904" y1="774" x2="904" y2="799" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="904" cy="774" r="3.5" class="control"/>
+<circle cx="904" cy="799" r="7" class="gate"/><path d="M899,799H909 M904,794V804" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 58: CX on wires [7, 6]</title><line x1="933" y1="774" x2="933" y2="799" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="933" cy="799" r="3.5" class="control"/>
+<circle cx="933" cy="774" r="7" class="gate"/><path d="M928,774H938 M933,769V779" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 59: CX on wires [7, 5]</title><line x1="962" y1="749" x2="962" y2="799" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="962" cy="799" r="3.5" class="control"/>
+<circle cx="962" cy="749" r="7" class="gate"/><path d="M957,749H967 M962,744V754" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 60: CX on wires [5, 7]</title><line x1="991" y1="749" x2="991" y2="799" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="991" cy="749" r="3.5" class="control"/>
+<circle cx="991" cy="799" r="7" class="gate"/><path d="M986,799H996 M991,794V804" stroke="#1d526b" stroke-width="1.4"/></g>
+<g><title>Gate 61: CX on wires [7, 5]</title><line x1="1020" y1="749" x2="1020" y2="799" stroke="#23735e" stroke-width="1.3"/>
+<circle cx="1020" cy="799" r="3.5" class="control"/>
+<circle cx="1020" cy="749" r="7" class="gate"/><path d="M1015,749H1025 M1020,744V754" stroke="#1d526b" stroke-width="1.4"/></g>
+<text x="40" y="963" class="small">A0–A4: incoming address. z0,z1,x0,x1: supplied physical syndrome. f,u0,u1: clean work.</text>
+<text x="40" y="988" class="small">Output: A → A XOR Dec(s); syndrome s and all three work bits are restored. For |y| ≤ 2 and s = Ay, A clears.</text>
+<text x="40" y="1013" class="small">Body: 34 CCX words × 15 primitives + 27 CX = 537 primitives. The separate fresh test frame has 12 resets.</text>
+</svg>

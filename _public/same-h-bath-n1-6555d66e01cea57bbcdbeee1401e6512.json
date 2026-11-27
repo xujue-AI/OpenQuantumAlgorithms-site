@@ -1,0 +1,175 @@
+{
+  "schema": "openquantum.matched_surface_code_baseline.v1",
+  "case": "same-h-bath-n1",
+  "article": "algorithms/simulation/reusable-bath-local-spin.md",
+  "input_pins": [
+    {
+      "file": "assets/generated/simulation/reusable-bath-same-h-resumed-20261123/protocol.json",
+      "bytes": 14588,
+      "sha256": "a9dd15b864af838dcb40da2d19c682bfa28529808175c3449e218ef8bab4b54c"
+    },
+    {
+      "file": "assets/generated/simulation/reusable-bath-same-h-resumed-20261123/resource_contracts.json",
+      "bytes": 6300,
+      "sha256": "8dcfb42979149c0ba6ddbf4d26e8cb260f5ba22b4bcdf69b32ccf09bd928f21e"
+    },
+    {
+      "file": "src/openquantum/simulation/reusable_bath_same_h_source.py",
+      "bytes": 14655,
+      "sha256": "0b45e0636c1228d11e489e0bac3260e1f6437b60b029aae442d5c8cc7803a687"
+    }
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "python_binary_sha256": "fd6a9a25baeac2f807628268048be5473a498e781ab7a45941fdf35c8050f365",
+    "packages": {
+      "qiskit": "2.6.2",
+      "qdk": "1.34.0",
+      "numpy": "2.5.4"
+    }
+  },
+  "source_wires": 2,
+  "source_event_counts_per_preparation": {
+    "rz": 122880,
+    "h": 98304,
+    "cx": 49152,
+    "x": 64,
+    "reset": 66,
+    "measure": 1
+  },
+  "complete_preparations": 46052,
+  "preparation_populations_executed": false,
+  "full_native_circuit_materialized": false,
+  "native_single_gate_words_compiled_and_numerically_checked": true,
+  "full_native_output_correctness_or_hardware_certificate": false,
+  "native_words": {
+    "file": "same-h-bath-n1-native-words.json",
+    "sha256": "eb8e80a3fcda1582cfedeff2e901890b57af56b72937530c08e1342ebcee005b",
+    "targets": 227
+  },
+  "native_synthesis_envelope": {
+    "maxima_by_rotation_kind": {
+      "rz": {
+        "h": 90,
+        "t": 90,
+        "s": 60,
+        "x": 1
+      }
+    },
+    "per_kind_maximum_numerical_error_guard": {
+      "rz": 3.5928123727823334e-09
+    },
+    "complete_preparation_operator_error_guard_upper": 0.0004414847843674931,
+    "per_rotation_operator_allowance": 4.0690104166666665e-08,
+    "rotation_occurrences_per_preparation": 122880,
+    "native_event_envelope": {
+      "h": 11157504,
+      "x": 122944,
+      "measure": 1,
+      "initial_reset": 2,
+      "reset": 64,
+      "cx": 49152,
+      "t_q1": 11059200,
+      "s": 7372800
+    }
+  },
+  "source_global_phase_records": [],
+  "physical_failure_budget": 0.0095,
+  "factory_availability_budget": 0.0005,
+  "sampling_failure": 0.04,
+  "conditional_total_failure_target": 0.05,
+  "synthesis_operator_allowance_per_preparation": 0.005,
+  "sampling_or_algorithm_target_inferred_from_physical_price": false,
+  "method_notes": [
+    "Current same-H diagonalZZ/local-fullXX protocol sigma3/duration24/L384/M34; all sites/frequencies included.",
+    "Hardware-aware per-mode populations23026(n1) and26492(n2), distinct from ideal29958/33424 counts.",
+    "Both thermal and ground modes charged worst-case X count; all populations remain unexecuted."
+  ],
+  "accounting_scope": [
+    "Per-kind maxima over all recorded single-gate words give a conservative native-count envelope, not exact compiled-circuit counts.",
+    "Line routing uses6(distance-1)+1CX per nonlocalCX; aggregate-only sources use the full-width worst case.",
+    "T/Tdg transport is charged at the furthest data wire; all reserved patches stay live during serialized factory, control and postprocessing slots.",
+    "Known synthesis global phases are retained analytically without fitting. Further coherent control needs the corresponding conditional phase gates.",
+    "Finite2x2 numerical Frobenius guards are not interval/formal numerical-backend certificates.",
+    "Frozen Grover/PSSPC baselines unchanged; this is the existing measured-instrument surface-code scenario with its frozen profile and supplied factory catalogue."
+  ],
+  "model_source_pins": [
+    {
+      "file": "src/openquantum/instrument_resources.py",
+      "bytes": 52381,
+      "sha256": "fb8893b8db2ebfe142168e893c630cf5c00aa51d1772fc2cf0b9e9024ce0d863"
+    },
+    {
+      "file": "src/openquantum/scalable_instrument_model.py",
+      "bytes": 38394,
+      "sha256": "d638fe5239a042367d1a5e33f49e5f7c5b662b8afcc58dbfdcc890ab829cd89c"
+    },
+    {
+      "file": "src/openquantum/scalable_instrument_resources.py",
+      "bytes": 30592,
+      "sha256": "b818117da2d1f38150bcdf36aa54ce1f5e048d113152f622093f0336ad4df2b6"
+    }
+  ],
+  "synthesis_output_distribution_guard_per_preparation": 0.0004414847843674931,
+  "synthesis_bounded_Z_mean_bias_guard": 0.0008829695687349862,
+  "pricing_status": "no_admissible_point_for_selected_envelope_and_retained_catalogue",
+  "inadmissible_candidate_prices": [
+    {
+      "data_code_distance": 11,
+      "peak_physical_qubits": 9158,
+      "serialized_runtime_ns": 1446155520723528800,
+      "full_physical_failure_model": 1066.9296934447366,
+      "probability_upper_bound_capped_at_one": 1.0,
+      "distance_independent_controller_contribution": 0.05792536588014,
+      "factory_output_quality_contribution": 17.933920277299205,
+      "factory_retry_cap": 8,
+      "admissible": false
+    },
+    {
+      "data_code_distance": 11,
+      "peak_physical_qubits": 6507,
+      "serialized_runtime_ns": 1535792017721928800,
+      "full_physical_failure_model": 1129.6752413436166,
+      "probability_upper_bound_capped_at_one": 1.0,
+      "distance_independent_controller_contribution": 0.05792536588014,
+      "factory_output_quality_contribution": 17.933920277299205,
+      "factory_retry_cap": 8,
+      "admissible": false
+    },
+    {
+      "data_code_distance": 15,
+      "peak_physical_qubits": 239766,
+      "serialized_runtime_ns": 2428164138202600800,
+      "full_physical_failure_model": 0.23212154768490426,
+      "probability_upper_bound_capped_at_one": 0.23212154768490426,
+      "distance_independent_controller_contribution": 0.05792536588014,
+      "factory_output_quality_contribution": 1.0848053329920766e-05,
+      "factory_retry_cap": 8,
+      "admissible": false
+    },
+    {
+      "data_code_distance": 15,
+      "peak_physical_qubits": 234827,
+      "serialized_runtime_ns": 2550395725018600800,
+      "full_physical_failure_model": 0.24067775876202427,
+      "probability_upper_bound_capped_at_one": 0.24067775876202427,
+      "distance_independent_controller_contribution": 0.05792536588014,
+      "factory_output_quality_contribution": 1.0848053329920766e-05,
+      "factory_retry_cap": 8,
+      "admissible": false
+    },
+    {
+      "data_code_distance": 15,
+      "peak_physical_qubits": 155803,
+      "serialized_runtime_ns": 2672627311834600800,
+      "full_physical_failure_model": 0.24923396983914425,
+      "probability_upper_bound_capped_at_one": 0.24923396983914425,
+      "distance_independent_controller_contribution": 0.05792536588014,
+      "factory_output_quality_contribution": 1.0848053329920766e-05,
+      "factory_retry_cap": 8,
+      "admissible": false
+    }
+  ],
+  "infeasibility_scope": "Rejection of this conservative native-count/routing envelope and frozen factory catalogue; not an impossibility bound on other implementations or architectures.",
+  "generation_seconds": 0.983395749994088
+}

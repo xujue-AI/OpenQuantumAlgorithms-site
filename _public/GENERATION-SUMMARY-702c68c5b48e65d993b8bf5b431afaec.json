@@ -1,0 +1,104 @@
+{
+  "amplitude_simulation_executed": false,
+  "bundle": "qadmm",
+  "circuit_behavior_validation": "PENDING_SEPARATE_EVIDENCE",
+  "circuits": [
+    {
+      "event_counts": {
+        "measure": 1,
+        "reset": 2,
+        "ry": 2
+      },
+      "id": "inverse-norm",
+      "readout_events": 1,
+      "reset_events": 2,
+      "total_events": 5,
+      "unitary_events": 2,
+      "width": 2
+    },
+    {
+      "event_counts": {
+        "cx": 4,
+        "h": 6,
+        "measure": 1,
+        "p": 12,
+        "reset": 3,
+        "x": 2
+      },
+      "id": "inverse-entry",
+      "readout_events": 1,
+      "reset_events": 3,
+      "total_events": 28,
+      "unitary_events": 24,
+      "width": 3
+    },
+    {
+      "event_counts": {
+        "cx": 1067,
+        "h": 23,
+        "measure": 4,
+        "p": 441,
+        "reset": 6,
+        "ry": 2,
+        "x": 60
+      },
+      "id": "filter-norm",
+      "readout_events": 4,
+      "reset_events": 6,
+      "total_events": 1603,
+      "unitary_events": 1593,
+      "width": 6
+    },
+    {
+      "event_counts": {
+        "cx": 2998,
+        "h": 30,
+        "measure": 1,
+        "p": 919,
+        "reset": 7,
+        "ry": 2,
+        "x": 62
+      },
+      "id": "filter-entry",
+      "readout_events": 1,
+      "reset_events": 7,
+      "total_events": 4019,
+      "unitary_events": 4011,
+      "width": 7
+    }
+  ],
+  "complete_optimization_controller_executed": false,
+  "hardware_or_provider_execution": false,
+  "larger_input_generation_executed": false,
+  "limits": {
+    "max_aggregate_events": 20000,
+    "max_events_per_circuit": 10000,
+    "max_generation_wall_seconds": 20.0,
+    "max_output_bytes": 4194304,
+    "max_wires": 7
+  },
+  "materializer": {
+    "file": "generate_optimization_public_circuit_figures.py",
+    "sha256": "64d79fee5042ed728174e52ac026943e159a78f5279a36a65b6253db46434f60"
+  },
+  "model_sampling_executed": false,
+  "notebook_execution": false,
+  "physical_estimate": "NOT_PERFORMED",
+  "python_version": [
+    3,
+    12,
+    14
+  ],
+  "recorded_at": "2026-11-20T02:08:54.523462+00:00",
+  "schema": "openquantum.public-component-generation-summary.v1",
+  "scope": "Fixed tiny instruction materialization and drawings only; this does not validate the complete optimization algorithm.",
+  "source": {
+    "bytes": 46431,
+    "file": "qadmm_compact_source.py",
+    "sha256": "b74f10c332a1610429c1044193264ab615c5711cf4ea5e960cb2ab3b163eda4c",
+    "source_manifest_sha256": "9832c1b1d6dea81f1533a786664fc335eab4b73bdcb6c4c29c32ac70a3f6dd02"
+  },
+  "source_generation_executed": true,
+  "status": "GENERATION_ONLY",
+  "test_fixtures_executed_by_this_generator": false
+}

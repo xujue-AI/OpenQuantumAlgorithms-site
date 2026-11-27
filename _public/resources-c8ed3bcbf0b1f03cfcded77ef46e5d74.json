@@ -1,0 +1,218 @@
+{
+  "n1-Z-X-Z": {
+    "parameters": {
+      "name": "n1-Z-X-Z",
+      "energies": [
+        0.6,
+        -0.6
+      ],
+      "beta": 1.0,
+      "words": [
+        "Z",
+        "X",
+        "Z"
+      ]
+    },
+    "confidence": {
+      "copies": 613,
+      "observable_positions": 3,
+      "epsilon": 0.25,
+      "failure_allowance": 0.05,
+      "w": 0.5,
+      "instrument_uses": 1839,
+      "outcome_interval": [
+        -2.0,
+        2.0
+      ],
+      "joint_failure_upper_bound": 0.049921523788775124,
+      "joint_failure_log_upper_bound": -2.997303030771945,
+      "proof": "Hoeffding separately across independent full-copy trajectories, then union bound over positions",
+      "within_copy_independence_assumed": false,
+      "paper_boost_refinement_implemented": false,
+      "physical_confidence_certified": false,
+      "scope": "conditional ideal instruments, exact Gibbs copies and independent complete readouts"
+    },
+    "resources": {
+      "logical_qubits_reserved": 4,
+      "classical_bits": 6,
+      "depth_per_copy": 280,
+      "primitive_counts_per_copy": {
+        "rz": 162,
+        "rx": 72,
+        "cx": 67,
+        "ry": 19,
+        "x": 12,
+        "reset": 11,
+        "measure": 6,
+        "h": 4
+      },
+      "instructions_per_copy": 353,
+      "copies": 613,
+      "instructions_all_copies": 216389,
+      "primitive_counts_all_copies": {
+        "rz": 99306,
+        "rx": 44136,
+        "cx": 41071,
+        "ry": 11647,
+        "x": 7356,
+        "reset": 6743,
+        "measure": 3678,
+        "h": 2452
+      },
+      "arbitrary_rotation_occurrences_per_copy": 253,
+      "input_preparation_included": true,
+      "reference_discard_included": true,
+      "all_instrument_readouts_included": true,
+      "all_environment_resets_included": true,
+      "zero_outcomes_retried": false,
+      "excluded": [
+        "actual Clifford+T synthesis and coherent error enclosure",
+        "physical faults, factories and hardware runtime",
+        "routing, idle/controller/readout/reset timing and errors",
+        "classical angle enumeration/compilation/sample averaging timing"
+      ],
+      "surface_code_baseline_modified": false,
+      "physical_estimate_computed": false
+    }
+  },
+  "n2-YZ-ZZ": {
+    "parameters": {
+      "name": "n2-YZ-ZZ",
+      "energies": [
+        0.55,
+        -0.15,
+        -0.45,
+        0.05
+      ],
+      "beta": 1.25,
+      "words": [
+        "YZ",
+        "ZZ"
+      ]
+    },
+    "confidence": {
+      "copies": 561,
+      "observable_positions": 2,
+      "epsilon": 0.25,
+      "failure_allowance": 0.05,
+      "w": 0.5,
+      "instrument_uses": 1122,
+      "outcome_interval": [
+        -2.0,
+        2.0
+      ],
+      "joint_failure_upper_bound": 0.04996072216925817,
+      "joint_failure_log_upper_bound": -2.996518138880109,
+      "proof": "Hoeffding separately across independent full-copy trajectories, then union bound over positions",
+      "within_copy_independence_assumed": false,
+      "paper_boost_refinement_implemented": false,
+      "physical_confidence_certified": false,
+      "scope": "conditional ideal instruments, exact Gibbs copies and independent complete readouts"
+    },
+    "resources": {
+      "logical_qubits_reserved": 6,
+      "classical_bits": 4,
+      "depth_per_copy": 1068,
+      "primitive_counts_per_copy": {
+        "rz": 720,
+        "rx": 320,
+        "cx": 236,
+        "x": 34,
+        "reset": 12,
+        "ry": 9,
+        "h": 6,
+        "measure": 4,
+        "sdg": 1,
+        "s": 1
+      },
+      "instructions_per_copy": 1343,
+      "copies": 561,
+      "instructions_all_copies": 753423,
+      "primitive_counts_all_copies": {
+        "rz": 403920,
+        "rx": 179520,
+        "cx": 132396,
+        "x": 19074,
+        "reset": 6732,
+        "ry": 5049,
+        "h": 3366,
+        "measure": 2244,
+        "sdg": 561,
+        "s": 561
+      },
+      "arbitrary_rotation_occurrences_per_copy": 1049,
+      "input_preparation_included": true,
+      "reference_discard_included": true,
+      "all_instrument_readouts_included": true,
+      "all_environment_resets_included": true,
+      "zero_outcomes_retried": false,
+      "excluded": [
+        "actual Clifford+T synthesis and coherent error enclosure",
+        "physical faults, factories and hardware runtime",
+        "routing, idle/controller/readout/reset timing and errors",
+        "classical angle enumeration/compilation/sample averaging timing"
+      ],
+      "surface_code_baseline_modified": false,
+      "physical_estimate_computed": false
+    }
+  },
+  "n3-generation-only": {
+    "energies": [
+      0.45,
+      -0.04999999999999999,
+      -0.35000000000000003,
+      -0.45,
+      0.45,
+      -0.04999999999999999,
+      0.04999999999999999,
+      -0.04999999999999999
+    ],
+    "resources": {
+      "logical_qubits_reserved": 8,
+      "classical_bits": 4,
+      "depth_per_copy": 2325,
+      "primitive_counts_per_copy": {
+        "rz": 1116,
+        "cx": 749,
+        "rx": 496,
+        "t": 256,
+        "tdg": 192,
+        "h": 130,
+        "x": 106,
+        "ry": 73,
+        "reset": 15,
+        "measure": 4
+      },
+      "instructions_per_copy": 3137,
+      "copies": 1,
+      "instructions_all_copies": 3137,
+      "primitive_counts_all_copies": {
+        "rz": 1116,
+        "cx": 749,
+        "rx": 496,
+        "t": 256,
+        "tdg": 192,
+        "h": 130,
+        "x": 106,
+        "ry": 73,
+        "reset": 15,
+        "measure": 4
+      },
+      "arbitrary_rotation_occurrences_per_copy": 1685,
+      "input_preparation_included": true,
+      "reference_discard_included": true,
+      "all_instrument_readouts_included": true,
+      "all_environment_resets_included": true,
+      "zero_outcomes_retried": false,
+      "excluded": [
+        "actual Clifford+T synthesis and coherent error enclosure",
+        "physical faults, factories and hardware runtime",
+        "routing, idle/controller/readout/reset timing and errors",
+        "classical angle enumeration/compilation/sample averaging timing"
+      ],
+      "surface_code_baseline_modified": false,
+      "physical_estimate_computed": false
+    },
+    "scientific_validation": "unperformed"
+  }
+}

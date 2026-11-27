@@ -1,0 +1,2240 @@
+{
+  "schema": "openquantum.current-release-notebooks.v1",
+  "notebooks": {
+    "notebooks/current/simulation_general_cpf4.ipynb": {
+      "chapter": "algorithms/simulation/general-cpf4.md",
+      "original_notebook": "notebooks/simulation_general_cpf4.ipynb",
+      "original_pin": {
+        "bytes": 23299,
+        "sha256": "6095f6e370a53a35f38d2e7404ef178d6ed87fc15e010336bbefddfe207011c6"
+      },
+      "companion_pin_before_execution": {
+        "bytes": 25268,
+        "sha256": "07c02298051e3dc3959805d75611736c66a47edd11df397aca74823040002880"
+      },
+      "original_code_cells": [
+        {
+          "index": 2,
+          "id": "cpf4-original-source-loader",
+          "source_sha256": "dabb19f89c5ab08c7e5e6a067917fa4740c5edda44d5d9039b5a0b8dc1255b50"
+        },
+        {
+          "index": 4,
+          "id": "cpf4-original-word-certificate",
+          "source_sha256": "e1c693cc1743c7a0bed51119a1d8c248dc6d9512142f6ff3b90cce8329ab378e"
+        },
+        {
+          "index": 6,
+          "id": "cpf4-original-tiny-defined-circuit",
+          "source_sha256": "18cf10fb4e1b72fbf2bd07bfeeb03cf34b14e60a2839ce963d36ae332d585742"
+        },
+        {
+          "index": 8,
+          "id": "cpf4-original-selected-primary",
+          "source_sha256": "ca2a81fb7d8fdb90bc0fef707692bd4820cd1a1fb8550c6b1a07e249715e18da"
+        },
+        {
+          "index": 10,
+          "id": "cpf4-original-generic-commuting",
+          "source_sha256": "5c36e306b406a2bd6c09ff8f312a70c9579482e9c357c47fb30b961ffcafb934"
+        },
+        {
+          "index": 12,
+          "id": "cpf4-original-noncommuting-access",
+          "source_sha256": "73c8830d546b31801d4da62c365dd6608149a58ce099d8403743b99da7c714fb"
+        },
+        {
+          "index": 14,
+          "id": "cpf4-original-identity-full-phase",
+          "source_sha256": "797dbd18d37e3fff0cc60315046c90414bc0c8a55ef09ea54ba6cdbb0c1cc831"
+        },
+        {
+          "index": 16,
+          "id": "cpf4-original-source-only-scaling",
+          "source_sha256": "2f203c7edfdf014d6c0905633d3f3663afeb268a341b089eb3f01100a595d5c5"
+        },
+        {
+          "index": 18,
+          "id": "cpf4-original-complete-readout-plans",
+          "source_sha256": "6011a1692f6f53d3e772677378d24613cf55f55d080eb37c21bcb9804b1c04fb"
+        }
+      ],
+      "loader_changes": [],
+      "kernel_working_directory": "project-root",
+      "kernel_execution": "passed",
+      "current_code_cells": [
+        {
+          "index": 3,
+          "id": "cpf4-original-source-loader",
+          "source_sha256": "dabb19f89c5ab08c7e5e6a067917fa4740c5edda44d5d9039b5a0b8dc1255b50"
+        },
+        {
+          "index": 5,
+          "id": "cpf4-original-word-certificate",
+          "source_sha256": "e1c693cc1743c7a0bed51119a1d8c248dc6d9512142f6ff3b90cce8329ab378e"
+        },
+        {
+          "index": 7,
+          "id": "cpf4-original-tiny-defined-circuit",
+          "source_sha256": "18cf10fb4e1b72fbf2bd07bfeeb03cf34b14e60a2839ce963d36ae332d585742"
+        },
+        {
+          "index": 9,
+          "id": "cpf4-original-selected-primary",
+          "source_sha256": "ca2a81fb7d8fdb90bc0fef707692bd4820cd1a1fb8550c6b1a07e249715e18da"
+        },
+        {
+          "index": 11,
+          "id": "cpf4-original-generic-commuting",
+          "source_sha256": "5c36e306b406a2bd6c09ff8f312a70c9579482e9c357c47fb30b961ffcafb934"
+        },
+        {
+          "index": 13,
+          "id": "cpf4-original-noncommuting-access",
+          "source_sha256": "73c8830d546b31801d4da62c365dd6608149a58ce099d8403743b99da7c714fb"
+        },
+        {
+          "index": 15,
+          "id": "cpf4-original-identity-full-phase",
+          "source_sha256": "797dbd18d37e3fff0cc60315046c90414bc0c8a55ef09ea54ba6cdbb0c1cc831"
+        },
+        {
+          "index": 17,
+          "id": "cpf4-original-source-only-scaling",
+          "source_sha256": "2f203c7edfdf014d6c0905633d3f3663afeb268a341b089eb3f01100a595d5c5"
+        },
+        {
+          "index": 19,
+          "id": "cpf4-original-complete-readout-plans",
+          "source_sha256": "6011a1692f6f53d3e772677378d24613cf55f55d080eb37c21bcb9804b1c04fb"
+        }
+      ],
+      "scientific_scope": "Bounded source cells and/or genuine saved evidence; this notebook does not add physical, hardware or formal acceptance.",
+      "execution": {
+        "notebook": "notebooks/current/simulation_general_cpf4.ipynb",
+        "original": "notebooks/simulation_general_cpf4.ipynb",
+        "python": "3.12.14",
+        "package_versions": {
+          "qiskit": "2.6.2",
+          "numpy": "2.5.4",
+          "scipy": "1.18.1",
+          "matplotlib": "3.11.2",
+          "nbclient": "0.11.0",
+          "ipykernel": "7.4.0"
+        },
+        "working_directory": "project-root",
+        "kernel_argv": [
+          "locked-python",
+          "-I",
+          "-B",
+          "-m",
+          "ipykernel_launcher"
+        ],
+        "code_cells": 9,
+        "status": "passed",
+        "actual_exit": 0,
+        "elapsed_seconds": 6.286240165994968,
+        "original_unchanged": true,
+        "kernel_terminal": true,
+        "executed_companion_pin": {
+          "bytes": 61377,
+          "sha256": "14d033272632a92ea3c14a3190a82e94ca6ebab3ff08da9fc13fcc287cf8f1b0"
+        }
+      },
+      "current_companion_pin": {
+        "bytes": 61377,
+        "sha256": "14d033272632a92ea3c14a3190a82e94ca6ebab3ff08da9fc13fcc287cf8f1b0"
+      },
+      "execution_scope": "Executed original nine bounded CPF4/S4 source/certificate/circuit/reference/scaling/readout-plan cells.",
+      "output_fingerprints": [
+        {
+          "index": 3,
+          "execution_count": 1,
+          "output_count": 1,
+          "outputs_sha256": "9f8bd7a0ab4a05f57f940f3945a552d6060a929c15c08ccf7948a40cd191de6a"
+        },
+        {
+          "index": 5,
+          "execution_count": 2,
+          "output_count": 1,
+          "outputs_sha256": "fda545959569ad79c8a8fe13977e0ce34cc5a0b736a82ae7d6925bcc331fd3a0"
+        },
+        {
+          "index": 7,
+          "execution_count": 3,
+          "output_count": 2,
+          "outputs_sha256": "06548a7fc6d878a87272213788a4e1c66b650085b796b472f71421e9e3893dda"
+        },
+        {
+          "index": 9,
+          "execution_count": 4,
+          "output_count": 1,
+          "outputs_sha256": "cf30883ad1e533d6506a204502a7ea35875bb58efc6230ef404b9af5df8863b3"
+        },
+        {
+          "index": 11,
+          "execution_count": 5,
+          "output_count": 1,
+          "outputs_sha256": "e03894623e1fc7e871a5744b8a40f822fc4cf7febb09b6c521e475ebd443c16b"
+        },
+        {
+          "index": 13,
+          "execution_count": 6,
+          "output_count": 1,
+          "outputs_sha256": "7cdb86ece7f0b286ef90614c8bf8e970762ada4edd4a1a46e76e9e45be2165d2"
+        },
+        {
+          "index": 15,
+          "execution_count": 7,
+          "output_count": 1,
+          "outputs_sha256": "6928706529b86f071faeded70630c2e78a09dfdf6cf2cb74e1ffa20ce3251d6a"
+        },
+        {
+          "index": 17,
+          "execution_count": 8,
+          "output_count": 1,
+          "outputs_sha256": "f4e6064d012487992fe6f7257b1084b2ddcb65961fa1b7fee034cc7ff1def873"
+        },
+        {
+          "index": 19,
+          "execution_count": 9,
+          "output_count": 1,
+          "outputs_sha256": "3a82878004492962c85d5670cd5b59e2bc623bdcb432861bfe1f158e4a722800"
+        }
+      ],
+      "cell_profile": [
+        {
+          "index": 0,
+          "id": "current-companion-notice",
+          "cell_type": "markdown",
+          "source_sha256": "cb018ced46c7d5bf4fadd1c2133f886ebc5e5135b673a620e6c9b53c33ed84ab"
+        },
+        {
+          "index": 1,
+          "id": "cpf4-original-introduction",
+          "cell_type": "markdown",
+          "source_sha256": "5af962643b8e7b9fbf791d00dc3b1032a5bd4c8652ee2afa28ea66bd515d765a"
+        },
+        {
+          "index": 2,
+          "id": "cpf4-original-environment",
+          "cell_type": "markdown",
+          "source_sha256": "a146a4936f32c9eb54f0ae5a48d470ab8ff5b60703ed98330b6bbc935860441f"
+        },
+        {
+          "index": 3,
+          "id": "cpf4-original-source-loader",
+          "cell_type": "code",
+          "source_sha256": "dabb19f89c5ab08c7e5e6a067917fa4740c5edda44d5d9039b5a0b8dc1255b50"
+        },
+        {
+          "index": 4,
+          "id": "cpf4-original-algebra-prose",
+          "cell_type": "markdown",
+          "source_sha256": "afc48b378043eda99f286272145f80e038acceef3094cc1b1700ed3fb506f837"
+        },
+        {
+          "index": 5,
+          "id": "cpf4-original-word-certificate",
+          "cell_type": "code",
+          "source_sha256": "e1c693cc1743c7a0bed51119a1d8c248dc6d9512142f6ff3b90cce8329ab378e"
+        },
+        {
+          "index": 6,
+          "id": "cpf4-original-tiny-prose",
+          "cell_type": "markdown",
+          "source_sha256": "f9087a3101c5f70b11943852eeb004471416adfc2aa7f28c3fb110bade50d733"
+        },
+        {
+          "index": 7,
+          "id": "cpf4-original-tiny-defined-circuit",
+          "cell_type": "code",
+          "source_sha256": "18cf10fb4e1b72fbf2bd07bfeeb03cf34b14e60a2839ce963d36ae332d585742"
+        },
+        {
+          "index": 8,
+          "id": "cpf4-original-primary-prose",
+          "cell_type": "markdown",
+          "source_sha256": "638381c9dac160506cc21869235097be3d31033d60c0fa544dfeeeeb38b3c382"
+        },
+        {
+          "index": 9,
+          "id": "cpf4-original-selected-primary",
+          "cell_type": "code",
+          "source_sha256": "ca2a81fb7d8fdb90bc0fef707692bd4820cd1a1fb8550c6b1a07e249715e18da"
+        },
+        {
+          "index": 10,
+          "id": "cpf4-original-generic-prose",
+          "cell_type": "markdown",
+          "source_sha256": "ec39cac54bfdfafc4613c813cc568e62650bcfd8fca7652510969a297c5940c5"
+        },
+        {
+          "index": 11,
+          "id": "cpf4-original-generic-commuting",
+          "cell_type": "code",
+          "source_sha256": "5c36e306b406a2bd6c09ff8f312a70c9579482e9c357c47fb30b961ffcafb934"
+        },
+        {
+          "index": 12,
+          "id": "cpf4-original-access-prose",
+          "cell_type": "markdown",
+          "source_sha256": "154c5e8a2574c01790ebfc555a60e0e9024791b0349428e2a5c922462e15860e"
+        },
+        {
+          "index": 13,
+          "id": "cpf4-original-noncommuting-access",
+          "cell_type": "code",
+          "source_sha256": "73c8830d546b31801d4da62c365dd6608149a58ce099d8403743b99da7c714fb"
+        },
+        {
+          "index": 14,
+          "id": "cpf4-original-identity-prose",
+          "cell_type": "markdown",
+          "source_sha256": "5a144d1e96bd6d476f4f81a54ac538c06736e6e1ec5094f24a18090ef88d4766"
+        },
+        {
+          "index": 15,
+          "id": "cpf4-original-identity-full-phase",
+          "cell_type": "code",
+          "source_sha256": "797dbd18d37e3fff0cc60315046c90414bc0c8a55ef09ea54ba6cdbb0c1cc831"
+        },
+        {
+          "index": 16,
+          "id": "cpf4-original-scaling-prose",
+          "cell_type": "markdown",
+          "source_sha256": "6e3ccb4e18957799c4ed9bc4894b33a20cc30ee82b8cb016bf890a0b97640041"
+        },
+        {
+          "index": 17,
+          "id": "cpf4-original-source-only-scaling",
+          "cell_type": "code",
+          "source_sha256": "2f203c7edfdf014d6c0905633d3f3663afeb268a341b089eb3f01100a595d5c5"
+        },
+        {
+          "index": 18,
+          "id": "cpf4-original-readout-prose",
+          "cell_type": "markdown",
+          "source_sha256": "8ed263d76d9f9a828daab790a1ebd471e95f24b76277ec94a46c86ae797d6172"
+        },
+        {
+          "index": 19,
+          "id": "cpf4-original-complete-readout-plans",
+          "cell_type": "code",
+          "source_sha256": "6011a1692f6f53d3e772677378d24613cf55f55d080eb37c21bcb9804b1c04fb"
+        },
+        {
+          "index": 20,
+          "id": "cpf4-original-references-prose",
+          "cell_type": "markdown",
+          "source_sha256": "d5c13acd0e35291ccf0aa83f95e04c613d9e2f6f8d6ee3a5c4a193b49c6c7e33"
+        }
+      ]
+    },
+    "notebooks/current/simulation_conditioned_multiproduct.ipynb": {
+      "chapter": "algorithms/simulation/conditioned-multiproduct.md",
+      "original_notebook": "notebooks/simulation_conditioned_multiproduct.ipynb",
+      "original_pin": {
+        "bytes": 29615,
+        "sha256": "6a83f1eaaf47823f5f45d4d2c4d2038246dff52f67c76ce9352ba7505a87c9ac"
+      },
+      "companion_pin_before_execution": {
+        "bytes": 31952,
+        "sha256": "d84e24acbe026740a3d4832fa9d3f9cf7a5b2a36c1fe536ff6b78c0a34f93560"
+      },
+      "original_code_cells": [
+        {
+          "index": 1,
+          "id": "cmpf-authenticate",
+          "source_sha256": "d14aeaa5ed18115925f3ecdded5b6e052e77ebff392dc9234a49c2356febc013"
+        },
+        {
+          "index": 3,
+          "id": "cmpf-tiny-check",
+          "source_sha256": "9590a438c5f77ce100a70dec419d56f29ed49ff5e58d243e63b948aa77018df8"
+        },
+        {
+          "index": 5,
+          "id": "cmpf-show-circuits",
+          "source_sha256": "6809764f4080545e5547cd6e6d12839e93f73c4b0347e4c74b7c3bf7e7a0c514"
+        },
+        {
+          "index": 7,
+          "id": "cmpf-optimize",
+          "source_sha256": "18aaedc3a8eb2937c05faa06cd9b4536a28cffa04798866138e883a368e01222"
+        },
+        {
+          "index": 9,
+          "id": "cmpf-read-study",
+          "source_sha256": "affc6c69263069e2c643813d574e2e506ea8d1cb4b39110e954920ea5669ca11"
+        },
+        {
+          "index": 11,
+          "id": "cmpf-scalar-plan",
+          "source_sha256": "1d0d97d1624dae5a6290160587c087944283de3f4f61d1def2541d8de0bb824b"
+        },
+        {
+          "index": 13,
+          "id": "cmpf-statistics",
+          "source_sha256": "276969dbde003c5587d85e094a9d49cc62f3f8cfccfd4283bb87754d1bea505b"
+        }
+      ],
+      "loader_changes": [],
+      "kernel_working_directory": "project-root",
+      "kernel_execution": "passed",
+      "current_code_cells": [
+        {
+          "index": 2,
+          "id": "cmpf-authenticate",
+          "source_sha256": "d14aeaa5ed18115925f3ecdded5b6e052e77ebff392dc9234a49c2356febc013"
+        },
+        {
+          "index": 4,
+          "id": "cmpf-tiny-check",
+          "source_sha256": "9590a438c5f77ce100a70dec419d56f29ed49ff5e58d243e63b948aa77018df8"
+        },
+        {
+          "index": 6,
+          "id": "cmpf-show-circuits",
+          "source_sha256": "6809764f4080545e5547cd6e6d12839e93f73c4b0347e4c74b7c3bf7e7a0c514"
+        },
+        {
+          "index": 8,
+          "id": "cmpf-optimize",
+          "source_sha256": "18aaedc3a8eb2937c05faa06cd9b4536a28cffa04798866138e883a368e01222"
+        },
+        {
+          "index": 10,
+          "id": "cmpf-read-study",
+          "source_sha256": "affc6c69263069e2c643813d574e2e506ea8d1cb4b39110e954920ea5669ca11"
+        },
+        {
+          "index": 12,
+          "id": "cmpf-scalar-plan",
+          "source_sha256": "1d0d97d1624dae5a6290160587c087944283de3f4f61d1def2541d8de0bb824b"
+        },
+        {
+          "index": 14,
+          "id": "cmpf-statistics",
+          "source_sha256": "276969dbde003c5587d85e094a9d49cc62f3f8cfccfd4283bb87754d1bea505b"
+        }
+      ],
+      "scientific_scope": "Bounded source cells and/or genuine saved evidence; this notebook does not add physical, hardware or formal acceptance.",
+      "execution": {
+        "notebook": "notebooks/current/simulation_conditioned_multiproduct.ipynb",
+        "original": "notebooks/simulation_conditioned_multiproduct.ipynb",
+        "python": "3.12.14",
+        "package_versions": {
+          "qiskit": "2.6.2",
+          "numpy": "2.5.4",
+          "scipy": "1.18.1",
+          "matplotlib": "3.11.2",
+          "nbclient": "0.11.0",
+          "ipykernel": "7.4.0"
+        },
+        "working_directory": "project-root",
+        "kernel_argv": [
+          "locked-python",
+          "-I",
+          "-B",
+          "-m",
+          "ipykernel_launcher"
+        ],
+        "code_cells": 7,
+        "status": "passed",
+        "actual_exit": 0,
+        "elapsed_seconds": 1.7437623339938,
+        "original_unchanged": true,
+        "kernel_terminal": true,
+        "executed_companion_pin": {
+          "bytes": 211821,
+          "sha256": "1641e9a36a18020f992e37837783005480417242b9316b5e7f1765d4336c6b80"
+        }
+      },
+      "current_companion_pin": {
+        "bytes": 211821,
+        "sha256": "1641e9a36a18020f992e37837783005480417242b9316b5e7f1765d4336c6b80"
+      },
+      "execution_scope": "Executed original seven bounded coefficient, primitive circuit/channel, saved-study and resource/generation cells.",
+      "output_fingerprints": [
+        {
+          "index": 2,
+          "execution_count": 1,
+          "output_count": 1,
+          "outputs_sha256": "cc606aca1435f12b204b92cdaed2711acfedcf9a16516442181cee264c9de2e3"
+        },
+        {
+          "index": 4,
+          "execution_count": 2,
+          "output_count": 2,
+          "outputs_sha256": "7fb85f410eb16295043160f4278b94c356d41fb42a481b67463f49aae11ba56f"
+        },
+        {
+          "index": 6,
+          "execution_count": 3,
+          "output_count": 5,
+          "outputs_sha256": "8703ff0f79414ad15407f3fc510950ba7cfaa9a9de6280bf12e0d06483102666"
+        },
+        {
+          "index": 8,
+          "execution_count": 4,
+          "output_count": 2,
+          "outputs_sha256": "ff82421d909dc5074981f2b389952c245364abcb38bb18fe4142474ebb61b10c"
+        },
+        {
+          "index": 10,
+          "execution_count": 5,
+          "output_count": 4,
+          "outputs_sha256": "5abfe08023bacefab60841eacf752a2307e736dd14423890344eeec07710923d"
+        },
+        {
+          "index": 12,
+          "execution_count": 6,
+          "output_count": 1,
+          "outputs_sha256": "e805f5e71097bc441ea1148c33a848ebae24ed6b83897cc905f1f12fa91cae32"
+        },
+        {
+          "index": 14,
+          "execution_count": 7,
+          "output_count": 1,
+          "outputs_sha256": "2d4d4ca4086ae5c3c810550cf39029049b79067dfc1eec63bc488ae655cef578"
+        }
+      ],
+      "cell_profile": [
+        {
+          "index": 0,
+          "id": "current-companion-notice",
+          "cell_type": "markdown",
+          "source_sha256": "6e4af29b7bcd7577975af04c3b9c7a73dd2d94708e711b43a7a09ad642d7e430"
+        },
+        {
+          "index": 1,
+          "id": "cmpf-introduction",
+          "cell_type": "markdown",
+          "source_sha256": "67f77cf5b2b1ed98f10666c6e007a55ea2cd244fdbd179a7f8c806bd80a76acf"
+        },
+        {
+          "index": 2,
+          "id": "cmpf-authenticate",
+          "cell_type": "code",
+          "source_sha256": "d14aeaa5ed18115925f3ecdded5b6e052e77ebff392dc9234a49c2356febc013"
+        },
+        {
+          "index": 3,
+          "id": "cmpf-small-contract",
+          "cell_type": "markdown",
+          "source_sha256": "2c6793f91dd7a1a4fbbb2274a7af1a36759522f757d1776c41ed2b72412d3721"
+        },
+        {
+          "index": 4,
+          "id": "cmpf-tiny-check",
+          "cell_type": "code",
+          "source_sha256": "9590a438c5f77ce100a70dec419d56f29ed49ff5e58d243e63b948aa77018df8"
+        },
+        {
+          "index": 5,
+          "id": "cmpf-circuit-figures",
+          "cell_type": "markdown",
+          "source_sha256": "422bfac82016313e684b2f3a5b13575a5f1c0f366cad497e35e765ef93b26497"
+        },
+        {
+          "index": 6,
+          "id": "cmpf-show-circuits",
+          "cell_type": "code",
+          "source_sha256": "6809764f4080545e5547cd6e6d12839e93f73c4b0347e4c74b7c3bf7e7a0c514"
+        },
+        {
+          "index": 7,
+          "id": "cmpf-exact-objectives",
+          "cell_type": "markdown",
+          "source_sha256": "90d9389be9caa0f37e54d6c406d411cdf6237bcc4311f7d00d241fb37fe57b88"
+        },
+        {
+          "index": 8,
+          "id": "cmpf-optimize",
+          "cell_type": "code",
+          "source_sha256": "18aaedc3a8eb2937c05faa06cd9b4536a28cffa04798866138e883a368e01222"
+        },
+        {
+          "index": 9,
+          "id": "cmpf-saved-study",
+          "cell_type": "markdown",
+          "source_sha256": "385d741113d7a9c653ea5260573f1d14f74c4827ac4ebd08c7103bd3a3db5ed8"
+        },
+        {
+          "index": 10,
+          "id": "cmpf-read-study",
+          "cell_type": "code",
+          "source_sha256": "affc6c69263069e2c643813d574e2e506ea8d1cb4b39110e954920ea5669ca11"
+        },
+        {
+          "index": 11,
+          "id": "cmpf-scaling-contract",
+          "cell_type": "markdown",
+          "source_sha256": "dd64b102be7355d4bfbadef6f7cfbc77f27ee30433c2b7d8714e2783a0775c39"
+        },
+        {
+          "index": 12,
+          "id": "cmpf-scalar-plan",
+          "cell_type": "code",
+          "source_sha256": "1d0d97d1624dae5a6290160587c087944283de3f4f61d1def2541d8de0bb824b"
+        },
+        {
+          "index": 13,
+          "id": "cmpf-readout-contract",
+          "cell_type": "markdown",
+          "source_sha256": "c37ed9ef549329354bb483755e5707ad1f1e11afc2ee203a54ff47fe28bdc1ec"
+        },
+        {
+          "index": 14,
+          "id": "cmpf-statistics",
+          "cell_type": "code",
+          "source_sha256": "276969dbde003c5587d85e094a9d49cc62f3f8cfccfd4283bb87754d1bea505b"
+        },
+        {
+          "index": 15,
+          "id": "cmpf-reproduction",
+          "cell_type": "markdown",
+          "source_sha256": "d485237a8e917629c44d525a051bdca4c47d814112305adcc4b927f5493d7ce0"
+        }
+      ]
+    },
+    "notebooks/current/dqi_q31_full_output.ipynb": {
+      "chapter": "algorithms/optimization/dqi-path-majority-q31.md",
+      "original_notebook": "notebooks/optimization/dqi-q31-full-output.ipynb",
+      "original_pin": {
+        "bytes": 6983,
+        "sha256": "d089c6384173ceb350f01ed76c2b7352f6b40d1ba4ac48f195899edeef573bd9"
+      },
+      "companion_pin_before_execution": {
+        "bytes": 10132,
+        "sha256": "b8e5098c4e5aac8da7e71280c5b1692ae2e1bab61a68c1419597b7cd03ee730b"
+      },
+      "original_code_cells": [
+        {
+          "index": 1,
+          "id": "3b715589d6eb",
+          "source_sha256": "a7de592d453a6a0728d1df942091d65d18833345139b60f5d8aa4154934d7f26"
+        },
+        {
+          "index": 3,
+          "id": "6a82dcc2e5b2",
+          "source_sha256": "6a82dcc2e5b22ed4d9c80f553a65975ba320aa079a24b5a234f639cd0e99d744"
+        },
+        {
+          "index": 5,
+          "id": "5223e29df9f6",
+          "source_sha256": "5223e29df9f666445b8aed7cbd081f8c0089b26d657e8b9e91daa2e5bbd1d32b"
+        },
+        {
+          "index": 7,
+          "id": "de1f52cc1968",
+          "source_sha256": "de1f52cc19685b911d1f79e65e00ec7f234faf9efd552478d7589d86064e1fce"
+        },
+        {
+          "index": 9,
+          "id": "b883fb067f4a",
+          "source_sha256": "b883fb067f4af7da16f1a62ef8ae36a738873385e775f2451490b7a05d4d8948"
+        }
+      ],
+      "loader_changes": [
+        {
+          "original_index": 1,
+          "reason": "public source authentication and/or checkout discovery for current companion"
+        },
+        {
+          "original_index": 3,
+          "reason": "public source authentication and/or checkout discovery for current companion"
+        },
+        {
+          "original_index": 5,
+          "reason": "public source authentication and/or checkout discovery for current companion"
+        },
+        {
+          "original_index": 7,
+          "reason": "public source authentication and/or checkout discovery for current companion"
+        },
+        {
+          "original_index": 9,
+          "reason": "public source authentication and/or checkout discovery for current companion"
+        }
+      ],
+      "kernel_working_directory": "project-root",
+      "kernel_execution": "passed",
+      "current_code_cells": [
+        {
+          "index": 2,
+          "id": "3b715589d6eb",
+          "source_sha256": "852db6b963573a3c9e347a53b299930911bb0e95384a68766e664d29f0c4f39a"
+        },
+        {
+          "index": 4,
+          "id": "6a82dcc2e5b2",
+          "source_sha256": "51b946e928b5f5311fe5b516e2add8ceddd69a69c911d5c4bd724d4930062d41"
+        },
+        {
+          "index": 6,
+          "id": "5223e29df9f6",
+          "source_sha256": "a672d213ca627b8776f6ee6c77aedd29bcbba137065ae7d27b527e5c0e3d8c90"
+        },
+        {
+          "index": 8,
+          "id": "de1f52cc1968",
+          "source_sha256": "4f32d2d7bf761d06084f250044b25f695df8c4bb99cb32afef85e8702f5a63c6"
+        },
+        {
+          "index": 10,
+          "id": "b883fb067f4a",
+          "source_sha256": "b116ba28495fb3f98458951a539142205b345b983c5b74213b1bef6f6480b334"
+        }
+      ],
+      "scientific_scope": "Bounded source cells and/or genuine saved evidence; this notebook does not add physical, hardware or formal acceptance.",
+      "execution": {
+        "notebook": "notebooks/current/dqi_q31_full_output.ipynb",
+        "original": "notebooks/optimization/dqi-q31-full-output.ipynb",
+        "python": "3.12.14",
+        "package_versions": {
+          "qiskit": "2.6.2",
+          "numpy": "2.5.4",
+          "scipy": "1.18.1",
+          "matplotlib": "3.11.2",
+          "nbclient": "0.11.0",
+          "ipykernel": "7.4.0"
+        },
+        "working_directory": "project-root",
+        "kernel_argv": [
+          "locked-python",
+          "-I",
+          "-B",
+          "-m",
+          "ipykernel_launcher"
+        ],
+        "code_cells": 5,
+        "status": "passed",
+        "actual_exit": 0,
+        "elapsed_seconds": 1.1215757500031032,
+        "original_unchanged": true,
+        "kernel_terminal": true,
+        "executed_companion_pin": {
+          "bytes": 140542,
+          "sha256": "67feaf1d4f7e5314e22fe258a777d881e0f301ee1eaa6c0505447fd45dea59a1"
+        }
+      },
+      "current_companion_pin": {
+        "bytes": 140542,
+        "sha256": "67feaf1d4f7e5314e22fe258a777d881e0f301ee1eaa6c0505447fd45dea59a1"
+      },
+      "execution_scope": "Authenticated full saved Q31 packet, checked all eight columns of a literal CCX word and emitted the k4 source-only gate count; no new full Q31 pass.",
+      "output_fingerprints": [
+        {
+          "index": 2,
+          "execution_count": 1,
+          "output_count": 2,
+          "outputs_sha256": "6dc2bc4031fec0798ecbfd45609d9ccbd57786b7de1ea6c06c847c09dcdf0c48"
+        },
+        {
+          "index": 4,
+          "execution_count": 2,
+          "output_count": 2,
+          "outputs_sha256": "9327ad28ca98b18208901ad827e803b90b13fecd7d416912f1d3f9cc157d1836"
+        },
+        {
+          "index": 6,
+          "execution_count": 3,
+          "output_count": 1,
+          "outputs_sha256": "a5a0b88e7acbcde79998698a72062bd74f979e30e9e53e285a2e7d568212cbce"
+        },
+        {
+          "index": 8,
+          "execution_count": 4,
+          "output_count": 2,
+          "outputs_sha256": "e98546ac18a2cae8e88b00ff6f2944bdce232baeceeaa60078783f4a10d2582b"
+        },
+        {
+          "index": 10,
+          "execution_count": 5,
+          "output_count": 1,
+          "outputs_sha256": "3a1e9978f6ac4e75a4bbe94d320df8706ec57e4b1ee044128649429202b24001"
+        }
+      ],
+      "cell_profile": [
+        {
+          "index": 0,
+          "id": "current-companion-notice",
+          "cell_type": "markdown",
+          "source_sha256": "18f127b3bf9b377989b77103518174984c7fd941893a8f05bf5b6b8c137a996b"
+        },
+        {
+          "index": 1,
+          "id": "24695f704956",
+          "cell_type": "markdown",
+          "source_sha256": "24695f7049562bac8eb1a8fffd692d4e8fd09a2795f6d6cbdcb9dea9e838574c"
+        },
+        {
+          "index": 2,
+          "id": "3b715589d6eb",
+          "cell_type": "code",
+          "source_sha256": "852db6b963573a3c9e347a53b299930911bb0e95384a68766e664d29f0c4f39a"
+        },
+        {
+          "index": 3,
+          "id": "a8bf8d228140",
+          "cell_type": "markdown",
+          "source_sha256": "a8bf8d2281400973ea74919bb6780fe91db0f3284845afe303f82ba9edb32266"
+        },
+        {
+          "index": 4,
+          "id": "6a82dcc2e5b2",
+          "cell_type": "code",
+          "source_sha256": "51b946e928b5f5311fe5b516e2add8ceddd69a69c911d5c4bd724d4930062d41"
+        },
+        {
+          "index": 5,
+          "id": "94db9559f05a",
+          "cell_type": "markdown",
+          "source_sha256": "94db9559f05a252e87161a0cc9a54cf3329ef4d1c060a7cd561f66051a147913"
+        },
+        {
+          "index": 6,
+          "id": "5223e29df9f6",
+          "cell_type": "code",
+          "source_sha256": "a672d213ca627b8776f6ee6c77aedd29bcbba137065ae7d27b527e5c0e3d8c90"
+        },
+        {
+          "index": 7,
+          "id": "8e5a861c664b",
+          "cell_type": "markdown",
+          "source_sha256": "8e5a861c664bf6f97d5113d3c4a4a23255626915facfb45fa3449f165b8efcd7"
+        },
+        {
+          "index": 8,
+          "id": "de1f52cc1968",
+          "cell_type": "code",
+          "source_sha256": "4f32d2d7bf761d06084f250044b25f695df8c4bb99cb32afef85e8702f5a63c6"
+        },
+        {
+          "index": 9,
+          "id": "159c46aa82d9",
+          "cell_type": "markdown",
+          "source_sha256": "159c46aa82d9862d616061f93eb42d5eb220ec68bd38582b0a371c00fadbbacb"
+        },
+        {
+          "index": 10,
+          "id": "b883fb067f4a",
+          "cell_type": "code",
+          "source_sha256": "b116ba28495fb3f98458951a539142205b345b983c5b74213b1bef6f6480b334"
+        },
+        {
+          "index": 11,
+          "id": "69ca1a133c2c",
+          "cell_type": "markdown",
+          "source_sha256": "69ca1a133c2ccd8ee4ead973100dcd961742b04db5a5806bd07827de93f1cbbc"
+        }
+      ]
+    },
+    "notebooks/current/shor_optimized_measured_modular.ipynb": {
+      "chapter": "algorithms/shor/optimized-measured-modular.md",
+      "original_notebook": "notebooks/shor_optimized_measured_modular.ipynb",
+      "original_pin": {
+        "bytes": 5623,
+        "sha256": "ca790ef007b16f9e5cb980810330e3b418404ca81b72ddacaeb762dd988147e9"
+      },
+      "companion_pin_before_execution": {
+        "bytes": 6209,
+        "sha256": "d288b813f3a40105a9055d9d3ab3ae50f59a363363333d50227c28b00c1f857b"
+      },
+      "original_code_cells": [
+        {
+          "index": 1,
+          "id": "measured-modular-code-1",
+          "source_sha256": "60776722b84a8145e92f181b2e4c53246d41b1eecc30313f4a42fe1f981fbc31"
+        },
+        {
+          "index": 2,
+          "id": "measured-modular-code-2",
+          "source_sha256": "82ec67c5b6377c749abd495381ad4d7da37d054e6fef24bff246b2cb6ed41f45"
+        },
+        {
+          "index": 3,
+          "id": "measured-modular-code-3",
+          "source_sha256": "26570321b0961ef90782d1e9730060357de9afe77878babb1efdb17e78b90f8c"
+        }
+      ],
+      "loader_changes": [
+        {
+          "original_index": 1,
+          "reason": "public source authentication and/or checkout discovery for current companion"
+        }
+      ],
+      "kernel_working_directory": "project-root",
+      "kernel_execution": "passed",
+      "current_code_cells": [
+        {
+          "index": 2,
+          "id": "measured-modular-code-1",
+          "source_sha256": "8eeeb7ca8da4015291d9471501b8e2f41eb5341eae9927fba75725c8c654fa61"
+        },
+        {
+          "index": 3,
+          "id": "measured-modular-code-2",
+          "source_sha256": "82ec67c5b6377c749abd495381ad4d7da37d054e6fef24bff246b2cb6ed41f45"
+        },
+        {
+          "index": 4,
+          "id": "measured-modular-code-3",
+          "source_sha256": "26570321b0961ef90782d1e9730060357de9afe77878babb1efdb17e78b90f8c"
+        }
+      ],
+      "scientific_scope": "Bounded source cells and/or genuine saved evidence; this notebook does not add physical, hardware or formal acceptance.",
+      "execution": {
+        "notebook": "notebooks/current/shor_optimized_measured_modular.ipynb",
+        "original": "notebooks/shor_optimized_measured_modular.ipynb",
+        "python": "3.12.14",
+        "package_versions": {
+          "qiskit": "2.6.2",
+          "numpy": "2.5.4",
+          "scipy": "1.18.1",
+          "matplotlib": "3.11.2",
+          "nbclient": "0.11.0",
+          "ipykernel": "7.4.0"
+        },
+        "working_directory": "project-root",
+        "kernel_argv": [
+          "locked-python",
+          "-I",
+          "-B",
+          "-m",
+          "ipykernel_launcher"
+        ],
+        "code_cells": 3,
+        "status": "passed",
+        "actual_exit": 0,
+        "elapsed_seconds": 3.2911202079849318,
+        "original_unchanged": true,
+        "kernel_terminal": true,
+        "executed_companion_pin": {
+          "bytes": 43343,
+          "sha256": "36253b8964b244668b010e91868c2a1a205eb5ecf0902dc2f4a03e9b1620073c"
+        }
+      },
+      "current_companion_pin": {
+        "bytes": 43343,
+        "sha256": "36253b8964b244668b010e91868c2a1a205eb5ecf0902dc2f4a03e9b1620073c"
+      },
+      "execution_scope": "Executed a complete bounded N15/t4 order check and small measured-adder drawing, then authenticated three saved output laws.",
+      "output_fingerprints": [
+        {
+          "index": 2,
+          "execution_count": 1,
+          "output_count": 1,
+          "outputs_sha256": "d9c1bba3e0ebad77e77a67a0d818c7abc0703a4818fbbe1c44959dc972e8052a"
+        },
+        {
+          "index": 3,
+          "execution_count": 2,
+          "output_count": 2,
+          "outputs_sha256": "e497035d3f7ea850496372a3fdc2d8c10abe709dba7185162eaba4cb6b4650d8"
+        },
+        {
+          "index": 4,
+          "execution_count": 3,
+          "output_count": 2,
+          "outputs_sha256": "269a4c7a061714965569120106dd9afe9ac7b54bf09cb37d4d74a9db946c2e54"
+        }
+      ],
+      "cell_profile": [
+        {
+          "index": 0,
+          "id": "current-companion-notice",
+          "cell_type": "markdown",
+          "source_sha256": "315326276aea3d31217957902cacf04bd04e43c65e7de45d67fd353aff39d381"
+        },
+        {
+          "index": 1,
+          "id": "measured-modular-intro",
+          "cell_type": "markdown",
+          "source_sha256": "754bea445f46985e0be5be8d9f517a6bbfcb9873b18a8404e446701dc216bd17"
+        },
+        {
+          "index": 2,
+          "id": "measured-modular-code-1",
+          "cell_type": "code",
+          "source_sha256": "8eeeb7ca8da4015291d9471501b8e2f41eb5341eae9927fba75725c8c654fa61"
+        },
+        {
+          "index": 3,
+          "id": "measured-modular-code-2",
+          "cell_type": "code",
+          "source_sha256": "82ec67c5b6377c749abd495381ad4d7da37d054e6fef24bff246b2cb6ed41f45"
+        },
+        {
+          "index": 4,
+          "id": "measured-modular-code-3",
+          "cell_type": "code",
+          "source_sha256": "26570321b0961ef90782d1e9730060357de9afe77878babb1efdb17e78b90f8c"
+        }
+      ]
+    },
+    "notebooks/current/qubitization_h2_energy.ipynb": {
+      "chapter": "algorithms/simulation/qubitization-h2-energy-current.md",
+      "original_notebook": "notebooks/simulation/qubitization-h2-energy.ipynb",
+      "original_pin": {
+        "bytes": 6282,
+        "sha256": "6f93231830ddd7f73be684dc6f7e7036198cb8365482dff763ec66adc02887d0"
+      },
+      "companion_pin_before_execution": {
+        "bytes": 8098,
+        "sha256": "3b544278a1a4636426586c30f42efc709308e513279aad1ce26bbb82e14cecf5"
+      },
+      "original_code_cells": [
+        {
+          "index": 1,
+          "id": null,
+          "source_sha256": "5a32db0c29d7bbdbb552a2b8a73a7203af057dffb3ead766f28bb6a97f89d891"
+        },
+        {
+          "index": 2,
+          "id": null,
+          "source_sha256": "f1638dfd446a81e5b4d32c806f7d9113cd9719cf15eae803145780f58315c820"
+        },
+        {
+          "index": 3,
+          "id": null,
+          "source_sha256": "2ee4f7868aa7013e12630c4e1fae0e22e5f7fd0290e42dac3ae4d395a9cf3c7a"
+        }
+      ],
+      "loader_changes": [
+        {
+          "original_index": 1,
+          "reason": "public source authentication and/or checkout discovery for current companion"
+        }
+      ],
+      "kernel_working_directory": "project-root",
+      "kernel_execution": "passed",
+      "current_code_cells": [
+        {
+          "index": 2,
+          "id": "current-qubitization_h2_energy-1",
+          "source_sha256": "3943360c9497288b4f22d3c545bdf2ec5caf6155ebd314b6fdea8763d3068db1"
+        },
+        {
+          "index": 3,
+          "id": "current-qubitization_h2_energy-2",
+          "source_sha256": "f1638dfd446a81e5b4d32c806f7d9113cd9719cf15eae803145780f58315c820"
+        },
+        {
+          "index": 4,
+          "id": "current-qubitization_h2_energy-3",
+          "source_sha256": "2ee4f7868aa7013e12630c4e1fae0e22e5f7fd0290e42dac3ae4d395a9cf3c7a"
+        }
+      ],
+      "scientific_scope": "Bounded source cells and/or genuine saved evidence; this notebook does not add physical, hardware or formal acceptance.",
+      "execution": {
+        "notebook": "notebooks/current/qubitization_h2_energy.ipynb",
+        "original": "notebooks/simulation/qubitization-h2-energy.ipynb",
+        "python": "3.12.14",
+        "package_versions": {
+          "qiskit": "2.6.2",
+          "numpy": "2.5.4",
+          "scipy": "1.18.1",
+          "matplotlib": "3.11.2",
+          "nbclient": "0.11.0",
+          "ipykernel": "7.4.0"
+        },
+        "working_directory": "project-root",
+        "kernel_argv": [
+          "locked-python",
+          "-I",
+          "-B",
+          "-m",
+          "ipykernel_launcher"
+        ],
+        "code_cells": 3,
+        "status": "passed",
+        "actual_exit": 0,
+        "elapsed_seconds": 2.4045310829824302,
+        "original_unchanged": true,
+        "kernel_terminal": true,
+        "executed_companion_pin": {
+          "bytes": 68928,
+          "sha256": "d87fbb3aeff91ed9cb3192fc29177a013db32ee4b61589b78f19d96d5a824a4a"
+        }
+      },
+      "current_companion_pin": {
+        "bytes": 68928,
+        "sha256": "d87fbb3aeff91ed9cb3192fc29177a013db32ee4b61589b78f19d96d5a824a4a"
+      },
+      "execution_scope": "Authenticated all original H2 public source/data packets and displayed the saved certificate/probability laws; no circuit or sampling rerun.",
+      "output_fingerprints": [
+        {
+          "index": 2,
+          "execution_count": 1,
+          "output_count": 1,
+          "outputs_sha256": "dbaadbb12e5492865ecb65abe9a28bbf3a7ba35d4eafb986ae807caeed2569b3"
+        },
+        {
+          "index": 3,
+          "execution_count": 2,
+          "output_count": 1,
+          "outputs_sha256": "75aa5993a1696738d5a1a88fd414e7a9f74c2761b3c2efa86abbfc9e32c6937a"
+        },
+        {
+          "index": 4,
+          "execution_count": 3,
+          "output_count": 1,
+          "outputs_sha256": "c8348ce0f0f91e7dfc501526f4724624a680c413e322ce66b0720b566d4ff38e"
+        }
+      ],
+      "cell_profile": [
+        {
+          "index": 0,
+          "id": "current-companion-notice",
+          "cell_type": "markdown",
+          "source_sha256": "7c829a6a95eda9c6305ccd0d886d524bf1274270a18fed3a2ae9838d17fbacbe"
+        },
+        {
+          "index": 1,
+          "id": "current-qubitization_h2_energy-0",
+          "cell_type": "markdown",
+          "source_sha256": "9dabccba5bbc82cdf5f12239eb90348a43f1aa831256d1c65b55401cbdd60b06"
+        },
+        {
+          "index": 2,
+          "id": "current-qubitization_h2_energy-1",
+          "cell_type": "code",
+          "source_sha256": "3943360c9497288b4f22d3c545bdf2ec5caf6155ebd314b6fdea8763d3068db1"
+        },
+        {
+          "index": 3,
+          "id": "current-qubitization_h2_energy-2",
+          "cell_type": "code",
+          "source_sha256": "f1638dfd446a81e5b4d32c806f7d9113cd9719cf15eae803145780f58315c820"
+        },
+        {
+          "index": 4,
+          "id": "current-qubitization_h2_energy-3",
+          "cell_type": "code",
+          "source_sha256": "2ee4f7868aa7013e12630c4e1fae0e22e5f7fd0290e42dac3ae4d395a9cf3c7a"
+        },
+        {
+          "index": 5,
+          "id": "current-qubitization_h2_energy-4",
+          "cell_type": "markdown",
+          "source_sha256": "014898505e5d9f347d3ba1a2ff52751aea38a9c6eadf34137c32a5da373fa8c1"
+        }
+      ]
+    },
+    "notebooks/current/optimization_qram.ipynb": {
+      "chapter": "algorithms/optimization/quantum-memory.md",
+      "original_notebook": "notebooks/optimization_qram.ipynb",
+      "original_pin": {
+        "bytes": 20844,
+        "sha256": "7b4a85304c3358e71c0664f07d981f4d86435383dac56c78786c02df2d7d2b56"
+      },
+      "companion_pin_before_execution": {
+        "bytes": 21789,
+        "sha256": "e14bf567c23fec0fc3f8f3793008267f1ff128c6011fe4e433f28b7c3b54851e"
+      },
+      "original_code_cells": [
+        {
+          "index": 3,
+          "id": "qram-load",
+          "source_sha256": "9aee5f48ed652687c66c84de53ef0852178db292ffc5ec318131855e94b2cb7b"
+        },
+        {
+          "index": 5,
+          "id": "qram-hashes",
+          "source_sha256": "edab03007dbfdfd9cfdf384d9ddfd43a8c930bc512c24106b12ac1cd3a18cc01"
+        },
+        {
+          "index": 7,
+          "id": "qram-record-code",
+          "source_sha256": "3f4fa608b12dbe05c44316a9efd90a32282df03abaa3ddb1c281c855ca59e146"
+        },
+        {
+          "index": 9,
+          "id": "qram-figure-code",
+          "source_sha256": "59bbdfebe1e54346b8e41a7e0e1918fc3999c577e200fa8bef232cb0bcd36281"
+        }
+      ],
+      "loader_changes": [
+        {
+          "original_index": 3,
+          "reason": "public source authentication and/or checkout discovery for current companion"
+        }
+      ],
+      "kernel_working_directory": "project-root",
+      "kernel_execution": "passed",
+      "current_code_cells": [
+        {
+          "index": 4,
+          "id": "qram-load",
+          "source_sha256": "12bb86e38d7a86366796280a4ed33ab44288256e7ccab02a0e97d1fde3b6ef88"
+        },
+        {
+          "index": 6,
+          "id": "qram-hashes",
+          "source_sha256": "edab03007dbfdfd9cfdf384d9ddfd43a8c930bc512c24106b12ac1cd3a18cc01"
+        },
+        {
+          "index": 8,
+          "id": "qram-record-code",
+          "source_sha256": "3f4fa608b12dbe05c44316a9efd90a32282df03abaa3ddb1c281c855ca59e146"
+        },
+        {
+          "index": 10,
+          "id": "qram-figure-code",
+          "source_sha256": "59bbdfebe1e54346b8e41a7e0e1918fc3999c577e200fa8bef232cb0bcd36281"
+        }
+      ],
+      "scientific_scope": "Bounded source cells and/or genuine saved evidence; this notebook does not add physical, hardware or formal acceptance.",
+      "execution": {
+        "notebook": "notebooks/current/optimization_qram.ipynb",
+        "original": "notebooks/optimization_qram.ipynb",
+        "python": "3.12.14",
+        "package_versions": {
+          "qiskit": "2.6.2",
+          "numpy": "2.5.4",
+          "scipy": "1.18.1",
+          "matplotlib": "3.11.2",
+          "nbclient": "0.11.0",
+          "ipykernel": "7.4.0"
+        },
+        "working_directory": "project-root",
+        "kernel_argv": [
+          "locked-python",
+          "-I",
+          "-B",
+          "-m",
+          "ipykernel_launcher"
+        ],
+        "code_cells": 4,
+        "status": "passed",
+        "actual_exit": 0,
+        "elapsed_seconds": 0.8507178750005551,
+        "original_unchanged": true,
+        "kernel_terminal": true,
+        "executed_companion_pin": {
+          "bytes": 128333,
+          "sha256": "632e0a47807174f57969d9a3100d729852c8248fa45d595ae67f44f309618a90"
+        }
+      },
+      "current_companion_pin": {
+        "bytes": 128333,
+        "sha256": "632e0a47807174f57969d9a3100d729852c8248fa45d595ae67f44f309618a90"
+      },
+      "execution_scope": "Authenticated public source and circuit records and displayed three saved component figures; no circuit fixture/sampling rerun.",
+      "output_fingerprints": [
+        {
+          "index": 4,
+          "execution_count": 1,
+          "output_count": 1,
+          "outputs_sha256": "64344f9b0fae365a33cdfc80f9571ae980c9d2d50890f6119631c9157f23530f"
+        },
+        {
+          "index": 6,
+          "execution_count": 2,
+          "output_count": 1,
+          "outputs_sha256": "99ef4e9bf11417290cf7f5cbda5c4701d602d3ce6ca4c3636a634e4265da7eee"
+        },
+        {
+          "index": 8,
+          "execution_count": 3,
+          "output_count": 1,
+          "outputs_sha256": "c5373377338fa40c8daf7518a3fde7cb744ef681374634e5d014c2dffcff79bd"
+        },
+        {
+          "index": 10,
+          "execution_count": 4,
+          "output_count": 4,
+          "outputs_sha256": "ea143d05b41d3447d07619fd2bc50bc8a70f81dfbe47b46cc4af6112d6d85e9e"
+        }
+      ],
+      "cell_profile": [
+        {
+          "index": 0,
+          "id": "current-companion-notice",
+          "cell_type": "markdown",
+          "source_sha256": "003c7f7f08595864b453de1a0a2391ba984303bbb40846f5e86a3c0b7ae1ae81"
+        },
+        {
+          "index": 1,
+          "id": "qram-title",
+          "cell_type": "markdown",
+          "source_sha256": "9f389479239d101e10fb3c840b0d7b39f36b400a3b8197aab495ced01df4308b"
+        },
+        {
+          "index": 2,
+          "id": "qram-method",
+          "cell_type": "markdown",
+          "source_sha256": "0a9adf41bb9ffce4bcd7b50298dc514937f3c293559bbbf586d2a8df06655868"
+        },
+        {
+          "index": 3,
+          "id": "qram-reader",
+          "cell_type": "markdown",
+          "source_sha256": "58e541c50d7f8a47b78e72f779f25ef54776085fd8e3cb58cc81eb096df212ee"
+        },
+        {
+          "index": 4,
+          "id": "qram-load",
+          "cell_type": "code",
+          "source_sha256": "12bb86e38d7a86366796280a4ed33ab44288256e7ccab02a0e97d1fde3b6ef88"
+        },
+        {
+          "index": 5,
+          "id": "qram-source",
+          "cell_type": "markdown",
+          "source_sha256": "9a0ff153324f590079bf00a56b93ce1d95074e7d3a4c43876ea74b1113f78ec8"
+        },
+        {
+          "index": 6,
+          "id": "qram-hashes",
+          "cell_type": "code",
+          "source_sha256": "edab03007dbfdfd9cfdf384d9ddfd43a8c930bc512c24106b12ac1cd3a18cc01"
+        },
+        {
+          "index": 7,
+          "id": "qram-records",
+          "cell_type": "markdown",
+          "source_sha256": "7075007a55594871ee0e669bd0c328198cf79e141b8453934f9155b14a4fcced"
+        },
+        {
+          "index": 8,
+          "id": "qram-record-code",
+          "cell_type": "code",
+          "source_sha256": "3f4fa608b12dbe05c44316a9efd90a32282df03abaa3ddb1c281c855ca59e146"
+        },
+        {
+          "index": 9,
+          "id": "qram-figures",
+          "cell_type": "markdown",
+          "source_sha256": "2e2a4ff2730a881e02c75db47af4d275e9196dd54627901a24cc40d84b0e16c3"
+        },
+        {
+          "index": 10,
+          "id": "qram-figure-code",
+          "cell_type": "code",
+          "source_sha256": "59bbdfebe1e54346b8e41a7e0e1918fc3999c577e200fa8bef232cb0bcd36281"
+        },
+        {
+          "index": 11,
+          "id": "qram-limits",
+          "cell_type": "markdown",
+          "source_sha256": "a425789713a111cad13d337a65f1ea81a12980e93582dad4f006627d1d8db2c2"
+        }
+      ]
+    },
+    "notebooks/current/optimization_qadmm.ipynb": {
+      "chapter": "algorithms/optimization/quantum-admm.md",
+      "original_notebook": "notebooks/history/optimization_qadmm-20261120.ipynb",
+      "original_pin": {
+        "bytes": 22727,
+        "sha256": "3a94144ef18be2d3c20e46d18e1dd9a53caacf3653c1b7ca91a7a30999390e81"
+      },
+      "companion_pin_before_execution": {
+        "bytes": 23674,
+        "sha256": "09249256e238dadf0844dce91d295b093e1e4451df9bbff58fbd849ba7a6c85e"
+      },
+      "original_code_cells": [
+        {
+          "index": 3,
+          "id": "qadmm-load",
+          "source_sha256": "754f3c333f23d2b8e2c66a8e7bfd5389fb7cde490f8a7505127415b3a116e5f5"
+        },
+        {
+          "index": 5,
+          "id": "qadmm-hashes",
+          "source_sha256": "0d99add14a9b1d91e5c94fa16515d1d5878d1b7bfb852622d2ce8887f20683d2"
+        },
+        {
+          "index": 7,
+          "id": "qadmm-record-code",
+          "source_sha256": "e50828d297cf22be51c90aaf9bfce1f626ecd99f18e0cf179bf712cc4d7c8a23"
+        },
+        {
+          "index": 9,
+          "id": "qadmm-figure-code",
+          "source_sha256": "bee0ae09e33a90bfa63d302fc0510d938e84c52133380d1174a18f645313b828"
+        }
+      ],
+      "loader_changes": [
+        {
+          "original_index": 3,
+          "reason": "public source authentication and/or checkout discovery for current companion"
+        }
+      ],
+      "kernel_working_directory": "project-root",
+      "kernel_execution": "passed",
+      "current_code_cells": [
+        {
+          "index": 4,
+          "id": "qadmm-load",
+          "source_sha256": "e7df67732bc4ea5218b0212bccfd9abe6e632da017a4244ba64a92e6fdf9a13e"
+        },
+        {
+          "index": 6,
+          "id": "qadmm-hashes",
+          "source_sha256": "0d99add14a9b1d91e5c94fa16515d1d5878d1b7bfb852622d2ce8887f20683d2"
+        },
+        {
+          "index": 8,
+          "id": "qadmm-record-code",
+          "source_sha256": "e50828d297cf22be51c90aaf9bfce1f626ecd99f18e0cf179bf712cc4d7c8a23"
+        },
+        {
+          "index": 10,
+          "id": "qadmm-figure-code",
+          "source_sha256": "bee0ae09e33a90bfa63d302fc0510d938e84c52133380d1174a18f645313b828"
+        }
+      ],
+      "scientific_scope": "Bounded source cells and/or genuine saved evidence; this notebook does not add physical, hardware or formal acceptance.",
+      "execution": {
+        "notebook": "notebooks/current/optimization_qadmm.ipynb",
+        "original": "notebooks/optimization_qadmm.ipynb",
+        "python": "3.12.14",
+        "package_versions": {
+          "qiskit": "2.6.2",
+          "numpy": "2.5.4",
+          "scipy": "1.18.1",
+          "matplotlib": "3.11.2",
+          "nbclient": "0.11.0",
+          "ipykernel": "7.4.0"
+        },
+        "working_directory": "project-root",
+        "kernel_argv": [
+          "locked-python",
+          "-I",
+          "-B",
+          "-m",
+          "ipykernel_launcher"
+        ],
+        "code_cells": 4,
+        "status": "passed",
+        "actual_exit": 0,
+        "elapsed_seconds": 0.8574001249799039,
+        "original_unchanged": true,
+        "kernel_terminal": true,
+        "executed_companion_pin": {
+          "bytes": 122583,
+          "sha256": "41d50f7bb08f876365406c410990e32d4e45cdd8cb0e51815c1752b198be3039"
+        }
+      },
+      "current_companion_pin": {
+        "bytes": 122583,
+        "sha256": "41d50f7bb08f876365406c410990e32d4e45cdd8cb0e51815c1752b198be3039"
+      },
+      "execution_scope": "Authenticated public source and circuit records and displayed saved component figures; no ADMM controller or fixture rerun.",
+      "output_fingerprints": [
+        {
+          "index": 4,
+          "execution_count": 1,
+          "output_count": 1,
+          "outputs_sha256": "64344f9b0fae365a33cdfc80f9571ae980c9d2d50890f6119631c9157f23530f"
+        },
+        {
+          "index": 6,
+          "execution_count": 2,
+          "output_count": 1,
+          "outputs_sha256": "52f8c7edc1fda7fb96e7af036b6d2f50827adcf737f50e60b1c4a09818b974ea"
+        },
+        {
+          "index": 8,
+          "execution_count": 3,
+          "output_count": 1,
+          "outputs_sha256": "990a5d04fa343ebbbdbc02e31f050f762f2a7afebbb450195d222af418974f3d"
+        },
+        {
+          "index": 10,
+          "execution_count": 4,
+          "output_count": 4,
+          "outputs_sha256": "5a8e492ae99c5feb11cea61ca5f833574b1dbd7a7ea82d447592877f8dd7c71d"
+        }
+      ],
+      "cell_profile": [
+        {
+          "index": 0,
+          "id": "current-companion-notice",
+          "cell_type": "markdown",
+          "source_sha256": "411bbecc0e14c892fac7199991ccd15325331343db310cb4dee92b47d1cae83d"
+        },
+        {
+          "index": 1,
+          "id": "qadmm-title",
+          "cell_type": "markdown",
+          "source_sha256": "ca3214645d9b02864d4b1996f7555925003cf64ee52f9c5c9e6f095e67cad9e3"
+        },
+        {
+          "index": 2,
+          "id": "qadmm-method",
+          "cell_type": "markdown",
+          "source_sha256": "0e79aaee774bd869b8ccdc78588b3ed0a7dfd4e29ca7d00d1dc55976ed98a192"
+        },
+        {
+          "index": 3,
+          "id": "qadmm-reader",
+          "cell_type": "markdown",
+          "source_sha256": "58e541c50d7f8a47b78e72f779f25ef54776085fd8e3cb58cc81eb096df212ee"
+        },
+        {
+          "index": 4,
+          "id": "qadmm-load",
+          "cell_type": "code",
+          "source_sha256": "e7df67732bc4ea5218b0212bccfd9abe6e632da017a4244ba64a92e6fdf9a13e"
+        },
+        {
+          "index": 5,
+          "id": "qadmm-source",
+          "cell_type": "markdown",
+          "source_sha256": "9a0ff153324f590079bf00a56b93ce1d95074e7d3a4c43876ea74b1113f78ec8"
+        },
+        {
+          "index": 6,
+          "id": "qadmm-hashes",
+          "cell_type": "code",
+          "source_sha256": "0d99add14a9b1d91e5c94fa16515d1d5878d1b7bfb852622d2ce8887f20683d2"
+        },
+        {
+          "index": 7,
+          "id": "qadmm-records",
+          "cell_type": "markdown",
+          "source_sha256": "7075007a55594871ee0e669bd0c328198cf79e141b8453934f9155b14a4fcced"
+        },
+        {
+          "index": 8,
+          "id": "qadmm-record-code",
+          "cell_type": "code",
+          "source_sha256": "e50828d297cf22be51c90aaf9bfce1f626ecd99f18e0cf179bf712cc4d7c8a23"
+        },
+        {
+          "index": 9,
+          "id": "qadmm-figures",
+          "cell_type": "markdown",
+          "source_sha256": "2e2a4ff2730a881e02c75db47af4d275e9196dd54627901a24cc40d84b0e16c3"
+        },
+        {
+          "index": 10,
+          "id": "qadmm-figure-code",
+          "cell_type": "code",
+          "source_sha256": "bee0ae09e33a90bfa63d302fc0510d938e84c52133380d1174a18f645313b828"
+        },
+        {
+          "index": 11,
+          "id": "qadmm-limits",
+          "cell_type": "markdown",
+          "source_sha256": "2f27109c73af8ca8649a0998d8b3ebe5d4efe1ea79159dffb18db961c75393d4"
+        }
+      ],
+      "history_relocation": {
+        "from": "notebooks/optimization_qadmm.ipynb",
+        "to": "notebooks/history/optimization_qadmm-20261120.ipynb",
+        "reason": "The original component notebook is retained while the top-level path now hosts the completed adaptive algorithm.",
+        "original_pin_unchanged": true
+      },
+      "presentation_update": {
+        "code_cells_changed": false,
+        "execution_outputs_changed": false,
+        "updated_markdown_cells": [
+          0,
+          1
+        ],
+        "reason": "Current complete-algorithm and retained-component roles are distinct after the final chapter intake."
+      }
+    },
+    "notebooks/current/simulation_reusable_bath_same_h.ipynb": {
+      "cell_profile": [
+        {
+          "cell_type": "markdown",
+          "id": "current-companion-notice",
+          "index": 0,
+          "source_sha256": "69ee828862775526e59ef3b6bb24b5fece7cbad43866aa5e355ceb3612a9c20d"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_reusable_bath_same_h-0",
+          "index": 1,
+          "source_sha256": "eee09bdcacc8da53f39de2dd2a211dde4581982f705842cb9ab0a7f0a2637ad7"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_reusable_bath_same_h-1",
+          "index": 2,
+          "source_sha256": "387a029d4146b882fec26d65d2f45b66b39091274f8b03fc4d846ecb430d1570"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_reusable_bath_same_h-2",
+          "index": 3,
+          "source_sha256": "e896c997f4cc30bc60b6de32981a2f79441288837a7548353df32685a0226c6d"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_reusable_bath_same_h-3",
+          "index": 4,
+          "source_sha256": "55ebfe8dd55273a09a61fd7ccaadc67227d6fc40d76e7317f69dfc7f04fb184d"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_reusable_bath_same_h-4",
+          "index": 5,
+          "source_sha256": "261c16bd75e4b783628649968d24163d87fb0003d07f060940f65dbab29642b0"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_reusable_bath_same_h-5",
+          "index": 6,
+          "source_sha256": "92a65f758d8c1b6ff8bb78eaa769403502df7f7a19aff2ce0fc1b7a172011d83"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_reusable_bath_same_h-6",
+          "index": 7,
+          "source_sha256": "18fed21b34bce8c712f98a57d4c8f5dd1f9a347046ec2c349133fc8ca24b5bad"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_reusable_bath_same_h-7",
+          "index": 8,
+          "source_sha256": "dfe300f9d5a168f246859e2132cbbe46faf03f9f21e3d1a8d7955c50b4966d05"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_reusable_bath_same_h-8",
+          "index": 9,
+          "source_sha256": "0820f862c8d52c1338b3b3d50b96b949ab4d8be7cf2f365a7a77b56d114b5dbc"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_reusable_bath_same_h-9",
+          "index": 10,
+          "source_sha256": "4823899cad45ba5dc9ddc788ae9d036e91cc309e08b7c7544e6d6db8f500f8d9"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_reusable_bath_same_h-10",
+          "index": 11,
+          "source_sha256": "80b62d98ae2103482f3b27201812d55b0005704cc8ba03b9ee79e427d208c911"
+        }
+      ],
+      "chapter": "algorithms/simulation/reusable-bath-local-spin.md",
+      "companion_pin_before_execution": {
+        "bytes": 15125,
+        "sha256": "5e0d1a2dcaa4c65acee365bc380a853ce618cb497e3fb23e9a0ed9008c115b3d"
+      },
+      "current_code_cells": [
+        {
+          "id": "simulation_reusable_bath_same_h-1",
+          "index": 2,
+          "source_sha256": "387a029d4146b882fec26d65d2f45b66b39091274f8b03fc4d846ecb430d1570"
+        },
+        {
+          "id": "simulation_reusable_bath_same_h-3",
+          "index": 4,
+          "source_sha256": "55ebfe8dd55273a09a61fd7ccaadc67227d6fc40d76e7317f69dfc7f04fb184d"
+        },
+        {
+          "id": "simulation_reusable_bath_same_h-5",
+          "index": 6,
+          "source_sha256": "92a65f758d8c1b6ff8bb78eaa769403502df7f7a19aff2ce0fc1b7a172011d83"
+        },
+        {
+          "id": "simulation_reusable_bath_same_h-7",
+          "index": 8,
+          "source_sha256": "dfe300f9d5a168f246859e2132cbbe46faf03f9f21e3d1a8d7955c50b4966d05"
+        },
+        {
+          "id": "simulation_reusable_bath_same_h-9",
+          "index": 10,
+          "source_sha256": "4823899cad45ba5dc9ddc788ae9d036e91cc309e08b7c7544e6d6db8f500f8d9"
+        }
+      ],
+      "current_companion_pin": {
+        "bytes": 31672,
+        "sha256": "dc4942edc3f1ba626651245b6cd3d6892d1e025eba315db0dd3c99d34f768566"
+      },
+      "execution": {
+        "actual_exit": 0,
+        "code_cells": 5,
+        "elapsed_seconds": 5.5558661250106525,
+        "executed_companion_pin": {
+          "bytes": 31672,
+          "sha256": "dc4942edc3f1ba626651245b6cd3d6892d1e025eba315db0dd3c99d34f768566"
+        },
+        "kernel_argv": [
+          "locked-python",
+          "-I",
+          "-B",
+          "-m",
+          "ipykernel_launcher"
+        ],
+        "kernel_terminal": true,
+        "notebook": "notebooks/current/simulation_reusable_bath_same_h.ipynb",
+        "original": "notebooks/simulation_reusable_bath_same_h.ipynb",
+        "original_unchanged": true,
+        "package_versions": {
+          "ipykernel": "7.4.0",
+          "nbclient": "0.11.0",
+          "numpy": "2.5.4",
+          "qiskit": "2.6.2"
+        },
+        "python": "3.12.14",
+        "status": "passed",
+        "working_directory": "project-root"
+      },
+      "execution_scope": "Five bounded original cells: fixed two-round n2 circuit and independent full-density check; n64 source generation only; saved full rho/true-target comparisons. No populations or general-size simulation.",
+      "kernel_execution": "passed",
+      "kernel_working_directory": "project-root",
+      "loader_changes": [
+        {
+          "original_index": 1,
+          "reason": "Authenticate unchanged source module before importing it in current companion"
+        },
+        {
+          "original_index": 3,
+          "reason": "Load exact authenticated frozen binary64 protocol; avoid platform libm reconstruction"
+        }
+      ],
+      "original_code_cells": [
+        {
+          "id": "simulation_reusable_bath_same_h-1",
+          "index": 1,
+          "source_sha256": "724eeb8fc95389678296eb4ab6f4aaf3f743726e547ffcf4556fdf5584dda939"
+        },
+        {
+          "id": "simulation_reusable_bath_same_h-3",
+          "index": 3,
+          "source_sha256": "9caf4e8145c25d5a6b5394b5098826f6841bfd3a5f31ff4fd4193f84104d636e"
+        },
+        {
+          "id": "simulation_reusable_bath_same_h-5",
+          "index": 5,
+          "source_sha256": "92a65f758d8c1b6ff8bb78eaa769403502df7f7a19aff2ce0fc1b7a172011d83"
+        },
+        {
+          "id": "simulation_reusable_bath_same_h-7",
+          "index": 7,
+          "source_sha256": "dfe300f9d5a168f246859e2132cbbe46faf03f9f21e3d1a8d7955c50b4966d05"
+        },
+        {
+          "id": "simulation_reusable_bath_same_h-9",
+          "index": 9,
+          "source_sha256": "4823899cad45ba5dc9ddc788ae9d036e91cc309e08b7c7544e6d6db8f500f8d9"
+        }
+      ],
+      "original_notebook": "notebooks/simulation_reusable_bath_same_h.ipynb",
+      "original_pin": {
+        "bytes": 30897,
+        "sha256": "65ee5862040d33e0a50db731d4890bd1d55507f531f88829891f3d8c78801430"
+      },
+      "output_fingerprints": [
+        {
+          "execution_count": 1,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T11:43:09.476536Z",
+            "iopub.status.busy": "2026-11-23T11:43:09.476298Z",
+            "iopub.status.idle": "2026-11-23T11:43:11.438205Z",
+            "shell.execute_reply": "2026-11-23T11:43:11.437199Z"
+          },
+          "index": 2,
+          "output_count": 0,
+          "outputs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "execution_count": 2,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T11:43:11.442097Z",
+            "iopub.status.busy": "2026-11-23T11:43:11.441851Z",
+            "iopub.status.idle": "2026-11-23T11:43:11.480282Z",
+            "shell.execute_reply": "2026-11-23T11:43:11.479900Z"
+          },
+          "index": 4,
+          "output_count": 1,
+          "outputs_sha256": "ede23bda9186b9ec5b0331d628a9e4731c1f7e9babdf1d5a8f1c9c588a460af6"
+        },
+        {
+          "execution_count": 3,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T11:43:11.482968Z",
+            "iopub.status.busy": "2026-11-23T11:43:11.482882Z",
+            "iopub.status.idle": "2026-11-23T11:43:11.773185Z",
+            "shell.execute_reply": "2026-11-23T11:43:11.772862Z"
+          },
+          "index": 6,
+          "output_count": 2,
+          "outputs_sha256": "529d313270283ebd843ce6126de01e8f35ac9818105f0615549609b52733191f"
+        },
+        {
+          "execution_count": 4,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T11:43:11.776081Z",
+            "iopub.status.busy": "2026-11-23T11:43:11.775997Z",
+            "iopub.status.idle": "2026-11-23T11:43:11.778489Z",
+            "shell.execute_reply": "2026-11-23T11:43:11.778198Z"
+          },
+          "index": 8,
+          "output_count": 1,
+          "outputs_sha256": "65c3e9fb66ab1ebbbf7a01bda7eb57a684a740c9e96e5dcfb672f921cc30c69e"
+        },
+        {
+          "execution_count": 5,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T11:43:11.781195Z",
+            "iopub.status.busy": "2026-11-23T11:43:11.781114Z",
+            "iopub.status.idle": "2026-11-23T11:43:11.788872Z",
+            "shell.execute_reply": "2026-11-23T11:43:11.788550Z"
+          },
+          "index": 10,
+          "output_count": 1,
+          "outputs_sha256": "4719276b1b0b55f3ae88c00f334c91814d4c2d935313c9c6cf8e7ba98283b285"
+        }
+      ],
+      "scientific_scope": "Five bounded existing source/circuit/independent-density/saved-result cells with exact recorded words; no population sampling, general-size accuracy, hardware or formal acceptance."
+    },
+    "notebooks/current/simulation_reusable_bath_completion.ipynb": {
+      "cell_profile": [
+        {
+          "cell_type": "markdown",
+          "id": "current-companion-notice",
+          "index": 0,
+          "source_sha256": "784ea4d9dfd42aabf79a61f528c56364cdd905fb891701276ac22f62196a7b20"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_reusable_bath_completion-0",
+          "index": 1,
+          "source_sha256": "e17e16378461a4d4f292e56b7490b77e937708a83df8703746020536b23c105d"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_reusable_bath_completion-1",
+          "index": 2,
+          "source_sha256": "d883ef1cef276f9a53521985b688be7715eb89a1fe13962da427a2f762a89241"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_reusable_bath_completion-2",
+          "index": 3,
+          "source_sha256": "5d76287c16581e2a5644a3df7b8a69f6ba24d793bbc797310a2e75fc772789f3"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_reusable_bath_completion-3",
+          "index": 4,
+          "source_sha256": "df78a43703c9ab2397bd6f933e6b4b063b7e4664318aee30200629c7a264eaa0"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_reusable_bath_completion-4",
+          "index": 5,
+          "source_sha256": "f0de901553c0a27025af4a8d52b66fda7eb23dcc594ebdb31231487d38b10fa2"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_reusable_bath_completion-5",
+          "index": 6,
+          "source_sha256": "7ef4a988aa467917b82c7ec56b01378b9ff4e58eb549ba757be129e87b2f6e40"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_reusable_bath_completion-6",
+          "index": 7,
+          "source_sha256": "311a5f0b9e5f1c59e1ee943ae3127327d027730d2eaba37da709200829ac730a"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_reusable_bath_completion-7",
+          "index": 8,
+          "source_sha256": "b9384cac4109d49ff4befb7ace994a60be5441db2dbf0ba5732529047732be31"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_reusable_bath_completion-8",
+          "index": 9,
+          "source_sha256": "508647912f3c9df2f078b7df543fd29a227168c95c84094157a7be0a35cdd6a3"
+        }
+      ],
+      "chapter": "algorithms/simulation/reusable-bath.md",
+      "companion_pin_before_execution": {
+        "bytes": 13950,
+        "sha256": "4440fbce4bc086290b096ea1d21af3fb5e6ec784a1fe06255cbcec7412c6192e"
+      },
+      "current_code_cells": [
+        {
+          "id": "simulation_reusable_bath_completion-1",
+          "index": 2,
+          "source_sha256": "d883ef1cef276f9a53521985b688be7715eb89a1fe13962da427a2f762a89241"
+        },
+        {
+          "id": "simulation_reusable_bath_completion-3",
+          "index": 4,
+          "source_sha256": "df78a43703c9ab2397bd6f933e6b4b063b7e4664318aee30200629c7a264eaa0"
+        },
+        {
+          "id": "simulation_reusable_bath_completion-5",
+          "index": 6,
+          "source_sha256": "7ef4a988aa467917b82c7ec56b01378b9ff4e58eb549ba757be129e87b2f6e40"
+        },
+        {
+          "id": "simulation_reusable_bath_completion-7",
+          "index": 8,
+          "source_sha256": "b9384cac4109d49ff4befb7ace994a60be5441db2dbf0ba5732529047732be31"
+        }
+      ],
+      "current_companion_pin": {
+        "bytes": 29362,
+        "sha256": "8045e445fce1691a3f547579edc1fbb4a82a2aca41d561320e4859bff5c2d553"
+      },
+      "execution": {
+        "actual_exit": 0,
+        "code_cells": 4,
+        "elapsed_seconds": 5.018785916996421,
+        "executed_companion_pin": {
+          "bytes": 29362,
+          "sha256": "8045e445fce1691a3f547579edc1fbb4a82a2aca41d561320e4859bff5c2d553"
+        },
+        "kernel_argv": [
+          "locked-python",
+          "-I",
+          "-B",
+          "-m",
+          "ipykernel_launcher"
+        ],
+        "kernel_terminal": true,
+        "notebook": "notebooks/current/simulation_reusable_bath_completion.ipynb",
+        "original": "notebooks/simulation_reusable_bath_completion.ipynb",
+        "original_unchanged": true,
+        "package_versions": {
+          "ipykernel": "7.4.0",
+          "nbclient": "0.11.0",
+          "numpy": "2.5.4",
+          "qiskit": "2.6.2"
+        },
+        "python": "3.12.14",
+        "status": "passed",
+        "working_directory": "project-root"
+      },
+      "execution_scope": "Four unchanged bounded original cells: fixed two-round one-spin circuit and independent parity-density check; saved complete primary rho/true-target comparisons and conditional resource counts. No populations or general-size simulation.",
+      "kernel_execution": "passed",
+      "kernel_working_directory": "project-root",
+      "loader_changes": [],
+      "original_code_cells": [
+        {
+          "id": "simulation_reusable_bath_completion-1",
+          "index": 1,
+          "source_sha256": "d883ef1cef276f9a53521985b688be7715eb89a1fe13962da427a2f762a89241"
+        },
+        {
+          "id": "simulation_reusable_bath_completion-3",
+          "index": 3,
+          "source_sha256": "df78a43703c9ab2397bd6f933e6b4b063b7e4664318aee30200629c7a264eaa0"
+        },
+        {
+          "id": "simulation_reusable_bath_completion-5",
+          "index": 5,
+          "source_sha256": "7ef4a988aa467917b82c7ec56b01378b9ff4e58eb549ba757be129e87b2f6e40"
+        },
+        {
+          "id": "simulation_reusable_bath_completion-7",
+          "index": 7,
+          "source_sha256": "b9384cac4109d49ff4befb7ace994a60be5441db2dbf0ba5732529047732be31"
+        }
+      ],
+      "original_notebook": "notebooks/simulation_reusable_bath_completion.ipynb",
+      "original_pin": {
+        "bytes": 28813,
+        "sha256": "aeba16789d7985efe22a4c4c92f8e59ce25edf92294d4f6758924d61a1486649"
+      },
+      "output_fingerprints": [
+        {
+          "execution_count": 1,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T12:03:37.163778Z",
+            "iopub.status.busy": "2026-11-23T12:03:37.163603Z",
+            "iopub.status.idle": "2026-11-23T12:03:39.219469Z",
+            "shell.execute_reply": "2026-11-23T12:03:39.218885Z"
+          },
+          "index": 2,
+          "output_count": 0,
+          "outputs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "execution_count": 2,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T12:03:39.222187Z",
+            "iopub.status.busy": "2026-11-23T12:03:39.222057Z",
+            "iopub.status.idle": "2026-11-23T12:03:39.232699Z",
+            "shell.execute_reply": "2026-11-23T12:03:39.232317Z"
+          },
+          "index": 4,
+          "output_count": 1,
+          "outputs_sha256": "13f4c27adaeca5d95e9676240f5498ee37d2a5f2e34489984ae2b172829c1d20"
+        },
+        {
+          "execution_count": 3,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T12:03:39.235514Z",
+            "iopub.status.busy": "2026-11-23T12:03:39.235434Z",
+            "iopub.status.idle": "2026-11-23T12:03:39.242676Z",
+            "shell.execute_reply": "2026-11-23T12:03:39.242285Z"
+          },
+          "index": 6,
+          "output_count": 2,
+          "outputs_sha256": "ac32af7e3f1381a8f2e210a6832054aa767f197c2aa93a912b985928c96718da"
+        },
+        {
+          "execution_count": 4,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T12:03:39.251521Z",
+            "iopub.status.busy": "2026-11-23T12:03:39.251426Z",
+            "iopub.status.idle": "2026-11-23T12:03:39.290376Z",
+            "shell.execute_reply": "2026-11-23T12:03:39.289989Z"
+          },
+          "index": 8,
+          "output_count": 1,
+          "outputs_sha256": "063f69267f68da7724baa25a41aab4b938896ffcf8203d94d41785cc603134ef"
+        }
+      ],
+      "scientific_scope": "Existing bounded source/circuit/independent-reference/saved-result cells with original code and IDs unchanged; no population sampling, general-size accuracy, hardware or formal acceptance."
+    },
+    "notebooks/current/simulation_gaussian_gibbs_complete.ipynb": {
+      "cell_profile": [
+        {
+          "cell_type": "markdown",
+          "id": "current-companion-notice",
+          "index": 0,
+          "source_sha256": "2e837d7556c1493859841a45b8f303f9e326f46bc85a37f530182d7e778db3a3"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_gaussian_gibbs_complete-0",
+          "index": 1,
+          "source_sha256": "3d7ce7712ee1f79ccac9dcb682bc39a874e9011ee300044c142ee8c3a33d4196"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_gaussian_gibbs_complete-1",
+          "index": 2,
+          "source_sha256": "f2f672425aded3458762557743c29be2fa703ceecfc119f0efc735f4247f7af4"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_gaussian_gibbs_complete-2",
+          "index": 3,
+          "source_sha256": "9b472e24821dcfc17b5c3336465877ee36a605a075813d8851b51c658a987b29"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_gaussian_gibbs_complete-3",
+          "index": 4,
+          "source_sha256": "a5dbf318a2051d83a7f312777ee6679e673fd3d974bc331baf3d5e6fda289f85"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_gaussian_gibbs_complete-4",
+          "index": 5,
+          "source_sha256": "73b2f28d586786630fc32c5f41857e1d77baaaee685c8aaf4c899892e44fb85d"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_gaussian_gibbs_complete-5",
+          "index": 6,
+          "source_sha256": "2324225aa207b930b2677ade6069e414ed8ec3917f4ec649e253562ef75e17ac"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_gaussian_gibbs_complete-6",
+          "index": 7,
+          "source_sha256": "f6b7e822a5f4dd2802ac11283da77a951c59ee0d40bd2ed77d60be890662be60"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_gaussian_gibbs_complete-7",
+          "index": 8,
+          "source_sha256": "b9bfb1329225e074defd7e8782a09fdfd8757e63832d6af0cae554511ced4136"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_gaussian_gibbs_complete-8",
+          "index": 9,
+          "source_sha256": "4e74c51bdca085b41203b655db30cf9eacb98bbaaa3779080b8f79261e4956a0"
+        },
+        {
+          "cell_type": "code",
+          "id": "simulation_gaussian_gibbs_complete-9",
+          "index": 10,
+          "source_sha256": "8bf45d3129436f3f5c056a2327f48418efab74820a10ae921c143cf02e1d6232"
+        },
+        {
+          "cell_type": "markdown",
+          "id": "simulation_gaussian_gibbs_complete-10",
+          "index": 11,
+          "source_sha256": "f4787e9446d44133867b6267545b65fe352d6583699637a687572dc51a134243"
+        }
+      ],
+      "chapter": "algorithms/simulation/detailed-balance-gibbs.md",
+      "companion_pin_before_execution": {
+        "bytes": 9779,
+        "sha256": "cf6649696a5440c4a78dadaecb37dc7d0573415857901836955105127a889eb8"
+      },
+      "current_code_cells": [
+        {
+          "id": "simulation_gaussian_gibbs_complete-1",
+          "index": 2,
+          "source_sha256": "f2f672425aded3458762557743c29be2fa703ceecfc119f0efc735f4247f7af4"
+        },
+        {
+          "id": "simulation_gaussian_gibbs_complete-3",
+          "index": 4,
+          "source_sha256": "a5dbf318a2051d83a7f312777ee6679e673fd3d974bc331baf3d5e6fda289f85"
+        },
+        {
+          "id": "simulation_gaussian_gibbs_complete-5",
+          "index": 6,
+          "source_sha256": "2324225aa207b930b2677ade6069e414ed8ec3917f4ec649e253562ef75e17ac"
+        },
+        {
+          "id": "simulation_gaussian_gibbs_complete-7",
+          "index": 8,
+          "source_sha256": "b9bfb1329225e074defd7e8782a09fdfd8757e63832d6af0cae554511ced4136"
+        },
+        {
+          "id": "simulation_gaussian_gibbs_complete-9",
+          "index": 10,
+          "source_sha256": "8bf45d3129436f3f5c056a2327f48418efab74820a10ae921c143cf02e1d6232"
+        }
+      ],
+      "current_companion_pin": {
+        "bytes": 13338,
+        "sha256": "aad4f3c176271252ae83620fe178b2569f0472ceea104f8425190c627d65cefa"
+      },
+      "execution": {
+        "actual_exit": 0,
+        "code_cells": 5,
+        "elapsed_seconds": 3.8853614999970887,
+        "executed_companion_pin": {
+          "bytes": 13338,
+          "sha256": "aad4f3c176271252ae83620fe178b2569f0472ceea104f8425190c627d65cefa"
+        },
+        "kernel_argv": [
+          "locked-python",
+          "-I",
+          "-B",
+          "-m",
+          "ipykernel_launcher"
+        ],
+        "kernel_terminal": true,
+        "notebook": "notebooks/current/simulation_gaussian_gibbs_complete.ipynb",
+        "original": "notebooks/simulation_gaussian_gibbs_complete.ipynb",
+        "original_unchanged": true,
+        "package_versions": {
+          "ipykernel": "7.4.0",
+          "nbclient": "0.11.0",
+          "numpy": "2.5.4",
+          "qiskit": "2.6.2"
+        },
+        "python": "3.12.14",
+        "status": "passed",
+        "working_directory": "project-root"
+      },
+      "execution_scope": "Five unchanged bounded original cells: actual small weak/correction Kraus checks and one-round state; 24-wire source construction only; authenticated saved primary Gibbs result. No population or full 24-wire simulation.",
+      "kernel_execution": "passed",
+      "kernel_working_directory": "project-root",
+      "loader_changes": [],
+      "original_code_cells": [
+        {
+          "id": "simulation_gaussian_gibbs_complete-1",
+          "index": 1,
+          "source_sha256": "f2f672425aded3458762557743c29be2fa703ceecfc119f0efc735f4247f7af4"
+        },
+        {
+          "id": "simulation_gaussian_gibbs_complete-3",
+          "index": 3,
+          "source_sha256": "a5dbf318a2051d83a7f312777ee6679e673fd3d974bc331baf3d5e6fda289f85"
+        },
+        {
+          "id": "simulation_gaussian_gibbs_complete-5",
+          "index": 5,
+          "source_sha256": "2324225aa207b930b2677ade6069e414ed8ec3917f4ec649e253562ef75e17ac"
+        },
+        {
+          "id": "simulation_gaussian_gibbs_complete-7",
+          "index": 7,
+          "source_sha256": "b9bfb1329225e074defd7e8782a09fdfd8757e63832d6af0cae554511ced4136"
+        },
+        {
+          "id": "simulation_gaussian_gibbs_complete-9",
+          "index": 9,
+          "source_sha256": "8bf45d3129436f3f5c056a2327f48418efab74820a10ae921c143cf02e1d6232"
+        }
+      ],
+      "original_notebook": "notebooks/simulation_gaussian_gibbs_complete.ipynb",
+      "original_pin": {
+        "bytes": 12784,
+        "sha256": "9130594af6da7943151ae97081e7a401a1b15c4d3acfbd8a11ddc4206b3e9269"
+      },
+      "output_fingerprints": [
+        {
+          "execution_count": 1,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T12:04:18.447337Z",
+            "iopub.status.busy": "2026-11-23T12:04:18.447173Z",
+            "iopub.status.idle": "2026-11-23T12:04:20.037741Z",
+            "shell.execute_reply": "2026-11-23T12:04:20.037276Z"
+          },
+          "index": 2,
+          "output_count": 0,
+          "outputs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "execution_count": 2,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T12:04:20.040769Z",
+            "iopub.status.busy": "2026-11-23T12:04:20.040622Z",
+            "iopub.status.idle": "2026-11-23T12:04:20.054592Z",
+            "shell.execute_reply": "2026-11-23T12:04:20.054189Z"
+          },
+          "index": 4,
+          "output_count": 1,
+          "outputs_sha256": "a6a5e2e384dbfc0fa51e5dde8bc16da3acfe827e8124128f3c5a255d0d5a70d1"
+        },
+        {
+          "execution_count": 3,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T12:04:20.057331Z",
+            "iopub.status.busy": "2026-11-23T12:04:20.057247Z",
+            "iopub.status.idle": "2026-11-23T12:04:20.090676Z",
+            "shell.execute_reply": "2026-11-23T12:04:20.090234Z"
+          },
+          "index": 6,
+          "output_count": 2,
+          "outputs_sha256": "59e8649c7bd99d61a53731670470b80a408dfde1eaf380ced1cf4fe867bb6069"
+        },
+        {
+          "execution_count": 4,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T12:04:20.093496Z",
+            "iopub.status.busy": "2026-11-23T12:04:20.093399Z",
+            "iopub.status.idle": "2026-11-23T12:04:20.131819Z",
+            "shell.execute_reply": "2026-11-23T12:04:20.131372Z"
+          },
+          "index": 8,
+          "output_count": 1,
+          "outputs_sha256": "3d7cbf6db0aebff0e74dec682819e88b0a8fbd622e34dab6f170ba7d801c1d55"
+        },
+        {
+          "execution_count": 5,
+          "execution_timing": {
+            "iopub.execute_input": "2026-11-23T12:04:20.134793Z",
+            "iopub.status.busy": "2026-11-23T12:04:20.134706Z",
+            "iopub.status.idle": "2026-11-23T12:04:20.140755Z",
+            "shell.execute_reply": "2026-11-23T12:04:20.140408Z"
+          },
+          "index": 10,
+          "output_count": 1,
+          "outputs_sha256": "0f1ef2a0d6510064139aac5bf372af7f1f2c2f6fe03817b299d8c3719f8e3225"
+        }
+      ],
+      "scientific_scope": "Existing bounded source/circuit/independent-reference/saved-result cells with original code and IDs unchanged; no population sampling, general-size accuracy, hardware or formal acceptance."
+    }
+  }
+}

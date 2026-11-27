@@ -1,0 +1,754 @@
+{
+  "RZ_source_occurrence_weights_by_exact_hex": {
+    "0x1.5555555555555p-2": 36,
+    "0x1.999999999999ap-2": 4,
+    "0x1.999999999999ap-6": 32
+  },
+  "Theorem12_or_general_advantage_claimed": false,
+  "calibrated_controller_reset_transport_latencies": null,
+  "config": {
+    "copies": 8,
+    "duration": "1/10",
+    "failure_target": "1/1000",
+    "initial_rotation": "1/3",
+    "mixedness_upper": "1/64",
+    "n": 1,
+    "pool_threshold": 1,
+    "rotation": "2/5",
+    "state_error_target": "1/100"
+  },
+  "controller_work": {
+    "actual_herald_measurements": 2,
+    "counter_comparisons_upper": 2,
+    "delivery_status_assignments": 1,
+    "final_threshold_comparisons": 1,
+    "flag_comparisons": 2,
+    "increments_upper": 2,
+    "readout_and_classical_latency_must_be_priced": true
+  },
+  "controllers": [
+    "every actual herald measurement",
+    "integer survivor count",
+    "first-success SWAP routing",
+    "final threshold decision",
+    "success/failure cleanup",
+    "delivery status"
+  ],
+  "counts": {
+    "all_pair_tests": 2,
+    "delivered_states_on_success": 1,
+    "generated_nodes": 1663,
+    "generated_quantum_nodes": 1654,
+    "known_rotations": 4,
+    "memory_collisions": 32,
+    "root_preparations": 36,
+    "survival_threshold": 1
+  },
+  "exact_active_primitive_counts": {
+    "compiled_source_counts_are_not_active_gate_counts": true,
+    "failure_no_survivors": {
+      "cx": 528,
+      "h": 344,
+      "measure": 2,
+      "reset": 154,
+      "rz": 72,
+      "s": 40,
+      "sdg": 40,
+      "t": 264,
+      "tdg": 198
+    },
+    "failure_with_survivors_below_threshold": null,
+    "first_survivor_transport_occurrences_on_success": 1,
+    "success": {
+      "cx": 531,
+      "h": 344,
+      "measure": 2,
+      "reset": 153,
+      "rz": 72,
+      "s": 40,
+      "sdg": 40,
+      "t": 264,
+      "tdg": 198
+    }
+  },
+  "exact_preparation_collision_filter_selection_cleanup_nodes": {
+    "final_threshold_and_cleanup_node": 1637,
+    "initial_reset_nodes": [
+      0,
+      7
+    ],
+    "pair_filters": [
+      {
+        "discard_and_selection_end": 1612,
+        "flag": 5,
+        "herald_clbit": 0,
+        "left": [
+          0
+        ],
+        "measurement_node": 1607,
+        "only_first_survivor_moves_to": [
+          6
+        ],
+        "pair": 0,
+        "right": [
+          1
+        ],
+        "survivor_controller_node": 1610,
+        "whole_filter_nodes": [
+          1587,
+          1608
+        ]
+      },
+      {
+        "discard_and_selection_end": 1637,
+        "flag": 5,
+        "herald_clbit": 1,
+        "left": [
+          2
+        ],
+        "measurement_node": 1632,
+        "only_first_survivor_moves_to": [
+          6
+        ],
+        "pair": 1,
+        "right": [
+          3
+        ],
+        "survivor_controller_node": 1635,
+        "whole_filter_nodes": [
+          1612,
+          1633
+        ]
+      }
+    ],
+    "raw_updates": [
+      {
+        "group": 0,
+        "instruction_occurrences": [
+          {
+            "copy": 0,
+            "fresh_root_nodes": [
+              18,
+              24
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              24,
+              66
+            ]
+          },
+          {
+            "copy": 1,
+            "fresh_root_nodes": [
+              66,
+              72
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              72,
+              114
+            ]
+          },
+          {
+            "copy": 2,
+            "fresh_root_nodes": [
+              114,
+              120
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              120,
+              162
+            ]
+          },
+          {
+            "copy": 3,
+            "fresh_root_nodes": [
+              162,
+              168
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              168,
+              210
+            ]
+          },
+          {
+            "copy": 4,
+            "fresh_root_nodes": [
+              210,
+              216
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              216,
+              258
+            ]
+          },
+          {
+            "copy": 5,
+            "fresh_root_nodes": [
+              258,
+              264
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              264,
+              306
+            ]
+          },
+          {
+            "copy": 6,
+            "fresh_root_nodes": [
+              306,
+              312
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              312,
+              354
+            ]
+          },
+          {
+            "copy": 7,
+            "fresh_root_nodes": [
+              354,
+              360
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              360,
+              402
+            ]
+          }
+        ],
+        "known_gate_nodes": [
+          13,
+          18
+        ],
+        "root_preparation_nodes": [
+          7,
+          13
+        ],
+        "working_register": [
+          0
+        ]
+      },
+      {
+        "group": 1,
+        "instruction_occurrences": [
+          {
+            "copy": 0,
+            "fresh_root_nodes": [
+              413,
+              419
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              419,
+              461
+            ]
+          },
+          {
+            "copy": 1,
+            "fresh_root_nodes": [
+              461,
+              467
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              467,
+              509
+            ]
+          },
+          {
+            "copy": 2,
+            "fresh_root_nodes": [
+              509,
+              515
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              515,
+              557
+            ]
+          },
+          {
+            "copy": 3,
+            "fresh_root_nodes": [
+              557,
+              563
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              563,
+              605
+            ]
+          },
+          {
+            "copy": 4,
+            "fresh_root_nodes": [
+              605,
+              611
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              611,
+              653
+            ]
+          },
+          {
+            "copy": 5,
+            "fresh_root_nodes": [
+              653,
+              659
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              659,
+              701
+            ]
+          },
+          {
+            "copy": 6,
+            "fresh_root_nodes": [
+              701,
+              707
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              707,
+              749
+            ]
+          },
+          {
+            "copy": 7,
+            "fresh_root_nodes": [
+              749,
+              755
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              755,
+              797
+            ]
+          }
+        ],
+        "known_gate_nodes": [
+          408,
+          413
+        ],
+        "root_preparation_nodes": [
+          402,
+          408
+        ],
+        "working_register": [
+          1
+        ]
+      },
+      {
+        "group": 2,
+        "instruction_occurrences": [
+          {
+            "copy": 0,
+            "fresh_root_nodes": [
+              808,
+              814
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              814,
+              856
+            ]
+          },
+          {
+            "copy": 1,
+            "fresh_root_nodes": [
+              856,
+              862
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              862,
+              904
+            ]
+          },
+          {
+            "copy": 2,
+            "fresh_root_nodes": [
+              904,
+              910
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              910,
+              952
+            ]
+          },
+          {
+            "copy": 3,
+            "fresh_root_nodes": [
+              952,
+              958
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              958,
+              1000
+            ]
+          },
+          {
+            "copy": 4,
+            "fresh_root_nodes": [
+              1000,
+              1006
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              1006,
+              1048
+            ]
+          },
+          {
+            "copy": 5,
+            "fresh_root_nodes": [
+              1048,
+              1054
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              1054,
+              1096
+            ]
+          },
+          {
+            "copy": 6,
+            "fresh_root_nodes": [
+              1096,
+              1102
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              1102,
+              1144
+            ]
+          },
+          {
+            "copy": 7,
+            "fresh_root_nodes": [
+              1144,
+              1150
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              1150,
+              1192
+            ]
+          }
+        ],
+        "known_gate_nodes": [
+          803,
+          808
+        ],
+        "root_preparation_nodes": [
+          797,
+          803
+        ],
+        "working_register": [
+          2
+        ]
+      },
+      {
+        "group": 3,
+        "instruction_occurrences": [
+          {
+            "copy": 0,
+            "fresh_root_nodes": [
+              1203,
+              1209
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              1209,
+              1251
+            ]
+          },
+          {
+            "copy": 1,
+            "fresh_root_nodes": [
+              1251,
+              1257
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              1257,
+              1299
+            ]
+          },
+          {
+            "copy": 2,
+            "fresh_root_nodes": [
+              1299,
+              1305
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              1305,
+              1347
+            ]
+          },
+          {
+            "copy": 3,
+            "fresh_root_nodes": [
+              1347,
+              1353
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              1353,
+              1395
+            ]
+          },
+          {
+            "copy": 4,
+            "fresh_root_nodes": [
+              1395,
+              1401
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              1401,
+              1443
+            ]
+          },
+          {
+            "copy": 5,
+            "fresh_root_nodes": [
+              1443,
+              1449
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              1449,
+              1491
+            ]
+          },
+          {
+            "copy": 6,
+            "fresh_root_nodes": [
+              1491,
+              1497
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              1497,
+              1539
+            ]
+          },
+          {
+            "copy": 7,
+            "fresh_root_nodes": [
+              1539,
+              1545
+            ],
+            "register": [
+              4
+            ],
+            "whole_register_collision_and_discard_nodes": [
+              1545,
+              1587
+            ]
+          }
+        ],
+        "known_gate_nodes": [
+          1198,
+          1203
+        ],
+        "root_preparation_nodes": [
+          1192,
+          1198
+        ],
+        "working_register": [
+          3
+        ]
+      }
+    ]
+  },
+  "idle_and_reset_requirements": [
+    "All provisioned raw/instruction/flag/output wires live from initial allocation through cleanup unless a mapper independently proves shorter lifetimes",
+    "Charge every explicit reset, idle logical patch exposure and controller-dependent delay",
+    "Factories, routing, magic-state supply/injection/transport and Pauli-frame feedforward require the frozen physical model"
+  ],
+  "native_or_physical_calls": 0,
+  "observable_shots": 0,
+  "output_multiplicity": 1,
+  "phase_contract": {
+    "global_scalar_hex": "0x0.0p+0",
+    "named_gates": "Exact H/S/SDG/T/TDG/X/CX in the logical ISA; native faults are not yet modeled",
+    "native_words_required": true,
+    "phase_preserving_synthesis_executed": false,
+    "rational_RZ_parameter_bound": {
+      "complete_instrument_half_channel_bound_exact": "9/22517998136852480",
+      "filter_parameter_error_exact": "0",
+      "native_synthesis_or_faults_included": false,
+      "numerical_arithmetic_roundoff_included": false,
+      "one_raw_update_half_channel_bound_exact": "9/90071992547409920",
+      "scalar_phase_exact": "0",
+      "scope": "Exact logical named gates and half-channel telescoping for emitted rational-angle RZ words"
+    }
+  },
+  "physical_model": "Use frozen surface-code assumptions at the same retained-state accuracy/success contract; v5 old-source bit-probability prices do not transfer.",
+  "post_delivery_hold_is_model_input_not_measured_timing": true,
+  "post_delivery_hold_logical_cycles": 1,
+  "prospective_synthesis_fault_budget": {
+    "bounds_include_source_RZ_parameter_error_before_allocating_remaining_synthesis_margin": true,
+    "conditional_state_bound_without_fault_exact": "306/39373",
+    "fault_model": "Frozen stochastic logical-fault model; correctness/state bias of no-fault branches and all logical lifetimes must be validated for this source.",
+    "modeled_full_source_fault_probability_max_exact": "1/1000",
+    "native_synthesis_or_physical_calls": 0,
+    "native_word_bounds_certified": false,
+    "old_v5_price_transferred": false,
+    "one_filter_half_instrument_perturbation_max_exact": "1/20000",
+    "one_raw_update_total_half_channel_perturbation_max_exact": "1/20000",
+    "only_named_K1_case_allocation": true,
+    "physical_model_validated_for_this_program": false,
+    "proposed_algebraic_allocation_met": true,
+    "reported_success_conditional_state_upper_with_bad_fault_mass_exact": "551986902526/62918324531883",
+    "reported_success_lower_with_faults_exact": "1598006871/1600000000",
+    "total_failure_target_exact": "1/100",
+    "total_state_target_exact": "1/100"
+  },
+  "retained_lifetime": "Output remains allocated from first-survivor routing through complete source cleanup; output delivery is after the final reset, not a pre-readout density peek",
+  "schedule": "Literal sequential source/controller order; fresh instruction reset/repreparation at every collision; all raw states coexist until their disjoint filters",
+  "scheduling_input": {
+    "all_wires_provisioned_through_cleanup": true,
+    "classical_dependencies": "Every herald precedes its test; count update precedes later first-survivor tests; final threshold follows every pair test; delivery point follows complete cleanup.",
+    "policy": "Declared serialized source/controller chronology, not a measured runtime or a parallel-depth advantage",
+    "post_delivery_fixed_port_hold_logical_cycles": 1,
+    "source_QASM_sha256": "8757067411383d8d9bb26186ba232d0b7bc54ff3038e6fbc57bbef44761e9ef0",
+    "source_run_is_one_output_attempt": true,
+    "success_active_quantum_instructions": 1644
+  },
+  "schema": "openquantum.qdp.state_delivery.physical_input.v1",
+  "source_registers": 7,
+  "source_sha256": "8757067411383d8d9bb26186ba232d0b7bc54ff3038e6fbc57bbef44761e9ef0",
+  "state_and_failure_contract": {
+    "K_is_threshold_not_delivered_copy_count": true,
+    "Theorem12_or_general_fast_convergence_claimed": false,
+    "conditional_delivered_half_trace_error_upper_exact": "562949953421327/73887181386547200",
+    "conditional_state_target_met": true,
+    "delivery_count": 1,
+    "failure_target_exact": "1/1000",
+    "ideal_raw_error_upper_exact": "3/800",
+    "included": [
+      "finite memory approximation",
+      "binary rational-angle source perturbation",
+      "ordered survivor selection and complete logical reset/routing"
+    ],
+    "input_mixedness_upper_exact": "1/64",
+    "input_promise_from_trace_error_met": true,
+    "intended_state": "Ideal one-level negative-phase QDP state exp(-it rho0) W rho0 Wdag exp(it rho0); not just purity or one bit probability",
+    "known": "literal product RY(2/5)",
+    "not_included": [
+      "density arithmetic rounding certificate",
+      "native synthesis",
+      "logical or physical faults",
+      "external quantum transport"
+    ],
+    "one_raw_word_half_channel_error_exact": "9/90071992547409920",
+    "operator_phase_convention": "Absolute named logical gates, zero global scalar and negative partial-SWAP; no phase fitting",
+    "postselection_scope": "All disjoint identical independent pair flags; every accepted pattern has the same first-survivor marginal before exact SWAP routing",
+    "root": "literal product RY(1/3)",
+    "single_pair_success_lower_exact": "63/64",
+    "state_error_target_exact": "1/100",
+    "success_target_met": true,
+    "survival_bound": "Exact BinomialCDF(K-1;2K,1-x); no coarse S54 condition is claimed for K=1",
+    "whole_batch_failure_upper_exact": "1/4096"
+  },
+  "transport": "First survivor moves to fixed output by three CX per system wire. External/off-device quantum transport remains excluded and must be stated separately.",
+  "wire_ids": {
+    "flag": 5,
+    "raw_pool": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "retained_output": [
+      6
+    ],
+    "reused_instruction": [
+      4
+    ]
+  }
+}

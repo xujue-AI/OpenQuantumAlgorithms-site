@@ -1,0 +1,129 @@
+{
+  "depth": 3245,
+  "excluded_from_physical_time": [
+    "offline transition/angle compilation",
+    "rotation synthesis",
+    "surface-code routing/factories/idle/controller/reset faults and timing",
+    "final classical statistical reporting"
+  ],
+  "formal_status": "no reproduced Lean/Coq implementation theorem",
+  "global_phase_rad": 0.0,
+  "included": [
+    "transition loading",
+    "first-register preparation",
+    "all inverse accesses/reflections/swaps",
+    "clean conjunction work/uncomputation",
+    "initial resets",
+    "all final readouts",
+    "all independent repetitions"
+  ],
+  "logical_qubits": 6,
+  "physical_estimate": null,
+  "physical_status": "not included in this pre-synthesis ledger; use the separately generated full-instrument report with its frozen catalog and assumptions",
+  "primitive_counts_per_trial": {
+    "cx": 2116,
+    "h": 656,
+    "measure": 6,
+    "reset": 6,
+    "ry": 144,
+    "t": 1296,
+    "tdg": 972,
+    "x": 250
+  },
+  "primitive_operations_per_trial": 5446,
+  "sampling": {
+    "absolute_error": 0.03,
+    "assumption": "independent fresh complete trials; Hoeffding",
+    "failure": 0.005,
+    "output": "one unconditional first-register return indicator"
+  },
+  "source": {
+    "bits": 2,
+    "classical_table_work": "O(N^2) input/time-reversal data and O(N^2 n) controlled-tree construction",
+    "kind": "table_szegedy_walk",
+    "output": "all first/second/work outcomes; first-register marginal is unconditional",
+    "reverse_transition": [
+      [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.5,
+        0.25,
+        0.0
+      ],
+      [
+        0.0,
+        0.25,
+        0.5,
+        0.25
+      ],
+      [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    ],
+    "reversible": true,
+    "start": 0,
+    "stationary": [
+      0.16666666666666669,
+      0.33333333333333337,
+      0.33333333333333337,
+      0.16666666666666669
+    ],
+    "steps": 2,
+    "transition": [
+      [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.5,
+        0.25,
+        0.0
+      ],
+      [
+        0.0,
+        0.25,
+        0.5,
+        0.25
+      ],
+      [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    ],
+    "vertices": 4,
+    "workspace_qubits": 2
+  },
+  "source_operations_per_trial": 894,
+  "synthesis": {
+    "actual_sequences_generated": false,
+    "conditional_indicator_bias_allowance": 0.005,
+    "numerical_demo_is_not_a_synthesis_certificate": true,
+    "operator_error_allowance_per_trial": 0.005,
+    "per_rotation_operator_allowance": 3.472222222222222e-05,
+    "rotations": 144
+  },
+  "trials": 3329,
+  "whole_primitive_counts": {
+    "cx": 7044164,
+    "h": 2183824,
+    "measure": 19974,
+    "reset": 19974,
+    "ry": 479376,
+    "t": 4314384,
+    "tdg": 3235788,
+    "x": 832250
+  }
+}

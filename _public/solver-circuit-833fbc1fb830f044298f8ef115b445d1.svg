@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="325" viewBox="0 0 960 325">
+<rect width="960" height="325" rx="12" fill="#f8fafc"/>
+<g font-family="sans-serif" fill="#172a3a">
+<text x="22" y="29" font-size="20" font-weight="bold">Actual non-Hermitian inverse measured trial</text>
+<text x="22" y="52" font-size="13">1 original data wires + one sector + actual Pauli labels + one flag; every box expands in the primitive QASM</text>
+<text x="22" y="104" font-size="13">original data</text>
+<path d="M160 100 H935" stroke="#64748b"/>
+<rect x="170" y="84" width="56" height="32" rx="5" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="198" y="104" text-anchor="middle" font-size="12">reset</text>
+<text x="22" y="150" font-size="13">sector q1</text>
+<path d="M160 146 H935" stroke="#64748b"/>
+<rect x="170" y="130" width="56" height="32" rx="5" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="198" y="150" text-anchor="middle" font-size="12">reset</text>
+<text x="22" y="196" font-size="13">Pauli labels</text>
+<path d="M160 192 H935" stroke="#64748b"/>
+<rect x="170" y="176" width="56" height="32" rx="5" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="198" y="196" text-anchor="middle" font-size="12">reset</text>
+<text x="22" y="242" font-size="13">real-part flag</text>
+<path d="M160 238 H935" stroke="#64748b"/>
+<rect x="170" y="222" width="56" height="32" rx="5" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="198" y="242" text-anchor="middle" font-size="12">reset</text>
+<rect x="245" y="81" width="126" height="36" rx="5" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="308" y="104" text-anchor="middle" font-size="12">explicit input gates</text>
+<rect x="398" y="76" width="298" height="182" rx="8" fill="#ecfdf5" stroke="#059669"/>
+<text x="547" y="125" text-anchor="middle" font-size="17" font-weight="bold">33 complete W calls</text>
+<text x="547" y="153" text-anchor="middle" font-size="15">34 projector phases</text>
+<text x="547" y="182" text-anchor="middle" font-size="13">W = PREPARE / signed SELECT / unprepare</text>
+<text x="547" y="204" text-anchor="middle" font-size="13">H = X-sector R minus Y-sector S</text>
+<text x="547" y="231" text-anchor="middle" font-size="12">frozen reciprocal QSVT; rotations unsynthesized</text>
+<rect x="752" y="84" width="155" height="32" rx="5" fill="#fff7ed" stroke="#ea580c"/>
+<text x="829" y="104" text-anchor="middle" font-size="12">Pauli basis / readout</text>
+<rect x="752" y="130" width="155" height="32" rx="5" fill="#fff7ed" stroke="#ea580c"/>
+<text x="829" y="150" text-anchor="middle" font-size="12">measure; accept 1</text>
+<rect x="752" y="176" width="155" height="32" rx="5" fill="#fff7ed" stroke="#ea580c"/>
+<text x="829" y="196" text-anchor="middle" font-size="12">measure; accept all 0</text>
+<rect x="752" y="222" width="155" height="32" rx="5" fill="#fff7ed" stroke="#ea580c"/>
+<text x="829" y="242" text-anchor="middle" font-size="12">measure; accept 0</text>
+<text x="22" y="297" font-size="13">Rejected trials still pay all resets, preparation, access calls, phases and measurements.</text>
+</g></svg>

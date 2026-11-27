@@ -1,0 +1,3093 @@
+{
+  "condition_rows": [
+    {
+      "bounds": {
+        "acceptance_lower": "1151001569378362131/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "2014036834499402870387/1208925819614629174706176",
+        "conditional_trace_distance_upper": "2014036834499402870387/2417851639229258349412352",
+        "details": {
+          "exact_ideal_signal_phase_error": "40354349/151115727451828646838272",
+          "projector_lowering": "literal RZ/CRZ half-angle identity and clean AND uncompute; binary power-of-two phase multiples exact"
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "26346393/1208925819614629174706176",
+        "loaded_gap_lower": "113336795694424597646473/151115727451828646838272",
+        "matrix_loading_operator_error": "3748727/151115727451828646838272",
+        "normalized_inverse_input_perturbation_norm_bound": "88443753/1208925819614629174706176",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/4",
+        "target_gap_lower": "3221225475/4294967296",
+        "target_relative_inverse_error": "2401/2882401",
+        "whole_source_approximation_error": "40354349/151115727451828646838272"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 210,
+        "gate_counts": {
+          "cx": 224,
+          "global": 1,
+          "h": 76,
+          "ry": 43,
+          "rz": 25,
+          "t": 120,
+          "tdg": 90,
+          "x": 88
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 5,
+        "primitive_dependency_depth": 431,
+        "primitive_operations": 667,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 68
+      },
+      "delta": "3/4",
+      "exports": {
+        "QASM_raw_bytes": 8621,
+        "QASM_raw_sha256": "27bb812a35025ba7ee49a68e0b6b6f02a7660fd9bb70efa847e81b659ee4cb03",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 210,
+          "gate_counts": {
+            "cx": 224,
+            "global": 1,
+            "h": 76,
+            "measure": 5,
+            "reset": 5,
+            "ry": 43,
+            "rz": 25,
+            "t": 120,
+            "tdg": 90,
+            "x": 88
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 433,
+          "primitive_operations": 677,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 68
+        },
+        "measured_QASM": {
+          "bytes": 549,
+          "sha256": "df8e115535ceed1588a208f1832c13ebd6b21db599d922fff9a7f19b37387ffd"
+        },
+        "source": {
+          "bytes": 2390,
+          "sha256": "71e417b1e0931d5438b2f6ef9c79572600e5edca53915858f43de8a8bd2297a9"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 33674,
+        "source_raw_sha256": "9abf66d2c383ceb180674f4209defe031c734c5fbaceb257f5b9ef353e65bb63"
+      },
+      "fitter": {
+        "certificate_is_separate": true,
+        "evaluations": 6,
+        "maximum_evaluations": 500,
+        "node_count": 32,
+        "node_residual": 3.3306690738754696e-16,
+        "seconds": 0.001447500000722357,
+        "starts": 1
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 2145392690,
+        "all_capped_readout_bits": 15844850,
+        "all_capped_resets": 15844850,
+        "attempts_per_slot": 238,
+        "capped_attempts": 3168970,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "957045285573456952789307/30223145490365729367654400",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 210,
+          "gate_counts": {
+            "cx": 224,
+            "global": 1,
+            "h": 76,
+            "measure": 5,
+            "reset": 5,
+            "ry": 43,
+            "rz": 25,
+            "t": 120,
+            "tdg": 90,
+            "x": 88
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 433,
+          "primitive_operations": 677,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 68
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "polynomial": {
+        "b": 4,
+        "complete_workload_optimality_claimed": false,
+        "construction": "c[1-T_b((1+delta\u00b2-2x\u00b2)/(1-delta\u00b2))/T_b(s0)]/x",
+        "degree": 7,
+        "degree_scaling": "O(delta^-1 log(1/error)), before the bounded degree63 refusal",
+        "delta": "3/4",
+        "global_squared_magnitude_bound_exact": "2/3",
+        "relative_inverse_error_exact": "2401/2882401",
+        "scale": "1/4",
+        "success_lower_exact": "518400000000/8308235524801",
+        "uniform_Pauli_bias_exact": "4802/2882401"
+      },
+      "status": "phase_compiled_source_generated_not_simulated"
+    },
+    {
+      "bounds": {
+        "acceptance_lower": "733826656164829241/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "829165668597408987023/151115727451828646838272",
+        "conditional_trace_distance_upper": "829165668597408987023/302231454903657293676544",
+        "details": {
+          "exact_ideal_signal_phase_error": "422969371/302231454903657293676544",
+          "projector_lowering": "literal RZ/CRZ half-angle identity and clean AND uncompute; binary power-of-two phase multiples exact"
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "26346393/1208925819614629174706176",
+        "loaded_gap_lower": "18889465957866857746527/37778931862957161709568",
+        "matrix_loading_operator_error": "2174881/37778931862957161709568",
+        "normalized_inverse_input_perturbation_norm_bound": "165538777/604462909807314587353088",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "1/2",
+        "target_gap_lower": "2147483651/4294967296",
+        "target_relative_inverse_error": "729/265721",
+        "whole_source_approximation_error": "422969371/302231454903657293676544"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 322,
+        "gate_counts": {
+          "cx": 344,
+          "global": 1,
+          "h": 116,
+          "ry": 67,
+          "rz": 37,
+          "t": 184,
+          "tdg": 138,
+          "x": 136
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 5,
+        "primitive_dependency_depth": 663,
+        "primitive_operations": 1023,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 104
+      },
+      "delta": "1/2",
+      "exports": {
+        "QASM_raw_bytes": 13046,
+        "QASM_raw_sha256": "dd5882cdc7e260202e50c0e44e771a921b41ed08ae11d10735147fe69398c065",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 322,
+          "gate_counts": {
+            "cx": 344,
+            "global": 1,
+            "h": 116,
+            "measure": 5,
+            "reset": 5,
+            "ry": 67,
+            "rz": 37,
+            "t": 184,
+            "tdg": 138,
+            "x": 136
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 665,
+          "primitive_operations": 1033,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 104
+        },
+        "measured_QASM": {
+          "bytes": 623,
+          "sha256": "aa7f48797df894e70ad223e4242f5356d17fad57ba7cc6403d5f5bc6817eb2ce"
+        },
+        "source": {
+          "bytes": 2613,
+          "sha256": "34bf91e7bf971aedd37f8668bacdb1ff178e9244403b7962c422ad19df963f41"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 49620,
+        "source_raw_sha256": "a9e3ae0a939ff66b04246b04734e1d7519a3c1120e4d73be7044b84ae7c8e2f9"
+      },
+      "fitter": {
+        "certificate_is_separate": true,
+        "evaluations": 6,
+        "maximum_evaluations": 500,
+        "node_count": 48,
+        "node_residual": 9.992007221626409e-16,
+        "seconds": 0.0019025840010726824,
+        "starts": 1
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 5116634940,
+        "all_capped_readout_bits": 24765900,
+        "all_capped_resets": 24765900,
+        "attempts_per_slot": 372,
+        "capped_attempts": 4953180,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "134065937303806709804279/3777893186295716170956800",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 322,
+          "gate_counts": {
+            "cx": 344,
+            "global": 1,
+            "h": 116,
+            "measure": 5,
+            "reset": 5,
+            "ry": 67,
+            "rz": 37,
+            "t": 184,
+            "tdg": 138,
+            "x": 136
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 665,
+          "primitive_operations": 1033,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 104
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "polynomial": {
+        "b": 6,
+        "complete_workload_optimality_claimed": false,
+        "construction": "c[1-T_b((1+delta\u00b2-2x\u00b2)/(1-delta\u00b2))/T_b(s0)]/x",
+        "degree": 11,
+        "degree_scaling": "O(delta^-1 log(1/error)), before the bounded degree63 refusal",
+        "delta": "1/2",
+        "global_squared_magnitude_bound_exact": "24/25",
+        "relative_inverse_error_exact": "729/265721",
+        "scale": "1/5",
+        "success_lower_exact": "70220760064/1765191246025",
+        "uniform_Pauli_bias_exact": "1458/265721"
+      },
+      "status": "phase_compiled_source_generated_not_simulated"
+    },
+    {
+      "bounds": {
+        "acceptance_lower": "91432381378341281/9223372036854775808",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "10526223601482572788563/1208925819614629174706176",
+        "conditional_trace_distance_upper": "10526223601482572788563/2417851639229258349412352",
+        "details": {
+          "exact_ideal_signal_phase_error": "61136731/37778931862957161709568",
+          "projector_lowering": "literal RZ/CRZ half-angle identity and clean AND uncompute; binary power-of-two phase multiples exact"
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "26346393/1208925819614629174706176",
+        "loaded_gap_lower": "151115727874040965722465/604462909807314587353088",
+        "matrix_loading_operator_error": "146181791/604462909807314587353088",
+        "normalized_inverse_input_perturbation_norm_bound": "4783202871/1208925819614629174706176",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "1/4",
+        "target_gap_lower": "1073741827/4294967296",
+        "target_relative_inverse_error": "129746337890625/29802463602463553",
+        "whole_source_approximation_error": "61136731/37778931862957161709568"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 658,
+        "gate_counts": {
+          "cx": 704,
+          "global": 1,
+          "h": 236,
+          "ry": 139,
+          "rz": 73,
+          "t": 376,
+          "tdg": 282,
+          "x": 280
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 5,
+        "primitive_dependency_depth": 1359,
+        "primitive_operations": 2091,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 212
+      },
+      "delta": "1/4",
+      "exports": {
+        "QASM_raw_bytes": 26434,
+        "QASM_raw_sha256": "a5322aa998111d48ee593f2e0b9e52bab371a86f9c537631f94a8c68cffe7d7d",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 658,
+          "gate_counts": {
+            "cx": 704,
+            "global": 1,
+            "h": 236,
+            "measure": 5,
+            "reset": 5,
+            "ry": 139,
+            "rz": 73,
+            "t": 376,
+            "tdg": 282,
+            "x": 280
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 1361,
+          "primitive_operations": 2101,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 212
+        },
+        "measured_QASM": {
+          "bytes": 851,
+          "sha256": "961dca51bc390bdcdb95d580fd29ddf6fb140604360343c065ca3c0678aad616"
+        },
+        "source": {
+          "bytes": 3343,
+          "sha256": "ac1eb133d691af244c149fa2642f15553f75102c2f821556819dd4a0299b01a1"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 97519,
+        "source_raw_sha256": "16334986921790aefd377a04ff00bb597b3934985b765d66400cdb43a660c2c6"
+      },
+      "fitter": {
+        "certificate_is_separate": true,
+        "evaluations": 6,
+        "maximum_evaluations": 500,
+        "node_count": 96,
+        "node_residual": 1.2212453270876722e-15,
+        "seconds": 0.004759707999255625,
+        "starts": 1
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 41766398795,
+        "all_capped_readout_bits": 99396475,
+        "all_capped_resets": 99396475,
+        "attempts_per_slot": 1493,
+        "capped_attempts": 19879295,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "1169849954748036200743707/30223145490365729367654400",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 658,
+          "gate_counts": {
+            "cx": 704,
+            "global": 1,
+            "h": 236,
+            "measure": 5,
+            "reset": 5,
+            "ry": 139,
+            "rz": 73,
+            "t": 376,
+            "tdg": 282,
+            "x": 280
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 1361,
+          "primitive_operations": 2101,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 212
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "polynomial": {
+        "b": 12,
+        "complete_workload_optimality_claimed": false,
+        "construction": "c[1-T_b((1+delta\u00b2-2x\u00b2)/(1-delta\u00b2))/T_b(s0)]/x",
+        "degree": 23,
+        "degree_scaling": "O(delta^-1 log(1/error)), before the bounded degree63 refusal",
+        "delta": "1/4",
+        "global_squared_magnitude_bound_exact": "24/25",
+        "relative_inverse_error_exact": "129746337890625/29802463602463553",
+        "scale": "1/10",
+        "success_lower_exact": "220117537465821076702396557623296/22204670919404121430610267334595225",
+        "uniform_Pauli_bias_exact": "259492675781250/29802463602463553"
+      },
+      "status": "phase_compiled_source_generated_not_simulated"
+    },
+    {
+      "bounds": {
+        "acceptance_lower": "5709359640598827/2305843009213693952",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "5807107656102681212597/604462909807314587353088",
+        "conditional_trace_distance_upper": "5807107656102681212597/1208925819614629174706176",
+        "details": {
+          "exact_ideal_signal_phase_error": "4647416109/1208925819614629174706176",
+          "projector_lowering": "literal RZ/CRZ half-angle identity and clean AND uncompute; binary power-of-two phase multiples exact"
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "26346393/1208925819614629174706176",
+        "loaded_gap_lower": "75557864148126721289683/604462909807314587353088",
+        "matrix_loading_operator_error": "67195437/604462909807314587353088",
+        "normalized_inverse_input_perturbation_norm_bound": "1101473379/151115727451828646838272",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "1/8",
+        "target_gap_lower": "536870915/4294967296",
+        "target_relative_inverse_error": "15281753387515092300969183265095802212661761/3181361072252079826300134996374783132275202561",
+        "whole_source_approximation_error": "4647416109/1208925819614629174706176"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 1330,
+        "gate_counts": {
+          "cx": 1424,
+          "global": 1,
+          "h": 476,
+          "ry": 283,
+          "rz": 145,
+          "t": 760,
+          "tdg": 570,
+          "x": 568
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 5,
+        "primitive_dependency_depth": 2751,
+        "primitive_operations": 4227,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 428
+      },
+      "delta": "1/8",
+      "exports": {
+        "QASM_raw_bytes": 53125,
+        "QASM_raw_sha256": "abd458a2e358a28029b31517dcf3a7f178951ebef250a6641169b378d2b8b464",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 1330,
+          "gate_counts": {
+            "cx": 1424,
+            "global": 1,
+            "h": 476,
+            "measure": 5,
+            "reset": 5,
+            "ry": 283,
+            "rz": 145,
+            "t": 760,
+            "tdg": 570,
+            "x": 568
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 2753,
+          "primitive_operations": 4237,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 428
+        },
+        "measured_QASM": {
+          "bytes": 1398,
+          "sha256": "1d17ff4fc974a5a5f0148e111bcfad7674a234043f24e5ab78d331fe5b140a57"
+        },
+        "source": {
+          "bytes": 4759,
+          "sha256": "8c433e6a694fae24666b3db627d627bb4b8b0fa973d653f1ef9ce26d20dcf0a7"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 193362,
+        "source_raw_sha256": "0998909ab3d0a7b806b87f75043a6279aa9108ddbdc8da617dd95a46e04aa7af"
+      },
+      "fitter": {
+        "certificate_is_separate": true,
+        "evaluations": 6,
+        "maximum_evaluations": 500,
+        "node_count": 192,
+        "node_residual": 2.1649348980190553e-15,
+        "seconds": 0.01606924999941839,
+        "starts": 1
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 337139954280,
+        "all_capped_readout_bits": 397852200,
+        "all_capped_resets": 397852200,
+        "attempts_per_slot": 5976,
+        "capped_attempts": 79570440,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "598524873758052970829741/15111572745182864683827200",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 1330,
+          "gate_counts": {
+            "cx": 1424,
+            "global": 1,
+            "h": 476,
+            "measure": 5,
+            "reset": 5,
+            "ry": 283,
+            "rz": 145,
+            "t": 760,
+            "tdg": 570,
+            "x": 568
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 2753,
+          "primitive_operations": 4237,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 428
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "polynomial": {
+        "b": 24,
+        "complete_workload_optimality_claimed": false,
+        "construction": "c[1-T_b((1+delta\u00b2-2x\u00b2)/(1-delta\u00b2))/T_b(s0)]/x",
+        "degree": 47,
+        "degree_scaling": "O(delta^-1 log(1/error)), before the bounded degree63 refusal",
+        "delta": "1/8",
+        "global_squared_magnitude_bound_exact": "24/25",
+        "relative_inverse_error_exact": "15281753387515092300969183265095802212661761/3181361072252079826300134996374783132275202561",
+        "scale": "1/20",
+        "success_lower_exact": "25060145633354765428803331998883792452953604803418745874386799872328973916850098379161600/10121058272040903076919086770450698590340525378552437959336301951327861491567738553580958721",
+        "uniform_Pauli_bias_exact": "30563506775030184601938366530191604425323522/3181361072252079826300134996374783132275202561"
+      },
+      "status": "phase_compiled_source_generated_not_simulated"
+    }
+  ],
+  "device": "CPU",
+  "formalization_reproduced": false,
+  "frozen_surface_code_changed": false,
+  "generation_seconds": 14.005558290999033,
+  "physical_qubits": null,
+  "physical_seconds": null,
+  "primary_cases": [
+    {
+      "algorithm": "qsvt",
+      "bounds": {
+        "acceptance_lower": "225874855227823835/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "4954213318222244735309/604462909807314587353088",
+        "conditional_trace_distance_upper": "4954213318222244735309/1208925819614629174706176",
+        "details": {
+          "exact_ideal_signal_phase_error": "1875512995/1208925819614629174706176",
+          "projector_lowering": "literal RZ/CRZ half-angle identity and clean AND uncompute; binary power-of-two phase multiples exact"
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "26346393/1208925819614629174706176",
+        "loaded_gap_lower": "8462480737302403452203181/27805293851136471018242048",
+        "matrix_loading_operator_error": "33510437/1208925819614629174706176",
+        "normalized_inverse_input_perturbation_norm_bound": "227420191/604462909807314587353088",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "7/23",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "1875512995/1208925819614629174706176"
+      },
+      "comparison": {
+        "Z_actual": 0.4742621230837463,
+        "Z_bias": 0.00017641520849381864,
+        "Z_classical": 0.4740857078752525,
+        "absolute_branch_error_vs_independent_signal": 6.31046145930392e-15,
+        "acceptance": 0.017165158473087205,
+        "backend": "Qiskit Statevector CPU",
+        "conditional_state_normalization_from_actual_acceptance": true,
+        "eigenvalues_of_normalized_reference": [
+          0.4482427930511552,
+          0.8561050330358012
+        ],
+        "fitted_global_phase_or_repaired_branch": false,
+        "full_state_renormalized": false,
+        "independent_signal_acceptance": 0.017165158473089064,
+        "input_norm_residual": 1.1102230246251565e-16,
+        "logical_wires": 5,
+        "normalized_solution_trace_distance": 0.00015632699639846627,
+        "primitive_operations": 2115,
+        "scalar_work_upper": 67680,
+        "source_simulated": true,
+        "state_norm_residual": 5.46229728115577e-14
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 679,
+        "gate_counts": {
+          "cx": 717,
+          "global": 1,
+          "h": 272,
+          "ry": 115,
+          "rz": 61,
+          "s": 19,
+          "sdg": 19,
+          "t": 388,
+          "tdg": 291,
+          "x": 232
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 5,
+        "primitive_dependency_depth": 1355,
+        "primitive_operations": 2115,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 176
+      },
+      "exports": {
+        "QASM_raw_bytes": 25984,
+        "QASM_raw_sha256": "1bf242cc49634e19ab87f91c224beee3c3630d5f65236dfa0bc8259c8251b482",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 679,
+          "gate_counts": {
+            "cx": 717,
+            "global": 1,
+            "h": 272,
+            "measure": 5,
+            "reset": 5,
+            "ry": 115,
+            "rz": 61,
+            "s": 19,
+            "sdg": 19,
+            "t": 388,
+            "tdg": 291,
+            "x": 232
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 1357,
+          "primitive_operations": 2125,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 176
+        },
+        "measured_QASM": {
+          "bytes": 817,
+          "sha256": "082d49524cc08d93dbd5cd5b4c91621b95672a50b8a5987a4b32fc4c122c6ab4"
+        },
+        "source": {
+          "bytes": 3222,
+          "sha256": "8d51a1cb255459561583a36aa59c1be6c85d178975f97d106aa23ab9eb1ca0f0"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 97419,
+        "source_raw_sha256": "66b9d14a19a75f3bf05c7ab59014fb575dfb2ffae622fb4a4284e01710f6af72"
+      },
+      "input_vector": [
+        [
+          "1",
+          "1/3"
+        ],
+        [
+          "1/2",
+          "-1/4"
+        ]
+      ],
+      "matrix_entries": [
+        [
+          0,
+          0,
+          [
+            "3",
+            "0"
+          ]
+        ],
+        [
+          0,
+          1,
+          [
+            "1/2",
+            "1/3"
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            "1/2",
+            "-1/3"
+          ]
+        ],
+        [
+          1,
+          1,
+          [
+            "2",
+            "0"
+          ]
+        ]
+      ],
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 34207899375,
+        "all_capped_readout_bits": 80489175,
+        "all_capped_resets": 80489175,
+        "attempts_per_slot": 1209,
+        "capped_attempts": 16097835,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "577202515311042058897541/15111572745182864683827200",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 679,
+          "gate_counts": {
+            "cx": 717,
+            "global": 1,
+            "h": 272,
+            "measure": 5,
+            "reset": 5,
+            "ry": 115,
+            "rz": 61,
+            "s": 19,
+            "sdg": 19,
+            "t": 388,
+            "tdg": 291,
+            "x": 232
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 1357,
+          "primitive_operations": 2125,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 176
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "name": "primary-qsvt",
+      "normalization": "23/6",
+      "status": "bounded_CPU_source_checked"
+    },
+    {
+      "algorithm": "hhl",
+      "bounds": {
+        "acceptance_lower": "56468713806953983/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "2477106659140771966095/302231454903657293676544",
+        "conditional_trace_distance_upper": "2477106659140771966095/604462909807314587353088",
+        "details": {
+          "QFT": {
+            "Clifford_T_definitions_assumed_exact_logical": true,
+            "backend_or_physical_error_certified": false,
+            "forward_and_inverse_trial_operator_error": "20026272825086817/20282409603651670423947251286016",
+            "method": "Machin alternating-series pi enclosure; exact half-angle CP primitive identity; telescoping norms",
+            "one_inverse_QFT_operator_error": "20026272825086817/40564819207303340847894502572032"
+          },
+          "table": {
+            "Fourier_clock_support": 32,
+            "all_M_flag_bins_checked": 64,
+            "global_ideal_flag_bound": "3/4",
+            "half_support_alias_free": true,
+            "ideal_kernel_identity": "finite supported-clock Fourier orthogonality gives target p(B)",
+            "maximum_flag_amplitude_error": "456873767/604462909807314587353088",
+            "method": "exact source Gray angles and Taylor/Machin roots versus exact compensated Chebyshev table",
+            "physical_or_backend_error_certified": false
+          }
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "26346393/1208925819614629174706176",
+        "loaded_gap_lower": "8462480737302403452203181/27805293851136471018242048",
+        "matrix_loading_operator_error": "33510437/1208925819614629174706176",
+        "normalized_inverse_input_perturbation_norm_bound": "227420191/604462909807314587353088",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "7/23",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "526851603/302231454903657293676544"
+      },
+      "comparison": {
+        "Z_actual": 0.47426212308375354,
+        "Z_bias": 0.0001764152085010351,
+        "Z_classical": 0.4740857078752525,
+        "absolute_branch_error_vs_independent_signal": 1.955673084041808e-14,
+        "acceptance": 0.004291289618269285,
+        "backend": "Qiskit Statevector CPU",
+        "conditional_state_normalization_from_actual_acceptance": true,
+        "eigenvalues_of_normalized_reference": [
+          0.4482427930511552,
+          0.8561050330358012
+        ],
+        "fitted_global_phase_or_repaired_branch": false,
+        "full_state_renormalized": false,
+        "independent_signal_acceptance": 0.004291289618272278,
+        "input_norm_residual": 1.1102230246251565e-16,
+        "logical_wires": 11,
+        "normalized_solution_trace_distance": 0.0001563269964078541,
+        "primitive_operations": 12473,
+        "scalar_work_upper": 25544704,
+        "source_simulated": true,
+        "state_norm_residual": 3.4794389591752406e-13
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 4774,
+        "gate_counts": {
+          "cx": 4482,
+          "global": 1,
+          "h": 1758,
+          "p": 90,
+          "ry": 437,
+          "rz": 1,
+          "s": 62,
+          "sdg": 62,
+          "t": 2387,
+          "tdg": 2387,
+          "x": 744,
+          "z": 62
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 11,
+        "primitive_dependency_depth": 7878,
+        "primitive_operations": 12473,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 528
+      },
+      "exports": {
+        "QASM_raw_bytes": 144026,
+        "QASM_raw_sha256": "58d0df8a2f68e4a54cf9129b576e0d79489772e342d9f86897bd90798e34d183",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 4774,
+          "gate_counts": {
+            "cx": 4482,
+            "global": 1,
+            "h": 1758,
+            "measure": 11,
+            "p": 90,
+            "reset": 11,
+            "ry": 437,
+            "rz": 1,
+            "s": 62,
+            "sdg": 62,
+            "t": 2387,
+            "tdg": 2387,
+            "x": 744,
+            "z": 62
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 11,
+          "primitive_dependency_depth": 7880,
+          "primitive_operations": 12495,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 528
+        },
+        "measured_QASM": {
+          "bytes": 3192,
+          "sha256": "9369b2be36866a203a5ebcd0c85febab35feb02c33531142feeddeeff95959b5"
+        },
+        "source": {
+          "bytes": 8730,
+          "sha256": "36c96609e9e4c4b4be586a14f65f7bf68992ff7eaf2887c35669cf4a973b358d"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 547147,
+        "source_raw_sha256": "19b76c57c7847fa162440ded7c7ba03e4c3cd49124766c9d44d0f1829f35c31c"
+      },
+      "input_vector": [
+        [
+          "1",
+          "1/3"
+        ],
+        [
+          "1/2",
+          "-1/4"
+        ]
+      ],
+      "matrix_entries": [
+        [
+          0,
+          0,
+          [
+            "3",
+            "0"
+          ]
+        ],
+        [
+          0,
+          1,
+          [
+            "1/2",
+            "1/3"
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            "1/2",
+            "-1/3"
+          ]
+        ],
+        [
+          1,
+          1,
+          [
+            "2",
+            "0"
+          ]
+        ]
+      ],
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 804237051450,
+        "all_capped_readout_bits": 708011810,
+        "all_capped_resets": 708011810,
+        "attempts_per_slot": 4834,
+        "capped_attempts": 64364710,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "288601257656262269409783/7555786372591432341913600",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 4774,
+          "gate_counts": {
+            "cx": 4482,
+            "global": 1,
+            "h": 1758,
+            "measure": 11,
+            "p": 90,
+            "reset": 11,
+            "ry": 437,
+            "rz": 1,
+            "s": 62,
+            "sdg": 62,
+            "t": 2387,
+            "tdg": 2387,
+            "x": 744,
+            "z": 62
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 11,
+          "primitive_dependency_depth": 7880,
+          "primitive_operations": 12495,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 528
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "name": "primary-hhl",
+      "normalization": "23/6",
+      "status": "bounded_CPU_source_checked"
+    },
+    {
+      "algorithm": "qsvt",
+      "bounds": {
+        "acceptance_lower": "225874855227823835/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "4954213318223690076775/604462909807314587353088",
+        "conditional_trace_distance_upper": "4954213318223690076775/1208925819614629174706176",
+        "details": {
+          "exact_ideal_signal_phase_error": "1875512995/1208925819614629174706176",
+          "projector_lowering": "literal RZ/CRZ half-angle identity and clean AND uncompute; binary power-of-two phase multiples exact"
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "27165341/604462909807314587353088",
+        "loaded_gap_lower": "20551738933448690888319903/51983810243429054512365568",
+        "matrix_loading_operator_error": "118178723/1208925819614629174706176",
+        "normalized_inverse_input_perturbation_norm_bound": "1177511115/1208925819614629174706176",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "17/43",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "1875512995/1208925819614629174706176"
+      },
+      "comparison": {
+        "Z_actual": 0.15301548240071516,
+        "Z_bias": 0.004412923274091263,
+        "Z_classical": 0.15742840567480643,
+        "absolute_branch_error_vs_independent_signal": 6.495846185971948e-15,
+        "acceptance": 0.021852560467966933,
+        "backend": "Qiskit Statevector CPU",
+        "conditional_state_normalization_from_actual_acceptance": true,
+        "eigenvalues_of_normalized_reference": [
+          -0.5677630849183977,
+          0.846832852360258
+        ],
+        "fitted_global_phase_or_repaired_branch": false,
+        "full_state_renormalized": false,
+        "independent_signal_acceptance": 0.021852560467969462,
+        "input_norm_residual": 0.0,
+        "logical_wires": 5,
+        "normalized_solution_trace_distance": 0.002260372014574557,
+        "primitive_operations": 2115,
+        "scalar_work_upper": 67680,
+        "source_simulated": true,
+        "state_norm_residual": 5.684341886080802e-14
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 679,
+        "gate_counts": {
+          "cx": 717,
+          "global": 1,
+          "h": 272,
+          "ry": 115,
+          "rz": 61,
+          "s": 19,
+          "sdg": 19,
+          "t": 388,
+          "tdg": 291,
+          "x": 232
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 5,
+        "primitive_dependency_depth": 1355,
+        "primitive_operations": 2115,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 176
+      },
+      "exports": {
+        "QASM_raw_bytes": 25983,
+        "QASM_raw_sha256": "e5b1793f51f9c8cf7e6a0afcc2aa5f569f65c17ba9f8c24273389886c8a931ba",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 679,
+          "gate_counts": {
+            "cx": 717,
+            "global": 1,
+            "h": 272,
+            "measure": 5,
+            "reset": 5,
+            "ry": 115,
+            "rz": 61,
+            "s": 19,
+            "sdg": 19,
+            "t": 388,
+            "tdg": 291,
+            "x": 232
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 1357,
+          "primitive_operations": 2125,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 176
+        },
+        "measured_QASM": {
+          "bytes": 806,
+          "sha256": "4347acc03ee3665dac3d0af69d6e62f792aee7e4ac89f7ce8f4c33ca3cd20551"
+        },
+        "source": {
+          "bytes": 3194,
+          "sha256": "a38215400a2c1c6160824b2a8e20d2b22c01a756c0a65440691f313677516a5a"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 97389,
+        "source_raw_sha256": "56bda115ab8ad693ccff2b7d7bf18a98370032a3f788c686722227e7c00edba3"
+      },
+      "input_vector": [
+        [
+          "1",
+          "-1/2"
+        ],
+        [
+          "1/2",
+          "1/4"
+        ]
+      ],
+      "matrix_entries": [
+        [
+          0,
+          0,
+          [
+            "3",
+            "0"
+          ]
+        ],
+        [
+          0,
+          1,
+          [
+            "1/4",
+            "1/3"
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            "1/4",
+            "-1/3"
+          ]
+        ],
+        [
+          1,
+          1,
+          [
+            "-2",
+            "0"
+          ]
+        ]
+      ],
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 34207899375,
+        "all_capped_readout_bits": 80489175,
+        "all_capped_resets": 80489175,
+        "attempts_per_slot": 1209,
+        "capped_attempts": 16097835,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "577202515311078192434191/15111572745182864683827200",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 679,
+          "gate_counts": {
+            "cx": 717,
+            "global": 1,
+            "h": 272,
+            "measure": 5,
+            "reset": 5,
+            "ry": 115,
+            "rz": 61,
+            "s": 19,
+            "sdg": 19,
+            "t": 388,
+            "tdg": 291,
+            "x": 232
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 1357,
+          "primitive_operations": 2125,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 176
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "name": "signed-qsvt",
+      "normalization": "43/12",
+      "status": "bounded_CPU_source_checked"
+    },
+    {
+      "algorithm": "qsvt",
+      "bounds": {
+        "acceptance_lower": "225874855227823835/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "4954213318223432924045/604462909807314587353088",
+        "conditional_trace_distance_upper": "4954213318223432924045/1208925819614629174706176",
+        "details": {
+          "exact_ideal_signal_phase_error": "1875512995/1208925819614629174706176",
+          "projector_lowering": "literal RZ/CRZ half-angle identity and clean AND uncompute; binary power-of-two phase multiples exact"
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "26346393/1208925819614629174706176",
+        "loaded_gap_lower": "5506764866521268514892645/13902646925568235509121024",
+        "matrix_loading_operator_error": "3568987/37778931862957161709568",
+        "normalized_inverse_input_perturbation_norm_bound": "524467375/604462909807314587353088",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "5506764866521269828279861/13902646925568235509121024",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "1875512995/1208925819614629174706176"
+      },
+      "comparison": {
+        "Z_actual": -0.12792136978231983,
+        "Z_bias": 0.0056205954832769245,
+        "Z_classical": -0.1223007742990429,
+        "absolute_branch_error_vs_independent_signal": 4.8088321010470967e-14,
+        "acceptance": 0.02400587268433688,
+        "backend": "Qiskit Statevector CPU",
+        "conditional_state_normalization_from_actual_acceptance": true,
+        "eigenvalues_of_normalized_reference": [
+          -0.7986959974662245,
+          -0.5275631610401078,
+          0.5275631610401078,
+          0.7986959974662247
+        ],
+        "fitted_global_phase_or_repaired_branch": false,
+        "full_state_renormalized": false,
+        "independent_signal_acceptance": 0.024005872684356666,
+        "input_norm_residual": 1.1102230246251565e-16,
+        "logical_wires": 8,
+        "normalized_solution_trace_distance": 0.0028535537161607756,
+        "primitive_operations": 13509,
+        "scalar_work_upper": 3458304,
+        "source_simulated": true,
+        "state_norm_residual": 4.128919428580957e-13
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 5628,
+        "gate_counts": {
+          "cx": 5096,
+          "global": 1,
+          "h": 1762,
+          "ry": 269,
+          "rz": 63,
+          "s": 76,
+          "sdg": 76,
+          "t": 3216,
+          "tdg": 2412,
+          "x": 538
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 8,
+        "primitive_dependency_depth": 8650,
+        "primitive_operations": 13509,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 332
+      },
+      "exports": {
+        "QASM_raw_bytes": 151342,
+        "QASM_raw_sha256": "9ca4b1d72ae2645e2a56063d25959f340f9e41d05728ee9643ad17ca60d288c4",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 5628,
+          "gate_counts": {
+            "cx": 5096,
+            "global": 1,
+            "h": 1762,
+            "measure": 8,
+            "reset": 8,
+            "ry": 269,
+            "rz": 63,
+            "s": 76,
+            "sdg": 76,
+            "t": 3216,
+            "tdg": 2412,
+            "x": 538
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 8,
+          "primitive_dependency_depth": 8652,
+          "primitive_operations": 13525,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 332
+        },
+        "measured_QASM": {
+          "bytes": 2087,
+          "sha256": "ba0233455f9b1b54fc929b647b0bd95aad202d3eea7c0ca1c3211a1b68be2962"
+        },
+        "source": {
+          "bytes": 7541,
+          "sha256": "70e3a7c346d15b067de4faeda7a282587c7cd7a2591011529a28aadbe0e58d67"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 585959,
+        "source_raw_sha256": "23070c1c69b50fa1e6487b659d39ea77a10c48a066bdb30bd9ff114f09f763c3"
+      },
+      "input_vector": [
+        [
+          "1",
+          "1/3"
+        ],
+        [
+          "1/2",
+          "-1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "matrix_entries": [
+        [
+          0,
+          2,
+          [
+            "3",
+            "0"
+          ]
+        ],
+        [
+          0,
+          3,
+          [
+            "1/2",
+            "1/3"
+          ]
+        ],
+        [
+          1,
+          2,
+          [
+            "-1/4",
+            "1/5"
+          ]
+        ],
+        [
+          1,
+          3,
+          [
+            "2",
+            "0"
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            "3",
+            "0"
+          ]
+        ],
+        [
+          2,
+          1,
+          [
+            "-1/4",
+            "-1/5"
+          ]
+        ],
+        [
+          3,
+          0,
+          [
+            "1/2",
+            "-1/3"
+          ]
+        ],
+        [
+          3,
+          1,
+          [
+            "2",
+            "0"
+          ]
+        ]
+      ],
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 217723218375,
+        "all_capped_readout_bits": 128782680,
+        "all_capped_resets": 128782680,
+        "attempts_per_slot": 1209,
+        "capped_attempts": 16097835,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "577202515311071763615941/15111572745182864683827200",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 5628,
+          "gate_counts": {
+            "cx": 5096,
+            "global": 1,
+            "h": 1762,
+            "measure": 8,
+            "reset": 8,
+            "ry": 269,
+            "rz": 63,
+            "s": 76,
+            "sdg": 76,
+            "t": 3216,
+            "tdg": 2412,
+            "x": 538
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 8,
+          "primitive_dependency_depth": 8652,
+          "primitive_operations": 13525,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 332
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "name": "nonsymmetric-table-qsvt",
+      "normalization": "23/6",
+      "status": "bounded_CPU_source_checked"
+    }
+  ],
+  "primary_fitter": {
+    "certificate_is_separate": true,
+    "evaluations": 6,
+    "maximum_evaluations": 500,
+    "node_count": 80,
+    "node_residual": 1.1379786002407855e-15,
+    "seconds": 0.004211875000692089,
+    "starts": 1
+  },
+  "primary_polynomial": {
+    "b": 10,
+    "complete_workload_optimality_claimed": false,
+    "construction": "c[1-T_b((1+delta\u00b2-2x\u00b2)/(1-delta\u00b2))/T_b(s0)]/x",
+    "degree": 19,
+    "degree_scaling": "O(delta^-1 log(1/error)), before the bounded degree63 refusal",
+    "delta": "3/10",
+    "global_squared_magnitude_bound_exact": "200/243",
+    "relative_inverse_error_exact": "38941611811810745401/9502521783573548525401",
+    "scale": "1/9",
+    "success_lower_exact": "1105670983547678053607399570438016400000000/90297920247289813801790020530955661542210801",
+    "uniform_Pauli_bias_exact": "77883223623621490802/9502521783573548525401"
+  },
+  "python_contract": "3.12",
+  "real_kernel_or_hardware_execution": false,
+  "refusals": [],
+  "schema": "openquantum.matrix_input_inverses.v1",
+  "seed": null,
+  "size_rows": [
+    {
+      "algorithm": "qsvt",
+      "bounds": {
+        "acceptance_lower": "225874855227823835/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "4954213318222468742309/604462909807314587353088",
+        "conditional_trace_distance_upper": "4954213318222468742309/1208925819614629174706176",
+        "details": {
+          "exact_ideal_signal_phase_error": "1875512995/1208925819614629174706176",
+          "projector_lowering": "literal RZ/CRZ half-angle identity and clean AND uncompute; binary power-of-two phase multiples exact"
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "26560749/302231454903657293676544",
+        "loaded_gap_lower": "3626777458843887332688023/8462480737302404222943232",
+        "matrix_loading_operator_error": "27347215/1208925819614629174706176",
+        "normalized_inverse_input_perturbation_norm_bound": "283421941/604462909807314587353088",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "3/7",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "1875512995/1208925819614629174706176"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 546,
+        "gate_counts": {
+          "cx": 584,
+          "global": 1,
+          "h": 196,
+          "ry": 115,
+          "rz": 61,
+          "t": 312,
+          "tdg": 234,
+          "x": 232
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 5,
+        "primitive_dependency_depth": 1127,
+        "primitive_operations": 1735,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 176
+      },
+      "exports": {
+        "QASM_raw_bytes": 22031,
+        "QASM_raw_sha256": "b9e22c0d4589e1eda14b3d9a16df71d6ed828a26ccdaddd500432594621b0875",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 546,
+          "gate_counts": {
+            "cx": 584,
+            "global": 1,
+            "h": 196,
+            "measure": 5,
+            "reset": 5,
+            "ry": 115,
+            "rz": 61,
+            "t": 312,
+            "tdg": 234,
+            "x": 232
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 1129,
+          "primitive_operations": 1745,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 176
+        },
+        "measured_QASM": {
+          "bytes": 771,
+          "sha256": "08fa1435ed53f62d7e5c1149cc40ab860e446ea9f77c89e736f910949daa4d41"
+        },
+        "source": {
+          "bytes": 3011,
+          "sha256": "9cc49f9c416b347d8f0a9d2172b3039f848826aa0e385d1a565df1ce60957c5f"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 81249,
+        "source_raw_sha256": "f2a858d0549fa98de98043e755290694336a62f80c144befcb18a30542074c64"
+      },
+      "input": {
+        "Pauli_candidates_inspected": 4,
+        "QRAM_or_free_oracle": false,
+        "dimension": 2,
+        "distinct_row_offsets": 2,
+        "exact_Walsh_add_subtract_operations": 4,
+        "input_entries_read": 4,
+        "input_storage_complex_pairs": 4,
+        "nonzero_Pauli_terms": 3,
+        "nonzero_entries": 4,
+        "preprocessing_seconds": 5.391700142354239e-05
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 28090722075,
+        "all_capped_readout_bits": 80489175,
+        "all_capped_resets": 80489175,
+        "attempts_per_slot": 1209,
+        "capped_attempts": 16097835,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "577202515311047659072541/15111572745182864683827200",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 546,
+          "gate_counts": {
+            "cx": 584,
+            "global": 1,
+            "h": 196,
+            "measure": 5,
+            "reset": 5,
+            "ry": 115,
+            "rz": 61,
+            "t": 312,
+            "tdg": 234,
+            "x": 232
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 5,
+          "primitive_dependency_depth": 1129,
+          "primitive_operations": 1745,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 176
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "n": 1,
+      "status": "generated_not_simulated"
+    },
+    {
+      "algorithm": "hhl",
+      "bounds": {
+        "acceptance_lower": "56468713806953983/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "2477106659140883969595/302231454903657293676544",
+        "conditional_trace_distance_upper": "2477106659140883969595/604462909807314587353088",
+        "details": {
+          "QFT": {
+            "Clifford_T_definitions_assumed_exact_logical": true,
+            "backend_or_physical_error_certified": false,
+            "forward_and_inverse_trial_operator_error": "20026272825086817/20282409603651670423947251286016",
+            "method": "Machin alternating-series pi enclosure; exact half-angle CP primitive identity; telescoping norms",
+            "one_inverse_QFT_operator_error": "20026272825086817/40564819207303340847894502572032"
+          },
+          "table": {
+            "Fourier_clock_support": 32,
+            "all_M_flag_bins_checked": 64,
+            "global_ideal_flag_bound": "3/4",
+            "half_support_alias_free": true,
+            "ideal_kernel_identity": "finite supported-clock Fourier orthogonality gives target p(B)",
+            "maximum_flag_amplitude_error": "456873767/604462909807314587353088",
+            "method": "exact source Gray angles and Taylor/Machin roots versus exact compensated Chebyshev table",
+            "physical_or_backend_error_certified": false
+          }
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "26560749/302231454903657293676544",
+        "loaded_gap_lower": "3626777458843887332688023/8462480737302404222943232",
+        "matrix_loading_operator_error": "27347215/1208925819614629174706176",
+        "normalized_inverse_input_perturbation_norm_bound": "283421941/604462909807314587353088",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "3/7",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "526851603/302231454903657293676544"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 3038,
+        "gate_counts": {
+          "cx": 2994,
+          "global": 1,
+          "h": 1138,
+          "p": 90,
+          "ry": 437,
+          "rz": 1,
+          "t": 1519,
+          "tdg": 1519,
+          "x": 744,
+          "z": 62
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 11,
+        "primitive_dependency_depth": 5460,
+        "primitive_operations": 8505,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 528
+      },
+      "exports": {
+        "QASM_raw_bytes": 101617,
+        "QASM_raw_sha256": "3c8e9866cf71e085e1181e04b30bc855f4a137a72d2cc609fe20e2d8990fa81e",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 3038,
+          "gate_counts": {
+            "cx": 2994,
+            "global": 1,
+            "h": 1138,
+            "measure": 11,
+            "p": 90,
+            "reset": 11,
+            "ry": 437,
+            "rz": 1,
+            "t": 1519,
+            "tdg": 1519,
+            "x": 744,
+            "z": 62
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 11,
+          "primitive_dependency_depth": 5462,
+          "primitive_operations": 8527,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 528
+        },
+        "measured_QASM": {
+          "bytes": 2788,
+          "sha256": "65997181a5922f70a1620cdacce0e8402d25e89c8d050b07235b17c4822ab8c6"
+        },
+        "source": {
+          "bytes": 7308,
+          "sha256": "f0b9ff8294a04bb0e7541c5d8d46f2082fb19181111467d3eee4baf405b1175b"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 378096,
+        "source_raw_sha256": "cf43a464f30300dca5343a055d0039446ff2cbb2d752db190ff2a3a1ac1101c6"
+      },
+      "input": {
+        "Pauli_candidates_inspected": 4,
+        "QRAM_or_free_oracle": false,
+        "dimension": 2,
+        "distinct_row_offsets": 2,
+        "exact_Walsh_add_subtract_operations": 4,
+        "input_entries_read": 4,
+        "input_storage_complex_pairs": 4,
+        "nonzero_Pauli_terms": 3,
+        "nonzero_entries": 4,
+        "preprocessing_seconds": 5.391700142354239e-05
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 548837882170,
+        "all_capped_readout_bits": 708011810,
+        "all_capped_resets": 708011810,
+        "attempts_per_slot": 4834,
+        "capped_attempts": 64364710,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "288601257656265069497283/7555786372591432341913600",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 3038,
+          "gate_counts": {
+            "cx": 2994,
+            "global": 1,
+            "h": 1138,
+            "measure": 11,
+            "p": 90,
+            "reset": 11,
+            "ry": 437,
+            "rz": 1,
+            "t": 1519,
+            "tdg": 1519,
+            "x": 744,
+            "z": 62
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 11,
+          "primitive_dependency_depth": 5462,
+          "primitive_operations": 8527,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 528
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "n": 1,
+      "status": "generated_not_simulated"
+    },
+    {
+      "algorithm": "qsvt",
+      "bounds": {
+        "acceptance_lower": "225874855227823835/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "4954213318222940100475/604462909807314587353088",
+        "conditional_trace_distance_upper": "4954213318222940100475/1208925819614629174706176",
+        "details": {
+          "exact_ideal_signal_phase_error": "1875512995/1208925819614629174706176",
+          "projector_lowering": "literal RZ/CRZ half-angle identity and clean AND uncompute; binary power-of-two phase multiples exact"
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "70389655/604462909807314587353088",
+        "loaded_gap_lower": "1813388729421943612092895/4231240368651202111471616",
+        "matrix_loading_operator_error": "21423767/604462909807314587353088",
+        "normalized_inverse_input_perturbation_norm_bound": "802522965/1208925819614629174706176",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "3/7",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "1875512995/1208925819614629174706176"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 2436,
+        "gate_counts": {
+          "cx": 2360,
+          "global": 1,
+          "h": 774,
+          "ry": 269,
+          "rz": 63,
+          "t": 1392,
+          "tdg": 1044,
+          "x": 500
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 8,
+        "primitive_dependency_depth": 4052,
+        "primitive_operations": 6403,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 332
+      },
+      "exports": {
+        "QASM_raw_bytes": 75187,
+        "QASM_raw_sha256": "556335191ed03f1f5827afdcfc3c3b98f062d878c3bdbe0533e78e977fc7801f",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 2436,
+          "gate_counts": {
+            "cx": 2360,
+            "global": 1,
+            "h": 774,
+            "measure": 8,
+            "reset": 8,
+            "ry": 269,
+            "rz": 63,
+            "t": 1392,
+            "tdg": 1044,
+            "x": 500
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 8,
+          "primitive_dependency_depth": 4054,
+          "primitive_operations": 6419,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 332
+        },
+        "measured_QASM": {
+          "bytes": 1477,
+          "sha256": "0e00af328f5ab83bf2db81fa3c1fd87cc5b1b7c2c3c6a3c2139d571c2a7c9303"
+        },
+        "source": {
+          "bytes": 5101,
+          "sha256": "8d93babd96cf20cf099fa18d44ce5df0f4a57d763079a3a8a9d65be648c990a9"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 283223,
+        "source_raw_sha256": "73ec2c4235ac3a927d0707a1c56c7d44f977f8113a086634f525f68191cb048a"
+      },
+      "input": {
+        "Pauli_candidates_inspected": 12,
+        "QRAM_or_free_oracle": false,
+        "dimension": 4,
+        "distinct_row_offsets": 3,
+        "exact_Walsh_add_subtract_operations": 24,
+        "input_entries_read": 12,
+        "input_storage_complex_pairs": 12,
+        "nonzero_Pauli_terms": 5,
+        "nonzero_entries": 12,
+        "preprocessing_seconds": 9.829100054048467e-05
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 103332002865,
+        "all_capped_readout_bits": 128782680,
+        "all_capped_resets": 128782680,
+        "attempts_per_slot": 1209,
+        "capped_attempts": 16097835,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "577202515311059443026691/15111572745182864683827200",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 2436,
+          "gate_counts": {
+            "cx": 2360,
+            "global": 1,
+            "h": 774,
+            "measure": 8,
+            "reset": 8,
+            "ry": 269,
+            "rz": 63,
+            "t": 1392,
+            "tdg": 1044,
+            "x": 500
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 8,
+          "primitive_dependency_depth": 4054,
+          "primitive_operations": 6419,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 332
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "n": 2,
+      "status": "generated_not_simulated"
+    },
+    {
+      "algorithm": "hhl",
+      "bounds": {
+        "acceptance_lower": "56468713806953983/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "1238553329570559824339/151115727451828646838272",
+        "conditional_trace_distance_upper": "1238553329570559824339/302231454903657293676544",
+        "details": {
+          "QFT": {
+            "Clifford_T_definitions_assumed_exact_logical": true,
+            "backend_or_physical_error_certified": false,
+            "forward_and_inverse_trial_operator_error": "20026272825086817/20282409603651670423947251286016",
+            "method": "Machin alternating-series pi enclosure; exact half-angle CP primitive identity; telescoping norms",
+            "one_inverse_QFT_operator_error": "20026272825086817/40564819207303340847894502572032"
+          },
+          "table": {
+            "Fourier_clock_support": 32,
+            "all_M_flag_bins_checked": 64,
+            "global_ideal_flag_bound": "3/4",
+            "half_support_alias_free": true,
+            "ideal_kernel_identity": "finite supported-clock Fourier orthogonality gives target p(B)",
+            "maximum_flag_amplitude_error": "456873767/604462909807314587353088",
+            "method": "exact source Gray angles and Taylor/Machin roots versus exact compensated Chebyshev table",
+            "physical_or_backend_error_certified": false
+          }
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "70389655/604462909807314587353088",
+        "loaded_gap_lower": "1813388729421943612092895/4231240368651202111471616",
+        "matrix_loading_operator_error": "21423767/604462909807314587353088",
+        "normalized_inverse_input_perturbation_norm_bound": "802522965/1208925819614629174706176",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "3/7",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "526851603/302231454903657293676544"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 9982,
+        "gate_counts": {
+          "cx": 9446,
+          "global": 1,
+          "h": 3246,
+          "p": 90,
+          "ry": 935,
+          "rz": 3,
+          "t": 4991,
+          "tdg": 4991,
+          "x": 1612,
+          "z": 62
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 14,
+        "primitive_dependency_depth": 16288,
+        "primitive_operations": 25377,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 1028
+      },
+      "exports": {
+        "QASM_raw_bytes": 295362,
+        "QASM_raw_sha256": "5d09417f5ea0cddd3a3211387d489866aff523576e9dba44bc65cd179f6eaabe",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 9982,
+          "gate_counts": {
+            "cx": 9446,
+            "global": 1,
+            "h": 3246,
+            "measure": 14,
+            "p": 90,
+            "reset": 14,
+            "ry": 935,
+            "rz": 3,
+            "t": 4991,
+            "tdg": 4991,
+            "x": 1612,
+            "z": 62
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 14,
+          "primitive_dependency_depth": 16290,
+          "primitive_operations": 25405,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 1028
+        },
+        "measured_QASM": {
+          "bytes": 4611,
+          "sha256": "fd8100691286c6ab0942465ccb74f4ddbaa99e20f1915824af95a315011698a0"
+        },
+        "source": {
+          "bytes": 13528,
+          "sha256": "3e1b056145cbbd7a5bd0d62e289c98501320d7857dc3b1d19227ab14dc37bc90"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 1108501,
+        "source_raw_sha256": "9764f14f317a55f4f48e68ae1801a2083a97a5fdd5bd754e89349bfeddaf4908"
+      },
+      "input": {
+        "Pauli_candidates_inspected": 12,
+        "QRAM_or_free_oracle": false,
+        "dimension": 4,
+        "distinct_row_offsets": 3,
+        "exact_Walsh_add_subtract_operations": 24,
+        "input_entries_read": 12,
+        "input_storage_complex_pairs": 12,
+        "nonzero_Pauli_terms": 5,
+        "nonzero_entries": 12,
+        "preprocessing_seconds": 9.829100054048467e-05
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 1635185457550,
+        "all_capped_readout_bits": 901105940,
+        "all_capped_resets": 901105940,
+        "attempts_per_slot": 4834,
+        "capped_attempts": 64364710,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "144300628828135480737179/3777893186295716170956800",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 9982,
+          "gate_counts": {
+            "cx": 9446,
+            "global": 1,
+            "h": 3246,
+            "measure": 14,
+            "p": 90,
+            "reset": 14,
+            "ry": 935,
+            "rz": 3,
+            "t": 4991,
+            "tdg": 4991,
+            "x": 1612,
+            "z": 62
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 14,
+          "primitive_dependency_depth": 16290,
+          "primitive_operations": 25405,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 1028
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "n": 2,
+      "status": "generated_not_simulated"
+    },
+    {
+      "algorithm": "qsvt",
+      "bounds": {
+        "acceptance_lower": "225874855227823835/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "4954213318222698476499/604462909807314587353088",
+        "conditional_trace_distance_upper": "4954213318222698476499/1208925819614629174706176",
+        "details": {
+          "exact_ideal_signal_phase_error": "1875512995/1208925819614629174706176",
+          "projector_lowering": "literal RZ/CRZ half-angle identity and clean AND uncompute; binary power-of-two phase multiples exact"
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "49100329/1208925819614629174706176",
+        "loaded_gap_lower": "906694364710971764469909/2115620184325601055735808",
+        "matrix_loading_operator_error": "16651389/302231454903657293676544",
+        "normalized_inverse_input_perturbation_norm_bound": "681710977/1208925819614629174706176",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "3/7",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "1875512995/1208925819614629174706176"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 3234,
+        "gate_counts": {
+          "cx": 3056,
+          "global": 1,
+          "h": 1040,
+          "ry": 273,
+          "rz": 67,
+          "t": 1848,
+          "tdg": 1386,
+          "x": 576
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 9,
+        "primitive_dependency_depth": 5230,
+        "primitive_operations": 8247,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 340
+      },
+      "exports": {
+        "QASM_raw_bytes": 95092,
+        "QASM_raw_sha256": "72752f3e4f78ba2d8471bbe4391bcc0cd7ff3991022633349d9571c76a77bb1c",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 3234,
+          "gate_counts": {
+            "cx": 3056,
+            "global": 1,
+            "h": 1040,
+            "measure": 9,
+            "reset": 9,
+            "ry": 273,
+            "rz": 67,
+            "t": 1848,
+            "tdg": 1386,
+            "x": 576
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 9,
+          "primitive_dependency_depth": 5232,
+          "primitive_operations": 8265,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 340
+        },
+        "measured_QASM": {
+          "bytes": 1825,
+          "sha256": "189a4dde8b22ae59cab391792275681bb848135c2b6187f7c907da1cb5270d54"
+        },
+        "source": {
+          "bytes": 6032,
+          "sha256": "7e71543ee77bb0d35e5da39d2300555f5f63925d53e57a3d8846dcef401601e0"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 362287,
+        "source_raw_sha256": "c15781a4a220b80f809bc4154aa44bd85c5dd6c82c061b0c52fc5da85d0f41e5"
+      },
+      "input": {
+        "Pauli_candidates_inspected": 32,
+        "QRAM_or_free_oracle": false,
+        "dimension": 8,
+        "distinct_row_offsets": 4,
+        "exact_Walsh_add_subtract_operations": 96,
+        "input_entries_read": 32,
+        "input_storage_complex_pairs": 32,
+        "nonzero_Pauli_terms": 7,
+        "nonzero_entries": 32,
+        "preprocessing_seconds": 0.0002577499999460997
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 133048606275,
+        "all_capped_readout_bits": 144880515,
+        "all_capped_resets": 144880515,
+        "attempts_per_slot": 1209,
+        "capped_attempts": 16097835,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "577202515311053402427291/15111572745182864683827200",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 3234,
+          "gate_counts": {
+            "cx": 3056,
+            "global": 1,
+            "h": 1040,
+            "measure": 9,
+            "reset": 9,
+            "ry": 273,
+            "rz": 67,
+            "t": 1848,
+            "tdg": 1386,
+            "x": 576
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 9,
+          "primitive_dependency_depth": 5232,
+          "primitive_operations": 8265,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 340
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "n": 3,
+      "status": "generated_not_simulated"
+    },
+    {
+      "algorithm": "hhl",
+      "bounds": {
+        "acceptance_lower": "56468713806953983/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "1238553329570499418345/151115727451828646838272",
+        "conditional_trace_distance_upper": "1238553329570499418345/302231454903657293676544",
+        "details": {
+          "QFT": {
+            "Clifford_T_definitions_assumed_exact_logical": true,
+            "backend_or_physical_error_certified": false,
+            "forward_and_inverse_trial_operator_error": "20026272825086817/20282409603651670423947251286016",
+            "method": "Machin alternating-series pi enclosure; exact half-angle CP primitive identity; telescoping norms",
+            "one_inverse_QFT_operator_error": "20026272825086817/40564819207303340847894502572032"
+          },
+          "table": {
+            "Fourier_clock_support": 32,
+            "all_M_flag_bins_checked": 64,
+            "global_ideal_flag_bound": "3/4",
+            "half_support_alias_free": true,
+            "ideal_kernel_identity": "finite supported-clock Fourier orthogonality gives target p(B)",
+            "maximum_flag_amplitude_error": "456873767/604462909807314587353088",
+            "method": "exact source Gray angles and Taylor/Machin roots versus exact compensated Chebyshev table",
+            "physical_or_backend_error_certified": false
+          }
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "49100329/1208925819614629174706176",
+        "loaded_gap_lower": "906694364710971764469909/2115620184325601055735808",
+        "matrix_loading_operator_error": "16651389/302231454903657293676544",
+        "normalized_inverse_input_perturbation_norm_bound": "681710977/1208925819614629174706176",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "3/7",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "526851603/302231454903657293676544"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 14322,
+        "gate_counts": {
+          "cx": 13178,
+          "global": 1,
+          "h": 4610,
+          "p": 90,
+          "ry": 939,
+          "rz": 7,
+          "t": 7161,
+          "tdg": 7161,
+          "x": 1860,
+          "z": 62
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 15,
+        "primitive_dependency_depth": 22612,
+        "primitive_operations": 35069,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 1036
+      },
+      "exports": {
+        "QASM_raw_bytes": 400888,
+        "QASM_raw_sha256": "0e0c4238b4ce461ec7f7ec6dde2ece286110586d338ee3a6fa5b396a3105f917",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 14322,
+          "gate_counts": {
+            "cx": 13178,
+            "global": 1,
+            "h": 4610,
+            "measure": 15,
+            "p": 90,
+            "reset": 15,
+            "ry": 939,
+            "rz": 7,
+            "t": 7161,
+            "tdg": 7161,
+            "x": 1860,
+            "z": 62
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 15,
+          "primitive_dependency_depth": 22614,
+          "primitive_operations": 35099,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 1036
+        },
+        "measured_QASM": {
+          "bytes": 5584,
+          "sha256": "6faed5231104f24abbece98d787d67dfd3175d034aee39c41194c78d9d1ed823"
+        },
+        "source": {
+          "bytes": 16932,
+          "sha256": "7fe58eb44b030f17de45cefc89ae537783f70083402c9c556d892acf760c9c74"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 1522889,
+        "source_raw_sha256": "5a33a9e83fb173c5f62d936c301dc3c038f3879bbfbd2b0b282d0d688dede881"
+      },
+      "input": {
+        "Pauli_candidates_inspected": 32,
+        "QRAM_or_free_oracle": false,
+        "dimension": 8,
+        "distinct_row_offsets": 4,
+        "exact_Walsh_add_subtract_operations": 96,
+        "input_entries_read": 32,
+        "input_storage_complex_pairs": 32,
+        "nonzero_Pauli_terms": 7,
+        "nonzero_entries": 32,
+        "preprocessing_seconds": 0.0002577499999460997
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 2259136956290,
+        "all_capped_readout_bits": 965470650,
+        "all_capped_resets": 965470650,
+        "attempts_per_slot": 4834,
+        "capped_attempts": 64364710,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "144300628828133970587329/3777893186295716170956800",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 14322,
+          "gate_counts": {
+            "cx": 13178,
+            "global": 1,
+            "h": 4610,
+            "measure": 15,
+            "p": 90,
+            "reset": 15,
+            "ry": 939,
+            "rz": 7,
+            "t": 7161,
+            "tdg": 7161,
+            "x": 1860,
+            "z": 62
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 15,
+          "primitive_dependency_depth": 22614,
+          "primitive_operations": 35099,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 1036
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "n": 3,
+      "status": "generated_not_simulated"
+    },
+    {
+      "algorithm": "qsvt",
+      "bounds": {
+        "acceptance_lower": "225874855227823835/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "4954213318223744425545/604462909807314587353088",
+        "conditional_trace_distance_upper": "4954213318223744425545/1208925819614629174706176",
+        "details": {
+          "exact_ideal_signal_phase_error": "1875512995/1208925819614629174706176",
+          "projector_lowering": "literal RZ/CRZ half-angle identity and clean AND uncompute; binary power-of-two phase multiples exact"
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "10246973/75557863725914323419136",
+        "loaded_gap_lower": "1813388729421943465878141/4231240368651202111471616",
+        "matrix_loading_operator_error": "42311589/604462909807314587353088",
+        "normalized_inverse_input_perturbation_norm_bound": "301171375/302231454903657293676544",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "3/7",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "1875512995/1208925819614629174706176"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 6720,
+        "gate_counts": {
+          "cx": 6380,
+          "global": 1,
+          "h": 2074,
+          "ry": 585,
+          "rz": 75,
+          "t": 3840,
+          "tdg": 2880,
+          "x": 1034
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 12,
+        "primitive_dependency_depth": 10628,
+        "primitive_operations": 16869,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 660
+      },
+      "exports": {
+        "QASM_raw_bytes": 195066,
+        "QASM_raw_sha256": "9ccb18fee57d5d7cbcdd105d7036ac2b75a34eda50f271a34a4481e4c9055af4",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 6720,
+          "gate_counts": {
+            "cx": 6380,
+            "global": 1,
+            "h": 2074,
+            "measure": 12,
+            "reset": 12,
+            "ry": 585,
+            "rz": 75,
+            "t": 3840,
+            "tdg": 2880,
+            "x": 1034
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 12,
+          "primitive_dependency_depth": 10630,
+          "primitive_operations": 16893,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 660
+        },
+        "measured_QASM": {
+          "bytes": 2870,
+          "sha256": "b8aab875d9332ce4a83f8368d2e2f22bbf5d5a1f4560e99ba7314f37f4dbd97e"
+        },
+        "source": {
+          "bytes": 12219,
+          "sha256": "a8ab2c6bedff6d6dc4b1f7d7e625bcefc92432ca9d211ec81b3a694d97c06e79"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 736882,
+        "source_raw_sha256": "ba80653755676f17c8ecc79006b617cca9d5d5c1a5545cce3a14c8e2c260d0ef"
+      },
+      "input": {
+        "Pauli_candidates_inspected": 80,
+        "QRAM_or_free_oracle": false,
+        "dimension": 16,
+        "distinct_row_offsets": 5,
+        "exact_Walsh_add_subtract_operations": 320,
+        "input_entries_read": 80,
+        "input_storage_complex_pairs": 80,
+        "nonzero_Pauli_terms": 9,
+        "nonzero_entries": 80,
+        "preprocessing_seconds": 0.0005390000005718321
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 271940726655,
+        "all_capped_readout_bits": 193174020,
+        "all_capped_resets": 193174020,
+        "attempts_per_slot": 1209,
+        "capped_attempts": 16097835,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "577202515311079551153441/15111572745182864683827200",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 6720,
+          "gate_counts": {
+            "cx": 6380,
+            "global": 1,
+            "h": 2074,
+            "measure": 12,
+            "reset": 12,
+            "ry": 585,
+            "rz": 75,
+            "t": 3840,
+            "tdg": 2880,
+            "x": 1034
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 12,
+          "primitive_dependency_depth": 10630,
+          "primitive_operations": 16893,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 660
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "n": 4,
+      "status": "generated_not_simulated"
+    },
+    {
+      "algorithm": "hhl",
+      "bounds": {
+        "acceptance_lower": "56468713806953983/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "2477106659141521811213/302231454903657293676544",
+        "conditional_trace_distance_upper": "2477106659141521811213/604462909807314587353088",
+        "details": {
+          "QFT": {
+            "Clifford_T_definitions_assumed_exact_logical": true,
+            "backend_or_physical_error_certified": false,
+            "forward_and_inverse_trial_operator_error": "20026272825086817/20282409603651670423947251286016",
+            "method": "Machin alternating-series pi enclosure; exact half-angle CP primitive identity; telescoping norms",
+            "one_inverse_QFT_operator_error": "20026272825086817/40564819207303340847894502572032"
+          },
+          "table": {
+            "Fourier_clock_support": 32,
+            "all_M_flag_bins_checked": 64,
+            "global_ideal_flag_bound": "3/4",
+            "half_support_alias_free": true,
+            "ideal_kernel_identity": "finite supported-clock Fourier orthogonality gives target p(B)",
+            "maximum_flag_amplitude_error": "456873767/604462909807314587353088",
+            "method": "exact source Gray angles and Taylor/Machin roots versus exact compensated Chebyshev table",
+            "physical_or_backend_error_certified": false
+          }
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "10246973/75557863725914323419136",
+        "loaded_gap_lower": "1813388729421943465878141/4231240368651202111471616",
+        "matrix_loading_operator_error": "42311589/604462909807314587353088",
+        "normalized_inverse_input_perturbation_norm_bound": "301171375/302231454903657293676544",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "3/7",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "526851603/302231454903657293676544"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 26474,
+        "gate_counts": {
+          "cx": 24618,
+          "global": 1,
+          "h": 8206,
+          "p": 90,
+          "ry": 1939,
+          "rz": 15,
+          "t": 13237,
+          "tdg": 13237,
+          "x": 3348,
+          "z": 62
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 18,
+        "primitive_dependency_depth": 41334,
+        "primitive_operations": 64753,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 2044
+      },
+      "exports": {
+        "QASM_raw_bytes": 756389,
+        "QASM_raw_sha256": "5fd07740d5b1ed4abc6ec3609a4824cdc2946d8968d3235cfd62634fb5241e49",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 26474,
+          "gate_counts": {
+            "cx": 24618,
+            "global": 1,
+            "h": 8206,
+            "measure": 18,
+            "p": 90,
+            "reset": 18,
+            "ry": 1939,
+            "rz": 15,
+            "t": 13237,
+            "tdg": 13237,
+            "x": 3348,
+            "z": 62
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 18,
+          "primitive_dependency_depth": 41336,
+          "primitive_operations": 64789,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 2044
+        },
+        "measured_QASM": {
+          "bytes": 8556,
+          "sha256": "1e71dcf9aa95077f5845baaf3ccd18ac9c58b120dac327be6614af890ff794c7"
+        },
+        "source": {
+          "bytes": 41490,
+          "sha256": "af8762fa901e68962dd7195617e4bf90618c2c3053437e75aea1691d4f9b11b6"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 2821217,
+        "source_raw_sha256": "1a8f1482b23ac8a6523dc573754e6db0bc6b9ba9ce3e19a1c95b58a9a64c0256"
+      },
+      "input": {
+        "Pauli_candidates_inspected": 80,
+        "QRAM_or_free_oracle": false,
+        "dimension": 16,
+        "distinct_row_offsets": 5,
+        "exact_Walsh_add_subtract_operations": 320,
+        "input_entries_read": 80,
+        "input_storage_complex_pairs": 80,
+        "nonzero_Pauli_terms": 9,
+        "nonzero_entries": 80,
+        "preprocessing_seconds": 0.0005390000005718321
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 4170125196190,
+        "all_capped_readout_bits": 1158564780,
+        "all_capped_resets": 1158564780,
+        "attempts_per_slot": 4834,
+        "capped_attempts": 64364710,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "288601257656281015537733/7555786372591432341913600",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 26474,
+          "gate_counts": {
+            "cx": 24618,
+            "global": 1,
+            "h": 8206,
+            "measure": 18,
+            "p": 90,
+            "reset": 18,
+            "ry": 1939,
+            "rz": 15,
+            "t": 13237,
+            "tdg": 13237,
+            "x": 3348,
+            "z": 62
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 18,
+          "primitive_dependency_depth": 41336,
+          "primitive_operations": 64789,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 2044
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "n": 4,
+      "status": "generated_not_simulated"
+    },
+    {
+      "algorithm": "qsvt",
+      "bounds": {
+        "acceptance_lower": "225874855227823835/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "4954213318223231310539/604462909807314587353088",
+        "conditional_trace_distance_upper": "4954213318223231310539/1208925819614629174706176",
+        "details": {
+          "exact_ideal_signal_phase_error": "1875512995/1208925819614629174706176",
+          "projector_lowering": "literal RZ/CRZ half-angle identity and clean AND uncompute; binary power-of-two phase multiples exact"
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "46645333/302231454903657293676544",
+        "loaded_gap_lower": "3626777458843887230547327/8462480737302404222943232",
+        "matrix_loading_operator_error": "41938743/1208925819614629174706176",
+        "normalized_inverse_input_perturbation_norm_bound": "948127997/1208925819614629174706176",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "3/7",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "1875512995/1208925819614629174706176"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 9380,
+        "gate_counts": {
+          "cx": 8932,
+          "global": 1,
+          "h": 2910,
+          "ry": 633,
+          "rz": 123,
+          "t": 5360,
+          "tdg": 4020,
+          "x": 1300
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 14,
+        "primitive_dependency_depth": 14791,
+        "primitive_operations": 23279,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 756
+      },
+      "exports": {
+        "QASM_raw_bytes": 281671,
+        "QASM_raw_sha256": "ab66f33ee64af6f4842d57a615f2242281b572d51aeb501b601d9fa28d3c9a11",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 9380,
+          "gate_counts": {
+            "cx": 8932,
+            "global": 1,
+            "h": 2910,
+            "measure": 14,
+            "reset": 14,
+            "ry": 633,
+            "rz": 123,
+            "t": 5360,
+            "tdg": 4020,
+            "x": 1300
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 14,
+          "primitive_dependency_depth": 14793,
+          "primitive_operations": 23307,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 756
+        },
+        "measured_QASM": {
+          "bytes": 4238,
+          "sha256": "89d5d903a6fbb481c5b788f13510df48220071437bbf063db7dfd7f4f0436625"
+        },
+        "source": {
+          "bytes": 18444,
+          "sha256": "5609c523e4649d69dc57c7908c79679299b5c3c9ba8ae6d1c01d1a8dd201bcc9"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 1032032,
+        "source_raw_sha256": "d8878ce54119ef425b854783489a4b13dca40e2d043bc220ea6bd67f2e66eaf3"
+      },
+      "input": {
+        "Pauli_candidates_inspected": 448,
+        "QRAM_or_free_oracle": false,
+        "dimension": 64,
+        "distinct_row_offsets": 7,
+        "exact_Walsh_add_subtract_operations": 2688,
+        "input_entries_read": 448,
+        "input_storage_complex_pairs": 448,
+        "nonzero_Pauli_terms": 13,
+        "nonzero_entries": 448,
+        "preprocessing_seconds": 0.003614915998696233
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 375192240345,
+        "all_capped_readout_bits": 225369690,
+        "all_capped_resets": 225369690,
+        "attempts_per_slot": 1209,
+        "capped_attempts": 16097835,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "577202515311066723278291/15111572745182864683827200",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 9380,
+          "gate_counts": {
+            "cx": 8932,
+            "global": 1,
+            "h": 2910,
+            "measure": 14,
+            "reset": 14,
+            "ry": 633,
+            "rz": 123,
+            "t": 5360,
+            "tdg": 4020,
+            "x": 1300
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 14,
+          "primitive_dependency_depth": 14793,
+          "primitive_operations": 23307,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 756
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "n": 6,
+      "status": "generated_not_simulated"
+    },
+    {
+      "algorithm": "hhl",
+      "bounds": {
+        "acceptance_lower": "56468713806953983/18446744073709551616",
+        "actual_complete_primitive_pattern_checked": true,
+        "all_source_angles_counted": true,
+        "conditional_Pauli_bias_upper": "1238553329570632626855/151115727451828646838272",
+        "conditional_trace_distance_upper": "1238553329570632626855/302231454903657293676544",
+        "details": {
+          "QFT": {
+            "Clifford_T_definitions_assumed_exact_logical": true,
+            "backend_or_physical_error_certified": false,
+            "forward_and_inverse_trial_operator_error": "20026272825086817/20282409603651670423947251286016",
+            "method": "Machin alternating-series pi enclosure; exact half-angle CP primitive identity; telescoping norms",
+            "one_inverse_QFT_operator_error": "20026272825086817/40564819207303340847894502572032"
+          },
+          "table": {
+            "Fourier_clock_support": 32,
+            "all_M_flag_bins_checked": 64,
+            "global_ideal_flag_bound": "3/4",
+            "half_support_alias_free": true,
+            "ideal_kernel_identity": "finite supported-clock Fourier orthogonality gives target p(B)",
+            "maximum_flag_amplitude_error": "456873767/604462909807314587353088",
+            "method": "exact source Gray angles and Taylor/Machin roots versus exact compensated Chebyshev table",
+            "physical_or_backend_error_certified": false
+          }
+        },
+        "gate_model": "exact mathematical Clifford/T and exp of recorded binary arbitrary angles; hardware and numerical simulator errors separate",
+        "input_vector_norm_error": "46645333/302231454903657293676544",
+        "loaded_gap_lower": "3626777458843887230547327/8462480737302404222943232",
+        "matrix_loading_operator_error": "41938743/1208925819614629174706176",
+        "normalized_inverse_input_perturbation_norm_bound": "948127997/1208925819614629174706176",
+        "physical_synthesis_or_backend_roundoff_certified": false,
+        "selected_interval_gap": "3/10",
+        "target_gap_lower": "3/7",
+        "target_relative_inverse_error": "38941611811810745401/9502521783573548525401",
+        "whole_source_approximation_error": "526851603/302231454903657293676544"
+      },
+      "counts": {
+        "explicit_T_or_Tdag": 38626,
+        "gate_counts": {
+          "cx": 35306,
+          "global": 1,
+          "h": 11926,
+          "p": 90,
+          "ry": 1987,
+          "rz": 63,
+          "t": 19313,
+          "tdg": 19313,
+          "x": 4216,
+          "z": 62
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 20,
+        "primitive_dependency_depth": 59302,
+        "primitive_operations": 92277,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 2140
+      },
+      "exports": {
+        "QASM_raw_bytes": 1113520,
+        "QASM_raw_sha256": "aaaeaf0b7d3f9ab27bdad92ac4baca3d412b5c7f0b9010500c6b9f8f32f6c61e",
+        "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+        "logical_trial": {
+          "explicit_T_or_Tdag": 38626,
+          "gate_counts": {
+            "cx": 35306,
+            "global": 1,
+            "h": 11926,
+            "measure": 20,
+            "p": 90,
+            "reset": 20,
+            "ry": 1987,
+            "rz": 63,
+            "t": 19313,
+            "tdg": 19313,
+            "x": 4216,
+            "z": 62
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 20,
+          "primitive_dependency_depth": 59304,
+          "primitive_operations": 92317,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 2140
+        },
+        "measured_QASM": {
+          "bytes": 12051,
+          "sha256": "3dde9e4d5b181886b23a9aab6984e7023da5e7708470e8f2f51357d66eefdd05"
+        },
+        "source": {
+          "bytes": 62940,
+          "sha256": "2d0c4597948c68342706f77d864fabb20434ce947f6ecb80e57650e4b8b580c1"
+        },
+        "source_global_phase_actions_retained": true,
+        "source_raw_bytes": 4059676,
+        "source_raw_sha256": "b435a906918a7c068c849cdc9d7ae2b5bd56ce8c08c92d579d230e36b08ae500"
+      },
+      "input": {
+        "Pauli_candidates_inspected": 448,
+        "QRAM_or_free_oracle": false,
+        "dimension": 64,
+        "distinct_row_offsets": 7,
+        "exact_Walsh_add_subtract_operations": 2688,
+        "input_entries_read": 448,
+        "input_storage_complex_pairs": 448,
+        "nonzero_Pauli_terms": 13,
+        "nonzero_entries": 448,
+        "preprocessing_seconds": 0.003614915998696233
+      },
+      "mean_plan": {
+        "Hoeffding_and_abort_certification": "positive exact rational exponential series; abort uses(1-p)^R<=exp(-Rp)",
+        "accepted_samples": 13315,
+        "all_capped_primitive_operations": 5941956933070,
+        "all_capped_readout_bits": 1287294200,
+        "all_capped_resets": 1287294200,
+        "attempts_per_slot": 4834,
+        "capped_attempts": 64364710,
+        "classical_filter_decode_compilation_timing_is_separate": true,
+        "complete_error_upper": "144300628828137300800079/3777893186295716170956800",
+        "complete_trial": {
+          "explicit_T_or_Tdag": 38626,
+          "gate_counts": {
+            "cx": 35306,
+            "global": 1,
+            "h": 11926,
+            "measure": 20,
+            "p": 90,
+            "reset": 20,
+            "ry": 1987,
+            "rz": 63,
+            "t": 19313,
+            "tdg": 19313,
+            "x": 4216,
+            "z": 62
+          },
+          "global_phase_actions": 1,
+          "logical_wires": 20,
+          "primitive_dependency_depth": 59304,
+          "primitive_operations": 92317,
+          "source_synthesis_is_complete": false,
+          "unsynthesized_rotations": 2140
+        },
+        "conditional_plan_not_sampled_or_hardware_validated": true,
+        "empty_slot_failure": "1/200",
+        "sampling_error": "3/100",
+        "sampling_failure": "1/200",
+        "total_ideal_failure_upper": "1/100"
+      },
+      "n": 6,
+      "status": "generated_not_simulated"
+    }
+  ],
+  "small_circuit": {
+    "counts": {
+      "explicit_T_or_Tdag": 14,
+      "gate_counts": {
+        "cx": 16,
+        "h": 6,
+        "ry": 6,
+        "t": 8,
+        "tdg": 6,
+        "x": 8
+      },
+      "global_phase_actions": 0,
+      "logical_wires": 4,
+      "primitive_dependency_depth": 33,
+      "primitive_operations": 50,
+      "source_synthesis_is_complete": false,
+      "unsynthesized_rotations": 6
+    },
+    "exports": {
+      "QASM_raw_bytes": 837,
+      "QASM_raw_sha256": "ad31cf31f5c1cd06bf75a96955cb65210e3d29c46a87f59b8af8b927a0023cf8",
+      "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+      "logical_trial": {
+        "explicit_T_or_Tdag": 14,
+        "gate_counts": {
+          "cx": 16,
+          "h": 6,
+          "measure": 4,
+          "reset": 4,
+          "ry": 6,
+          "t": 8,
+          "tdg": 6,
+          "x": 8
+        },
+        "global_phase_actions": 0,
+        "logical_wires": 4,
+        "primitive_dependency_depth": 35,
+        "primitive_operations": 58,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 6
+      },
+      "measured_QASM": {
+        "bytes": 241,
+        "sha256": "4fd4aaa36a212cb7203a6344786fb23a98d8651de4b4292e912968d14b2d007c"
+      },
+      "source": {
+        "bytes": 477,
+        "sha256": "28137872181190fd490da477317de373c8345f1e4a648dd4d193820a6b7c34e4"
+      },
+      "source_global_phase_actions_retained": true,
+      "source_raw_bytes": 2846,
+      "source_raw_sha256": "ea0ef3119c4ac5c9fd94d3dae8b22b1c906355b7a499a07250aa5785721ba09b"
+    },
+    "task": "one actual access for A=3I+X+Z, not a solved inverse"
+  },
+  "small_inverse": {
+    "comparison": {
+      "Z_actual": 0.6009368867506489,
+      "Z_bias": 0.12685117887539643,
+      "Z_classical": 0.4740857078752525,
+      "absolute_branch_error_vs_independent_signal": 1.683965335188277e-15,
+      "acceptance": 0.27245800694938543,
+      "backend": "Qiskit Statevector CPU",
+      "conditional_state_normalization_from_actual_acceptance": true,
+      "eigenvalues_of_normalized_reference": [
+        0.4482427930511552,
+        0.8561050330358012
+      ],
+      "fitted_global_phase_or_repaired_branch": false,
+      "full_state_renormalized": false,
+      "independent_signal_acceptance": 0.2724580069493874,
+      "input_norm_residual": 1.1102230246251565e-16,
+      "logical_wires": 5,
+      "normalized_solution_trace_distance": 0.12696095247663475,
+      "primitive_operations": 153,
+      "scalar_work_upper": 4896,
+      "source_simulated": true,
+      "state_norm_residual": 3.885780586188048e-15
+    },
+    "counts": {
+      "explicit_T_or_Tdag": 49,
+      "gate_counts": {
+        "cx": 51,
+        "global": 1,
+        "h": 20,
+        "measure": 5,
+        "reset": 5,
+        "ry": 7,
+        "rz": 7,
+        "s": 1,
+        "sdg": 1,
+        "t": 28,
+        "tdg": 21,
+        "x": 16
+      },
+      "global_phase_actions": 1,
+      "logical_wires": 5,
+      "primitive_dependency_depth": 97,
+      "primitive_operations": 163,
+      "source_synthesis_is_complete": false,
+      "unsynthesized_rotations": 14
+    },
+    "exports": {
+      "QASM_raw_bytes": 2171,
+      "QASM_raw_sha256": "1895ea661731b0eddd5af55edd1b91509fe5f24d4855739d90cd6d7a9c1778b9",
+      "QASM_scope": "complete measured trial; global input phase may be omitted by QASM2; use exact primitiveJSON/Python for coherent control",
+      "logical_trial": {
+        "explicit_T_or_Tdag": 49,
+        "gate_counts": {
+          "cx": 51,
+          "global": 1,
+          "h": 20,
+          "measure": 5,
+          "reset": 5,
+          "ry": 7,
+          "rz": 7,
+          "s": 1,
+          "sdg": 1,
+          "t": 28,
+          "tdg": 21,
+          "x": 16
+        },
+        "global_phase_actions": 1,
+        "logical_wires": 5,
+        "primitive_dependency_depth": 97,
+        "primitive_operations": 163,
+        "source_synthesis_is_complete": false,
+        "unsynthesized_rotations": 14
+      },
+      "measured_QASM": {
+        "bytes": 453,
+        "sha256": "4db253214cf9fc53e1692d4a73f9f1e9e0044976133cc400e3cc57d719fb092c"
+      },
+      "source": {
+        "bytes": 1981,
+        "sha256": "9b95f54d94af99c0b6122786970729a7a51182f587d799645eed1cc95689a3e0"
+      },
+      "source_global_phase_actions_retained": true,
+      "source_raw_bytes": 10262,
+      "source_raw_sha256": "660afc14c1bd1fe27655f635117292560adcd382b2d367a62ab6ae946cb7d472"
+    },
+    "polynomial": {
+      "b": 1,
+      "complete_workload_optimality_claimed": false,
+      "construction": "c[1-T_b((1+delta\u00b2-2x\u00b2)/(1-delta\u00b2))/T_b(s0)]/x",
+      "degree": 1,
+      "degree_scaling": "O(delta^-1 log(1/error)), before the bounded degree63 refusal",
+      "delta": "3/10",
+      "global_squared_magnitude_bound_exact": "20/27",
+      "relative_inverse_error_exact": "91/109",
+      "scale": "1/3",
+      "success_lower_exact": "36/11881",
+      "uniform_Pauli_bias_exact": "182/109"
+    },
+    "status": "bounded_CPU_demo_checked",
+    "target_accuracy_met": false,
+    "task": "complete one-query coarse QSVT illustration; default inverse accuracy is not claimed"
+  },
+  "source_commit": null,
+  "source_identity_scope": "new source file hashes; no old commit acceptance transferred",
+  "source_modules": {
+    "__init__.py": {
+      "bytes": 386,
+      "sha256": "5dd0e21bf5e836c014ef6ed0323be6a5db06af824895bde80f479a1aee21f341"
+    },
+    "__main__.py": {
+      "bytes": 29,
+      "sha256": "cf7390a2508a0fcad4777a4a629fc5212ab655cb45845975995f835676a834e3"
+    },
+    "access_certificate.py": {
+      "bytes": 5747,
+      "sha256": "ded577ec9e040ebb7d5f267fda241fddc67d034032f372ffc6c794cf1d1e6bd1"
+    },
+    "chebyshev_inverse.py": {
+      "bytes": 7318,
+      "sha256": "140eb92ec7025dc20b8a913bfaf422b9830982767ac861ac3afd59ac1d9e1749"
+    },
+    "cli.py": {
+      "bytes": 13575,
+      "sha256": "807f6099bff9df0ef9489a7ea31eac404d3f17d0ad6782a5bd4b0f6e8511cc3e"
+    },
+    "ideal_phase_certificate.py": {
+      "bytes": 12343,
+      "sha256": "1ecb5a104628ef468ae94d40a8e9df1b1529e6625f7f16fa7498bb4a45e2aacc"
+    },
+    "inverse_algorithms.py": {
+      "bytes": 10836,
+      "sha256": "caae5b53ea153e0588c86777d1a59d5ebe9c01e002c6168963216b9e42e37006"
+    },
+    "matrix_access.py": {
+      "bytes": 21068,
+      "sha256": "e0dc5d5c65d6afb0b3c20cd44357e95622acf1b8cae3000f8fb5d621200dc920"
+    },
+    "output_certificate.py": {
+      "bytes": 8799,
+      "sha256": "1758cb7535517d4510554e95fb183e4bdfcd8e2b8b979e7e7ecdfc984a143e84"
+    }
+  },
+  "source_modules_after": {
+    "__init__.py": {
+      "bytes": 386,
+      "sha256": "5dd0e21bf5e836c014ef6ed0323be6a5db06af824895bde80f479a1aee21f341"
+    },
+    "__main__.py": {
+      "bytes": 29,
+      "sha256": "cf7390a2508a0fcad4777a4a629fc5212ab655cb45845975995f835676a834e3"
+    },
+    "access_certificate.py": {
+      "bytes": 5747,
+      "sha256": "ded577ec9e040ebb7d5f267fda241fddc67d034032f372ffc6c794cf1d1e6bd1"
+    },
+    "chebyshev_inverse.py": {
+      "bytes": 7318,
+      "sha256": "140eb92ec7025dc20b8a913bfaf422b9830982767ac861ac3afd59ac1d9e1749"
+    },
+    "cli.py": {
+      "bytes": 13575,
+      "sha256": "807f6099bff9df0ef9489a7ea31eac404d3f17d0ad6782a5bd4b0f6e8511cc3e"
+    },
+    "ideal_phase_certificate.py": {
+      "bytes": 12343,
+      "sha256": "1ecb5a104628ef468ae94d40a8e9df1b1529e6625f7f16fa7498bb4a45e2aacc"
+    },
+    "inverse_algorithms.py": {
+      "bytes": 10836,
+      "sha256": "caae5b53ea153e0588c86777d1a59d5ebe9c01e002c6168963216b9e42e37006"
+    },
+    "matrix_access.py": {
+      "bytes": 21068,
+      "sha256": "e0dc5d5c65d6afb0b3c20cd44357e95622acf1b8cae3000f8fb5d621200dc920"
+    },
+    "output_certificate.py": {
+      "bytes": 8799,
+      "sha256": "1758cb7535517d4510554e95fb183e4bdfcd8e2b8b979e7e7ecdfc984a143e84"
+    }
+  },
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4",
+    "qiskit": "2.6.2",
+    "scipy": "1.18.1"
+  }
+}

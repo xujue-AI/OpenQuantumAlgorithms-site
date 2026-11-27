@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Explore QSP / QSVT Polynomial Approximations</title>
+  <style>
+    :root { color-scheme: light dark; --bg:#fafcfb; --ink:#172b3a; --muted:#5b6e7c; --line:#dfe8eb; --accent:#087e8b; --target:#c05621; --wash:#edf5f5; }
+    @media(prefers-color-scheme:dark){ :root:not(.light){--bg:#132126;--ink:#e4eef1;--muted:#adbec7;--line:#354751;--accent:#70c9cd;--target:#f6ad55;--wash:#1d3438} }
+    :root.dark{ --bg:#132126;--ink:#e4eef1;--muted:#adbec7;--line:#354751;--accent:#70c9cd;--target:#f6ad55;--wash:#1d3438 }
+    :root.light{ --bg:#fafcfb;--ink:#172b3a;--muted:#5b6e7c;--line:#dfe8eb;--accent:#087e8b;--target:#c05621;--wash:#edf5f5 }
+    *{box-sizing:border-box} body{margin:0;padding:24px;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+    h1{font-size:22px;margin:0 0 5px;font-weight:650;letter-spacing:-.4px} p{margin:0 0 16px;color:var(--muted)}
+    .controls{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px;padding:16px 0;border-block:1px solid var(--line)}
+    label{display:block;font-size:13px;font-weight:600;margin-bottom:6px} select,input{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px}
+    input[type=range]{accent-color:var(--accent);padding:6px 0}
+    .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:18px 0}
+    .value{display:block;font-size:24px;font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700}
+    .caption{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+    svg{width:100%;height:260px;display:block} .legend{display:flex;gap:18px;font-size:12px;color:var(--muted);margin-top:8px}
+    .swatch{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:6px}
+    .foot{font-size:12px;margin-top:12px}
+    @media(max-width:560px){.controls,.metrics{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <h1>Explore QSP &amp; QSVT polynomial transforms</h1>
+  <p>Adjust polynomial degree and scale to see how bounded Chebyshev approximations converge—and where QSVT's |P(x)| ≤ 1 and parity constraints bind.</p>
+  <div class="controls">
+    <div>
+      <label for="fn">Target function f(x) on [-1, 1]</label>
+      <select id="fn">
+        <option value="cos">Hamiltonian evolution: cos(t x) [even]</option>
+        <option value="inv">Matrix inversion: 1/(κ x) on |x| ≥ 1/κ [odd]</option>
+        <option value="step">Threshold filter: tanh(β x) [odd]</option>
+      </select>
+    </div>
+    <div>
+      <label for="param"><span id="param-name">Evolution time t</span>: <output id="param-val">4.0</output></label>
+      <input id="param" type="range" min="1" max="10" step="0.5" value="4">
+    </div>
+    <div>
+      <label for="deg">Polynomial degree d: <output id="deg-val">12</output></label>
+      <input id="deg" type="range" min="2" max="40" step="1" value="12">
+    </div>
+  </div>
+  <div class="metrics" aria-live="polite">
+    <div><strong class="value" id="err">—</strong><span class="caption">Max error on valid domain</span></div>
+    <div><strong class="value" id="maxabs">—</strong><span class="caption">max |P(x)| on [-1, 1] (must ≤ 1)</span></div>
+    <div><strong class="value" id="queries">—</strong><span class="caption">Block-encoding calls (degree d)</span></div>
+  </div>
+  <svg id="chart" viewBox="0 0 720 260" role="img" aria-label="Target function and Chebyshev polynomial approximation"></svg>
+  <div class="legend">
+    <span><i class="swatch" style="background:var(--target)"></i>Target f(x)</span>
+    <span><i class="swatch" style="background:var(--accent)"></i>QSP/QSVT polynomial P<sub>d</sub>(x)</span>
+  </div>
+  <p class="foot">Computes truncated Chebyshev / Jacobi–Anger expansions in-browser on 241 grid points. Exact QSP phase-angle synthesis and block-encoding subnormalization α are analyzed in the QSP and QSVT chapters.</p>
+  <script>
+    (function syncTheme(){try{const p=window.parent&&window.parent.document&&window.parent.document.documentElement;if(!p)return;const a=()=>{const d=p.classList.contains('dark');document.documentElement.classList.toggle('dark',d);document.documentElement.classList.toggle('light',!d)};a();new MutationObserver(a).observe(p,{attributes:true,attributeFilter:['class']});}catch{}})();
+    const fnEl=document.getElementById('fn'), paramEl=document.getElementById('param'), degEl=document.getElementById('deg');
+    const NS='http://www.w3.org/2000/svg';
+    const el=(n,a,t)=>{const e=document.createElementNS(NS,n);for(const[k,v]of Object.entries(a))e.setAttribute(k,v);if(t!==undefined)e.textContent=t;return e};
+    function evalTarget(kind,x,p){
+      if(kind==='cos') return Math.cos(p*x);
+      if(kind==='inv'){ const k=p; const d=1/k; return Math.abs(x)>=d ? (1/(2*k*x)) : (0.5*k*x); }
+      return 0.9*Math.tanh(p*x);
+    }
+    function chebCoeffs(kind,p,d){
+      const M=256;
+      const c=new Array(d+1).fill(0);
+      for(let k=0;k<=d;k++){
+        let s=0;
+        for(let j=0;j<M;j++){
+          const th=Math.PI*(j+0.5)/M;
+          s+=evalTarget(kind,Math.cos(th),p)*Math.cos(k*th);
+        }
+        c[k]=(2/M)*s*(k===0?0.5:1);
+        if(kind==='cos' && k%2===1) c[k]=0;
+        if((kind==='inv'||kind==='step') && k%2===0) c[k]=0;
+      }
+      return c;
+    }
+    function evalCheb(c,x){
+      let t0=1,t1=x,sum=c[0];
+      if(c.length>1) sum+=c[1]*t1;
+      for(let k=2;k<c.length;k++){const tk=2*x*t1-t0;sum+=c[k]*tk;t0=t1;t1=tk;}
+      return sum;
+    }
+    function update(){
+      const kind=fnEl.value, p=Number(paramEl.value), d=Number(degEl.value);
+      document.getElementById('param-name').textContent=kind==='cos'?'Evolution time t':(kind==='inv'?'Condition number κ':'Steepness β');
+      document.getElementById('param-val').value=p.toFixed(1);
+      document.getElementById('deg-val').value=d;
+      const c=chebCoeffs(kind,p,d);
+      const N=240;
+      let maxErr=0, maxAbs=0;
+      const xs=[], ysT=[], ysP=[];
+      for(let i=0;i<=N;i++){
+        const x=-1+2*i/N;
+        const yt=evalTarget(kind,x,p);
+        const yp=evalCheb(c,x);
+        xs.push(x); ysT.push(yt); ysP.push(yp);
+        maxAbs=Math.max(maxAbs,Math.abs(yp));
+        const inDom = (kind!=='inv') || (Math.abs(x)>=1/p);
+        if(inDom) maxErr=Math.max(maxErr,Math.abs(yt-yp));
+      }
+      document.getElementById('err').textContent=maxErr<1e-4?maxErr.toExponential(2):maxErr.toFixed(4);
+      document.getElementById('maxabs').textContent=maxAbs.toFixed(3)+(maxAbs>1?' (>1)':'');
+      document.getElementById('queries').textContent=String(d);
+      const svg=document.getElementById('chart'); svg.replaceChildren();
+      const L=48,W=650,T=16,H=210,B=T+H;
+      const mapX=x=>L+(x+1)*0.5*W, mapY=y=>T+(1-Math.max(-1.25,Math.min(1.25,y)))/(2.5)*H + 0.1*H;
+      if(kind==='inv'){
+        const x1=mapX(-1/p), x2=mapX(1/p);
+        svg.append(el('rect',{x:x1,y:T,width:x2-x1,height:H,fill:'var(--wash)'}));
+      }
+      for(const yv of [-1,-0.5,0,0.5,1]){
+        const y=mapY(yv);
+        svg.append(el('line',{x1:L,y1:y,x2:L+W,y2:y,stroke:'var(--line)','stroke-dasharray':yv===0?'':'3,3'}));
+        svg.append(el('text',{x:L-8,y:y+4,'text-anchor':'end',fill:'var(--muted)','font-size':11},yv.toFixed(1)));
+      }
+      for(const xv of [-1,-0.5,0,0.5,1]){
+        const x=mapX(xv);
+        svg.append(el('line',{x1:x,y1:T,x2:x,y2:B,stroke:'var(--line)','stroke-dasharray':xv===0?'':'3,3'}));
+        svg.append(el('text',{x:x,y:B+16,'text-anchor':'middle',fill:'var(--muted)','font-size':11},xv.toFixed(1)));
+      }
+      const pathOf=ys=>ys.map((y,i)=>`${i?'L':'M'}${mapX(xs[i]).toFixed(1)},${mapY(y).toFixed(1)}`).join(' ');
+      svg.append(el('path',{d:pathOf(ysT),fill:'none',stroke:'var(--target)','stroke-width':2,'stroke-dasharray':'6,4'}));
+      svg.append(el('path',{d:pathOf(ysP),fill:'none',stroke:'var(--accent)','stroke-width':2.4}));
+    }
+    fnEl.addEventListener('change',update); paramEl.addEventListener('input',update); degEl.addEventListener('input',update);
+    update();
+  </script>
+</body>
+</html>
