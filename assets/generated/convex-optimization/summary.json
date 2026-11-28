@@ -215,6 +215,191 @@
       }
     ]
   },
+  "gaw_higher_order_stencil": {
+    "bits_per_coord": 3,
+    "scale": 4.0,
+    "cubic_objective": {
+      "linear": 0.65,
+      "quadratic": 0.4,
+      "cubic": 1.2,
+      "x0": 0.5,
+      "exact_gradient": 1.0
+    },
+    "sin_objective": {
+      "x0": 1.0471975511965976,
+      "exact_gradient": 0.5000000000000001
+    },
+    "cubic_sweep": [
+      {
+        "step_h": 0.02,
+        "forward_rmse": 0.36002321630074396,
+        "forward_circular_error": 0.006918430118675323,
+        "forward_target_prob": 0.9260507048206048,
+        "centered_m1_rmse": 0.0511139164571773,
+        "centered_m1_linear_error": 0.0005671306296013423,
+        "centered_m1_circular_error": 2.9238921069874024e-06,
+        "symmetrized_m1_rmse": 0.005297060955966068,
+        "symmetrized_m1_circular_error": 1.543111105561934e-08,
+        "symmetrized_m1_target_prob": 0.9999917339945202,
+        "gaw_m2_rmse": 8.340750326915709e-16,
+        "gaw_m2_circular_error": 0.0,
+        "gaw_m2_target_prob": 0.9999999999999996,
+        "gaw_m2_ancilla_leakage": 0.0,
+        "classical_forward_fd_error": 0.010080000000002087,
+        "classical_central_fd_error": 8.000000000185636e-05,
+        "classical_gaw_m2_fd_error": 2.6645352591003757e-15
+      },
+      {
+        "step_h": 0.04,
+        "forward_rmse": 0.7172085911477394,
+        "forward_circular_error": 0.06616403653812353,
+        "forward_target_prob": 0.7074954099121241,
+        "centered_m1_rmse": 0.10488946130792356,
+        "centered_m1_linear_error": 0.0025561904812320124,
+        "centered_m1_circular_error": 4.61907340187917e-05,
+        "symmetrized_m1_rmse": 0.021244807830414932,
+        "symmetrized_m1_circular_error": 9.876331374947256e-07,
+        "symmetrized_m1_target_prob": 0.9998677522994341,
+        "gaw_m2_rmse": 6.936168215743425e-16,
+        "gaw_m2_circular_error": 0.0,
+        "gaw_m2_target_prob": 0.9999999999999991,
+        "gaw_m2_ancilla_leakage": 0.0,
+        "classical_forward_fd_error": 0.02031999999999945,
+        "classical_central_fd_error": 0.00031999999999898776,
+        "classical_gaw_m2_fd_error": 1.5543122344752192e-15
+      },
+      {
+        "step_h": 0.08,
+        "forward_rmse": 1.1248586693021891,
+        "forward_circular_error": 0.4354510566000056,
+        "forward_target_prob": 0.18626228122231034,
+        "centered_m1_rmse": 0.22966030143255162,
+        "centered_m1_linear_error": 0.014762436209848184,
+        "centered_m1_circular_error": 0.0007010747152742525,
+        "symmetrized_m1_rmse": 0.0858205446906999,
+        "symmetrized_m1_circular_error": 6.325144769281366e-05,
+        "symmetrized_m1_target_prob": 0.997886182462727,
+        "gaw_m2_rmse": 4.507157111257011e-16,
+        "gaw_m2_circular_error": 0.0,
+        "gaw_m2_target_prob": 0.9999999999999993,
+        "gaw_m2_ancilla_leakage": 0.0,
+        "classical_forward_fd_error": 0.04127999999999998,
+        "classical_central_fd_error": 0.0012800000000001699,
+        "classical_gaw_m2_fd_error": 2.220446049250313e-16
+      },
+      {
+        "step_h": 0.16,
+        "forward_rmse": 1.9860682024702079,
+        "forward_circular_error": 0.8951953293680965,
+        "forward_target_prob": 0.10546935663281819,
+        "centered_m1_rmse": 0.5849643065672245,
+        "centered_m1_linear_error": 0.1258902780751915,
+        "centered_m1_circular_error": 0.008728362555465718,
+        "symmetrized_m1_rmse": 0.3525368202887678,
+        "symmetrized_m1_circular_error": 0.004090107519657327,
+        "symmetrized_m1_target_prob": 0.9667224245202578,
+        "gaw_m2_rmse": 1.3123067355532753e-15,
+        "gaw_m2_circular_error": 0.0,
+        "gaw_m2_target_prob": 0.9999999999999987,
+        "gaw_m2_ancilla_leakage": 0.0,
+        "classical_forward_fd_error": 0.08511999999999986,
+        "classical_central_fd_error": 0.005120000000000013,
+        "classical_gaw_m2_fd_error": 0.0
+      }
+    ],
+    "sin_sweep": [
+      {
+        "step_h": 0.02,
+        "forward_rmse": 0.22337325596187743,
+        "forward_circular_error": 0.00410046599649061,
+        "forward_target_prob": 0.9471506735340564,
+        "symmetrized_m1_rmse": 0.0016694775494223999,
+        "symmetrized_m1_target_prob": 0.9999985655843359,
+        "symmetrized_m1_peak_loss": 1.4344156641366013e-06,
+        "gaw_m2_rmse": 1.7709731517077051e-06,
+        "gaw_m2_target_prob": 0.9999999999987486,
+        "gaw_m2_peak_loss": 1.2514433933574765e-12,
+        "classical_forward_fd_error": 0.008693298033229602,
+        "classical_central_fd_error": 3.3332666670937705e-05,
+        "classical_gaw_m2_fd_error": 2.666537046724926e-09
+      },
+      {
+        "step_h": 0.04,
+        "forward_rmse": 0.4277857707187021,
+        "forward_circular_error": 0.03572333385261883,
+        "forward_target_prob": 0.7951685033703934,
+        "symmetrized_m1_rmse": 0.0066705048857370955,
+        "symmetrized_m1_target_prob": 0.9999770812397412,
+        "symmetrized_m1_peak_loss": 2.2918760258838766e-05,
+        "gaw_m2_rmse": 2.828393797133704e-05,
+        "gaw_m2_target_prob": 0.9999999996809237,
+        "gaw_m2_peak_loss": 3.190763209204306e-10,
+        "classical_forward_fd_error": 0.017451521464850406,
+        "classical_central_fd_error": 0.00013332266707266616,
+        "classical_gaw_m2_fd_error": 4.265854008922432e-08
+      },
+      {
+        "step_h": 0.08,
+        "forward_rmse": 0.66866404211222,
+        "forward_circular_error": 0.2782475842776947,
+        "forward_target_prob": 0.36165453745511733,
+        "symmetrized_m1_rmse": 0.026560064591370804,
+        "symmetrized_m1_target_prob": 0.999635381374284,
+        "symmetrized_m1_peak_loss": 0.0003646186257160178,
+        "gaw_m2_rmse": 0.00044924291889507145,
+        "gaw_m2_target_prob": 0.9999999194337928,
+        "gaw_m2_peak_loss": 8.056620715013452e-08,
+        "classical_forward_fd_error": 0.03515570757636166,
+        "classical_central_fd_error": 0.000533162692670619,
+        "classical_gaw_m2_fd_error": 6.821467335993425e-07
+      },
+      {
+        "step_h": 0.16,
+        "forward_rmse": 0.592990782004602,
+        "forward_circular_error": 0.4970517466834737,
+        "forward_target_prob": 0.1299104890387091,
+        "symmetrized_m1_rmse": 0.10407979367353148,
+        "symmetrized_m1_target_prob": 0.994308980796505,
+        "symmetrized_m1_peak_loss": 0.005691019203495018,
+        "gaw_m2_rmse": 0.006977883027575221,
+        "gaw_m2_target_prob": 0.9999804805372535,
+        "gaw_m2_peak_loss": 1.9519462746475646e-05,
+        "classical_forward_fd_error": 0.07126496103077484,
+        "classical_central_fd_error": 0.002130604330481678,
+        "classical_gaw_m2_fd_error": 1.0889428203597618e-05
+      }
+    ],
+    "cubic_sym_m1_rmse_ratios": [
+      4.010678375616379,
+      4.0396008933456065,
+      4.1078371333964645
+    ],
+    "sin_sym_m1_rmse_ratios": [
+      3.995564293778574,
+      3.9817172832241914,
+      3.9186574006806576
+    ],
+    "sin_gaw_m2_rmse_ratios": [
+      15.970845150342086,
+      15.883322872166332,
+      15.532538709207852
+    ],
+    "cubic_gaw_m2_circuit": {
+      "logical_qubits": 4,
+      "decomposed_depth": 164,
+      "decomposed_total_gates": 219,
+      "decomposed_gate_counts": {
+        "cx": 89,
+        "rz": 61,
+        "t": 29,
+        "tdg": 24,
+        "h": 15,
+        "measure": 4,
+        "ry": 1,
+        "barrier": 1
+      }
+    }
+  },
   "mwu_sdp": {
     "exact_primal_value": 0.1,
     "exact_dual_y": [
@@ -348,6 +533,1056 @@
         0.0
       ],
       "duality_gap": 5.551115123125783e-17
+    }
+  },
+  "qipm_conditioning_audit": {
+    "nondegenerate_lp": {
+      "name": "nondegenerate-3var-2eq",
+      "n_variables": 3,
+      "m_constraints": 2,
+      "exact_optimum_value": 3.0,
+      "exact_x_star": [
+        2.0,
+        1.0,
+        0.0
+      ],
+      "exact_y_star": [
+        1.0,
+        -0.0
+      ],
+      "exact_s_star": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "n_outer_steps": 15,
+      "augmented_kappa_growth_ratio": 3409745.496563706,
+      "schur_factor_kappa_growth_ratio": 1.0639256952291003,
+      "schur_kappa_growth_ratio": 1.1319378849687247,
+      "final_cumulative_qls_proxy_aug": 153152522.35859418,
+      "final_classical_ipm_ops_proxy": 405.0,
+      "last_step_share_of_cumulative_aug": 0.68377170430162,
+      "path": [
+        {
+          "outer_iteration": 0,
+          "mu": 1.0,
+          "duality_gap": 3.0,
+          "exact_n_mu": 3.0,
+          "objective_suboptimality": 0.7606822586277424,
+          "kappa_augmented": 30.71236880780828,
+          "kappa_schur_factor": 5.961252159114583,
+          "kappa_schur": 35.53652730454827,
+          "kappa_scaling_d": 14.12585131139981,
+          "cumulative_qls_proxy_aug": 30.71236880780828,
+          "cumulative_qls_proxy_factor": 5.961252159114583,
+          "cumulative_qls_proxy_schur": 35.53652730454827,
+          "classical_ipm_ops_proxy": 27.0,
+          "primal_residual": 4.440892098500626e-16,
+          "dual_residual": 1.5700924586837752e-16,
+          "centrality_residual": 1.1102230246251565e-16,
+          "newton_centering_iters": 6,
+          "x": [
+            1.4294883060291925,
+            1.1901705646569358,
+            0.3803411293138714
+          ],
+          "y": [
+            0.44111366853788075,
+            -0.14066468674647492
+          ],
+          "s": [
+            0.6995510182085941,
+            0.840215704955069,
+            2.6292186748353568
+          ]
+        },
+        {
+          "outer_iteration": 1,
+          "mu": 0.31622776601683794,
+          "duality_gap": 0.9486832980505138,
+          "exact_n_mu": 0.9486832980505138,
+          "objective_suboptimality": 0.298341015740077,
+          "kappa_augmented": 43.601338432768486,
+          "kappa_schur_factor": 6.117266918892475,
+          "kappa_schur": 37.420954556976234,
+          "kappa_scaling_d": 141.78798402398425,
+          "cumulative_qls_proxy_aug": 74.31370724057676,
+          "cumulative_qls_proxy_factor": 12.078519078007059,
+          "cumulative_qls_proxy_schur": 72.95748186152451,
+          "classical_ipm_ops_proxy": 54.0,
+          "primal_residual": 4.440892098500626e-16,
+          "dual_residual": 4.552252871008668e-16,
+          "centrality_residual": 0.0,
+          "newton_centering_iters": 6,
+          "x": [
+            1.776244238194942,
+            1.0745852539350194,
+            0.14917050787003855
+          ],
+          "y": [
+            0.9382155168196831,
+            -0.1162472081923715
+          ],
+          "s": [
+            0.1780316913726884,
+            0.29427889956505987,
+            2.119908087276503
+          ]
+        },
+        {
+          "outer_iteration": 2,
+          "mu": 0.1,
+          "duality_gap": 0.30000000000000004,
+          "exact_n_mu": 0.30000000000000004,
+          "objective_suboptimality": 0.09856678739674596,
+          "kappa_augmented": 113.19917848444501,
+          "kappa_schur_factor": 6.25450845951648,
+          "kappa_schur": 39.11887607016322,
+          "kappa_scaling_d": 1527.3730925950526,
+          "cumulative_qls_proxy_aug": 187.51288572502176,
+          "cumulative_qls_proxy_factor": 18.333027537523538,
+          "cumulative_qls_proxy_schur": 112.07635793168774,
+          "classical_ipm_ops_proxy": 81.0,
+          "primal_residual": 4.440892098500626e-16,
+          "dual_residual": 4.52094365534559e-16,
+          "centrality_residual": 1.3877787807814457e-17,
+          "newton_centering_iters": 5,
+          "x": [
+            1.9260749094524396,
+            1.0246416968491872,
+            0.0492833936983731
+          ],
+          "y": [
+            0.9937569700869566,
+            -0.04567603071603091
+          ],
+          "s": [
+            0.0519190606290743,
+            0.0975950913451052,
+            2.029081045271059
+          ]
+        },
+        {
+          "outer_iteration": 3,
+          "mu": 0.03162277660168379,
+          "duality_gap": 0.09486832980505137,
+          "exact_n_mu": 0.09486832980505137,
+          "objective_suboptimality": 0.031491886285296644,
+          "kappa_augmented": 339.0960642673608,
+          "kappa_schur_factor": 6.312766326458698,
+          "kappa_schur": 39.851018692470845,
+          "kappa_scaling_d": 15754.478067414811,
+          "cumulative_qls_proxy_aug": 526.6089499923826,
+          "cumulative_qls_proxy_factor": 24.645793863982234,
+          "cumulative_qls_proxy_schur": 151.92737662415857,
+          "classical_ipm_ops_proxy": 108.0,
+          "primal_residual": 0.0,
+          "dual_residual": 4.1777673608052095e-17,
+          "centrality_residual": 0.0,
+          "newton_centering_iters": 5,
+          "x": [
+            1.9763810852860269,
+            1.0078729715713246,
+            0.015745943142648298
+          ],
+          "y": [
+            0.9993750688109753,
+            -0.015375412488170136
+          ],
+          "s": [
+            0.01600034367719486,
+            0.03137575616536506,
+            2.00831263743311
+          ]
+        },
+        {
+          "outer_iteration": 4,
+          "mu": 0.01,
+          "duality_gap": 0.03,
+          "exact_n_mu": 0.03,
+          "objective_suboptimality": 0.009987312876945431,
+          "kappa_augmented": 1054.9897730607577,
+          "kappa_schur_factor": 6.3327993025563725,
+          "kappa_schur": 40.104347006458475,
+          "kappa_scaling_d": 159207.48748086178,
+          "cumulative_qls_proxy_aug": 1581.5987230531402,
+          "cumulative_qls_proxy_factor": 30.97859316653861,
+          "cumulative_qls_proxy_schur": 192.03172363061705,
+          "classical_ipm_ops_proxy": 135.0,
+          "primal_residual": 0.0,
+          "dual_residual": 6.36964854740836e-17,
+          "centrality_residual": 1.1242293031246444e-17,
+          "newton_centering_iters": 4,
+          "x": [
+            1.992509515342291,
+            1.0024968282192364,
+            0.0049936564384727615
+          ],
+          "y": [
+            0.999937500685047,
+            -0.004956297294548951
+          ],
+          "s": [
+            0.005018796609501822,
+            0.009975093904050832,
+            2.0025406479622276
+          ]
+        },
+        {
+          "outer_iteration": 5,
+          "mu": 0.0031622776601683794,
+          "duality_gap": 0.009486832980505138,
+          "exact_n_mu": 0.009486832980505138,
+          "objective_suboptimality": 0.0031610217346274005,
+          "kappa_augmented": 3319.3060057094694,
+          "kappa_schur_factor": 6.339297417162304,
+          "kappa_schur": 40.18669174324066,
+          "kappa_scaling_d": 1597477.673917103,
+          "cumulative_qls_proxy_aug": 4900.90472876261,
+          "cumulative_qls_proxy_factor": 37.317890583700915,
+          "cumulative_qls_proxy_schur": 232.2184153738577,
+          "classical_ipm_ops_proxy": 162.0,
+          "primal_residual": 0.0,
+          "dual_residual": 1.4225790221902088e-17,
+          "centrality_residual": 0.0,
+          "newton_centering_iters": 4,
+          "x": [
+            1.9976292336990291,
+            1.0007902554336572,
+            0.0015805108673136129
+          ],
+          "y": [
+            0.9999937500068405,
+            -0.0015767653165998947
+          ],
+          "s": [
+            0.001583015309759339,
+            0.0031597806263592345,
+            2.000794632651459
+          ]
+        },
+        {
+          "outer_iteration": 6,
+          "mu": 0.001,
+          "duality_gap": 0.003,
+          "exact_n_mu": 0.003,
+          "objective_suboptimality": 0.0009998748125372714,
+          "kappa_augmented": 10479.845971374929,
+          "kappa_schur_factor": 6.341368660180814,
+          "kappa_schur": 40.21295648432341,
+          "kappa_scaling_d": 15992007.498749804,
+          "cumulative_qls_proxy_aug": 15380.750700137538,
+          "cumulative_qls_proxy_factor": 43.65925924388173,
+          "cumulative_qls_proxy_schur": 272.43137185818114,
+          "classical_ipm_ops_proxy": 189.0,
+          "primal_residual": 0.0,
+          "dual_residual": 4.549216839841983e-16,
+          "centrality_residual": 2.168404344971009e-19,
+          "newton_centering_iters": 4,
+          "x": [
+            1.9992500938905973,
+            1.0002499687031343,
+            0.0004999374062685841
+          ],
+          "y": [
+            0.9999993750000683,
+            -0.0004995625469169212
+          ],
+          "s": [
+            0.0005001875468486145,
+            0.000999750093765603,
+            2.00025040627339
+          ]
+        },
+        {
+          "outer_iteration": 7,
+          "mu": 0.00031622776601683794,
+          "duality_gap": 0.0009486832980505137,
+          "exact_n_mu": 0.0009486832980505138,
+          "objective_suboptimality": 0.00031621526008196454,
+          "kappa_augmented": 33123.50660400419,
+          "kappa_schur_factor": 6.342025281829065,
+          "kappa_schur": 40.22128467535904,
+          "kappa_scaling_d": 159974709.27919042,
+          "cumulative_qls_proxy_aug": 48504.257304141734,
+          "cumulative_qls_proxy_factor": 50.001284525710794,
+          "cumulative_qls_proxy_schur": 312.65265653354015,
+          "classical_ipm_ops_proxy": 216.0,
+          "primal_residual": 4.440892098500626e-16,
+          "dual_residual": 4.451894075790006e-16,
+          "centrality_residual": 6.989008372430676e-15,
+          "newton_centering_iters": 3,
+          "x": [
+            1.9997628385549375,
+            1.000079053815021,
+            0.00015810763004118407
+          ],
+          "y": [
+            0.9999999374999985,
+            -0.000158070134490928
+          ],
+          "s": [
+            0.0001581326344924019,
+            0.00031620276898334176,
+            2.0000790975672467
+          ]
+        },
+        {
+          "outer_iteration": 8,
+          "mu": 0.0001,
+          "duality_gap": 0.00030000000000000003,
+          "exact_n_mu": 0.00030000000000000003,
+          "objective_suboptimality": 9.999874981270196e-05,
+          "kappa_augmented": 104729.06298934118,
+          "kappa_schur_factor": 6.342233087579346,
+          "kappa_schur": 40.22392053718624,
+          "kappa_scaling_d": 1599920007.5001493,
+          "cumulative_qls_proxy_aug": 153233.32029348292,
+          "cumulative_qls_proxy_factor": 56.34351761329014,
+          "cumulative_qls_proxy_schur": 352.8765770707264,
+          "classical_ipm_ops_proxy": 243.0,
+          "primal_residual": 8.881784197001252e-16,
+          "dual_residual": 6.168403517357007e-17,
+          "centrality_residual": 6.971328546885861e-17,
+          "newton_centering_iters": 3,
+          "x": [
+            1.999925000937641,
+            1.000024999687453,
+            4.9999374906224074e-05
+          ],
+          "y": [
+            0.99999999375,
+            -4.9995625046885884e-05
+          ],
+          "s": [
+            5.000187504689159e-05,
+            9.999750009376867e-05,
+            2.0000250040625236
+          ]
+        },
+        {
+          "outer_iteration": 9,
+          "mu": 3.1622776601683795e-05,
+          "duality_gap": 9.486832980505139e-05,
+          "exact_n_mu": 9.486832980505139e-05,
+          "objective_suboptimality": 3.16226515955087e-05,
+          "kappa_augmented": 331165.71878825506,
+          "kappa_schur_factor": 6.342298817901883,
+          "kappa_schur": 40.22475429555962,
+          "kappa_scaling_d": 15999747025.287228,
+          "cumulative_qls_proxy_aug": 484399.039081738,
+          "cumulative_qls_proxy_factor": 62.68581643119202,
+          "cumulative_qls_proxy_schur": 393.101331366286,
+          "classical_ipm_ops_proxy": 270.0,
+          "primal_residual": 0.0,
+          "dual_residual": 4.629149843738641e-16,
+          "centrality_residual": 6.975932153778414e-19,
+          "newton_centering_iters": 3,
+          "x": [
+            1.9999762830113026,
+            1.0000079056628994,
+            1.5811325797877e-05
+          ],
+          "y": [
+            0.9999999993749998,
+            -1.5810950802248626e-05
+          ],
+          "s": [
+            1.5811575802324388e-05,
+            3.16225266046486e-05,
+            2.0000079061004015
+          ]
+        },
+        {
+          "outer_iteration": 10,
+          "mu": 1e-05,
+          "duality_gap": 3.0000000000000004e-05,
+          "exact_n_mu": 3.0000000000000004e-05,
+          "objective_suboptimality": 9.999987499842433e-06,
+          "kappa_augmented": 1047221.2982965679,
+          "kappa_schur_factor": 6.342319605292515,
+          "kappa_schur": 40.2250179756778,
+          "kappa_scaling_d": 159999200007.5001,
+          "cumulative_qls_proxy_aug": 1531620.3373783058,
+          "cumulative_qls_proxy_factor": 69.02813603648454,
+          "cumulative_qls_proxy_schur": 433.3263493419638,
+          "classical_ipm_ops_proxy": 297.0,
+          "primal_residual": 4.440892098500626e-16,
+          "dual_residual": 1.030142903846293e-16,
+          "centrality_residual": 9.122824036074549e-21,
+          "newton_centering_iters": 3,
+          "x": [
+            1.9999925000093755,
+            1.0000024999968746,
+            4.999993749906247e-06
+          ],
+          "y": [
+            0.9999999999374999,
+            -4.999956249982014e-06
+          ],
+          "s": [
+            5.0000187500468765e-06,
+            9.999975000093757e-06,
+            2.000002500040625
+          ]
+        },
+        {
+          "outer_iteration": 11,
+          "mu": 3.162277660168379e-06,
+          "duality_gap": 9.486832980505138e-06,
+          "exact_n_mu": 9.486832980505138e-06,
+          "objective_suboptimality": 3.1622764100625034e-06,
+          "kappa_augmented": 3311587.8612370905,
+          "kappa_schur_factor": 6.342326179006373,
+          "kappa_schur": 40.22510136090958,
+          "kappa_scaling_d": 1599997470185.3716,
+          "cumulative_qls_proxy_aug": 4843208.198615396,
+          "cumulative_qls_proxy_factor": 75.37046221549092,
+          "cumulative_qls_proxy_schur": 473.5514507028734,
+          "classical_ipm_ops_proxy": 324.0,
+          "primal_residual": 0.0,
+          "dual_residual": 5.425310282472883e-17,
+          "centrality_residual": 5.98942740891943e-22,
+          "newton_centering_iters": 3,
+          "x": [
+            1.9999976282926923,
+            1.0000007905691026,
+            1.5811382050812251e-06
+          ],
+          "y": [
+            0.9999999999937501,
+            -1.581134455141937e-06
+          ],
+          "s": [
+            1.5811407050856718e-06,
+            3.162275160171344e-06,
+            2.0000007905734773
+          ]
+        },
+        {
+          "outer_iteration": 12,
+          "mu": 1e-06,
+          "duality_gap": 3e-06,
+          "exact_n_mu": 3e-06,
+          "objective_suboptimality": 9.999998749066208e-07,
+          "kappa_augmented": 10472143.655879818,
+          "kappa_schur_factor": 6.342328257813601,
+          "kappa_schur": 40.22512772986091,
+          "kappa_scaling_d": 15999992000007.5,
+          "cumulative_qls_proxy_aug": 15315351.854495214,
+          "cumulative_qls_proxy_factor": 81.71279047330452,
+          "cumulative_qls_proxy_schur": 513.7765784327344,
+          "classical_ipm_ops_proxy": 351.0,
+          "primal_residual": 8.881784197001252e-16,
+          "dual_residual": 1.074192037786618e-16,
+          "centrality_residual": 0.0,
+          "newton_centering_iters": 3,
+          "x": [
+            1.9999992500000936,
+            1.000000249999969,
+            4.999999374999062e-07
+          ],
+          "y": [
+            0.999999999999375,
+            -4.999995624996134e-07
+          ],
+          "s": [
+            5.000001875000469e-07,
+            9.999997500000935e-07,
+            2.000000250000406
+          ]
+        },
+        {
+          "outer_iteration": 13,
+          "mu": 3.162277660168379e-07,
+          "duality_gap": 9.486832980505138e-07,
+          "exact_n_mu": 9.486832980505138e-07,
+          "objective_suboptimality": 3.162277537605007e-07,
+          "kappa_augmented": 33115809.272871044,
+          "kappa_schur_factor": 6.342328915191798,
+          "kappa_schur": 40.22513606847797,
+          "kappa_scaling_d": 159999974701786.22,
+          "cumulative_qls_proxy_aug": 48431161.12736626,
+          "cumulative_qls_proxy_factor": 88.05511938849632,
+          "cumulative_qls_proxy_schur": 554.0017145012123,
+          "classical_ipm_ops_proxy": 378.0,
+          "primal_residual": 0.0,
+          "dual_residual": 2.560494860847922e-17,
+          "centrality_residual": 0.0,
+          "newton_centering_iters": 3,
+          "x": [
+            1.9999997628291846,
+            1.0000000790569386,
+            1.5811387675841597e-07
+          ],
+          "y": [
+            0.9999999999999374,
+            -1.58113839178321e-07
+          ],
+          "s": [
+            1.5811390175842046e-07,
+            3.1622774101684085e-07,
+            2.0000000790569823
+          ]
+        },
+        {
+          "outer_iteration": 14,
+          "mu": 1e-07,
+          "duality_gap": 3e-07,
+          "exact_n_mu": 3e-07,
+          "objective_suboptimality": 1.0000000472132342e-07,
+          "kappa_augmented": 104721361.23122792,
+          "kappa_schur_factor": 6.342329347821958,
+          "kappa_schur": 40.225141556243706,
+          "kappa_scaling_d": 1600000107017742.5,
+          "cumulative_qls_proxy_aug": 153152522.35859418,
+          "cumulative_qls_proxy_factor": 94.39744873631828,
+          "cumulative_qls_proxy_schur": 594.226856057456,
+          "classical_ipm_ops_proxy": 405.0,
+          "primal_residual": 0.0,
+          "dual_residual": 4.5669656351562444e-17,
+          "centrality_residual": 2.1867392404512176e-14,
+          "newton_centering_iters": 2,
+          "x": [
+            1.9999999249999962,
+            1.0000000250000014,
+            5.0000002297156024e-08
+          ],
+          "y": [
+            1.0000000000000229,
+            -5.0000016014700114e-08
+          ],
+          "s": [
+            4.999999310853966e-08,
+            1.0000000918860859e-07,
+            2.000000024999985
+          ]
+        }
+      ]
+    },
+    "primal_degenerate_lp": {
+      "name": "primal-degenerate-3var-2eq",
+      "n_variables": 3,
+      "m_constraints": 2,
+      "exact_optimum_value": 2.0,
+      "exact_x_star": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "exact_y_star": [
+        1.0,
+        -0.0
+      ],
+      "exact_s_star": [
+        0.0,
+        1.0,
+        2.5
+      ],
+      "n_outer_steps": 15,
+      "augmented_kappa_growth_ratio": 30481578913627.016,
+      "schur_factor_kappa_growth_ratio": 10646820.923288744,
+      "schur_kappa_growth_ratio": 113354795772578.95,
+      "final_cumulative_qls_proxy_aug": 4168402605347972.0,
+      "final_classical_ipm_ops_proxy": 405.0,
+      "last_step_share_of_cumulative_aug": 0.8999999511831719,
+      "path": [
+        {
+          "outer_iteration": 0,
+          "mu": 1.0,
+          "duality_gap": 3.0,
+          "exact_n_mu": 3.0,
+          "objective_suboptimality": 1.517926001758366,
+          "kappa_augmented": 123.07637186234528,
+          "kappa_schur_factor": 9.298076197310222,
+          "kappa_schur": 86.45422097098691,
+          "kappa_scaling_d": 9.681777621373378,
+          "cumulative_qls_proxy_aug": 123.07637186234528,
+          "cumulative_qls_proxy_factor": 9.298076197310222,
+          "cumulative_qls_proxy_schur": 86.45422097098691,
+          "classical_ipm_ops_proxy": 27.0,
+          "primal_residual": 0.0,
+          "dual_residual": 0.0,
+          "centrality_residual": 0.0,
+          "newton_centering_iters": 6,
+          "x": [
+            1.3494602849607005,
+            0.43369314335953324,
+            0.433693143359533
+          ],
+          "y": [
+            -0.8705184995604074,
+            1.1294815004395904
+          ],
+          "s": [
+            0.741036999120817,
+            2.305777749340612,
+            2.3057777493406135
+          ]
+        },
+        {
+          "outer_iteration": 1,
+          "mu": 0.31622776601683794,
+          "duality_gap": 0.9486832980505138,
+          "exact_n_mu": 0.9486832980505138,
+          "objective_suboptimality": 0.5869589588490958,
+          "kappa_augmented": 515.7067528643722,
+          "kappa_schur_factor": 29.641038967202356,
+          "kappa_schur": 878.5911910552085,
+          "kappa_scaling_d": 108.69889888190124,
+          "cumulative_qls_proxy_aug": 638.7831247267175,
+          "cumulative_qls_proxy_factor": 38.93911516451258,
+          "cumulative_qls_proxy_schur": 965.0454120261954,
+          "classical_ipm_ops_proxy": 54.0,
+          "primal_residual": 0.0,
+          "dual_residual": 2.220446049250313e-16,
+          "centrality_residual": 0.0,
+          "newton_centering_iters": 6,
+          "x": [
+            1.7484461604932449,
+            0.1677025596711703,
+            0.16770255967117007
+          ],
+          "y": [
+            -0.590431084800352,
+            1.409568915199643
+          ],
+          "s": [
+            0.1808621696007091,
+            1.8856466272005306,
+            1.885646627200533
+          ]
+        },
+        {
+          "outer_iteration": 2,
+          "mu": 0.1,
+          "duality_gap": 0.30000000000000004,
+          "exact_n_mu": 0.30000000000000004,
+          "objective_suboptimality": 0.19562463004283082,
+          "kappa_augmented": 4108.623318344562,
+          "kappa_schur_factor": 97.01284134207178,
+          "kappa_schur": 9411.491385261992,
+          "kappa_scaling_d": 1175.3114231577522,
+          "cumulative_qls_proxy_aug": 4747.40644307128,
+          "cumulative_qls_proxy_factor": 135.95195650658437,
+          "cumulative_qls_proxy_schur": 10376.536797288187,
+          "classical_ipm_ops_proxy": 81.0,
+          "primal_residual": 0.0,
+          "dual_residual": 3.188872858294072e-16,
+          "centrality_residual": 0.0,
+          "newton_centering_iters": 5,
+          "x": [
+            1.9161608728387867,
+            0.05589275144080899,
+            0.05589275144080878
+          ],
+          "y": [
+            -0.5260938424892855,
+            1.473906157510701
+          ],
+          "s": [
+            0.05218768497858445,
+            1.7891407637339352,
+            1.7891407637339418
+          ]
+        },
+        {
+          "outer_iteration": 3,
+          "mu": 0.03162277660168379,
+          "duality_gap": 0.09486832980505137,
+          "exact_n_mu": 0.09486832980505137,
+          "objective_suboptimality": 0.06281409799089666,
+          "kappa_augmented": 38567.03748444525,
+          "kappa_schur_factor": 310.9716105129827,
+          "kappa_schur": 96703.3425450382,
+          "kappa_scaling_d": 12086.792818129905,
+          "cumulative_qls_proxy_aug": 43314.443927516535,
+          "cumulative_qls_proxy_factor": 446.92356701956703,
+          "cumulative_qls_proxy_schur": 107079.8793423264,
+          "classical_ipm_ops_proxy": 108.0,
+          "primal_residual": 0.0,
+          "dual_residual": 2.237726045655905e-16,
+          "centrality_residual": 0.0,
+          "newton_centering_iters": 5,
+          "x": [
+            1.9730796722896158,
+            0.017946885140256316,
+            0.017946885140256108
+          ],
+          "y": [
+            -0.5080135579535181,
+            1.4919864420464408
+          ],
+          "s": [
+            0.01602711590707731,
+            1.7620203369302978,
+            1.7620203369303182
+          ]
+        },
+        {
+          "outer_iteration": 4,
+          "mu": 0.01,
+          "duality_gap": 0.030000000000000002,
+          "exact_n_mu": 0.03,
+          "objective_suboptimality": 0.019957051219312127,
+          "kappa_augmented": 378406.1255996932,
+          "kappa_schur_factor": 987.8418395254337,
+          "kappa_schur": 975831.4999169926,
+          "kappa_scaling_d": 121977.81248962856,
+          "cumulative_qls_proxy_aug": 421720.56952720974,
+          "cumulative_qls_proxy_factor": 1434.7654065450006,
+          "cumulative_qls_proxy_schur": 1082911.379259319,
+          "classical_ipm_ops_proxy": 135.0,
+          "primal_residual": 4.440892098500626e-16,
+          "dual_residual": 3.140376573195942e-16,
+          "centrality_residual": 2.124593680485185e-17,
+          "newton_centering_iters": 4,
+          "x": [
+            1.9914469780488664,
+            0.005702014634089339,
+            0.005702014634089128
+          ],
+          "y": [
+            -0.5025107371951067,
+            1.497489262804763
+          ],
+          "s": [
+            0.005021474390343842,
+            1.7537661057927252,
+            1.7537661057927902
+          ]
+        },
+        {
+          "outer_iteration": 5,
+          "mu": 0.0031622776601683794,
+          "duality_gap": 0.009486832980505136,
+          "exact_n_mu": 0.009486832980505138,
+          "objective_suboptimality": 0.006320266703892408,
+          "kappa_augmented": 3761765.357646223,
+          "kappa_schur_factor": 3128.378163492868,
+          "kappa_schur": 9786749.93381901,
+          "kappa_scaling_d": 1223342.6167275202,
+          "cumulative_qls_proxy_aug": 4183485.927173433,
+          "cumulative_qls_proxy_factor": 4563.143570037869,
+          "cumulative_qls_proxy_schur": 10869661.313078329,
+          "classical_ipm_ops_proxy": 162.0,
+          "primal_residual": 3.1401849173675503e-16,
+          "dual_residual": 4.9873299934333204e-18,
+          "centrality_residual": 6.133173666733497e-19,
+          "newton_centering_iters": 4,
+          "x": [
+            1.99729131426976,
+            0.0018057904868267057,
+            0.001805790486826494
+          ],
+          "y": [
+            -0.500791641568948,
+            1.499208358430642
+          ],
+          "s": [
+            0.0015832831383060192,
+            1.751187462353627,
+            1.751187462353832
+          ]
+        },
+        {
+          "outer_iteration": 6,
+          "mu": 0.001,
+          "duality_gap": 0.003,
+          "exact_n_mu": 0.003,
+          "objective_suboptimality": 0.0019995713367539913,
+          "kappa_augmented": 37547815.326859094,
+          "kappa_schur_factor": 9897.374980266191,
+          "kappa_schur": 97958031.4999992,
+          "kappa_scaling_d": 12244752.81250444,
+          "cumulative_qls_proxy_aug": 41731301.25403253,
+          "cumulative_qls_proxy_factor": 14460.51855030406,
+          "cumulative_qls_proxy_schur": 108827692.81307752,
+          "classical_ipm_ops_proxy": 189.0,
+          "primal_residual": 0.0,
+          "dual_residual": 2.2497809016505707e-16,
+          "centrality_residual": 0.0,
+          "newton_centering_iters": 4,
+          "x": [
+            1.9991430408556767,
+            0.0005713060962156473,
+            0.0005713060962154352
+          ],
+          "y": [
+            -0.5002501071651619,
+            1.499749892833539
+          ],
+          "s": [
+            0.0005002143316228029,
+            1.7503751607483922,
+            1.7503751607490419
+          ]
+        },
+        {
+          "outer_iteration": 7,
+          "mu": 0.00031622776601683794,
+          "duality_gap": 0.0009486832980505138,
+          "exact_n_mu": 0.0009486832980505138,
+          "objective_suboptimality": 0.0006324126719778889,
+          "kappa_augmented": 375257971.7762789,
+          "kappa_schur_factor": 31302.83079571137,
+          "kappa_schur": 979867215.824936,
+          "kappa_scaling_d": 122483400.85326086,
+          "cumulative_qls_proxy_aug": 416989273.03031147,
+          "cumulative_qls_proxy_factor": 45763.34934601543,
+          "cumulative_qls_proxy_schur": 1088694908.6380136,
+          "classical_ipm_ops_proxy": 216.0,
+          "primal_residual": 2.220446049250313e-16,
+          "dual_residual": 2.2304115448587727e-16,
+          "centrality_residual": 1.0547810900978761e-14,
+          "newton_centering_iters": 3,
+          "x": [
+            1.9997289659977235,
+            0.00018068933485104036,
+            0.00018068933485082834
+          ],
+          "y": [
+            -0.5000790676544647,
+            1.4999209323414286
+          ],
+          "s": [
+            0.0001581353130361218,
+            1.7501186014837504,
+            1.750118601485804
+          ]
+        },
+        {
+          "outer_iteration": 8,
+          "mu": 0.0001,
+          "duality_gap": 0.00030000000000000003,
+          "exact_n_mu": 0.00030000000000000003,
+          "objective_suboptimality": 0.0001999957141940456,
+          "kappa_augmented": 3751883736.009371,
+          "kappa_schur_factor": 98992.8281821253,
+          "kappa_schur": 9799580031.49578,
+          "kappa_scaling_d": 1224947502.8169475,
+          "cumulative_qls_proxy_aug": 4168873009.0396824,
+          "cumulative_qls_proxy_factor": 144756.17752814072,
+          "cumulative_qls_proxy_schur": 10888274940.133795,
+          "classical_ipm_ops_proxy": 243.0,
+          "primal_residual": 0.0,
+          "dual_residual": 3.1577388273640317e-17,
+          "centrality_residual": 1.0541083224274056e-16,
+          "newton_centering_iters": 3,
+          "x": [
+            1.9999142875510598,
+            5.71416326266821e-05,
+            5.714163262691417e-05
+          ],
+          "y": [
+            -0.5000250010785585,
+            1.4999749989356554
+          ],
+          "s": [
+            5.000214290310328e-05,
+            1.7500375016107308,
+            1.7500375016036238
+          ]
+        },
+        {
+          "outer_iteration": 9,
+          "mu": 3.1622776601683795e-05,
+          "duality_gap": 9.486832980505138e-05,
+          "exact_n_mu": 9.486832980505139e-05,
+          "objective_suboptimality": 6.324512462940746e-05,
+          "kappa_augmented": 37516653720.03019,
+          "kappa_schur_factor": 313047.3955727493,
+          "kappa_schur": 97998671874.8814,
+          "kappa_scaling_d": 12249833983.392492,
+          "cumulative_qls_proxy_aug": 41685526729.06987,
+          "cumulative_qls_proxy_factor": 457803.57310089003,
+          "cumulative_qls_proxy_schur": 108886946815.01518,
+          "classical_ipm_ops_proxy": 270.0,
+          "primal_residual": 0.0,
+          "dual_residual": 3.059483005482533e-18,
+          "centrality_residual": 1.054008537452719e-18,
+          "newton_centering_iters": 3,
+          "x": [
+            1.9999728949465876,
+            1.8070035608179408e-05,
+            1.8070035608411474e-05
+          ],
+          "y": [
+            -0.5000079058237684,
+            1.4999920942211804
+          ],
+          "s": [
+            1.581160258800867e-05,
+            1.750011858713178,
+            1.7500118586907039
+          ]
+        },
+        {
+          "outer_iteration": 10,
+          "mu": 1e-05,
+          "duality_gap": 3e-05,
+          "exact_n_mu": 3.0000000000000004e-05,
+          "objective_suboptimality": 1.9999957142857738e-05,
+          "kappa_augmented": 375158507706.9598,
+          "kappa_schur_factor": 989947.3723544602,
+          "kappa_schur": 979995800031.5002,
+          "kappa_scaling_d": 122499475007.35764,
+          "cumulative_qls_proxy_aug": 416844034436.02966,
+          "cumulative_qls_proxy_factor": 1447750.9454553502,
+          "cumulative_qls_proxy_schur": 1088882746846.5154,
+          "classical_ipm_ops_proxy": 297.0,
+          "primal_residual": 4.440892098500626e-16,
+          "dual_residual": 5.204763350993499e-17,
+          "centrality_residual": 1.2098050338868594e-20,
+          "newton_centering_iters": 3,
+          "x": [
+            1.9999914285897962,
+            5.714273469467525e-06,
+            5.714273469255502e-06
+          ],
+          "y": [
+            -0.500002499945783,
+            1.4999974999243544
+          ],
+          "s": [
+            5.000021428617351e-06,
+            1.7500037499836059,
+            1.750003750048537
+          ]
+        },
+        {
+          "outer_iteration": 11,
+          "mu": 3.162277660168379e-06,
+          "duality_gap": 9.486832980505138e-06,
+          "exact_n_mu": 9.486832980505138e-06,
+          "objective_suboptimality": 6.324551034886383e-06,
+          "kappa_augmented": 3751573785347.516,
+          "kappa_schur_factor": 3130493.0471836743,
+          "kappa_schur": 9799986718465.326,
+          "kappa_scaling_d": 1224998339964.362,
+          "cumulative_qls_proxy_aug": 4168417819783.546,
+          "cumulative_qls_proxy_factor": 4578243.992639025,
+          "cumulative_qls_proxy_schur": 10888869465311.842,
+          "classical_ipm_ops_proxy": 324.0,
+          "primal_residual": 0.0,
+          "dual_residual": 9.651220455957586e-17,
+          "centrality_residual": 4.235164736271502e-22,
+          "newton_centering_iters": 3,
+          "x": [
+            1.9999972894781282,
+            1.8070145812038434e-06,
+            1.8070145814359101e-06
+          ],
+          "y": [
+            -0.5000007907952311,
+            1.499999209654258
+          ],
+          "s": [
+            1.5811409729427845e-06,
+            1.750001185968102,
+            1.7500011857433575
+          ]
+        },
+        {
+          "outer_iteration": 12,
+          "mu": 1e-06,
+          "duality_gap": 2.9999999999999992e-06,
+          "exact_n_mu": 3e-06,
+          "objective_suboptimality": 1.9999995717334684e-06,
+          "kappa_augmented": 37515660366877.516,
+          "kappa_schur_factor": 9899492.81529269,
+          "kappa_schur": 97999958000031.6,
+          "kappa_scaling_d": 12249994754977.74,
+          "cumulative_qls_proxy_aug": 41684078186661.06,
+          "cumulative_qls_proxy_factor": 14477736.807931714,
+          "cumulative_qls_proxy_schur": 108888827465343.44,
+          "classical_ipm_ops_proxy": 351.0,
+          "primal_residual": 2.220446049250313e-16,
+          "dual_residual": 2.284810883860315e-16,
+          "centrality_residual": 2.117582368135751e-22,
+          "newton_centering_iters": 3,
+          "x": [
+            1.9999991428573265,
+            5.714284488635322e-07,
+            5.714284490955989e-07
+          ],
+          "y": [
+            -0.5000002507108113,
+            1.499999750710597
+          ],
+          "s": [
+            5.000002142857602e-07,
+            1.7500003753555127,
+            1.7500003746448085
+          ]
+        },
+        {
+          "outer_iteration": 13,
+          "mu": 3.162277660168379e-07,
+          "duality_gap": 9.486832980505138e-07,
+          "exact_n_mu": 9.486832980505138e-07,
+          "objective_suboptimality": 6.324554893133438e-07,
+          "kappa_augmented": 375156385836329.2,
+          "kappa_schur_factor": 31304949.563677147,
+          "kappa_schur": 979999867184370.0,
+          "kappa_scaling_d": 122499983541778.02,
+          "cumulative_qls_proxy_aug": 416840464022990.25,
+          "cumulative_qls_proxy_factor": 45782686.37160886,
+          "cumulative_qls_proxy_schur": 1088888694649713.5,
+          "classical_ipm_ops_proxy": 378.0,
+          "primal_residual": 0.0,
+          "dual_residual": 2.321044976022154e-17,
+          "centrality_residual": 7.486784261149288e-23,
+          "newton_centering_iters": 3,
+          "x": [
+            1.9999997289476477,
+            1.8070156844216273e-07,
+            1.8070156823014017e-07
+          ],
+          "y": [
+            -0.5000000770036253,
+            1.4999999188897208
+          ],
+          "s": [
+            1.5811390443699182e-07,
+            1.750000117558765,
+            1.7500001196120918
+          ]
+        },
+        {
+          "outer_iteration": 14,
+          "mu": 1e-07,
+          "duality_gap": 3e-07,
+          "exact_n_mu": 3e-07,
+          "objective_suboptimality": 2.0000001565989578e-07,
+          "kappa_augmented": 3751562141324981.5,
+          "kappa_schur_factor": 98994952.2038555,
+          "kappa_schur": 9800000561843634.0,
+          "kappa_scaling_d": 1225000073713137.8,
+          "cumulative_qls_proxy_aug": 4168402605347972.0,
+          "cumulative_qls_proxy_factor": 144777638.57546437,
+          "cumulative_qls_proxy_schur": 1.0888889256493348e+16,
+          "classical_ipm_ops_proxy": 405.0,
+          "primal_residual": 0.0,
+          "dual_residual": 4.970192963371508e-16,
+          "centrality_residual": 2.454128232116489e-14,
+          "newton_centering_iters": 2,
+          "x": [
+            1.9999999142857077,
+            5.71428617494138e-08,
+            5.7142861537391235e-08
+          ],
+          "y": [
+            -0.5000000215426608,
+            1.4999999715426686
+          ],
+          "s": [
+            4.9999992124045575e-08,
+            1.7500000357713268,
+            1.7500000392286619
+          ]
+        }
+      ]
     }
   }
 }

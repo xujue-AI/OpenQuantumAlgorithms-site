@@ -885,6 +885,353 @@
       "compiled_depth": 28
     }
   },
+  "lmr_qpca_study": {
+    "rho_eigenvalues": [
+      0.8,
+      0.2
+    ],
+    "rho_matrix_real": [
+      [
+        0.7294526561853467,
+        0.17800913500841628
+      ],
+      [
+        0.17800913500841625,
+        0.2705473438146535
+      ]
+    ],
+    "rho_matrix_imag": [
+      [
+        0.0,
+        -0.0752610551550043
+      ],
+      [
+        0.0752610551550043,
+        0.0
+      ]
+    ],
+    "rho_off_diagonal_magnitude": 0.19326530617130738,
+    "max_fractional_swap_unitary_error": 1.7720655968283325e-15,
+    "controlled_fractional_swap_unitary_error": 2.7271865959860484e-15,
+    "fractional_swap_raw_gates": [
+      "cx",
+      "h",
+      "rz",
+      "s",
+      "sdg"
+    ],
+    "fractional_swap_compiled_ops": {
+      "cx": 6,
+      "h": 4,
+      "rz": 3,
+      "rx": 2,
+      "s": 2
+    },
+    "controlled_fswap_compiled_ops": {
+      "cx": 12,
+      "rz": 7,
+      "h": 4,
+      "rx": 2,
+      "s": 2
+    },
+    "dt_convergence": [
+      {
+        "dt": 0.4,
+        "trace_distance": 0.034573225325873425,
+        "trace_distance_over_dt_sq": 0.21608265828670886
+      },
+      {
+        "dt": 0.2,
+        "trace_distance": 0.008979526305599823,
+        "trace_distance_over_dt_sq": 0.22448815763999552
+      },
+      {
+        "dt": 0.1,
+        "trace_distance": 0.0022663515675975356,
+        "trace_distance_over_dt_sq": 0.22663515675975351
+      },
+      {
+        "dt": 0.05,
+        "trace_distance": 0.0005679369699244971,
+        "trace_distance_over_dt_sq": 0.22717478796979879
+      }
+    ],
+    "halving_error_ratios": [
+      3.850228191247998,
+      3.962106512503108,
+      3.9904983961491887
+    ],
+    "qpe_phase_qubits": 4,
+    "qpe_dt_max": 0.01,
+    "qpe_total_rho_copies": 9427,
+    "qpe_lambda_grid": [
+      0.0,
+      0.0625,
+      0.125,
+      0.1875,
+      0.25,
+      0.3125,
+      0.375,
+      0.4375,
+      0.5,
+      0.5625,
+      0.625,
+      0.6875,
+      0.75,
+      0.8125,
+      0.875,
+      0.9375
+    ],
+    "qpe_probabilities": [
+      0.006404066264027269,
+      0.011158813447388257,
+      0.011373813810072683,
+      0.14280106211281401,
+      0.02096486059437606,
+      0.01439261736781847,
+      0.003743322786756846,
+      0.003997875090641127,
+      0.0034174967029467333,
+      0.005919339307990352,
+      0.006457653753932729,
+      0.021028984227918632,
+      0.05996497459063039,
+      0.6454609239370903,
+      0.028409581871450464,
+      0.014504614134145744
+    ],
+    "exact_qpe_probabilities": [
+      0.0039062499999999774,
+      0.0035421731101341856,
+      0.006437970015454644,
+      0.176344644026124,
+      0.012136414906586996,
+      0.003334432449870936,
+      0.002130573536810041,
+      0.0018949089702330847,
+      0.0020619689257828882,
+      0.0026704439210121804,
+      0.0042402057495578615,
+      0.00928275117799471,
+      0.04439536616762977,
+      0.7007788092010655,
+      0.020182753510703567,
+      0.006660334331040139
+    ],
+    "qpe_tvd_vs_ideal": 0.08886146717728496,
+    "dominant_peak_bin": 13,
+    "dominant_peak_probability": 0.6454609239370903,
+    "recovered_lambda_1": 0.8125,
+    "lambda_1_abs_error": 0.012499999999999956,
+    "secondary_peak_bin": 3,
+    "secondary_peak_probability": 0.14280106211281401,
+    "recovered_lambda_2": 0.1875,
+    "lambda_2_abs_error": 0.012500000000000011
+  },
+  "tda_4vertex_study": {
+    "vertex_count": 4,
+    "complexes": {
+      "hollow_square": {
+        "name": "hollow_square",
+        "num_vertices": 4,
+        "num_edges": 4,
+        "num_triangles": 0,
+        "chain_complex_residual": 0.0,
+        "rank_partial_1": 3,
+        "rank_partial_2": 0,
+        "beta_0": 1,
+        "beta_1": 1,
+        "beta_2": 0,
+        "eigenvalues_delta_1": [
+          0.0,
+          2.0,
+          2.0,
+          3.9999999999999996
+        ],
+        "eigenvalues_delta_2": [],
+        "nullity_delta_1": 1,
+        "nullity_delta_2": 0,
+        "pauli_3q_term_count": 6,
+        "pauli_3q_non_id_count": 5,
+        "pauli_3q_reconstruction_error": 0.0,
+        "harmonic_cycle_survival_fidelity": 0.9999999999999769,
+        "s2_evolution_time": 0.7853981633974483,
+        "s2_trotter_steps": 6,
+        "s2_operator_2norm_error": 1.1897618261177739e-14,
+        "s2_raw_gate_types": [
+          "cx",
+          "h",
+          "rz",
+          "s",
+          "sdg"
+        ],
+        "s2_compiled_gate_counts": {
+          "cx": 110,
+          "rz": 44,
+          "h": 40,
+          "rx": 36,
+          "sdg": 20,
+          "s": 20
+        },
+        "s2_compiled_total_ops": 270,
+        "s2_compiled_depth": 223
+      },
+      "triangulated_square": {
+        "name": "triangulated_square",
+        "num_vertices": 4,
+        "num_edges": 5,
+        "num_triangles": 2,
+        "chain_complex_residual": 0.0,
+        "rank_partial_1": 3,
+        "rank_partial_2": 2,
+        "beta_0": 1,
+        "beta_1": 0,
+        "beta_2": 0,
+        "eigenvalues_delta_1": [
+          2.0,
+          2.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "eigenvalues_delta_2": [
+          2.0,
+          4.0
+        ],
+        "nullity_delta_1": 0,
+        "nullity_delta_2": 0,
+        "pauli_3q_term_count": 4,
+        "pauli_3q_non_id_count": 3,
+        "pauli_3q_reconstruction_error": 0.0,
+        "s2_evolution_time": 0.7853981633974483,
+        "s2_trotter_steps": 6,
+        "s2_operator_2norm_error": 6.003166124890201e-15,
+        "s2_raw_gate_types": [
+          "cx",
+          "h",
+          "rz",
+          "s",
+          "sdg"
+        ],
+        "s2_compiled_gate_counts": {
+          "rz": 20,
+          "cx": 14,
+          "h": 4,
+          "sdg": 2,
+          "s": 2
+        },
+        "s2_compiled_total_ops": 42,
+        "s2_compiled_depth": 31
+      },
+      "hollow_tetrahedron": {
+        "name": "hollow_tetrahedron",
+        "num_vertices": 4,
+        "num_edges": 6,
+        "num_triangles": 4,
+        "chain_complex_residual": 0.0,
+        "rank_partial_1": 3,
+        "rank_partial_2": 3,
+        "beta_0": 1,
+        "beta_1": 0,
+        "beta_2": 1,
+        "eigenvalues_delta_1": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "eigenvalues_delta_2": [
+          0.0,
+          3.9999999999999964,
+          4.0,
+          4.0
+        ],
+        "nullity_delta_1": 0,
+        "nullity_delta_2": 1,
+        "pauli_3q_term_count": 1,
+        "pauli_3q_non_id_count": 0,
+        "pauli_3q_reconstruction_error": 0.0
+      }
+    }
+  },
+  "barren_plateau_audit": {
+    "ansatz": "Hardware-efficient RY + CZ ring (depth L = n)",
+    "cost_local": "Z_0",
+    "cost_global": "Z_0 Z_1 ... Z_{n-1}",
+    "num_draws": 120,
+    "seed": 202613,
+    "max_param_shift_vs_finite_diff_error": 2.2005686162174243e-10,
+    "global_log2_slope_per_qubit": -0.9087893602522853,
+    "global_log2_intercept": -0.7115649645433912,
+    "local_log2_slope_per_qubit": -0.5203049849077558,
+    "local_log2_intercept": -0.4876750911868132,
+    "decay_ratio_global_n2_over_n10": 223.328503448742,
+    "decay_ratio_local_n2_over_n10": 20.85329150192901,
+    "rows": [
+      {
+        "n_qubits": 2,
+        "depth_L": 2,
+        "num_parameters": 4,
+        "mean_grad_local": -0.013559941378634274,
+        "var_grad_local": 0.38580787559966134,
+        "std_grad_local": 0.6211343458541488,
+        "mean_grad_global": -0.01790936420941759,
+        "var_grad_global": 0.20683417578143865,
+        "std_grad_global": 0.4547902547124758,
+        "ref_two_minus_n": 0.25
+      },
+      {
+        "n_qubits": 4,
+        "depth_L": 4,
+        "num_parameters": 16,
+        "mean_grad_local": -0.037301221693397134,
+        "var_grad_local": 0.16326741770097028,
+        "std_grad_local": 0.40406363075754576,
+        "mean_grad_global": 0.012518941104988442,
+        "var_grad_global": 0.0329834937711856,
+        "std_grad_global": 0.1816135836637381,
+        "ref_two_minus_n": 0.0625
+      },
+      {
+        "n_qubits": 6,
+        "depth_L": 6,
+        "num_parameters": 36,
+        "mean_grad_local": -0.003607736852121145,
+        "var_grad_local": 0.06053212694806229,
+        "std_grad_local": 0.24603277616623012,
+        "mean_grad_global": -0.011440714836765408,
+        "var_grad_global": 0.015013341692096739,
+        "std_grad_global": 0.12252894226302918,
+        "ref_two_minus_n": 0.015625
+      },
+      {
+        "n_qubits": 8,
+        "depth_L": 8,
+        "num_parameters": 64,
+        "mean_grad_local": 0.022048567426219953,
+        "var_grad_local": 0.052323960015521045,
+        "std_grad_local": 0.22874431143860396,
+        "mean_grad_global": 0.00125908096935431,
+        "var_grad_global": 0.005555559767333721,
+        "std_grad_global": 0.07453562750345448,
+        "ref_two_minus_n": 0.00390625
+      },
+      {
+        "n_qubits": 10,
+        "depth_L": 10,
+        "num_parameters": 100,
+        "mean_grad_local": -0.005939705285543092,
+        "var_grad_local": 0.01850105416518887,
+        "std_grad_local": 0.1360185802204569,
+        "mean_grad_global": -0.0035417120941675403,
+        "var_grad_global": 0.0009261432042368514,
+        "std_grad_global": 0.030432601010049264,
+        "ref_two_minus_n": 0.0009765625
+      }
+    ]
+  },
   "surface_code_summary": [
     {
       "workload": "zz-kernel-overlap-n2",

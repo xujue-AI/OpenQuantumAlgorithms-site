@@ -365,7 +365,7 @@
           },
           "model_properties": {
             "LOGICAL_MEMORY_QUBITS": 0,
-            "EVALUATION_TIME": 359000,
+            "EVALUATION_TIME": 331000,
             "NUM_TS_PER_ROTATION": 5,
             "ALGORITHM_COMPUTE_QUBITS": 11,
             "PHYSICAL_COMPUTE_QUBITS": 19041,
@@ -396,7 +396,7 @@
           },
           "model_properties": {
             "LOGICAL_MEMORY_QUBITS": 0,
-            "EVALUATION_TIME": 359000,
+            "EVALUATION_TIME": 331000,
             "NUM_TS_PER_ROTATION": 5,
             "ALGORITHM_COMPUTE_QUBITS": 11,
             "PHYSICAL_COMPUTE_QUBITS": 7953,
@@ -435,7 +435,7 @@
           },
           "model_properties": {
             "LOGICAL_MEMORY_QUBITS": 0,
-            "EVALUATION_TIME": 356000,
+            "EVALUATION_TIME": 297000,
             "NUM_TS_PER_ROTATION": 5,
             "ALGORITHM_COMPUTE_QUBITS": 11,
             "PHYSICAL_COMPUTE_QUBITS": 3201,
@@ -466,7 +466,7 @@
           },
           "model_properties": {
             "LOGICAL_MEMORY_QUBITS": 0,
-            "EVALUATION_TIME": 356000,
+            "EVALUATION_TIME": 297000,
             "NUM_TS_PER_ROTATION": 5,
             "ALGORITHM_COMPUTE_QUBITS": 11,
             "PHYSICAL_COMPUTE_QUBITS": 1617,
@@ -481,12 +481,766 @@
       }
     ]
   },
+  "km_feistel_simon": {
+    "total_qubits": 13,
+    "input_qubits": 4,
+    "output_qubits": 3,
+    "workspace_ancillas": 6,
+    "hidden_period_bits": "1101",
+    "expected_support_size": 8,
+    "observed_support_size": 8,
+    "mass_in_s_perp": 0.9999999999999983,
+    "max_probability_discrepancy": 1.942890293094024e-16,
+    "orthogonal_support_exact": true,
+    "ancilla_zero_probability": 0.9999999999999984,
+    "all_input_probabilities": {
+      "0000": 0.1249999999999998,
+      "0001": 9.90543186888783e-36,
+      "0010": 0.1249999999999998,
+      "0011": 9.90543186888783e-36,
+      "0100": 9.90543186888783e-36,
+      "0101": 0.1249999999999998,
+      "0110": 9.90543186888783e-36,
+      "0111": 0.1249999999999998,
+      "1000": 9.90543186888783e-36,
+      "1001": 0.1249999999999998,
+      "1010": 9.90543186888783e-36,
+      "1011": 0.1249999999999998,
+      "1100": 0.1249999999999998,
+      "1101": 9.90543186888783e-36,
+      "1110": 0.1249999999999998,
+      "1111": 9.90543186888783e-36
+    },
+    "orthogonal_probabilities": {
+      "0000": 0.1249999999999998,
+      "0010": 0.1249999999999998,
+      "0101": 0.1249999999999998,
+      "0111": 0.1249999999999998,
+      "1001": 0.1249999999999998,
+      "1011": 0.1249999999999998,
+      "1100": 0.1249999999999998,
+      "1110": 0.1249999999999998
+    },
+    "gf2_recovery": {
+      "num_samples": 11,
+      "num_trials": 2000,
+      "seed": 2026,
+      "empirical_success_rate": 0.9965,
+      "theoretical_success_rate": 0.9965853681787848,
+      "absolute_difference": 8.536817878479486e-05,
+      "binomial_std_error": 0.0013044102327758507,
+      "example_trial": {
+        "samples": [
+          "0010",
+          "1011",
+          "0111",
+          "0101",
+          "0101",
+          "1100",
+          "1110",
+          "0010",
+          "1011",
+          "0101",
+          "1110"
+        ],
+        "rank": 3,
+        "status": "unique",
+        "recovered_secret": "1101"
+      }
+    },
+    "classical_verification": {
+      "half_block_bits": 3,
+      "block_bits": 6,
+      "rounds": 3,
+      "keys_bits": [
+        "110",
+        "011",
+        "101"
+      ],
+      "alphas_bits": [
+        "000",
+        "001"
+      ],
+      "sbox_bijective": true,
+      "sbox_nonlinear_witnesses": 42,
+      "cipher_bijective_64": true,
+      "cipher_all_invertible": true,
+      "hidden_period_int": 13,
+      "hidden_period_bits": "1101",
+      "hidden_period_sx_bits": "101",
+      "period_holds_all_16": true,
+      "exact_two_to_one": true,
+      "image_size": 8,
+      "truth_table": {
+        "0000": "011",
+        "0001": "000",
+        "0010": "001",
+        "0011": "110",
+        "0100": "100",
+        "0101": "101",
+        "0110": "111",
+        "0111": "010",
+        "1000": "101",
+        "1001": "100",
+        "1010": "010",
+        "1011": "111",
+        "1100": "000",
+        "1101": "011",
+        "1110": "110",
+        "1111": "001"
+      }
+    }
+  },
+  "km_surface_code_summary": {
+    "t_count_logical": 126,
+    "cx_count_logical": 138,
+    "decomposed_depth": 245,
+    "qasm_sha256": "6a2ac5fb0800b917592e09a171b0ed25d7d519718ae28ddefde53640f6f309e2",
+    "error_budget": {
+      "total_failure_target": 0.01,
+      "sampling_failure_allowance": 0.005,
+      "physical_failure_allowance": 0.005,
+      "serial_trials": 11,
+      "ideal_linear_independence_success": 0.9965853681787848,
+      "ideal_sampling_failure": 0.0034146318212151527,
+      "max_physical_error_per_trial": 0.00045454545454545455,
+      "configured_full_failure_union_bound": 0.008414631821215154
+    },
+    "profiles": [
+      {
+        "physical_error_rate": 0.001,
+        "canonical_gate_counts": {
+          "T": 126,
+          "MEAS_Z": 13
+        },
+        "pareto_count": 5,
+        "min_qubits_point": {
+          "peak_physical_qubits": 66038,
+          "data_code_distance": 19,
+          "runtime_per_execution_ns": 2641000.0,
+          "serial_runtime_all_executions_ns": 29051000.0,
+          "qdk_combined_error_score_per_execution": 0.0002728058460000001,
+          "synthesis_model_error_per_execution": 0.0,
+          "physical_failure_model_per_execution": 0.0002728058460000001,
+          "physical_failure_union_bound_all_executions": 0.0030008643060000007,
+          "factories": {
+            "T": {
+              "copies": 6,
+              "runs": 22,
+              "states": 126,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 125000,
+            "NUM_TS_PER_ROTATION": 5,
+            "ALGORITHM_COMPUTE_QUBITS": 13,
+            "PHYSICAL_COMPUTE_QUBITS": 27398,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 38,
+            "PHYSICAL_FACTORY_QUBITS": 38640
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=19)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)",
+          "full_failure_union_bound": 0.006415496127215153,
+          "serial_runtime_all_executions_ms": 29.051
+        },
+        "min_runtime_point": {
+          "peak_physical_qubits": 73558,
+          "data_code_distance": 11,
+          "runtime_per_execution_ns": 1529000.0,
+          "serial_runtime_all_executions_ns": 16819000.0,
+          "qdk_combined_error_score_per_execution": 0.0004312500000000001,
+          "synthesis_model_error_per_execution": 0.0,
+          "physical_failure_model_per_execution": 0.0004312500000000001,
+          "physical_failure_union_bound_all_executions": 0.0047437500000000014,
+          "factories": {
+            "T": {
+              "copies": 10,
+              "runs": 13,
+              "states": 126,
+              "error_rate": 2.1650000000000004e-06
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 125000,
+            "NUM_TS_PER_ROTATION": 5,
+            "ALGORITHM_COMPUTE_QUBITS": 13,
+            "PHYSICAL_COMPUTE_QUBITS": 9158,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 38,
+            "PHYSICAL_FACTORY_QUBITS": 64400
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=11)\n  CNOT @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)",
+          "full_failure_union_bound": 0.008158381821215154,
+          "serial_runtime_all_executions_ms": 16.819
+        }
+      },
+      {
+        "physical_error_rate": 0.0001,
+        "canonical_gate_counts": {
+          "T": 126,
+          "MEAS_Z": 13
+        },
+        "pareto_count": 2,
+        "min_qubits_point": {
+          "peak_physical_qubits": 12506,
+          "data_code_distance": 7,
+          "runtime_per_execution_ns": 973000.0,
+          "serial_runtime_all_executions_ns": 10703000.0,
+          "qdk_combined_error_score_per_execution": 2.8427010000000005e-05,
+          "synthesis_model_error_per_execution": 0.0,
+          "physical_failure_model_per_execution": 2.8427010000000005e-05,
+          "physical_failure_union_bound_all_executions": 0.00031269711000000007,
+          "factories": {
+            "T": {
+              "copies": 9,
+              "runs": 14,
+              "states": 126,
+              "error_rate": 2.1303500000000005e-07
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 115000,
+            "NUM_TS_PER_ROTATION": 5,
+            "ALGORITHM_COMPUTE_QUBITS": 13,
+            "PHYSICAL_COMPUTE_QUBITS": 3686,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 38,
+            "PHYSICAL_FACTORY_QUBITS": 8820
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=7)\n  CNOT @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)",
+          "full_failure_union_bound": 0.003727328931215153,
+          "serial_runtime_all_executions_ms": 10.703
+        },
+        "min_runtime_point": {
+          "peak_physical_qubits": 14602,
+          "data_code_distance": 5,
+          "runtime_per_execution_ns": 695000.0,
+          "serial_runtime_all_executions_ns": 7645000.0,
+          "qdk_combined_error_score_per_execution": 0.00018530241000000002,
+          "synthesis_model_error_per_execution": 0.0,
+          "physical_failure_model_per_execution": 0.00018530241000000002,
+          "physical_failure_union_bound_all_executions": 0.00203832651,
+          "factories": {
+            "T": {
+              "copies": 13,
+              "runs": 10,
+              "states": 126,
+              "error_rate": 2.1303500000000005e-07
+            }
+          },
+          "model_properties": {
+            "LOGICAL_MEMORY_QUBITS": 0,
+            "EVALUATION_TIME": 115000,
+            "NUM_TS_PER_ROTATION": 5,
+            "ALGORITHM_COMPUTE_QUBITS": 13,
+            "PHYSICAL_COMPUTE_QUBITS": 1862,
+            "ALGORITHM_MEMORY_QUBITS": 0,
+            "LOGICAL_COMPUTE_QUBITS": 38,
+            "PHYSICAL_FACTORY_QUBITS": 12740
+          },
+          "instruction_source_graph": "LATTICE_SURGERY @ SurfaceCode(crossing_prefactor=0.03, error_correction_threshold=0.01, one_qubit_gate_depth=1, two_qubit_gate_depth=4, code_cycle_override=None, code_cycle_offset=0, distance=5)\n  CNOT @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  H @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\n  MEAS_Z @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)\nT @ RoundBasedFactory(code_query=_ComponentQuery(component=<class 'qdk.qre.models.qec._surface_code.SurfaceCode'>, source=RootNode(), kwargs={}), physical_qubit_calculation=<built-in function sum>)\n  T @ GateBased(error_rate=0.0001, gate_time=100, measurement_time=500, two_qubit_gate_time=100)",
+          "full_failure_union_bound": 0.005452958331215153,
+          "serial_runtime_all_executions_ms": 7.645
+        }
+      }
+    ]
+  },
+  "lwe_lattice_experiment": {
+    "parameters": {
+      "n": 4,
+      "m": 8,
+      "q": 17,
+      "delta": 0.75,
+      "seed": 2026
+    },
+    "secret_true": [
+      11,
+      7,
+      7,
+      5
+    ],
+    "gaussian_heuristic_lambda1": 2.8218393092639786,
+    "lll_shortest_vector_norm": 2.449489742783178,
+    "unimodular_det": 1,
+    "lll_verified": {
+      "dimension": 8,
+      "delta": 0.75,
+      "size_reduced": true,
+      "lovasz_satisfied": true,
+      "max_abs_mu": 0.5,
+      "min_lovasz_slack": 1.4042056074766336,
+      "shortest_basis_norm": 2.449489742783178
+    },
+    "low_noise_case": {
+      "error_true": [
+        1,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "error_norm": 1.7320508075688772,
+      "babai_exact_recovery": true,
+      "kannan_exact_recovery": true,
+      "babai_secret": [
+        11,
+        7,
+        7,
+        5
+      ],
+      "kannan_secret": [
+        11,
+        7,
+        7,
+        5
+      ]
+    },
+    "high_noise_case": {
+      "error_true": [
+        4,
+        -3,
+        3,
+        -4,
+        2,
+        -3,
+        4,
+        -2
+      ],
+      "error_norm": 9.1104335791443,
+      "babai_exact_recovery": false,
+      "kannan_exact_recovery": false,
+      "babai_secret": [
+        10,
+        0,
+        10,
+        2
+      ],
+      "kannan_secret": [
+        10,
+        0,
+        10,
+        2
+      ]
+    },
+    "noise_sweep": [
+      {
+        "noise_bound": 0,
+        "mean_error_norm": 0.0,
+        "ratio_to_gaussian_heuristic": 0.0,
+        "babai_recovery_rate": 1.0,
+        "kannan_recovery_rate": 1.0,
+        "trials": 40
+      },
+      {
+        "noise_bound": 1,
+        "mean_error_norm": 2.225642060191678,
+        "ratio_to_gaussian_heuristic": 0.7887203402706134,
+        "babai_recovery_rate": 0.9,
+        "kannan_recovery_rate": 0.975,
+        "trials": 40
+      },
+      {
+        "noise_bound": 2,
+        "mean_error_norm": 3.904372133786981,
+        "ratio_to_gaussian_heuristic": 1.3836266724930413,
+        "babai_recovery_rate": 0.175,
+        "kannan_recovery_rate": 0.45,
+        "trials": 40
+      },
+      {
+        "noise_bound": 3,
+        "mean_error_norm": 5.648670494633489,
+        "ratio_to_gaussian_heuristic": 2.0017690150141236,
+        "babai_recovery_rate": 0.025,
+        "kannan_recovery_rate": 0.075,
+        "trials": 40
+      },
+      {
+        "noise_bound": 4,
+        "mean_error_norm": 7.28545325251374,
+        "ratio_to_gaussian_heuristic": 2.5818101082495755,
+        "babai_recovery_rate": 0.0,
+        "kannan_recovery_rate": 0.0,
+        "trials": 40
+      },
+      {
+        "noise_bound": 5,
+        "mean_error_norm": 8.922786306226731,
+        "ratio_to_gaussian_heuristic": 3.1620462146563777,
+        "babai_recovery_rate": 0.0,
+        "kannan_recovery_rate": 0.0,
+        "trials": 40
+      }
+    ]
+  },
+  "bkz_sieving_security": {
+    "exponents": {
+      "classical_bdgl": 0.292,
+      "grover_free_qram": 0.265,
+      "chailloux_loyer_qw_free_qram": 0.257,
+      "albrecht_qram_gcost": 0.297,
+      "sieve_memory": 0.2075,
+      "concrete_gate_additive_overhead": 16.4
+    },
+    "curves": [
+      {
+        "beta": 100,
+        "classical_bdgl_bits": 29.2,
+        "grover_free_qram_bits": 26.5,
+        "chailloux_loyer_qw_bits": 25.7,
+        "albrecht_qram_gcost_bits": 29.7,
+        "classical_concrete_gate_bits": 45.6,
+        "sieve_memory_log2": 20.75
+      },
+      {
+        "beta": 125,
+        "classical_bdgl_bits": 36.5,
+        "grover_free_qram_bits": 33.125,
+        "chailloux_loyer_qw_bits": 32.125,
+        "albrecht_qram_gcost_bits": 37.125,
+        "classical_concrete_gate_bits": 52.9,
+        "sieve_memory_log2": 25.938
+      },
+      {
+        "beta": 150,
+        "classical_bdgl_bits": 43.8,
+        "grover_free_qram_bits": 39.75,
+        "chailloux_loyer_qw_bits": 38.55,
+        "albrecht_qram_gcost_bits": 44.55,
+        "classical_concrete_gate_bits": 60.2,
+        "sieve_memory_log2": 31.125
+      },
+      {
+        "beta": 175,
+        "classical_bdgl_bits": 51.1,
+        "grover_free_qram_bits": 46.375,
+        "chailloux_loyer_qw_bits": 44.975,
+        "albrecht_qram_gcost_bits": 51.975,
+        "classical_concrete_gate_bits": 67.5,
+        "sieve_memory_log2": 36.312
+      },
+      {
+        "beta": 200,
+        "classical_bdgl_bits": 58.4,
+        "grover_free_qram_bits": 53.0,
+        "chailloux_loyer_qw_bits": 51.4,
+        "albrecht_qram_gcost_bits": 59.4,
+        "classical_concrete_gate_bits": 74.8,
+        "sieve_memory_log2": 41.5
+      },
+      {
+        "beta": 225,
+        "classical_bdgl_bits": 65.7,
+        "grover_free_qram_bits": 59.625,
+        "chailloux_loyer_qw_bits": 57.825,
+        "albrecht_qram_gcost_bits": 66.825,
+        "classical_concrete_gate_bits": 82.1,
+        "sieve_memory_log2": 46.688
+      },
+      {
+        "beta": 250,
+        "classical_bdgl_bits": 73.0,
+        "grover_free_qram_bits": 66.25,
+        "chailloux_loyer_qw_bits": 64.25,
+        "albrecht_qram_gcost_bits": 74.25,
+        "classical_concrete_gate_bits": 89.4,
+        "sieve_memory_log2": 51.875
+      },
+      {
+        "beta": 275,
+        "classical_bdgl_bits": 80.3,
+        "grover_free_qram_bits": 72.875,
+        "chailloux_loyer_qw_bits": 70.675,
+        "albrecht_qram_gcost_bits": 81.675,
+        "classical_concrete_gate_bits": 96.7,
+        "sieve_memory_log2": 57.062
+      },
+      {
+        "beta": 300,
+        "classical_bdgl_bits": 87.6,
+        "grover_free_qram_bits": 79.5,
+        "chailloux_loyer_qw_bits": 77.1,
+        "albrecht_qram_gcost_bits": 89.1,
+        "classical_concrete_gate_bits": 104.0,
+        "sieve_memory_log2": 62.25
+      },
+      {
+        "beta": 325,
+        "classical_bdgl_bits": 94.9,
+        "grover_free_qram_bits": 86.125,
+        "chailloux_loyer_qw_bits": 83.525,
+        "albrecht_qram_gcost_bits": 96.525,
+        "classical_concrete_gate_bits": 111.3,
+        "sieve_memory_log2": 67.438
+      },
+      {
+        "beta": 350,
+        "classical_bdgl_bits": 102.2,
+        "grover_free_qram_bits": 92.75,
+        "chailloux_loyer_qw_bits": 89.95,
+        "albrecht_qram_gcost_bits": 103.95,
+        "classical_concrete_gate_bits": 118.6,
+        "sieve_memory_log2": 72.625
+      },
+      {
+        "beta": 375,
+        "classical_bdgl_bits": 109.5,
+        "grover_free_qram_bits": 99.375,
+        "chailloux_loyer_qw_bits": 96.375,
+        "albrecht_qram_gcost_bits": 111.375,
+        "classical_concrete_gate_bits": 125.9,
+        "sieve_memory_log2": 77.812
+      },
+      {
+        "beta": 400,
+        "classical_bdgl_bits": 116.8,
+        "grover_free_qram_bits": 106.0,
+        "chailloux_loyer_qw_bits": 102.8,
+        "albrecht_qram_gcost_bits": 118.8,
+        "classical_concrete_gate_bits": 133.2,
+        "sieve_memory_log2": 83.0
+      },
+      {
+        "beta": 425,
+        "classical_bdgl_bits": 124.1,
+        "grover_free_qram_bits": 112.625,
+        "chailloux_loyer_qw_bits": 109.225,
+        "albrecht_qram_gcost_bits": 126.225,
+        "classical_concrete_gate_bits": 140.5,
+        "sieve_memory_log2": 88.188
+      },
+      {
+        "beta": 450,
+        "classical_bdgl_bits": 131.4,
+        "grover_free_qram_bits": 119.25,
+        "chailloux_loyer_qw_bits": 115.65,
+        "albrecht_qram_gcost_bits": 133.65,
+        "classical_concrete_gate_bits": 147.8,
+        "sieve_memory_log2": 93.375
+      },
+      {
+        "beta": 475,
+        "classical_bdgl_bits": 138.7,
+        "grover_free_qram_bits": 125.875,
+        "chailloux_loyer_qw_bits": 122.075,
+        "albrecht_qram_gcost_bits": 141.075,
+        "classical_concrete_gate_bits": 155.1,
+        "sieve_memory_log2": 98.562
+      },
+      {
+        "beta": 500,
+        "classical_bdgl_bits": 146.0,
+        "grover_free_qram_bits": 132.5,
+        "chailloux_loyer_qw_bits": 128.5,
+        "albrecht_qram_gcost_bits": 148.5,
+        "classical_concrete_gate_bits": 162.4,
+        "sieve_memory_log2": 103.75
+      },
+      {
+        "beta": 525,
+        "classical_bdgl_bits": 153.3,
+        "grover_free_qram_bits": 139.125,
+        "chailloux_loyer_qw_bits": 134.925,
+        "albrecht_qram_gcost_bits": 155.925,
+        "classical_concrete_gate_bits": 169.7,
+        "sieve_memory_log2": 108.938
+      },
+      {
+        "beta": 550,
+        "classical_bdgl_bits": 160.6,
+        "grover_free_qram_bits": 145.75,
+        "chailloux_loyer_qw_bits": 141.35,
+        "albrecht_qram_gcost_bits": 163.35,
+        "classical_concrete_gate_bits": 177.0,
+        "sieve_memory_log2": 114.125
+      },
+      {
+        "beta": 575,
+        "classical_bdgl_bits": 167.9,
+        "grover_free_qram_bits": 152.375,
+        "chailloux_loyer_qw_bits": 147.775,
+        "albrecht_qram_gcost_bits": 170.775,
+        "classical_concrete_gate_bits": 184.3,
+        "sieve_memory_log2": 119.312
+      },
+      {
+        "beta": 600,
+        "classical_bdgl_bits": 175.2,
+        "grover_free_qram_bits": 159.0,
+        "chailloux_loyer_qw_bits": 154.2,
+        "albrecht_qram_gcost_bits": 178.2,
+        "classical_concrete_gate_bits": 191.6,
+        "sieve_memory_log2": 124.5
+      },
+      {
+        "beta": 625,
+        "classical_bdgl_bits": 182.5,
+        "grover_free_qram_bits": 165.625,
+        "chailloux_loyer_qw_bits": 160.625,
+        "albrecht_qram_gcost_bits": 185.625,
+        "classical_concrete_gate_bits": 198.9,
+        "sieve_memory_log2": 129.688
+      },
+      {
+        "beta": 650,
+        "classical_bdgl_bits": 189.8,
+        "grover_free_qram_bits": 172.25,
+        "chailloux_loyer_qw_bits": 167.05,
+        "albrecht_qram_gcost_bits": 193.05,
+        "classical_concrete_gate_bits": 206.2,
+        "sieve_memory_log2": 134.875
+      },
+      {
+        "beta": 675,
+        "classical_bdgl_bits": 197.1,
+        "grover_free_qram_bits": 178.875,
+        "chailloux_loyer_qw_bits": 173.475,
+        "albrecht_qram_gcost_bits": 200.475,
+        "classical_concrete_gate_bits": 213.5,
+        "sieve_memory_log2": 140.062
+      },
+      {
+        "beta": 700,
+        "classical_bdgl_bits": 204.4,
+        "grover_free_qram_bits": 185.5,
+        "chailloux_loyer_qw_bits": 179.9,
+        "albrecht_qram_gcost_bits": 207.9,
+        "classical_concrete_gate_bits": 220.8,
+        "sieve_memory_log2": 145.25
+      },
+      {
+        "beta": 725,
+        "classical_bdgl_bits": 211.7,
+        "grover_free_qram_bits": 192.125,
+        "chailloux_loyer_qw_bits": 186.325,
+        "albrecht_qram_gcost_bits": 215.325,
+        "classical_concrete_gate_bits": 228.1,
+        "sieve_memory_log2": 150.438
+      },
+      {
+        "beta": 750,
+        "classical_bdgl_bits": 219.0,
+        "grover_free_qram_bits": 198.75,
+        "chailloux_loyer_qw_bits": 192.75,
+        "albrecht_qram_gcost_bits": 222.75,
+        "classical_concrete_gate_bits": 235.4,
+        "sieve_memory_log2": 155.625
+      },
+      {
+        "beta": 775,
+        "classical_bdgl_bits": 226.3,
+        "grover_free_qram_bits": 205.375,
+        "chailloux_loyer_qw_bits": 199.175,
+        "albrecht_qram_gcost_bits": 230.175,
+        "classical_concrete_gate_bits": 242.7,
+        "sieve_memory_log2": 160.812
+      },
+      {
+        "beta": 800,
+        "classical_bdgl_bits": 233.6,
+        "grover_free_qram_bits": 212.0,
+        "chailloux_loyer_qw_bits": 205.6,
+        "albrecht_qram_gcost_bits": 237.6,
+        "classical_concrete_gate_bits": 250.0,
+        "sieve_memory_log2": 166.0
+      },
+      {
+        "beta": 825,
+        "classical_bdgl_bits": 240.9,
+        "grover_free_qram_bits": 218.625,
+        "chailloux_loyer_qw_bits": 212.025,
+        "albrecht_qram_gcost_bits": 245.025,
+        "classical_concrete_gate_bits": 257.3,
+        "sieve_memory_log2": 171.188
+      },
+      {
+        "beta": 850,
+        "classical_bdgl_bits": 248.2,
+        "grover_free_qram_bits": 225.25,
+        "chailloux_loyer_qw_bits": 218.45,
+        "albrecht_qram_gcost_bits": 252.45,
+        "classical_concrete_gate_bits": 264.6,
+        "sieve_memory_log2": 176.375
+      },
+      {
+        "beta": 875,
+        "classical_bdgl_bits": 255.5,
+        "grover_free_qram_bits": 231.875,
+        "chailloux_loyer_qw_bits": 224.875,
+        "albrecht_qram_gcost_bits": 259.875,
+        "classical_concrete_gate_bits": 271.9,
+        "sieve_memory_log2": 181.562
+      },
+      {
+        "beta": 900,
+        "classical_bdgl_bits": 262.8,
+        "grover_free_qram_bits": 238.5,
+        "chailloux_loyer_qw_bits": 231.3,
+        "albrecht_qram_gcost_bits": 267.3,
+        "classical_concrete_gate_bits": 279.2,
+        "sieve_memory_log2": 186.75
+      }
+    ],
+    "ml_kem_benchmarks": [
+      {
+        "name": "ML-KEM-512",
+        "nist_category": 1,
+        "dimension_n": 512,
+        "modulus_q": 3329,
+        "bkz_beta": 406,
+        "classical_bdgl_bits": 118.55,
+        "grover_free_qram_bits": 107.59,
+        "chailloux_loyer_qw_bits": 104.34,
+        "albrecht_qram_gcost_bits": 120.58,
+        "classical_concrete_gate_bits": 134.95,
+        "sieve_memory_log2": 84.24,
+        "max_free_qram_reduction_bits": 14.21
+      },
+      {
+        "name": "ML-KEM-768",
+        "nist_category": 3,
+        "dimension_n": 768,
+        "modulus_q": 3329,
+        "bkz_beta": 625,
+        "classical_bdgl_bits": 182.5,
+        "grover_free_qram_bits": 165.62,
+        "chailloux_loyer_qw_bits": 160.62,
+        "albrecht_qram_gcost_bits": 185.62,
+        "classical_concrete_gate_bits": 198.9,
+        "sieve_memory_log2": 129.69,
+        "max_free_qram_reduction_bits": 21.87
+      },
+      {
+        "name": "ML-KEM-1024",
+        "nist_category": 5,
+        "dimension_n": 1024,
+        "modulus_q": 3329,
+        "bkz_beta": 875,
+        "classical_bdgl_bits": 255.5,
+        "grover_free_qram_bits": 231.88,
+        "chailloux_loyer_qw_bits": 224.88,
+        "albrecht_qram_gcost_bits": 259.88,
+        "classical_concrete_gate_bits": 271.9,
+        "sieve_memory_log2": 181.56,
+        "max_free_qram_reduction_bits": 30.62
+      }
+    ]
+  },
   "artifacts": {
     "dlp_ridge_svg": "assets/generated/cryptography/dlp-ridge.svg",
     "feistel_grover_circuit_svg": "assets/generated/cryptography/feistel-grover-circuit.svg",
     "crypto_scaling_svg": "assets/generated/cryptography/crypto-scaling.svg",
+    "km_simon_and_lwe_bkz_svg": "assets/generated/cryptography/km-simon-and-lwe-bkz.svg",
     "surface_code_json": "assets/generated/cryptography/surface-code.json",
     "surface_code_csv": "assets/generated/cryptography/surface-code.csv",
-    "feistel_grover_qasm": "assets/generated/cryptography/feistel-grover.qasm"
+    "feistel_grover_qasm": "assets/generated/cryptography/feistel-grover.qasm",
+    "km_feistel_simon_qasm": "assets/generated/cryptography/km-feistel-simon.qasm"
   }
 }

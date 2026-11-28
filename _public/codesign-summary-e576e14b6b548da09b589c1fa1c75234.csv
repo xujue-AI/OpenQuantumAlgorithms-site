@@ -1,0 +1,71 @@
+category,model_tier,scenario_id,hardware_or_architecture,factory_family,physical_error_rate,gate_time_ns,measurement_time_ns,data_code_distance,min_physical_qubits,runtime_at_min_qubits_ms,min_runtime_ms,qubits_at_min_runtime,full_failure_union_bound
+qdk_hardware_sweep,qdk_native_surface_code,sc-fast-1e-3,superconducting,RoundBasedFactory,0.001,50,300,21,26092,0.7161,0.2387,55484,0.00418548
+qdk_hardware_sweep,qdk_native_surface_code,sc-baseline-1e-3,superconducting,RoundBasedFactory,0.001,100,500,21,26092,1.302,0.434,55484,0.00418548
+qdk_hardware_sweep,qdk_native_surface_code,sc-baseline-3e-4,superconducting,RoundBasedFactory,0.0003,100,500,11,8772,0.682,0.31,14308,0.00331285
+qdk_hardware_sweep,qdk_native_surface_code,sc-baseline-1e-4,superconducting,RoundBasedFactory,0.0001,100,500,7,3204,0.434,0.186,4964,0.00418375
+qdk_hardware_sweep,qdk_native_surface_code,sc-ultra-1e-5,superconducting,RoundBasedFactory,1e-05,100,500,3,205,0.186,0.186,205,0.00357304
+qdk_hardware_sweep,qdk_native_surface_code,neutral-atom-1e-4,neutral_atom,RoundBasedFactory,0.0001,10000,100000,7,3204,65.1,27.9,4964,0.00418375
+qdk_hardware_sweep,qdk_native_surface_code,trapped-ion-1e-4,trapped_ion,RoundBasedFactory,0.0001,50000,100000,7,3204,151.9,65.1,4964,0.00418375
+qdk_hardware_sweep,qdk_native_surface_code,trapped-ion-1e-5,trapped_ion,RoundBasedFactory,1e-05,100000,100000,3,205,111.6,111.6,205,0.00357304
+qdk_factory_comparison,qdk_native_surface_code,RoundBasedFactory-p-0.001,superconducting,RoundBasedFactory,0.001,100,500,21,26092,1.302,0.434,55484,0.00418548
+qdk_factory_comparison,qdk_native_surface_code,Litinski19Factory-p-0.001,superconducting,Litinski19Factory,0.001,100,500,15,19248,0.93,0.434,28884,0.00299347
+qdk_factory_comparison,qdk_native_surface_code,GSJ24Factory-p-0.001,superconducting,GSJ24Factory,0.001,100,500,7,1618,0.434,0.434,1618,0.00686402
+qdk_factory_comparison,qdk_native_surface_code,RoundBasedFactory-p-0.0001,superconducting,RoundBasedFactory,0.0001,100,500,7,3204,0.434,0.186,4964,0.00418375
+qdk_factory_comparison,qdk_native_surface_code,Litinski19Factory-p-0.0001,superconducting,Litinski19Factory,0.0001,100,500,9,3552,0.558,0.186,5064,0.00299319
+qdk_factory_comparison,qdk_native_surface_code,GSJ24Factory-p-0.0001,superconducting,GSJ24Factory,0.0001,100,500,3,658,0.186,0.186,658,0.00594654
+qdk_synthesis_sweep,qdk_native_surface_code,qpe-m3-p-0.001-eps-0.001,superconducting,RoundBasedFactory,0.001,100,500,23,48055,43.47,20.79,74455,0.005
+qdk_synthesis_sweep,qdk_native_surface_code,qpe-m3-p-0.001-eps-0.0001,superconducting,RoundBasedFactory,0.001,100,500,23,48055,49.68,23.76,119295,0.005
+qdk_synthesis_sweep,qdk_native_surface_code,qpe-m3-p-0.001-eps-1e-06,superconducting,RoundBasedFactory,0.001,100,500,23,73695,62.1,29.7,128935,0.005
+qdk_synthesis_sweep,qdk_native_surface_code,qpe-m3-p-0.0001-eps-0.001,superconducting,RoundBasedFactory,0.0001,100,500,9,9275,17.01,9.45,13475,0.005
+qdk_synthesis_sweep,qdk_native_surface_code,qpe-m3-p-0.0001-eps-0.0001,superconducting,RoundBasedFactory,0.0001,100,500,9,9275,19.44,10.8,12495,0.005
+qdk_synthesis_sweep,qdk_native_surface_code,qpe-m3-p-0.0001-eps-1e-06,superconducting,RoundBasedFactory,0.0001,100,500,9,9275,24.3,13.5,13475,0.005
+parametric_cultivation,parametric_sensitivity_model,cult-dc3-p-0.001-tgt-2.5e-05,magic_state_cultivation_parametric,cultivation_d3_valid_True,0.001,100,500,11,3376,7.479616,7.479616,3376,0.005
+parametric_cultivation,parametric_sensitivity_model,cult-dc5-p-0.001-tgt-2.5e-05,magic_state_cultivation_parametric,cultivation_d5_valid_True,0.001,100,500,11,3376,48.533333,48.533333,3376,0.005
+parametric_cultivation,parametric_sensitivity_model,cult-dc3-p-0.0001-tgt-2.5e-05,magic_state_cultivation_parametric,cultivation_d3_valid_True,0.0001,100,500,5,784,0.58056,0.58056,784,0.005
+parametric_cultivation,parametric_sensitivity_model,cult-dc5-p-0.001-tgt-1e-11,magic_state_cultivation_parametric,cultivation_d5_valid_False,0.001,100,500,19,10096,63.466667,63.466667,10096,0.005
+parametric_qldpc_hybrid,parametric_sensitivity_model,grover-3q-compute-only,qldpc_memory_surface_compute_hybrid,"[[144, 12, 12]]-inspired",0.001,100,500,21,28735,1.953,1.953,28735,0.005
+parametric_qldpc_hybrid,parametric_sensitivity_model,memory-heavy-100q-50pct,qldpc_memory_surface_compute_hybrid,"[[144, 12, 12]]-inspired",0.001,100,500,19,67332,334.875,334.875,67332,0.005
+parametric_qldpc_hybrid,parametric_sensitivity_model,memory-heavy-100q-85pct,qldpc_memory_surface_compute_hybrid,"[[144, 12, 12]]-inspired",0.001,100,500,19,37510,369.7875,369.7875,37510,0.005
+parametric_qldpc_hybrid,parametric_sensitivity_model,memory-heavy-100q-85pct-yoked-p1e-4,qldpc_memory_surface_compute_hybrid,"[[72, 12, 12]]-inspired",0.0001,100,500,11,9071,178.40625,178.40625,9071,0.005
+qdk_cross_domain_landscape,qdk_native_surface_code,grover-3q-rb-p-0.001,superconducting (Exact-T-dominated),RoundBasedFactory,0.001,100,500,21,26092,1.302,1.302,26092,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,grover-3q-gsj24-p-0.001,superconducting (Exact-T-dominated),GSJ24Factory,0.001,100,500,7,1618,0.434,0.434,1618,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,grover-3q-rb-p-0.0001,superconducting (Exact-T-dominated),RoundBasedFactory,0.0001,100,500,7,3204,0.434,0.434,3204,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,grover-3q-gsj24-p-0.0001,superconducting (Exact-T-dominated),GSJ24Factory,0.0001,100,500,3,658,0.186,0.186,658,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,simon-n3-rb-p-0.001,superconducting (Clifford-dominated),RoundBasedFactory,0.001,100,500,7,1940,0.42,0.42,1940,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,simon-n3-gsj24-p-0.001,superconducting (Clifford-dominated),GSJ24Factory,0.001,100,500,7,1940,0.42,0.42,1940,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,simon-n3-rb-p-0.0001,superconducting (Clifford-dominated),RoundBasedFactory,0.0001,100,500,3,340,0.18,0.18,340,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,simon-n3-gsj24-p-0.0001,superconducting (Clifford-dominated),GSJ24Factory,0.0001,100,500,3,340,0.18,0.18,340,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,feistel-grover-rb-p-0.001,superconducting (Exact-T-dominated),RoundBasedFactory,0.001,100,500,17,64121,14.654,14.654,64121,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,feistel-grover-gsj24-p-0.001,superconducting (Exact-T-dominated),GSJ24Factory,0.001,100,500,11,8407,9.482,9.482,8407,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,feistel-grover-rb-p-0.0001,superconducting (Exact-T-dominated),RoundBasedFactory,0.0001,100,500,7,13001,6.034,6.034,13001,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,feistel-grover-gsj24-p-0.0001,superconducting (Exact-T-dominated),GSJ24Factory,0.0001,100,500,5,2071,4.31,4.31,2071,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,poisson-n2-1trial-rb-p-0.001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.001,100,500,23,86506,54.418,54.418,86506,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,poisson-n2-1trial-gsj24-p-0.001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.001,100,500,11,5264,26.026,26.026,5264,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,poisson-n2-1trial-rb-p-0.0001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.0001,100,500,11,11198,26.026,26.026,11198,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,poisson-n2-1trial-gsj24-p-0.0001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.0001,100,500,5,1336,11.83,11.83,1336,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,poisson-n2-full-rb-p-0.001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.001,100,500,25,882682,15751645.0,15751645.0,882682,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,poisson-n2-full-rb-p-0.0001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.0001,100,500,23,111366,14491513.4,14491513.4,111366,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,jordan-gradient-rb-p-0.001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.001,100,500,25,89380,14.55,14.55,89380,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,jordan-gradient-gsj24-p-0.001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.001,100,500,9,4609,5.238,5.238,4609,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,jordan-gradient-rb-p-0.0001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.0001,100,500,13,17520,7.566,7.566,17520,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,jordan-gradient-gsj24-p-0.0001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.0001,100,500,5,1888,2.91,2.91,1888,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,hubbard-dimer-jw-rb-p-0.001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.001,100,500,25,70255,11.0,11.0,70255,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,hubbard-dimer-jw-gsj24-p-0.001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.001,100,500,9,2869,3.96,3.96,2869,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,hubbard-dimer-jw-rb-p-0.0001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.0001,100,500,13,12895,5.72,5.72,12895,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,hubbard-dimer-jw-gsj24-p-0.0001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.0001,100,500,5,1189,2.2,2.2,1189,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,hubbard-dimer-bk-rb-p-0.001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.001,100,500,23,54495,13.57,13.57,54495,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,hubbard-dimer-bk-gsj24-p-0.001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.001,100,500,9,2869,5.31,5.31,2869,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,hubbard-dimer-bk-rb-p-0.0001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.0001,100,500,11,10475,6.49,6.49,10475,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,hubbard-dimer-bk-gsj24-p-0.0001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.0001,100,500,5,1189,2.95,2.95,1189,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,option-pricing-n3-m4-rb-p-0.001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.001,100,500,25,297425,11360.25,11360.25,297425,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,option-pricing-n3-m4-gsj24-p-0.001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.001,100,500,15,12614,6816.15,6816.15,12614,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,option-pricing-n3-m4-rb-p-0.0001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.0001,100,500,11,21545,4998.51,4998.51,21545,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,option-pricing-n3-m4-gsj24-p-0.0001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.0001,100,500,7,3351,3180.87,3180.87,3351,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,zz-kernel-n2-rb-p-0.001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.001,100,500,25,348285,2775.0,2775.0,348285,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,zz-kernel-n2-gsj24-p-0.001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.001,100,500,13,4885,1443.0,1443.0,4885,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,zz-kernel-n2-rb-p-0.0001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.0001,100,500,19,20069,2109.0,2109.0,20069,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,zz-kernel-n2-gsj24-p-0.0001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.0001,100,500,7,1799,777.0,777.0,1799,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,tda-hollow-qpe-rb-p-0.001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.001,100,500,25,381385,92495.0,92495.0,381385,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,tda-hollow-qpe-gsj24-p-0.001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.001,100,500,19,20340,70296.2,70296.2,20340,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,tda-hollow-qpe-rb-p-0.0001,superconducting (Rotation-synthesis-dominated),RoundBasedFactory,0.0001,100,500,17,40185,62896.6,62896.6,40185,0.01
+qdk_cross_domain_landscape,qdk_native_surface_code,tda-hollow-qpe-gsj24-p-0.0001,superconducting (Rotation-synthesis-dominated),GSJ24Factory,0.0001,100,500,9,4488,33298.2,33298.2,4488,0.01
