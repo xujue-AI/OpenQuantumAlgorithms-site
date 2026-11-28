@@ -215,7 +215,7 @@ We estimate the physical resources of the complete measured OpenQASM 3 circuits 
 
 ## Verification and formalization
 
-**Status: bounded circuit, GF(2) solver, Johnson-graph walk matrix, and resource contracts checked; no integrated formal proof.**
+**Status: bounded circuit, GF(2) solver, Johnson-graph walk, and QDK contracts checked AND arbitrary-$n$ interference theorems mechanically proved in Lean 4 (`OpenQuantumFormal.Primitives.QueryFoundations`).**
 
 The 44 unit tests in `tests/test_query_foundations.py` verify:
 
@@ -225,7 +225,7 @@ The 44 unit tests in `tests/test_query_foundations.py` verify:
 - Exact Walsh–Hadamard flatness and self-duality of $f(x)=\bigoplus x_{2j} x_{2j+1}$ across $n=2,4,6,8$, exhaustive 16-shift 4-qubit Rötteler hidden-shift recovery ($P=1.0$, error $<10^{-12}$), 8-qubit simulation, and $n=16$ scalable elementary-gate circuit generation.
 - Independent 4-regular octahedron $J(4,2)$ adjacency/1-factorization and $W^{12}=I$ spectral checks, exact step-by-step agreement ($<10^{-11}$) between elementary-gate 12-qubit MNRS and 7-qubit coined walk circuits and dense matrix evolution across $t=0\ldots 8$ for colliding and distinct instances, clean ancilla uncomputation, zero illegal-vertex leakage, custom-gate-free OpenQASM 3 export, and BHT/Ambainis scaling inequalities.
 
-No mechanized proof assistant (such as Lean or Coq/Rocq) is yet connected to this Python generator or its OpenQASM lowering.
+**Lean 4 formalization:** `formal/OpenQuantumFormal/Primitives/QueryFoundations.lean` (pinned `v4.34.0-rc2`, zero `sorry`, zero custom axioms) proves symbolically for **all** $n \in \mathbb{N}$ over $D_8 = \mathbb{Z}[\zeta_8, \tfrac{1}{2}]$: the $n$-qubit Walsh–Hadamard formula (`applyHAll_eq_walshSum`), Deutsch–Jozsa constant/balanced interference (`deutsch_jozsa_constant_circuit`, `deutsch_jozsa_balanced_circuit`), Bernstein–Vazirani single-query recovery (`bernstein_vazirani_exact`), Simon orthogonality and exact $2^{-(n-1)}$ probability (`simon_orthogonal_zero`, `simon_coset_constructive`), and Rötteler bent self-duality and exact hidden-shift recovery (`roetteler_bent_self_dual`, `roetteler_hidden_shift_state`), plus the concrete $n=3, s=101$ certificate in `Certificates/CircuitAudit.lean` ([verification receipt](../assets/generated/formal-primitives/verification.json)). The Johnson-graph walk circuit lowering, classical GF(2) elimination statistics, and QDK physical models remain validated by Python tests rather than Lean.
 
 ## Reproduce and downloads
 

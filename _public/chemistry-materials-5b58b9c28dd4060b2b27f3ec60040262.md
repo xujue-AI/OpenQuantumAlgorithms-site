@@ -266,7 +266,7 @@ The pytest suite `tests/test_chemistry_materials.py` verifies:
 - Pure-NumPy STO-3G integrals cross-checked against Szabo–Ostlund $\mathrm{H}_2$ ($R = 1.4\text{ Bohr}$) and runnable $\mathrm{H}_4$ Double Factorization verifying zero full-rank ERI error ($< 10^{-13}$), exact $256 \times 256$ Chebyshev identity ($< 10^{-12}$), chemical accuracy at $L = 7 < 10$, and strict 1-norm reduction $\lambda_{\rm DF} < \lambda_{\rm JW}$,
 - Scalable circuit generation up to $4\times 4$ ($M = 32$) without simulation, and QDK `qdk.qre` schema compliance.
 
-**Formalization status:** All checks are bounded numerical and structural tests over the verified instances; **no formal proof (Lean or Coq/Rocq) is integrated** for this generator or its surface-code compilation.
+**Formalization status:** In addition to the bounded numerical tests above, `formal/OpenQuantumFormal/Primitives/FermionEncodings.lean` (Lean 4 `v4.34.0-rc2`, zero `sorry`, zero custom axioms) proves the **unified arbitrary-$M$ canonical anticommutation theorem** (`binary_basis_majorana_car`, `binary_basis_fermion_car`) for *every* invertible binary encoding $B \in GL_M(\mathbb{F}_2)$ over $D_8 = \mathbb{Z}[\zeta_8, \tfrac{1}{2}]$, instantiating both Jordan–Wigner (`jordan_wigner_fermion_car`) and Bravyi–Kitaev (`bravyi_kitaev_fermion_car`) for all $M \in \mathbb{N}$—including non-powers of 2—plus encoding-independent hopping-pair commutativity ([verification receipt](../../assets/generated/formal-primitives/verification.json)). Trotter–Suzuki dynamics, STO-3G integral evaluation, Double Factorization, and QDK surface-code models remain validated by numerical unit tests rather than Lean.
 
 ## Reproduce and downloads
 

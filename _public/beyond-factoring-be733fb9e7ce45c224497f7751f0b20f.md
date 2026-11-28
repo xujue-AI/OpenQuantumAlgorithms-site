@@ -212,7 +212,7 @@ In short, while Shor collapses DLP and ECDLP from subexponential/exponential cla
 
 ## Verification and formalization
 
-**Status: bounded algebraic, circuit, uncomputation, lattice, and surface-code contracts checked; no integrated formal proof.**
+**Status: bounded algebraic, circuit, uncomputation, lattice, and surface-code contracts checked AND arbitrary-$n$ Kuwakado–Morii 3-round Feistel periodicity mechanically proved in Lean 4.**
 
 The 17 test cases in `tests/test_cryptography.py` verify:
 
@@ -224,7 +224,7 @@ The 17 test cases in `tests/test_cryptography.py` verify:
 - Exhaustive 3-round Keccak $\chi_3$ Feistel bijection and exact 2-to-1 Kuwakado–Morii period across multiple keys and $(\alpha_0, \alpha_1)$ pairs, exact basis-state truth-table match on all 16 inputs of the 13-qubit Simon oracle, uniform $1/8$ orthogonal support ($< 10^{-14}$ error), clean 6-qubit ancilla uncomputation, GF(2) recovery statistics, rotation-free Clifford+T OpenQASM 3 export (`126` T gates), and real QDK surface-code bounds.
 - Exact pure-Python/NumPy LLL unimodularity ($\det U = \pm 1$), size-reduction ($\lvert\mu_{i,j}\rvert\le 0.5$), and Lovász invariants, exact Babai CVP recovery, LWE low-noise exact recovery vs. high-noise failure ($n=4, m=8, q=17$), noise-sweep phase transition, and BKZ-$\beta$ / ML-KEM-512/768/1024 exponent ordering.
 
-Formal mechanization of these circuits in a proof assistant remains open.
+**Lean 4 formalization:** `formal/OpenQuantumFormal/Primitives/QueryFoundations.lean` proves 3-round Feistel invertibility (`feistel3_inv`) and the Kuwakado–Morii XOR periodicity theorem (`kuwakado_morii_feistel_period`) symbolically for **all** half-block widths $n \in \mathbb{N}$ and arbitrary round functions $R_1, R_2, R_3$, while `Certificates/CircuitAudit.lean` instantiates it on the exact Keccak $\chi_3$ S-box (`cert_km_feistel_period_chi3`) cross-checked against `src/openquantum/cryptography.py` ([verification receipt](../../assets/generated/formal-primitives/verification.json)). DLP/ECDLP 2D QFT circuits, LLL reduction, and QDK physical models remain validated by unit tests rather than Lean.
 
 ## Reproduce and downloads
 

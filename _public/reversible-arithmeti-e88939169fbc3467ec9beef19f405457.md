@@ -170,7 +170,17 @@ To measure how these logical tradeoffs translate into **physical** surface-code 
 
 ## Verification and formalization
 
-**Status: bounded exhaustive basis, coherent Kraus channel, comparator, QROM, and QDK resource contracts verified; no mechanized proof assistant integrated.**
+**Status: bounded exhaustive/Kraus/QDK tests verified AND arbitrary-$n$ symbolic primitives mechanically proved in Lean 4 (`OpenQuantumFormal.Primitives.ReversibleArithmetic`).**
+
+In addition to the 25 Python tests in `tests/test_reversible_arithmetic.py`, our standalone Lean 4 library (`formal/OpenQuantumFormal/Primitives/ReversibleArithmetic.lean`, pinned `v4.34.0-rc2`, zero `sorry`, zero custom axioms) proves symbolically for **all** $n, m, w \in \mathbb{N}$:
+
+- Generic Bennett compute–copy–uncompute (`bennett_uncompute`, `bennett_circuit_uncompute`),
+- Arbitrary-$n$-bit Cuccaro `MAJ`/`UMA` addition and exact $2n$ Toffoli count (`cuccaro_maj_uma_correct`, `cuccaro_toffoli_count`),
+- Arbitrary-$n$-bit ripple-borrow threshold comparator with clean ancilla restoration (`comparator_lt_correct`),
+- Arbitrary-width unary-iteration QROM lookup (`qrom_unary_lookup_correct`),
+- Exact **quantum-amplitude** Gidney $4$-$T$ temporary logical-AND (`gidney_compute_and_quantum_exact`) and $0$-$T$ measurement-assisted $CZ$ phase fixup (`gidney_uncompute_and_measurement_exact`, `gidney_uncompute_and_branch_prob`) over $D_8 = \mathbb{Z}[\zeta_8, \tfrac{1}{2}]$, with the literal 10-gate sequence cross-checked against `append_compute_and` in `scripts/verify_lean_proofs.py` ([verification receipt](../../assets/generated/formal-primitives/verification.json)).
+
+*Scope boundary:* The Lean proofs cover exact mathematical/quantum circuit semantics and checked gate lists; full Qiskit transpiler equivalence, Draper floating-point rotation synthesis, and QDK physical models remain validated by tests rather than Lean.
 
 All 25 tests in `tests/test_reversible_arithmetic.py` pass and independently verify:
 

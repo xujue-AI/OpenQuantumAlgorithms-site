@@ -162,6 +162,8 @@ pytest tests/test_ft_architecture_budgets.py
 
 The automated test suite independently multiplies every synthesized `gridsynth_rz` Clifford+$T$ circuit in pure NumPy (verifying 27/27 operator-norm errors $\le \varepsilon_{\mathrm{rot}}$), checks consistency against Qiskit's `Operator` reference, validates decision-problem and Hoeffding 4-budget invariants, and confirms exact iso-spacetime-volume conservation across $P$-parallel schedules.
 
+**Lean 4 formalization:** `formal/OpenQuantumFormal/FaultTolerance/ErrorBudgets.lean` (Lean 4 `v4.34.0-rc2`, zero `sorry`, zero custom axioms) mechanically proves over an exact signed rational ordered field `Q` the decision-problem union bound (`decision_union_bound_sound`, including the frozen 3-qubit Grover instance), the 4-budget observable triangle-inequality and confidence separation (`observable_four_budget_sound`), exact $P$-parallel iso-spacetime-volume conservation (`parallel_spacetime_conservation`, `parallel_spacetime_ge_serial`), rotated surface-code patch monotonicity (`rotated_patch_qubits_strict_mono`), and QDK PSSPC `computePatches` bounds (`psspc_compute_overhead_ge_two`, `computePatches 3 = 12`; see [verification receipt](../../assets/generated/formal-primitives/verification.json)). Concrete `gridsynth_rz` compilation, Hoeffding tail constants, and QDK factory searches remain verified numerically rather than in Lean.
+
 ## References
 
 ```{bibliography}

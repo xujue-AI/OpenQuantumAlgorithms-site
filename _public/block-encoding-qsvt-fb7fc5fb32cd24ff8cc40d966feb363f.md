@@ -223,7 +223,16 @@ Asymptotic query counts in $U_A$ hide four real costs that must appear in any fa
 
 ## Verification and formalization
 
-**Status: bounded circuit, Chebyshev subspace, QSVT/GQSP polynomial, and QDK resource contracts verified; no mechanized proof assistant integrated.**
+**Status: bounded circuit/QSVT/GQSP/QDK tests verified AND algebraic LCU, Qubitization, and QSP/GQSP invariants mechanically proved in Lean 4 (`OpenQuantumFormal.Primitives.BlockEncodingQubitization`).**
+
+In addition to the 12 Python tests in `tests/test_block_encoding_qsvt.py`, our standalone Lean 4 library (`formal/OpenQuantumFormal/Primitives/BlockEncodingQubitization.lean`, pinned `v4.34.0-rc2`, zero `sorry`, zero custom axioms) proves symbolically over any commutative star-ring (instantiated on $D_8 = \mathbb{Z}[\zeta_8, \tfrac{1}{2}]$):
+
+- Exact LCU `PREPARE`/`SELECT` zero-ancilla block equality and unitarity (`lcu_prepare_select_block`, `lcuCircuitBlock_unitary`),
+- Low–Chuang 2D invariant-subspace theorem (`qubitization_two_dim_invariance`, zero axioms) and $\forall k \in \mathbb{N}$ Chebyshev walk identity $\Pi_0(W^k v_0) = T_k(x) v_0$ (`qubitization_chebyshev_pow`),
+- QSP matrix structure, `SU(2)` normalization $|P(x)|^2 + (1-x^2)|Q(x)|^2 = 1$, symbolic degree bound $\deg(P_d) \le d$, definite parity $P_d(-x) = (-1)^d P_d(x)$, and Chebyshev correspondence (`qsp_matrix_form`, `qsp_unitarity_bound`, `qsp_degree_bound`, `qsp_definite_parity`, `qsp_zero_phases_eq_chebyshev`),
+- GQSP unitarity and an explicit mixed-parity witness (`gqsp_parity_unrestricted`, `gqsp_breaks_definite_parity_D8`; see [verification receipt](../../assets/generated/formal-primitives/verification.json)).
+
+*Scope boundary:* Numerical SciPy phase-finding, Qiskit circuit lowering, and QDK surface-code fitting remain checked by unit tests rather than Lean.
 
 All 12 tests in `tests/test_block_encoding_qsvt.py` pass and independently verify:
 
