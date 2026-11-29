@@ -1,0 +1,326 @@
+{
+  "schema": "openquantum-formal-analytic-v1",
+  "status": "checked",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "lean_version_output": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib_dependency": true,
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "forbidden_tokens_found": 0,
+  "module_count": 8,
+  "audited_theorem_count": 56,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "zero_axiom_theorem_count": 0,
+  "python_analytic_bridge": {
+    "grover_3q_probs_exact_match": true,
+    "bhmt_m4_bound": 0.234902683,
+    "poisson_n4_kappa": 9.472135955,
+    "carleman_k8_err_within_bound": true,
+    "shor_n15_factors": [
+      3,
+      5
+    ],
+    "shor_n21_factors": [
+      7,
+      3
+    ]
+  },
+  "axioms_by_theorem": {
+    "OpenQuantumAnalytic.groverRotation_orthog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.grover_iterate_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.grover_success_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.grover_bbht_optimal_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.bhmt_theorem12_error_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.bhmt_answer_independent_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.grover_3qubit_analytic_values": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.qpe_exact_grid_hit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.qpe_exact_grid_orthog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.qpe_dirichlet_closed_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.qpe_nearest_grid_ge_four_over_pi_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.qpe_two_adjacent_ge_eight_over_pi_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.hadamard_test_eigenstate_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.legendre_continued_fraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.shor_precision_denominator_separation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.shor_unique_close_rational": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.shor_precision_legendre_recovery": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.shor_factoring_reduction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.shor_N15_a2_factors": [
+      "propext"
+    ],
+    "OpenQuantumAnalytic.shor_N21_a2_factors": [
+      "propext"
+    ],
+    "OpenQuantumAnalytic.contraction_pow_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.observable_bias_le_two_state_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.unitaryExp_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.unitaryExp_isUnitary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.norm_unitaryExp_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.unitaryExp_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.trotter1_commutator_error_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.trotter1_r_steps_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.strang2_nested_commutator_error_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.strang2_r_steps_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.qspSignal_unitary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.qspPhase_unitary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.qspSeq_unitary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.qspSeq_topLeft_norm_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.qspSignal_cos_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.chebyshev_cos_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.qsp_poly_pair_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.csBlockEncoding_unitary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.qsvt_singular_value_transform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.qsvt_spectral_inverse_opNorm_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.bernoulliSol_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.bernoulliSol_denom_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.bernoulliSol_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.bernoulliSol_decay_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.bernoulliSol_tendsto_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.bernoulliSol_blowup_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.carlemanY_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.carlemanY_hasDerivAt_top": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.carlemanY_hasDerivAt_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.carleman_truncation_error_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.carleman_exponential_convergence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.carleman_order_sufficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.dirichletLaplacian_mulVec_mode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.dirichletLaplacian_cond_number": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.waveHamiltonian_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OpenQuantumAnalytic.waveHamiltonian_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "formal-analytic/lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "formal-analytic/lakefile.toml": "b716aa6a82605bbff66e2f84ac92d9fab6f68dcd90b0df51bdfab3aef5d950d6",
+    "formal-analytic/lake-manifest.json": "7da06a6bc4054bfa5ad9b1bcbbd10d29844f26ff30ce96801007f5988256277d",
+    "formal-analytic/OpenQuantumAnalytic/AmplitudeAmplification.lean": "788a3d5e599389b20e1f341cb51334e1d081df95a5d42ffadf32fd48bdcdc3cb",
+    "formal-analytic/OpenQuantumAnalytic/PhaseEstimation.lean": "860b0814080b7166a80d00b74e023c73e4892efa6ec91c0ffa11c953808b9132",
+    "formal-analytic/OpenQuantumAnalytic/ShorAnalytic.lean": "19eb6eee183e09b3aa1d77785677195494fff1a772e89ebab9762ed7091f8193",
+    "formal-analytic/OpenQuantumAnalytic/TrotterSuzuki.lean": "c759c2e806e5e81dca350a9a2d164ecd7afb1350ee2f3fa454c572c5f8168f4d",
+    "formal-analytic/OpenQuantumAnalytic/ContinuousQSVT.lean": "1ae9622f36d54621a99a7c6eb661646505510c7008e277188d0615c08f5fe589",
+    "formal-analytic/OpenQuantumAnalytic/CarlemanODE.lean": "25ef29fabb2268ee9567f39bed7eab974266fb96a35008a2ee267b605c47694b",
+    "formal-analytic/OpenQuantumAnalytic.lean": "f252f3c8a3a5c04f311b3f44c18e301fa49cb82ed3db5daa57d43f4389982a15",
+    "formal-analytic/OpenQuantumAnalytic/AnalyticAudit.lean": "1962a43408ba627fa1499e70791c10e9d176236e36ef1ae7f63eef3c5678b298"
+  },
+  "scope_exclusions": [
+    "Full Qiskit transpiler, OpenQASM 3 parser, and floating-point IEEE-754 equivalence",
+    "Continuous floating-point QDK PSSPC synthesis regression fits",
+    "Physical hardware noise models and decoder wall-clock latencies"
+  ]
+}

@@ -268,7 +268,13 @@ The test suite (`tests/test_differential_equations.py`, 24 test cases) verifies:
 - exact Bernoulli analytic derivative, finite blow-up time $t_* = \ln 3$ at $R = 1.5$, exponential Carleman convergence for $R < 1$ vs. divergence for $R > 1$, and one-step $K=3$ quantum Backward Euler agreement with classical `scipy.linalg.solve`;
 - schema, budget, and feasibility validation of both QDK `qdk.qre` surface-code estimates (Poisson QLS and Wave $S_2$).
 
-These are bounded numerical and structural checks rather than machine-checked formal proofs; no Lean or Coq formalization is currently integrated for these generators or their surface-code lowering.
+**Integrated Lean 4 analytic proofs (`OpenQuantumAnalytic.CarlemanODE`):** Complementing the 24 numerical tests above, our Phase 2 Mathlib4 package (`formal-analytic/OpenQuantumAnalytic/CarlemanODE.lean`, pinned `v4.36.0`, zero `sorry`, zero custom axioms) mechanically proves:
+
+- The exact Bernoulli ODE solution, global decay for $R = |\alpha u_0| < 1$, and exact finite-time blowup at $t_* = \ln(R/(R-1))$ for $\alpha u_0 > 1$ (`bernoulliSol_hasDerivAt`, `bernoulliSol_decay_bound`, `bernoulliSol_tendsto_zero`, `bernoulliSol_blowup_time`),
+- The exact closed-form order-$K$ Carleman ODE solution (`carlemanY_hasDerivAt_top`, `carlemanY_hasDerivAt_step`), Liu et al.'s exponential convergence bound $|u(t) - y_1^{(K)}(t)| \le \frac{u_0}{1 - R} R^K$ (`carleman_exponential_convergence`), and the explicit sufficient truncation order $K$ (`carleman_order_sufficient`),
+- The exact 1D Dirichlet Poisson eigenvectors and eigenvalues $\lambda_k = 4\sin^2(\frac{k\pi}{2(N+1)})$, exact condition number $\kappa(A_{\mathrm{FD}}) = \cot^2(\frac{\pi}{2(N+1)})$ (`dirichletLaplacian_mulVec_mode`, `dirichletLaplacian_cond_number`), and Hermitian wave-Hamiltonian squaring $H_{\mathrm{wave}}^2 = \operatorname{diag}(BB^\dagger, B^\dagger B)$ (`waveHamiltonian_isHermitian`, `waveHamiltonian_sq`; see [Phase 2 verification receipt](../../assets/generated/formal-analytic/verification.json)).
+
+*Scope boundary:* Qiskit circuit lowering, BPX numerical preconditioning sweeps, and QDK `qdk.qre` surface-code projections remain verified by Python unit tests rather than Lean.
 
 ## Downloads, reproduction, and references
 

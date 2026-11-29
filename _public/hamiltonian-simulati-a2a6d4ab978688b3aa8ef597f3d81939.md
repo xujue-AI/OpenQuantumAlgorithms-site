@@ -629,11 +629,14 @@ references. Statevector and density-operator simulations
 have separate bounds; a scalable circuit generator does not make either
 simulation efficient.
 
-The cited algorithm and architecture results are external mathematical or
-resource-model evidence. No Lean or Rocq proof has been reproduced for these
-implementations or the planned architecture comparisons. A future formal
-artifact must state its exact theorem,
-assumptions, pinned environment and connection to the generated gates.
+**Integrated Lean 4 operator-norm proofs (`OpenQuantumAnalytic.TrotterSuzuki`):** Our Mathlib4 analytic package (`formal-analytic/OpenQuantumAnalytic/TrotterSuzuki.lean`, pinned `v4.36.0`, zero `sorry`, zero custom axioms) mechanically proves over any complex Hilbert space $H$:
+
+- Unitary evolution and contraction telescoping $\|V^r - U^r\|_{\mathrm{op}} \le r\|V - U\|_{\mathrm{op}}$ (`unitaryExp_isUnitary`, `norm_unitaryExp_le_one`, `contraction_pow_sub_le`),
+- Exact first-order Lie–Trotter commutator bound $\|(e^{-i(t/r)B} e^{-i(t/r)A})^r - e^{-it(A+B)}\|_{\mathrm{op}} \le \frac{t^2}{2r}\|[A, B]\|_{\mathrm{op}}$ (`trotter1_commutator_error_bound`, `trotter1_r_steps_bound`),
+- Exact second-order Strang/Suzuki-2 nested-commutator bound (Childs et al. 2021) $\|S_2(t/r)^r - e^{-it(A+B)}\|_{\mathrm{op}} \le \frac{t^3}{r^2}\bigl(\frac{1}{12}\|[B,[B,A]]\|_{\mathrm{op}} + \frac{1}{24}\|[A,[A,B]]\|_{\mathrm{op}}\bigr)$ (`strang2_nested_commutator_error_bound`, `strang2_r_steps_bound`),
+- Exact observable bias bound $|\langle\phi, O\phi\rangle - \langle\psi, O\psi\rangle| \le 2\|\phi - \psi\|$ for normalized states and $\|O\|_{\mathrm{op}} \le 1$ (`observable_bias_le_two_state_error`; see [Phase 2 verification receipt](../assets/generated/formal-analytic/verification.json)).
+
+*Scope boundary:* These theorems establish the exact continuous operator-norm error bounds for product formulas; Qiskit circuit lowering, randomized/dissipative protocols, concrete rotation synthesis, and physical architecture comparisons remain outside Lean coverage.
 
 ## Downloads and attribution
 - {download}`Executable notebook <../notebooks/hamiltonian_simulation.ipynb>`
