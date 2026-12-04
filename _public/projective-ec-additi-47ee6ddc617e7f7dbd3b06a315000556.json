@@ -1,0 +1,98 @@
+{
+  "f5_exhaustive_verification": {
+    "curve": "y^2 = x^3 + 1x + 1 over F_5",
+    "p": 5,
+    "bit_width_n": 3,
+    "group_order": 9,
+    "pairs_verified": 81,
+    "all_pairs_exact": true,
+    "ancillas_clean": true,
+    "logical_qubits": 78,
+    "ccx": 6054,
+    "t_tdg_7t_per_ccx": 42378,
+    "cx": 14890,
+    "depth": 17219
+  },
+  "compiled_scaling_rows": [
+    {
+      "bit_width_n": 3,
+      "prime_p": 5,
+      "logical_qubits": 78,
+      "ccx": 6054,
+      "t_tdg_7t_per_ccx": 42378,
+      "cx": 14890,
+      "depth": 17219,
+      "ccx_per_n2": 672.6666666666666
+    },
+    {
+      "bit_width_n": 4,
+      "prime_p": 13,
+      "logical_qubits": 103,
+      "ccx": 9736,
+      "t_tdg_7t_per_ccx": 68152,
+      "cx": 23757,
+      "depth": 26965,
+      "ccx_per_n2": 608.5
+    },
+    {
+      "bit_width_n": 6,
+      "prime_p": 61,
+      "logical_qubits": 153,
+      "ccx": 19596,
+      "t_tdg_7t_per_ccx": 137172,
+      "cx": 47539,
+      "depth": 52835,
+      "ccx_per_n2": 544.3333333333334
+    },
+    {
+      "bit_width_n": 8,
+      "prime_p": 251,
+      "logical_qubits": 203,
+      "ccx": 32784,
+      "t_tdg_7t_per_ccx": 229488,
+      "cx": 79385,
+      "depth": 87209,
+      "ccx_per_n2": 512.25
+    },
+    {
+      "bit_width_n": 12,
+      "prime_p": 4093,
+      "logical_qubits": 303,
+      "ccx": 69144,
+      "t_tdg_7t_per_ccx": 484008,
+      "cx": 167269,
+      "depth": 181469,
+      "ccx_per_n2": 480.1666666666667
+    }
+  ],
+  "cryptographic_extrapolation": [
+    {
+      "bit_width_n": 32,
+      "logical_qubits_single_add": 803,
+      "single_add_ccx_extrapolated": 491691,
+      "shor_ecdlp_2n_adds_ccx": 31468224,
+      "roetteler2017_ecdlp_toffoli_ref": 14680064
+    },
+    {
+      "bit_width_n": 64,
+      "logical_qubits_single_add": 1603,
+      "single_add_ccx_extrapolated": 1966763,
+      "shor_ecdlp_2n_adds_ccx": 251745664,
+      "roetteler2017_ecdlp_toffoli_ref": 117440512
+    },
+    {
+      "bit_width_n": 128,
+      "logical_qubits_single_add": 3203,
+      "single_add_ccx_extrapolated": 7867051,
+      "shor_ecdlp_2n_adds_ccx": 2013965056,
+      "roetteler2017_ecdlp_toffoli_ref": 939524096
+    },
+    {
+      "bit_width_n": 256,
+      "logical_qubits_single_add": 6403,
+      "single_add_ccx_extrapolated": 31468203,
+      "shor_ecdlp_2n_adds_ccx": 16111719936,
+      "roetteler2017_ecdlp_toffoli_ref": 7516192768
+    }
+  ]
+}

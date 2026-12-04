@@ -254,6 +254,21 @@ At $p = 10^{-4}$, eliminating postselection decay ($g(T) = 1$) and using a compa
 - *Included:* explicit initial-state preparations (`RY` RHS $\lvert f\rangle$ for Poisson; localized velocity pulse `X(0)` for Wave), complete Neumann-LCU or $r=8$ Pauli-gadget $S_2$ evolution gates, final $Z$-basis measurements on all logical qubits, all capped serial trials ($266,300$ for Poisson including rejected postselection runs; $13,315$ for unitary Wave), rotated surface-code data patches, and round-based magic-state factories.
 - *Excluded:* fresh logical-zero reset/initialization timing and faults between serial trials, classical Pauli aggregation and angle preprocessing, concrete Clifford+T rotation synthesis certificates (QDK PSSPC uses a mean linear fit for random angles rather than a per-angle synthesis sequence), classical readout postprocessing, control latency, routing, and decoder hardware beyond the QDK model.
 
+## Multi-dimensional nonlinear fluid benchmark: 2D viscous Burgers
+
+Extending the 1D scalar Bernoulli ODE to coupled multi-dimensional fluid dynamics, `src/openquantum/fluid_pde_2d.py` discretizes the **2D viscous Burgers PDE** $\partial_t u + \alpha(u \partial_x u + u \partial_y u) = \nu (\partial_{xx} u + \partial_{yy} u)$ on $(0,1)^2$ (homogeneous Dirichlet boundaries) into an exact quadratic vector ODE $\dot{\mathbf{u}} = F_1 \mathbf{u} + F_2(\mathbf{u}\otimes\mathbf{u})$ with $d = N_x N_y$ coupled grid variables and Liu nonlinearity number $R = \lVert F_2\rVert_2 \lVert\mathbf{u}_0\rVert_2 / \lambda_{\min}(-F_1)$:
+
+- **2D Carleman convergence vs. independent SciPy RK45 ($2\times 2$ grid, $d=4$, $K=1,2,3 \implies D=4,20,84$):**
+  - Weakly nonlinear ($\alpha = 1.0, R = 0.100$): relative $L_2$ error drops geometrically from $1.09\times 10^{-2}$ ($K=1$) $\to 1.46\times 10^{-4}$ ($K=2$) $\to 1.25\times 10^{-6}$ ($K=3$)—an **$8{,}760\times$ improvement** over linear diffusion.
+  - Moderate nonlinearity ($\alpha = 5.0, R = 0.500$): $5.39\times 10^{-2} \to 3.63\times 10^{-3} \to 1.56\times 10^{-4}$ ($346\times$ reduction).
+  - Strongly nonlinear ($\alpha = 15.0, R = 1.500$): convergence degrades sharply ($1.57\times 10^{-1} \to 3.23\times 10^{-2} \to 4.23\times 10^{-3}$). The errors still decrease here as $K$ increases; this finite test illustrates the effect of leaving the $R < 1$ regime and does not establish a sharp cutoff {cite:p}`de_liu2021`.
+- **Symmetry-compressed multi-grid scaling ($K=2$, dimension $d + d(d+1)/2$ vs. $d + d^2$):** Across $2\times 2$ ($d=4 \to 14$ states, 4 qubits), $3\times 3$ ($d=9 \to 54$ states, 6 qubits), and $4\times 4$ ($d=16 \to 152$ states, 8 qubits), symmetric $K=2$ Carleman beats linear $K=1$ by **$115\times$–$141\times$** while keeping Backward-Euler condition numbers modest ($\kappa = 1.71, 2.55, 3.65$).
+- **5-qubit elementary-gate SVD block-encoding Backward-Euler circuit ($2\times 2$ grid):** Prepares the normalized 14-state (padded to 16) initial fluid Carleman vector $\lvert y_0\rangle$ on 4 system qubits via elementary `RY+CX` tree, then applies an exact 1-ancilla SVD block encoding of $P = (I - \Delta t C_{\mathrm{sym}})^{-1}$ using multiplexed `RZ` phase encoding (`220 CX`, `638` rotations, depth `589`, zero opaque gates). Exact 5-qubit statevector simulation matches dense Backward-Euler to **$1.76 \times 10^{-14}$** with postselection probability **$0.6939$** (analytic $0.6939$, diff $5.5\times 10^{-15}$). This is a classically compiled one-step block encoding, without a scalable quantum linear solver or physical estimate.
+
+[Benchmark data (JSON)](../../assets/generated/frontiers-2026/fluid-2d-burgers.json)
+
+![2D Viscous Burgers Carleman linearization error convergence across orders K=1,2,3 and Reynolds regimes](../../assets/generated/frontiers-2026/burgers-2d-carleman.svg)
+
 ## Verification and formalization
 
 The test suite (`tests/test_differential_equations.py`, 24 test cases) verifies:

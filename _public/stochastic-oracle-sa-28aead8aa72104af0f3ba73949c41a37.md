@@ -213,14 +213,15 @@ level-two attempt costs 3,211,738. An aborted tail still pays the base cost.
 These expectations are separate from the full chain, which can skip
 degenerate control variates or stop on domain exits.
 
-:::{important} Physical mapping remains open
+:::{important} Physical accounting is partial
 
-The new standard-gate workload has not undergone native Clifford+T synthesis,
-layout, scheduling, factory selection or a surface-code estimate. Its source
-contains arbitrary rotations. The project's existing physical baseline is
-kept frozen; a future comparison must hold the task, accuracy, success and
-hardware assumptions fixed. Lower query counts are not a physical speedup.
-Measured CPU/controller time is not a hardware feedback latency model.
+The source contains arbitrary rotations and no native Clifford+T synthesis
+certificate. The [source-derived diagnostic](#optimization-stochastic-surface-20261125)
+prices a quantum and decoding envelope; all six factory scenarios were refused.
+Gaussian and arithmetic feedback remain unpriced. The [finite output proof](#stochastic-interface-infeasibility-20261125)
+also rules out meeting the original continuous target in TV or KL through this
+interface. Costing a discretized target or a Wasserstein guarantee would be a
+separate workload with its own accuracy, success and hardware assumptions.
 :::
 
 ```{include} ../../fragments/resources/20261125/optimization-stochastic-surface.md

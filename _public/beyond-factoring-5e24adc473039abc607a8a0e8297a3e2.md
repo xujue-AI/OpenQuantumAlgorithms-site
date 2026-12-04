@@ -210,6 +210,24 @@ At cryptographic dimensions ($n \in \{512, 768, 1024\}$), breaking LWE requires 
 
 In short, while Shor collapses DLP and ECDLP from subexponential/exponential classical complexity down to polynomial quantum time, and $Q_2$ Simon breaks 3-round Feistel ciphers in $O(n)$ queries, lattice cryptography degrades at most gently from $2^{0.292\beta}$ to $2^{0.257\beta\text{--}0.265\beta}$ under idealized free QRAM, and retains full classical-grade security once realistic circuit-model QRAM costs are enforced.
 
+## Parameterized projective elliptic-curve point-addition generator
+
+Moving beyond permutation-table toy ECDLP oracles, `src/openquantum/projective_ec_arithmetic.py` implements an explicit elementary-gate (`{x, cx, ccx}`, zero lookup tables, zero modular inversions) reversible prime-field arithmetic stack (`ModAdd_p`, `ModSub_p`, odd-prime LSB-parity `ModDouble_p`, shift-and-add `ModMul_p`) and a homogeneous projective point-addition circuit using Algorithm 1 of Renes–Costello–Batina for $E(\mathbb{F}_p): y^2 = x^3 + ax + b$, with full Bennett uncomputation restoring all $16n + 3$ scratch qubits to $\lvert 0\rangle$:
+
+- **Exhaustive $E(\mathbb{F}_5): y^2 = x^3 + x + 1$ verification (order 9, $n=3$ bits, 78 logical qubits):** All **$9 \times 9 = 81$ pairs of canonical point representatives**—covering distinct addition, point doubling $P+P$, identity $P+\mathcal{O}$, $\mathcal{O}+\mathcal{O}$, and additive inverses $P + (-P) = \mathcal{O} = (0:1:0)$—passes bit-for-bit on the compiled Qiskit circuit with zero ancilla garbage ([benchmark data (JSON)](../../assets/generated/frontiers-2026/projective-ec-addition.json)).
+- **Compiled scaling ($n = 3 \dots 12$) and cryptographic projection ($n = 32 \dots 256$):**
+
+| Field width $n$ | Prime / regime | Logical qubits ($25n + 3$) | Single EC add `CCX` | $7T/\mathrm{CCX}$ equiv. | `CCX` $/ n^2$ | Illustrative $2n$-addition subtotal (`CCX`) |
+|---:|---|---:|---:|---:|---:|---:|
+| $3$ | $p = 5$ (compiled & 81/81 verified) | 78 | 6,054 | 42,378 | 672.7 | $3.63 \times 10^4$ |
+| $4$ | $p = 13$ (compiled) | 103 | 9,736 | 68,152 | 608.5 | $7.79 \times 10^4$ |
+| $6$ | $p = 61$ (compiled) | 153 | 19,596 | 137,172 | 544.3 | $2.35 \times 10^5$ |
+| $8$ | $p = 251$ (compiled) | 203 | 32,784 | 229,488 | 512.2 | $5.25 \times 10^5$ |
+| $12$ | $p = 4093$ (compiled) | 303 | 69,144 | 484,008 | 480.2 | $1.66 \times 10^6$ |
+| $256$ | P-256 (compositional extrapolation) | 6,403 | $3.15 \times 10^7$ | $2.20 \times 10^8$ | 480.2 | $1.61 \times 10^{10}$ |
+
+The circuit avoids inversions in the point addition. The finite exhaustive check covers this curve and these representatives; the paper’s completeness conditions must be checked for other curves. The $2n$-addition subtotal extrapolates the uncontrolled kernel. It excludes controlled-addition overhead, preparation, phase estimation, postprocessing, and physical costs, so it is not a matched comparison with a full affine ECDLP estimate.
+
 ## Verification and formalization
 
 **Status: bounded algebraic, circuit, uncomputation, lattice, and surface-code contracts checked AND arbitrary-$n$ Kuwakado–Morii 3-round Feistel periodicity mechanically proved in Lean 4.**

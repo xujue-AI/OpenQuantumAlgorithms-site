@@ -254,6 +254,30 @@ Three quantitative properties are verified directly: (i) full-rank $L = 10$ achi
 
 ![8-qubit Hubbard dimer QPE spectrum recovering E_0 = 2 - 2*sqrt(2) and H4 STO-3G Double Factorization convergence and 1-norm reduction](../../assets/generated/chemistry-materials/hubbard-qpe-and-df.svg)
 
+## Tensor hypercontraction (THC) beyond 4 orbitals ($\mathrm{H}_4 \to \mathrm{H}_{10}$)
+
+While Double Factorization compresses the 4-index ERI tensor to $O(N^2)$ rank factors, **Tensor Hypercontraction (THC)** (Lee et al., *PRX Quantum* 2, 030305, 2021) is evaluated here at an imposed linear rank $M_{\mathrm{THC}} = 2N$ {cite:p}`chem_lee_thc_2021`:
+
+$$
+g_{pqrs} \approx \sum_{\mu=1}^{M_{\mathrm{THC}}} \sum_{\nu=1}^{M_{\mathrm{THC}}} \chi_p^{(\mu)} \chi_q^{(\mu)} \zeta_{\mu\nu} \chi_r^{(\nu)} \chi_s^{(\nu)}, \qquad \lVert\chi^{(\mu)}\rVert_2 = 1.
+$$
+
+`src/openquantum/chemistry_thc.py` implements vectorized exact STO-3G linear hydrogen-chain integrals ($N \in \{4, 6, 8, 10\}$ spatial orbitals, $8$–$20$ spin-orbitals, matching `sto3g_hydrogen_chain_integrals` to $3.3 \times 10^{-16}$), column-pivoted QR ISDF + L1-regularized variable-projection THC at $M_{\mathrm{THC}} = 2N$, exact $O(N^4)$ analytic Jordan–Wigner 1-norm evaluation (verified to $1.78 \times 10^{-15}$ against full Pauli expansion at $\mathrm{H}_4$), and an elementary-gate component benchmark that combines a SelectSwap angle lookup with a fixed-column fermionic Givens rotation:
+
+- **Exact $\mathrm{H}_4$ ($256 \times 256$ Fock space) checks:** On the 16-dimensional single-spin Fock space, a Givens rotation matches $U(\chi) Z_0 U(\chi)^\dagger = I - 2\sum_{pq} \chi_p \chi_q a_p^\dagger a_q$ to Frobenius error **$1.95 \times 10^{-14}$**; the spin-summed THC Pauli-$Z$ Hamiltonian identity on the 256-dimensional Fock space holds to **$3.23 \times 10^{-14}$**; and rank-$M_{\mathrm{THC}}=8$ THC recovers exact FCI ground energy within **$0.187\text{ mHa}$** ($8.5\times$ tighter than $1.6\text{ mHa}$ chemical accuracy).
+- **1-norm crossover beyond 4 orbitals ($\mathrm{H}_4 \to \mathrm{H}_{10}$, [benchmark data (JSON)](../../assets/generated/frontiers-2026/thc-beyond-4-orbitals.json)):**
+
+| Molecule | Orbitals $N$ ($2N$ qubits) | $M_{\mathrm{THC}}$ | JW Pauli terms | $\lambda_{\mathrm{JW}}$ (Ha) | $\lambda_{\mathrm{DF}}$ (Ha) | $\lambda_{\mathrm{THC}}$ (Ha) | ERI $\lVert\Delta g\rVert_F$ | Component circuit qubits / $T$ / rotations |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| $\mathrm{H}_4$ | 4 (8q) | 8 | 184 | 8.34 | **5.64** | 6.29 | $2.11\times 10^{-3}$ | 52q / 672 $T$ / 24 $R_Z$ |
+| $\mathrm{H}_6$ | 6 (12q) | 12 | 918 | 20.37 | 11.45 | **11.34** | $6.14\times 10^{-3}$ | 58q / 784 $T$ / 40 $R_Z$ |
+| $\mathrm{H}_8$ | 8 (16q) | 16 | 2,912 | 38.51 | 18.90 | **16.86** | $1.26\times 10^{-2}$ | 62q / 784 $T$ / 56 $R_Z$ |
+| $\mathrm{H}_{10}$ | 10 (20q) | 20 | 7,150 | 63.14 | 28.45 | **22.66** | $1.55\times 10^{-2}$ | 68q / 1,008 $T$ / 72 $R_Z$ |
+
+For these chains the estimated factorization 1-norm is lower for THC than for DF from $N=6$ onward. The component circuit loads one angle per address but uses the fixed orbital $\chi^{(0)}$ in the rotations. A coherent index-addressed rotation, PREPARE and a complete qubitized walk are still needed for a full THC block encoding and physical comparison. The $\mathrm{H}_4$ energy check does not establish equal energy error for the larger cases.
+
+![Block-encoding 1-norm crossover of raw Jordan-Wigner, Double Factorization, and Tensor Hypercontraction across H4 to H10](../../assets/generated/frontiers-2026/thc-1norm-crossover.svg)
+
 ## Verification and formalization
 
 The pytest suite `tests/test_chemistry_materials.py` verifies:

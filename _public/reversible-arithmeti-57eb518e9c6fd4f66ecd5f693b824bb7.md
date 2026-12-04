@@ -167,6 +167,29 @@ To measure how these logical tradeoffs translate into **physical** surface-code 
 | Gidney temporary / measured-AND | $n - 1$ clean helpers | $4n - 4\,T$ | $0$ | $O(n)$ | Lowest $T$, smallest physical qubits & fastest FT runtime ([Measured-AND](../shor/measured-and.md)) |
 | Unary-iteration QROM + meas. unlookup | $k - 1$ elbows | $4(M-2)\,T$ lookup + $O(\sqrt{M})\,T$ unlookup | $0$ | $O(M)$ | Amortizes table loading; Clifford/cubic unlookup ([Windowed arithmetic](../shor/windowed-arithmetic.md)) |
 | Constant-threshold comparator $[x < K]$ | $n - 1$ borrow | $\le 2n - 3$ Toffoli | $0$ | $O(n)$ | Drives threshold flags & payoffs ([Finance](../finance.md)) |
+| SelectSwap QROM (`clean_xor` / `dirty_xor`) | $\lambda w + k_{\mathrm{hi}}-1$ | $O(M/\lambda + \lambda w)$ | $0$ | $O(\sqrt{Mw})$ | Cuts $M=256$ Toffolis by $2.89\times$ at $\lambda=8$ |
+
+## Circuit-level SelectSwap QROM (clean and dirty ancillas)
+
+Unary-iteration QROM minimizes qubit width ($k + w + k - 1$ logical qubits) at linear $O(M)$ Toffoli cost. **SelectSwap QROM** splits the $k$-bit address into $k - s$ upper select bits and $s = \log_2 \lambda$ lower swap bits, loading $\lambda$ parallel $w$-bit words per unary-iteration leaf and routing the target word into output slot $0$ through a binary controlled-SWAP network of $(\lambda - 1)w$ elementary Fredkin gates (`CX; CCX; CX`).
+
+`build_select_swap_qrom` in `src/openquantum/reversible_arithmetic.py` implements both clean-ancilla XOR lookup (`mode="clean_xor"`) and the Low–Kliuchnikov–Schaeffer dirty-ancilla toggle protocol (`mode="dirty_xor"`), which preserves an *arbitrary unknown entangled state* on the $\lambda w$ borrowed bank ancillas:
+
+- **Coherent & entangled dirty-ancilla verification ($M=8, w=2, \lambda=2$):** Exact Kraus/statevector simulation confirms coherent state error $\le 5.8 \times 10^{-16}$ and fidelity $1.000000000000$ for both `clean_xor` and `dirty_xor` (with both unitary `ccx` and Gidney 4-$T$ `measured_and` select steps).
+- **Exact compiled space–time trade-off at $M = 256, w = 4$ (`clean_xor`):**
+
+| Swap width $\lambda$ | Logical qubits | Bank ancillas | Exact `CCX` | $7T/\mathrm{CCX}$ equiv. | Depth | Reduction vs. unary ($\lambda=1$) |
+|---:|---:|---:|---:|---:|---:|---:|
+| $1$ (Unary QROM) | 19 | 0 | 508 | 3,556 | 1,283 | $1.00\times$ |
+| $2$ | 26 | 8 | 512 | 3,584 | 1,798 | $0.99\times$ |
+| $4$ | 33 | 16 | 272 | 1,904 | 1,424 | $1.87\times$ |
+| **$8$ ($\approx \sqrt{M/w}$)** | **48** | **32** | **176** | **1,232** | **1,248** | **$2.89\times$** |
+| $16$ | 79 | 64 | 176 | 1,232 | 1,176 | $2.89\times$ |
+| $32$ | 142 | 128 | 272 | 1,904 | 1,168 | $1.87\times$ |
+
+[Benchmark data (JSON)](../../assets/generated/frontiers-2026/selectswap-qrom.json)
+
+![SelectSwap QROM Toffoli vs logical qubit trade-off across swap width lambda at M=256, w=4](../../assets/generated/frontiers-2026/selectswap-qrom-tradeoff.svg)
 
 ## Verification and formalization
 

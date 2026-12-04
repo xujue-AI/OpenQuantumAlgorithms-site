@@ -137,6 +137,25 @@ Planar surface codes encode only $k = 1$ logical qubit per $2d^2 - 1$ physical q
 
 Because universal low-latency computation directly inside high-rate qLDPC blocks remains difficult, near-term architectural proposals pair a **high-rate qLDPC or yoked memory block** (for idle algorithm registers) with a **rotated surface-code compute bus** (where active operands are teleported via lattice surgery for logical operations and $T$-gate injection). As quantified in [Matched co-design comparisons](codesign-comparisons.md), hybrid memories provide **zero benefit** on small compute-only circuits like 3-qubit Grover (where 100% of patches are actively computing), but cut total physical qubits by **$1.6\times$–$3.7\times$** on 100-logical-qubit memory-heavy workloads even after accounting for compute-bus routing and higher decoder latency.
 
+## Circuit-level rotated surface-code MWPM decoder experiments
+
+`src/openquantum/ft_decoder_experiments.py` builds a graph of detector events for a rotated surface-code Z-memory schedule, with idle, CNOT, preparation and readout faults. It samples independent detector mechanisms: projected Pauli classes at a single CNOT are treated independently, and data faults from X-check CNOTs are placed at the start of the round. The decoder uses exact minimum-weight matching on this graph for up to 16 defects and a greedy fallback above that. The graph model and the finite simulation are distinct from the analytic QDK reference.
+
+Sweeping $p \in [0.2\%, 1.5\%]$ across $d \in \{3,5\}$ ($R=d$ rounds, $4{,}000$ shots per point, [benchmark data (JSON)](../../assets/generated/frontiers-2026/ft-surface-code-mwpm.json)) gives a **finite-distance crossing near $1.21\%$** by linear interpolation. The data also include Wilson intervals for total logical errors. This two-distance result does not identify the asymptotic threshold or validate the QDK model:
+
+| Physical error $p$ | Simulated $\epsilon_L(d=3)$ / round | Simulated $\epsilon_L(d=5)$ / round | Empirical $\Lambda = \epsilon_3/\epsilon_5$ | QDK analytic $\Lambda = 1\% / p$ |
+|---:|---:|---:|---:|---:|
+| $0.20\%$ | $8.3 \times 10^{-4}$ | $2.0 \times 10^{-4}$ | **$4.17$** | $5.00$ |
+| $0.40\%$ | $2.51 \times 10^{-3}$ | $1.36 \times 10^{-3}$ | **$1.85$** | $2.50$ |
+| $0.60\%$ | $6.76 \times 10^{-3}$ | $4.01 \times 10^{-3}$ | **$1.68$** | $1.67$ |
+| $1.00\%$ | $1.49 \times 10^{-2}$ | $1.30 \times 10^{-2}$ | **$1.15$** | $1.00$ |
+| $1.20\%$ | $2.24 \times 10^{-2}$ | $2.23 \times 10^{-2}$ | **$1.00$** (near crossing) | $0.83$ |
+| $1.50\%$ | $3.13 \times 10^{-2}$ | $3.62 \times 10^{-2}$ | **$0.87$** | $0.67$ |
+
+At $p = 0.2\%$, the point estimate for logical error per round is $4.17\times$ lower at $d=5$ than at $d=3$. At the highest sampled rate, the point estimate instead rises with distance. Neither comparison gives an error guarantee for running a logical algorithm.
+
+![Circuit-level rotated surface-code Z-memory MWPM logical error rate per round across d=3 and d=5 vs QDK analytic curve](../../assets/generated/frontiers-2026/surface-code-mwpm-threshold.svg)
+
 ## Explicit assumptions and exclusions
 
 | Component | Included in QDK 1.34.0 architecture sweeps | Excluded / caveats |

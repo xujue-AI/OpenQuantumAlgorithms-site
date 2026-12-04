@@ -1,0 +1,109 @@
+{
+  "pde": "2D Viscous Burgers (Dirichlet (0,1)^2)",
+  "order_sweep_2x2": [
+    {
+      "grid": "2x2",
+      "alpha": 1.0,
+      "nu": 0.5,
+      "t_final": 0.04,
+      "reynolds_liu_R": 0.10000000000000005,
+      "regime": "convergent (R < 1)",
+      "err_k1_linear": 0.010926287146476303,
+      "err_k2_carleman": 0.00014577016213359394,
+      "err_k3_carleman": 1.2472339376810404e-06,
+      "dim_k1": 4,
+      "dim_k2": 20,
+      "dim_k3": 84,
+      "k3_improvement_over_k1": 8760.415200689096
+    },
+    {
+      "grid": "2x2",
+      "alpha": 5.0,
+      "nu": 0.5,
+      "t_final": 0.04,
+      "reynolds_liu_R": 0.5000000000000001,
+      "regime": "convergent (R < 1)",
+      "err_k1_linear": 0.05392650156414066,
+      "err_k2_carleman": 0.003628580399471574,
+      "err_k3_carleman": 0.00015577763427242062,
+      "dim_k1": 4,
+      "dim_k2": 20,
+      "dim_k3": 84,
+      "k3_improvement_over_k1": 346.17614920146457
+    },
+    {
+      "grid": "2x2",
+      "alpha": 15.0,
+      "nu": 0.5,
+      "t_final": 0.04,
+      "reynolds_liu_R": 1.5000000000000004,
+      "regime": "strongly nonlinear (R >= 1)",
+      "err_k1_linear": 0.15744891931161856,
+      "err_k2_carleman": 0.03231882690466746,
+      "err_k3_carleman": 0.004226539764355765,
+      "dim_k1": 4,
+      "dim_k2": 20,
+      "dim_k3": 84,
+      "k3_improvement_over_k1": 37.252440078632006
+    }
+  ],
+  "grid_scaling_2d": [
+    {
+      "grid": "2x2",
+      "dof_d": 4,
+      "full_k2_dim": 20,
+      "symmetric_k2_dim": 14,
+      "qubits_symmetric_k2": 4,
+      "reynolds_liu_R": 0.1041666666666668,
+      "be_condition_number": 1.7074064988909732,
+      "rel_err_k1": 0.0063436351559020285,
+      "rel_err_k2": 4.503892566031498e-05,
+      "k2_improvement_over_k1": 140.8478346873975
+    },
+    {
+      "grid": "3x3",
+      "dof_d": 9,
+      "full_k2_dim": 90,
+      "symmetric_k2_dim": 54,
+      "qubits_symmetric_k2": 6,
+      "reynolds_liu_R": 0.18861043456039822,
+      "be_condition_number": 2.5544378006504473,
+      "rel_err_k1": 0.006333808468099839,
+      "rel_err_k2": 5.3758216277338706e-05,
+      "k2_improvement_over_k1": 117.82028695713625
+    },
+    {
+      "grid": "4x4",
+      "dof_d": 16,
+      "full_k2_dim": 272,
+      "symmetric_k2_dim": 152,
+      "qubits_symmetric_k2": 8,
+      "reynolds_liu_R": 0.26475424859373653,
+      "be_condition_number": 3.6517140921298674,
+      "rel_err_k1": 0.006084319188111593,
+      "rel_err_k2": 5.268733385257077e-05,
+      "k2_improvement_over_k1": 115.47973190552175
+    }
+  ],
+  "quantum_carleman_circuit": {
+    "grid": "2x2",
+    "carleman_order_k": 2,
+    "symmetric_dim": 14,
+    "padded_dim": 16,
+    "logical_qubits": 5,
+    "nu": 0.6,
+    "alpha": 1.2,
+    "dt": 0.015,
+    "reynolds_liu_R": 0.08333333333333344,
+    "condition_number_be": 1.9834930598546663,
+    "block_encoding_norm_smax": 1.0,
+    "postselection_prob_simulated": 0.6938599055746141,
+    "postselection_prob_analytic": 0.6938599055746196,
+    "statevector_l2_error_vs_be": 1.756548898421897e-14,
+    "carleman_expm_rel_err_vs_rk45": 2.8827699723715944e-05,
+    "quantum_be_rel_err_vs_rk45": 0.017933575202842993,
+    "compiled_cx": 220,
+    "compiled_rotations": 638,
+    "compiled_depth": 589
+  }
+}

@@ -131,6 +131,24 @@ This table makes the architectural tradeoff completely explicit:
 - On compute-only small circuits such as 3-qubit Grover ($f_{\mathrm{mem}} = 0$), high-rate qLDPC memory offers **zero qubit savings** while incurring slower decoding.
 - On wide memory-heavy workloads ($85\%$ idle storage), high-rate bivariate-bicycle or yoked memory cuts total physical footprint by **$2.9\times$–$3.7\times$**, paid for by a **$1.6\times$–$1.9\times$ wall-clock latency increase** from slower decoding and memory-bus teleportation.
 
+## Compositional symbolic Bloq call-graph validation
+
+Materializing full elementary-gate circuits becomes infeasible at cryptographic ($n = 256$) or industrial chemistry ($N = 54$–$100$) scales. Mirroring Qualtran's compositional `Bloq`/`CallGraph` methodology inside our locked Python environment, `src/openquantum/symbolic_bloq_resources.py` constructs hierarchical `SymbolicBloq` resource models and checks logical counts against 19 evaluated circuit instances before making separate model projections ([benchmark data (JSON)](../../assets/generated/frontiers-2026/symbolic-bloq-validation.json)):
+
+- **19 / 19 circuit instances match the checked integer counts** (`symbolic == compiled` for logical qubits, `CCX`, and $T$-equivalent count), including Cuccaro adders ($n=4,8,16$), Gidney $4$-$T$ adders ($n=4,8,16$), Unary QROM ($M=16,64$), clean and dirty SelectSwap QROM ($M=64,256$), Hamming ($m=15,63$) and BCH $\ell=2$ ($m=15,31,63$) DQI decoders, and Renes–Costello–Batina projective EC adders ($n=3,4,8$: e.g., $203 \equiv 203$ qubits and $32{,}784 \equiv 32{,}784$ `CCX` at $n=8$).
+- **Logical model evaluations and projections** (qubits and gates only):
+
+| Compositional workload | Logical qubits | Exact Toffoli (`CCX`) | $4T$-AND equiv. | Call-graph nodes |
+|---|---:|---:|---:|---:|
+| SelectSwap QROM ($M=1024, w=16, \lambda=8$) | 159 | 728 | 2,912 | 3 |
+| Unary QROM baseline ($M=1024, w=16$) | 35 | 2,044 | 8,176 | 2 |
+| BCH $[63, 51, 5]$ $\ell=2$ DQI Decoder | 99 | 813 | 3,252 | 2 |
+| P-256 Projective Shor ECDLP ($n=256$) | 6,404 | $1.37 \times 10^{10}$ | $5.47 \times 10^{10}$ | 11 |
+| FeMoco THC QPE model ($N=54, M=350, \lambda=306\text{ Ha}$) | 541 | $1.62 \times 10^9$ | $6.48 \times 10^9$ | 5 |
+| 100-orbital chemistry THC QPE model ($N=100, M=600, \lambda=650\text{ Ha}$) | 769 | $6.18 \times 10^9$ | $2.47 \times 10^{10}$ | 5 |
+
+The exact agreement applies to the tabulated component counts. The large chemistry and elliptic-curve compositions do not inherit that verification; they are unscheduled logical projections, and the $4T$ column assumes a temporary-AND cost convention. No physical savings follow from those totals alone.
+
 ## Explicit assumption and provenance summary
 
 | Model tier | Engine / source | Included costs | Excluded costs & caveats |
